@@ -1,3 +1,6 @@
+import { books } from "./books";
+import { sections, guidePages } from "./catalogue";
+import { features, exercises } from "./sections";
 import { describe, it, expect } from "vitest";
 import {
   findPage,
@@ -34,7 +37,10 @@ describe("library catalogue", () => {
       for (const id of trail.ids) expect(findPage(id)).toBeDefined();
   });
   it("distinguishes 1.1 from 1.10 and links examples directly", () => {
-    expect(searchLibrary("1.1").map((t) => t.id)).toEqual(["1.1", "1.1.1"]);
+    expect(searchLibrary("1.1").map((t) => t.id)).toEqual([
+      "1.1",
+      ...Array.from({ length: 8 }, (_, i) => "1.1." + (i + 1)),
+    ]);
     expect(searchLibrary("1.1.1")[0].title).toBe(topics[0].heading);
     expect(searchLibrary("9.16.1")).toHaveLength(1);
     expect(searchLibrary("9.17")).toEqual([]);
@@ -74,5 +80,35 @@ describe("reading journal", () => {
     });
     expect(toggle(toggle([], "5.1"), "5.1")).toEqual([]);
     expect(restore(null)).toEqual(emptyJournal);
+  });
+});
+
+describe("Study pages and books", () => {
+  it("gives each topic a separate example, choices and a related page", () => {
+    expect([...exercises.keys()]).toEqual(topics.map((t) => t.id));
+    expect(sections).toHaveLength(165);
+    for (const { id, related, answer, other, reason } of exercises.values()) {
+      expect(findPage(id + ".1")).toBeDefined();
+      expect(findPage(related)).toBeDefined();
+      expect(answer).not.toBe(other);
+      expect(reason.length).toBeGreaterThan(30);
+    }
+    for (const f of features) expect(findPage(f.related)).toBeDefined();
+  });
+  it("preserves links and keeps guides distinct from topics", () => {
+    const all = [...pages, ...sections, ...guidePages];
+    expect(new Set(all.map((p) => p.id)).size).toBe(all.length);
+    expect(books.map((b) => b.chapters.length)).toEqual([7, 13]);
+    for (const b of books)
+      for (const c of b.chapters) expect(findPage(c.related)).toBeDefined();
+    expect(searchLibrary("b2.13")[0].id).toBe("B2.13");
+    expect(searchLibrary("Covey")[0].id).toBe("B1.0");
+    expect(searchLibrary("Sun Tzu")[0].id).toBe("B2.0");
+    const journal = {
+      saved: ["1.1", "1.1.4", "B2.13"],
+      read: ["1.2", "B1.3"],
+      visits: [{ id: "1.1.1", time: 3 }],
+    };
+    expect(restore(JSON.stringify(journal))).toEqual(journal);
   });
 });

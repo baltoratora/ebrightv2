@@ -1,4 +1,6 @@
 "use client";
+import { books } from "@/lib/library/books";
+import { BookCover } from "./BookCover";
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
@@ -18,6 +20,7 @@ import {
   toggle,
 } from "@/lib/library/journal";
 import { useReadingType } from "./ReadingTools";
+import { NotesList, useNotebook } from "./Notebook";
 import { Reader } from "./Reader";
 import { Reference, referenceTabs } from "./Reference";
 import { Icon, Rows } from "./shared";
@@ -76,7 +79,7 @@ function Cover({ volume: v, read }: { volume: Volume; read: string[] }) {
   );
 }
 
-function Shelf({ journal }: { journal: Journal }) {
+function Shelf({ journal, guides }: { journal: Journal; guides: boolean }) {
   const [query, setQuery] = useState("");
   const [list, setList] = useState(false);
   const input = useRef<HTMLInputElement>(null);
@@ -117,7 +120,7 @@ function Shelf({ journal }: { journal: Journal }) {
             type="text"
             ref={input}
             aria-label="Search the library"
-            placeholder="Search topics, numbers, or terms…"
+            placeholder="Search books, topics, or terms…"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             onKeyDown={(e) => {
@@ -159,9 +162,17 @@ function Shelf({ journal }: { journal: Journal }) {
           )}
         </section>
       ) : (
-        <section aria-label="Library volumes">
+        <section aria-label="Library shelves">
+          <nav className="shelves" aria-label="Choose a shelf">
+            <a aria-current={!guides ? "page" : undefined} href="#shelf">
+              Encyclopedia
+            </a>
+            <a aria-current={guides ? "page" : undefined} href="#books">
+              Books
+            </a>
+          </nav>
           <div className="shelf-heading">
-            <h2>All volumes</h2>
+            <h2>{guides ? "Reading guides" : "All volumes"}</h2>
             <span className="gold-rule" />
             <div className="view-mode">
               <button
@@ -183,17 +194,29 @@ function Shelf({ journal }: { journal: Journal }) {
           {list ? (
             <div className="sheet">
               <Rows
-                entries={volumes.map((v) => ({
-                  ...v,
-                  detail: v.topics.length + " topics",
-                }))}
+                entries={
+                  guides
+                    ? books.map((b) => ({
+                        ...b,
+                        detail:
+                          b.author + " · " + b.chapters.length + " sections",
+                      }))
+                    : volumes.map((v) => ({
+                        ...v,
+                        detail: v.topics.length + " topics",
+                      }))
+                }
               />
             </div>
           ) : (
-            <div className="shelf">
-              {volumes.map((v) => (
-                <Cover key={v.id} volume={v} read={journal.read} />
-              ))}
+            <div className={guides ? "shelf books-shelf" : "shelf"}>
+              {guides
+                ? books.map((b) => (
+                    <BookCover key={b.id} book={b} read={journal.read} />
+                  ))
+                : volumes.map((v) => (
+                    <Cover key={v.id} volume={v} read={journal.read} />
+                  ))}
             </div>
           )}
         </section>
@@ -229,10 +252,12 @@ function Activity({
       <p>
         {saved
           ? "Saved in this browser."
-          : journal.read.length +
+          : journal.read.filter((id) => !id.startsWith("B")).length +
             " of " +
             topics.length +
-            " topics read · Last 200 visits in this browser."}
+            " topics read · " +
+            journal.read.filter((id) => id.startsWith("B")).length +
+            " guide sections read · Last 200 visits in this browser."}
       </p>
       {data.length === 0 ? (
         <p>
@@ -282,19 +307,18 @@ function Activity({
 
 export function Library() {
   const readingType = useReadingType();
+  const notebook = useNotebook();
   const [route, setRoute] = useState("shelf");
   const [journal, setJournal] = useState<Journal>(emptyJournal);
   const [temporary, setTemporary] = useState(false);
   const [loaded, setLoaded] = useState(false);
   const main = useRef<HTMLElement>(null);
   const active = useRef<string | null>(null);
-  const [vol, n, sub] = route.split(".");
-  const volume = volumes.find((v) => v.id === vol + ".0");
-  const page = volume && findPage(vol + "." + n);
-  const topic = volume?.topics.find((t) => t.id === page?.id);
+  const page = findPage(route);
+  const guides = route === "books" || !!page?.id.startsWith("B");
   const isRef =
     Object.hasOwn(referenceTabs, route) || /^note-[1-9]$/.test(route);
-  const onShelf = route === "shelf";
+  const onShelf = route === "shelf" || route === "books";
   useEffect(() => {
     try {
       setJournal(restore(localStorage.getItem(shelfKey)));
@@ -304,13 +328,11 @@ export function Library() {
     setLoaded(true);
     const visit = () => {
       const hash = location.hash.slice(1) || "shelf";
-      const id = hash.split(".").slice(0, 2).join(".");
-      const valid =
-        findPage(id) &&
-        (hash === id || (hash === id + ".1" && !id.endsWith(".0")));
+      const id = hash;
+      const valid = !!findPage(id);
       const dest =
         valid ||
-        ["shelf", "bookmarks", "history"].includes(hash) ||
+        ["shelf", "books", "bookmarks", "history"].includes(hash) ||
         Object.hasOwn(referenceTabs, hash) ||
         /^note-[1-9]$/.test(hash)
           ? hash
@@ -345,11 +367,9 @@ export function Library() {
             ? "Bookmarks"
             : "");
     document.title = (title ? title + " · " : "") + "The Library · baltoratora";
-    const target = sub
-      ? document.getElementById("example")
-      : route.startsWith("note-")
-        ? document.getElementById("end-" + route.slice(5))
-        : null;
+    const target = route.startsWith("note-")
+      ? document.getElementById("end-" + route.slice(5))
+      : null;
     if (target) {
       target.focus({ preventScroll: true });
       target.scrollIntoView({ block: "center" });
@@ -357,7 +377,7 @@ export function Library() {
       window.scrollTo(0, 0);
       if (!onShelf) main.current?.focus({ preventScroll: true });
     }
-  }, [route, sub, isRef, page, onShelf]);
+  }, [route, isRef, page, onShelf]);
   const flip = (key: "saved" | "read", id: string) =>
     setJournal((j) => ({ ...j, [key]: toggle(j[key], id) }));
   return (
@@ -373,7 +393,7 @@ export function Library() {
             baltoratora
           </Link>
         ) : (
-          <a className="lib-back" href="#shelf">
+          <a className="lib-back" href={guides ? "#books" : "#shelf"}>
             <Icon name="back" />
             Library
           </a>
@@ -411,25 +431,34 @@ export function Library() {
           </p>
         )}
         {onShelf ? (
-          <Shelf journal={journal} />
-        ) : volume && page ? (
+          <Shelf key={route} journal={journal} guides={guides} />
+        ) : page ? (
           <Reader
             readingType={readingType}
-            volume={volume}
-            topic={topic}
+            notebook={notebook}
+            page={page}
             journal={journal}
             flip={flip}
           />
         ) : isRef ? (
           <Reference key={route} route={route} />
         ) : (
-          <Activity
-            key={route}
-            journal={journal}
-            saved={route === "bookmarks"}
-            clear={() => setJournal((j) => ({ ...j, visits: [] }))}
-            remove={(id) => flip("saved", id)}
-          />
+          <>
+            {" "}
+            <Activity
+              key={route}
+              journal={journal}
+              saved={route === "bookmarks"}
+              clear={() => setJournal((j) => ({ ...j, visits: [] }))}
+              remove={(id) => flip("saved", id)}
+            />
+            {route === "bookmarks" &&
+              Object.keys(notebook.notes).length > 0 && (
+                <div className="sheet">
+                  <NotesList notes={notebook.notes} />
+                </div>
+              )}
+          </>
         )}
       </main>
     </div>

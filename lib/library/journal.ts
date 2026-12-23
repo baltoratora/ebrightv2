@@ -1,4 +1,4 @@
-import { findPage, topics } from "./catalogue";
+import { findPage, canMarkRead } from "./catalogue";
 
 type Visit = { id: string; time: number };
 export type Journal = { visits: Visit[]; saved: string[]; read: string[] };
@@ -27,7 +27,7 @@ export function restore(raw: string | null): Journal {
       )
       .slice(0, 200),
     saved: data.saved.filter((id: string) => findPage(id)),
-    read: data.read.filter((id: string) => topics.some((t) => t.id === id)),
+    read: data.read.filter((id: string) => canMarkRead(id)),
   };
 }
 

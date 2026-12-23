@@ -1,3 +1,5 @@
+import { books } from "./books";
+import { features } from "./sections";
 import topics from "./topics.json";
 
 export type Topic = (typeof topics)[number];
@@ -14,6 +16,15 @@ const subjects = [
       [
         "OpenStax · Psychology 2e",
         openStax + "psychology-2e/pages/1-3-contemporary-psychology",
+      ],
+      [
+        "OpenStax · What is consciousness?",
+        openStax + "psychology-2e/pages/4-1-what-is-consciousness",
+      ],
+      ["Noba · Attention", "https://nobaproject.com/modules/attention"],
+      [
+        "American Psychological Association · The Stroop effect",
+        "https://www.apa.org/research-practice/conduct-research/stroop-effect",
       ],
       ["Memory · Chapter summary", openStax + "psychology-2e/pages/8-summary"],
     ],
@@ -109,6 +120,19 @@ const subjects = [
     note: "A model answers questions within a particular range of scales and conditions. Ask which observations it predicts, how precisely they can be measured and what would make the model inadequate.",
     sources: [
       [
+        "OpenStax · Formation of spectral lines",
+        openStax + "astronomy-2e/pages/5-5-formation-of-spectral-lines",
+      ],
+      [
+        "OpenStax · The Doppler effect",
+        openStax + "astronomy-2e/pages/5-6-the-doppler-effect",
+      ],
+      [
+        "OpenStax · Thermal equilibrium",
+        openStax +
+          "university-physics-volume-2/pages/1-1-temperature-and-thermal-equilibrium",
+      ],
+      [
         "OpenStax · Biology 2e",
         openStax + "biology-2e/pages/18-chapter-summary",
       ],
@@ -128,6 +152,14 @@ const subjects = [
       "From a waiting list to a learning system, software relies on choices about what to represent, how to process it and what people need to see. Trace those choices from basic logic to interface design.",
     note: "Check a system at its boundaries. Consider an empty input, the last available place, a missing value and a person trying the same action twice. Each can reveal a different design assumption.",
     sources: [
+      [
+        "NIST · Least privilege",
+        "https://csrc.nist.gov/glossary/term/least_privilege",
+      ],
+      [
+        "NIST · Digital signature",
+        "https://csrc.nist.gov/glossary/term/digital_signature",
+      ],
       [
         "OpenStax · Introduction to Computer Science",
         openStax + "introduction-computer-science/pages/1-1-computer-science",
@@ -206,10 +238,27 @@ export const pages = volumes.flatMap((v) => [
   { id: v.id, title: v.title },
   ...v.topics.map(({ id, title }) => ({ id, title })),
 ]);
+export const guidePages = books.flatMap((book) =>
+  [book, ...book.chapters].map(({ id, title }) => ({ id, title })),
+);
+export const sections = topics.flatMap((t) => [
+  { id: t.id + ".1", title: t.heading, detail: t.title },
+  ...features
+    .filter((f) => f.id.startsWith(t.id + "."))
+    .map((f) => ({ id: f.id, title: f.title, detail: t.title })),
+]);
+const directory = new Map(
+  [...pages, ...guidePages, ...sections].map((p) => [p.id, p]),
+);
 export function findPage(id: string) {
-  return pages.find((page) => page.id === id);
+  return directory.get(id);
 }
-
+export function canMarkRead(id: string) {
+  return !!findPage(id) && id.split(".").length === 2 && !id.endsWith(".0");
+}
+export function sectionsFor(id: string) {
+  return sections.filter((s) => s.id.startsWith(id + "."));
+}
 export function searchLibrary(query: string) {
   const q = query.trim().toLowerCase();
   if (!q) return [];
@@ -221,15 +270,22 @@ export function searchLibrary(query: string) {
       detail: "Volume overview",
     })),
     ...topics.map((t) => ({ id: t.id, title: t.title, detail: t.term })),
-    ...topics.map((t) => ({
-      id: t.id + ".1",
-      title: t.heading,
-      detail: t.title,
-    })),
+    ...sections,
+    ...guidePages.map((p) => {
+      const book = books.find(
+        (b) => b.id.split(".")[0] === p.id.split(".")[0],
+      )!;
+      return {
+        ...p,
+        detail:
+          p.id === book.id ? book.author + " · Reading guide" : book.title,
+      };
+    }),
   ];
-  if (/^\d[.\d]*$/.test(q)) {
-    const prefix = q.endsWith(".") ? q : q + ".";
-    return results.filter((r) => r.id === q || r.id.startsWith(prefix));
+  if (/^b?\d[.\d]*$/.test(q)) {
+    const qId = q.toUpperCase();
+    const prefix = qId.endsWith(".") ? qId : qId + ".";
+    return results.filter((r) => r.id === qId || r.id.startsWith(prefix));
   }
   results.push(
     ...shortForms.map((s) => ({
