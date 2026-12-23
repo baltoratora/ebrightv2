@@ -1,0 +1,250 @@
+import topics from "./topics.json";
+
+export type Topic = (typeof topics)[number];
+export { topics };
+
+const openStax = "https://openstax.org/books/";
+const subjects = [
+  {
+    title: "Psychology and Human Behavior",
+    intro:
+      "How do you read a word before deciding to read it? Start with the difference between awareness and habit, then follow the influence of memory, emotion and the people around you.",
+    note: "A behaviour can have several explanations. When you read about a psychological effect, ask what the researchers measured, what changed between groups and what else might explain the result.",
+    sources: [
+      [
+        "OpenStax · Psychology 2e",
+        openStax + "psychology-2e/pages/1-3-contemporary-psychology",
+      ],
+      ["Memory · Chapter summary", openStax + "psychology-2e/pages/8-summary"],
+    ],
+  },
+  {
+    title: "Economics and Economic Systems",
+    intro:
+      "A free event can cost you an afternoon. Start with the choices a household makes, then zoom out to the markets, public policies and international relationships that shape those choices.",
+    note: "When comparing economic figures, check the unit, the time period and whether prices have been adjusted for inflation. A higher total can conceal a lower amount per person.",
+    sources: [
+      [
+        "OpenStax · Principles of Economics 3e",
+        openStax +
+          "principles-economics-3e/pages/1-1-what-is-economics-and-why-is-it-important",
+      ],
+      [
+        "Monetary policy and economic outcomes",
+        openStax +
+          "principles-economics-3e/pages/28-4-monetary-policy-and-economic-outcomes",
+      ],
+    ],
+  },
+  {
+    title: "History and Civilizations",
+    intro:
+      "A clay receipt, a royal inscription and a ship’s ledger each preserve a different view of the past. Read across societies and centuries to see how trade, power and belief shaped everyday lives.",
+    note: "Sources survive unevenly. Rulers and merchants often left more written records than the people whose work sustained them. Archaeology, oral history and material objects can broaden the account.",
+    sources: [
+      [
+        "OpenStax · World History, Volume 1",
+        openStax + "world-history-volume-1/pages/3-2-ancient-mesopotamia",
+      ],
+      [
+        "OpenStax · World History, Volume 2",
+        openStax + "world-history-volume-2/pages/5-4-the-atlantic-slave-trade",
+      ],
+    ],
+  },
+  {
+    title: "Geopolitics and International Relations",
+    intro:
+      "A narrow stretch of water can affect the price of goods thousands of kilometres away. Explore how geography, power, agreements and mutual dependence shape relations across borders.",
+    note: "Theories of international relations highlight different evidence. Try analysing one agreement twice, first through the distribution of power and then through the incentives to cooperate.",
+    sources: [
+      [
+        "OpenStax · International relations",
+        openStax + "introduction-political-science/pages/14-summary",
+      ],
+      [
+        "UNHCR · Internally displaced people",
+        "https://www.unhcr.org/pages/49c3646c146.html",
+      ],
+    ],
+  },
+  {
+    title: "Politics and Government",
+    intro:
+      "Who decides how a city spends its budget, and who can question the result? Follow a public decision from the beliefs behind it to the institutions that write, carry out and review the rules.",
+    note: "The same institutional title can describe different powers across countries. Compare who appoints the officeholder, how that person can be removed and which decisions others may overturn.",
+    sources: [
+      [
+        "OpenStax · Public policy, public interest and power",
+        openStax +
+          "introduction-political-science/pages/1-2-public-policy-public-interest-and-power",
+      ],
+      [
+        "Judicial review and executive sovereignty",
+        openStax +
+          "introduction-political-science/pages/11-6-judicial-review-versus-executive-sovereignty",
+      ],
+    ],
+  },
+  {
+    title: "Language and Literature",
+    intro:
+      "A sentence can be a request, a joke or a line of poetry. Explore how people learn language, build meaning together and use literary form to change what a reader notices.",
+    note: "Separate what the words encode from what a listener infers. In literature, a useful interpretation also explains how rhythm, voice or structure leads a reader toward that inference.",
+    sources: [
+      [
+        "Essentials of Linguistics, 2nd edition",
+        "https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/",
+      ],
+      [
+        "Poetry Foundation · Glossary of poetic terms",
+        "https://www.poetryfoundation.org/education/glossary",
+      ],
+    ],
+  },
+  {
+    title: "Science",
+    intro:
+      "What connects the cooling of a cup of tea to the light of a distant star? Both offer observable clues to processes we cannot see directly. Explore evidence across living systems, matter and the universe.",
+    note: "A model answers questions within a particular range of scales and conditions. Ask which observations it predicts, how precisely they can be measured and what would make the model inadequate.",
+    sources: [
+      [
+        "OpenStax · Biology 2e",
+        openStax + "biology-2e/pages/18-chapter-summary",
+      ],
+      [
+        "OpenStax · University Physics, Volume 3",
+        openStax + "university-physics-volume-3/pages/7-introduction",
+      ],
+      [
+        "OpenStax · Astronomy 2e",
+        openStax + "astronomy-2e/pages/1-introduction",
+      ],
+    ],
+  },
+  {
+    title: "Information Technology",
+    intro:
+      "From a waiting list to a learning system, software relies on choices about what to represent, how to process it and what people need to see. Trace those choices from basic logic to interface design.",
+    note: "Check a system at its boundaries. Consider an empty input, the last available place, a missing value and a person trying the same action twice. Each can reveal a different design assumption.",
+    sources: [
+      [
+        "OpenStax · Introduction to Computer Science",
+        openStax + "introduction-computer-science/pages/1-1-computer-science",
+      ],
+      [
+        "Data structures and algorithms",
+        openStax +
+          "introduction-computer-science/pages/3-1-introduction-to-data-structures-and-algorithms",
+      ],
+    ],
+  },
+  {
+    title: "Earth Sciences",
+    intro:
+      "A rock layer can preserve an ancient shoreline. A tree ring can carry evidence of a dry year. Learn to read records left by ice, water, air and living things across Earth and beyond.",
+    note: "Different processes can leave similar traces. Compare several independent clues, and distinguish the age of a material from the age of the event that placed it where it is today.",
+    sources: [
+      [
+        "BCcampus · Physical Geology, 2nd edition",
+        "https://opentextbc.ca/physicalgeology2ed/",
+      ],
+      [
+        "USGS · Landsat glossary",
+        "https://www.usgs.gov/glossary/landsat-glossary",
+      ],
+    ],
+  },
+];
+
+export const volumes = subjects.map((subject, i) => ({
+  ...subject,
+  id: i + 1 + ".0",
+  topics: topics.filter((t) => t.id.startsWith(i + 1 + ".")),
+}));
+export type Volume = (typeof volumes)[number];
+export const glossary = [...topics].sort((a, b) =>
+  a.term.localeCompare(b.term, "en"),
+);
+
+export const shortForms = [
+  ["AI", "Artificial intelligence", "8.4"],
+  ["BCE", "Before Common Era", "3.7"],
+  ["CE", "Common Era", "3.7"],
+  ["DNA", "Deoxyribonucleic acid", "7.1"],
+  ["GDP", "Gross domestic product", "2.7"],
+  ["HCI", "Human–computer interaction", "8.12"],
+  ["IMF", "International Monetary Fund", "4.4"],
+  ["IT", "Information technology", "8.0"],
+  ["ML", "Machine learning", "8.5"],
+  ["NATO", "North Atlantic Treaty Organization", "4.8"],
+  ["OPEC", "Organization of the Petroleum Exporting Countries", "4.10"],
+  ["RM", "Malaysian ringgit", "2.16"],
+  ["UN", "United Nations", "4.4"],
+  [
+    "UNESCO",
+    "United Nations Educational, Scientific and Cultural Organization",
+    "4.20",
+  ],
+  ["WTO", "World Trade Organization", "4.4"],
+].map(([term, definition, id]) => ({ term, definition, id }));
+
+export const trails = [
+  {
+    title: "Why we choose what we choose",
+    ids: ["1.6", "1.16", "2.13", "8.12"],
+  },
+  {
+    title: "A shipment crosses the ocean",
+    ids: ["3.14", "4.14", "4.16", "2.10"],
+  },
+  { title: "Who gets heard?", ids: ["6.9", "6.12", "1.7", "5.11"] },
+  { title: "Reading the climate record", ids: ["7.10", "9.6", "9.9", "8.9"] },
+];
+
+export const pages = volumes.flatMap((v) => [
+  { id: v.id, title: v.title },
+  ...v.topics.map(({ id, title }) => ({ id, title })),
+]);
+export function findPage(id: string) {
+  return pages.find((page) => page.id === id);
+}
+
+export function searchLibrary(query: string) {
+  const q = query.trim().toLowerCase();
+  if (!q) return [];
+  const matches = (s: string) => s.toLowerCase().includes(q);
+  const results = [
+    ...volumes.map((v) => ({
+      id: v.id,
+      title: v.title,
+      detail: "Volume overview",
+    })),
+    ...topics.map((t) => ({ id: t.id, title: t.title, detail: t.term })),
+    ...topics.map((t) => ({
+      id: t.id + ".1",
+      title: t.heading,
+      detail: t.title,
+    })),
+  ];
+  if (/^\d[.\d]*$/.test(q)) {
+    const prefix = q.endsWith(".") ? q : q + ".";
+    return results.filter((r) => r.id === q || r.id.startsWith(prefix));
+  }
+  results.push(
+    ...shortForms.map((s) => ({
+      id: s.id,
+      title: s.term,
+      detail: s.definition,
+    })),
+  );
+  const rank = (title: string) => {
+    const value = title.toLowerCase();
+    if (value === q) return 0;
+    if (value.startsWith(q)) return 1;
+    return matches(value) ? 2 : 3;
+  };
+  return results
+    .filter((r) => matches(r.title) || matches(r.detail))
+    .sort((a, b) => rank(a.title) - rank(b.title));
+}

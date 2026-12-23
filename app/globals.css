@@ -3294,3 +3294,12 @@ a.game-card:hover {
 
 @media(max-width:767px) { .ba-toolbar { margin-bottom: 8px; } .ba-roster { margin-bottom: 8px; gap: 10px; } .ba-roster > span { font-size: 10px; } .ba-touch { padding: 10px 12px 0; } .ba-overlay { padding: 12px; } .ba-overlay h2 { font-size: 26px; margin: 10px 0; } .ba-overlay p { font-size: 11px; margin-bottom: 12px; } .ba-overlay-card { max-width: 270px; } .ba-kit { padding: 10px 0; } }
 @media(min-width:768px) and (max-width:1179px) { .ba-board { width: min(100%, calc(max(240px, 100svh - 450px) * 1.1818)); } }
+
+.library-entry {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+.library-entry a {
+  text-decoration: none;
+}
