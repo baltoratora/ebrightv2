@@ -1,0 +1,112 @@
+{
+  "id": "1.6",
+  "parts": [
+    {
+      "id": "1.6.2",
+      "title": "When one review fills the room",
+      "related": "2.13",
+      "prompt": "What would make a rare complaint particularly easy to remember?",
+      "body": [
+        "You are choosing a coach service from Kuala Lumpur to Penang. One passenger describes missing a wedding after a delay. You can picture the empty chair in the photographs. A second review lists departure times for several ordinary journeys. Ten minutes later only the wedding story comes to mind.",
+        "Imagine being asked two questions. How serious could a delay be? How often does a delay occur? The story gives an unusually clear answer to the first question. Its emotional force also makes an answer to the second feel close at hand. That second judgement requires a count of journeys, including the ones that generated no story.",
+        "A cognitive bias is a systematic tendency for a judgement to depart from a relevant standard. In this case the standard might be the observed proportion of late departures over an appropriate period. Before naming a bias, specify what was being estimated and what would count as an accurate answer."
+      ]
+    },
+    {
+      "id": "1.6.3",
+      "title": "A shortcut that often earns its keep",
+      "related": "1.5",
+      "prompt": "When is ease of recall a useful guide to frequency?",
+      "body": [
+        "A heuristic is a shortcut for solving a problem or estimating an answer. Ask yourself which shop you visit most often. Familiar scenes from the last few weeks may supply a sensible answer long before you finish counting transactions.",
+        "Often, repeated events leave more opportunities for recall. The shortcut works when the information that is easiest to retrieve is also the information that matters for the estimate. The difficulty is that frequency has company. Repetition in conversation, novelty, recent experience and a vivid consequence can also make a memory easy to retrieve.",
+        "Try separating three quantities in the coach story. How many journeys were late? How many passengers wrote about a delay? How many times did you encounter an account of one? A widely shared post can raise the third figure without changing either of the first two. The gap between exposure and occurrence is where the shortcut becomes risky."
+      ]
+    },
+    {
+      "id": "1.6.4",
+      "title": "Which names came to mind?",
+      "related": "6.12",
+      "prompt": "How could you change the ease of remembering a group while keeping its size fixed?",
+      "body": [
+        "Amos Tversky and Daniel Kahneman’s 1973 work on availability explored whether people use the ease of bringing examples to mind when estimating frequency. In a memorable task, participants heard lists of names. Familiarity was unevenly distributed between categories. A category with especially recognisable names could seem more numerous.",
+        "The design separates a feature that should determine the answer, how many names belong to each category, from a feature that might guide the judgement instead, how readily examples come to mind. A comparison between lists with the familiarity advantage reversed is much more revealing than asking one group whether famous people are memorable.",
+        "Think about what the experiment can establish. It shows that accessibility can influence estimates under particular conditions. It cannot tell you which of two real services has more delays. For that question, you still need a sensible sample of journeys."
+      ]
+    },
+    {
+      "id": "1.6.5",
+      "title": "A complaint count without a denominator",
+      "related": "8.9",
+      "prompt": "Would you make the same booking after changing the measure?",
+      "body": [
+        "Suppose one company reports 30 delayed journeys in a month. Another reports 12. At first glance the second looks more reliable. Now learn that the first ran 1,000 journeys and the second ran only 100. Switch the display to a rate per hundred.",
+        "The two views answer different questions. The count might help estimate the work faced by a customer service desk. The rate is closer to the question a passenger asks about a particular booking. A popular company can generate more incidents in total while exposing an individual customer to a lower recorded rate.",
+        "Even a correct calculation needs a definition. Does “late” mean five minutes or an hour? Does one firm exclude cancelled journeys? Are the morning and evening routes comparable? A denominator repairs one omission without settling every question about the comparison."
+      ]
+    },
+    {
+      "id": "1.6.6",
+      "title": "The search that can only confirm",
+      "related": "1.10",
+      "prompt": "What observation would count against your current favourite explanation?",
+      "body": [
+        "You now suspect that a particular operator is unreliable. Typing its name followed by “late bus” returns a page full of examples. Each result feels like independent confirmation. The query was designed to retrieve a narrow part of the record.",
+        "Confirmation bias can enter through the questions people ask, what they notice in a mixed set of evidence and how much scrutiny they give to inconvenient results. A useful test begins before the search. Name a result that would lower your confidence and a source where that result could actually appear.",
+        "Availability and confirmation can reinforce one another. A vivid incident suggests a suspicion. A targeted search produces more vivid examples. The enlarged collection then makes the original conclusion feel even more obvious. A simple interruption is to search the same date range, route and definition for both services before comparing their records."
+      ]
+    },
+    {
+      "id": "1.6.7",
+      "title": "A better choice can still cost more",
+      "related": "2.4",
+      "prompt": "When might paying for a backup be sensible even if a delay is unlikely?",
+      "body": [
+        "You have an exam at noon. The earlier bus costs RM12 more and leaves enough time to recover from a modest delay. A friend making an ordinary visit would happily take the later service. You both accept that the probability of delay is small.",
+        "The earlier ticket is not automatically evidence of biased thinking. You are weighing a different consequence. A sound analysis separates a belief about frequency from a preference about how much risk to bear. If missing the exam would be unusually costly, a modest extra fare might be worth paying even with an accurate estimate.",
+        "This distinction protects us from another mistake. Calling someone biased simply because they chose differently sidesteps the work of finding out what mattered to them. Ask each traveller to give an estimate and explain the choice separately. The disagreement may disappear at one stage and remain at the other."
+      ]
+    },
+    {
+      "id": "1.6.8",
+      "title": "Build an estimate you can revise",
+      "related": "5.23",
+      "prompt": "Which number would make the biggest difference to a decision you are considering?",
+      "body": [
+        "Pick a claim you have heard repeatedly. Write a first estimate, even if it is a rough range. Record the first three examples that came to mind and identify whether they represent three events, three reports or three retellings of one event.",
+        "Next define what belongs in the total. For a transport question, decide on a route, time period and threshold for delay. Find a source that records ordinary cases as well as unusual ones. Before examining it, state what finding would move your estimate in either direction.",
+        "Finally compare your two estimates. If the numbers differ, locate the change. Did you discover a larger number of uneventful journeys, learn that several accounts described one event or revise the threshold? A useful correction names the step that needs improvement. “Be less biased” gives you no such instruction for next time."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Delayed journeys in a fictional month",
+    "left": "Operator A",
+    "right": "Operator B",
+    "states": [
+      {
+        "name": "Total delays",
+        "left": 30,
+        "right": 12,
+        "text": "A ran 1,000 journeys and B ran 100. These counts tell us the number of incidents, with no adjustment for how often the services ran.",
+        "max": 30,
+        "unit": ""
+      },
+      {
+        "name": "Per 100 journeys",
+        "left": 3,
+        "right": 12,
+        "text": "A had 30 ÷ 1,000 × 100 = 3 delays per hundred. B had 12 ÷ 100 × 100 = 12. The higher count and the higher rate belong to different operators.",
+        "max": 30,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.6.8",
+    "question": "You find eight news articles describing the same cancelled coach. How many independent cancellations do those articles establish?",
+    "answer": "One documented cancellation",
+    "other": "Eight independent cancellations",
+    "reason": "Different reports may corroborate the details of one event. They do not supply eight separate journeys. To estimate frequency you also need the number of journeys at risk."
+  }
+}

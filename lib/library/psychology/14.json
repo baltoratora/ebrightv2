@@ -1,0 +1,112 @@
+{
+  "id": "1.14",
+  "parts": [
+    {
+      "id": "1.14.2",
+      "title": "An enthusiastic recommendation",
+      "related": "1.16",
+      "prompt": "Which two beliefs would be difficult for the reviewer to hold together?",
+      "body": [
+        "You post a glowing recommendation for a course after its first session. Three weeks later the handouts are still unfinished and the instructor has missed two classes. A friend has just enrolled on the strength of your advice. You notice yourself searching for reasons why the course might still be excellent.",
+        "Cognitive dissonance theory asks what happens when people recognise an inconsistency among their beliefs, commitments or actions. In this case “I give careful advice” sits uneasily beside “I persuaded a friend before I knew much about the course”. The importance of being a trustworthy friend can make the tension particularly uncomfortable.",
+        "The disappointment of attending a poor course is one feeling. The discomfort of having personally recommended it is another. Imagine discovering the same problems in a course you had never discussed with anyone. Which part of your reaction might change?"
+      ]
+    },
+    {
+      "id": "1.14.3",
+      "title": "Several ways to restore consistency",
+      "related": "1.6",
+      "prompt": "Which response would improve the information available to your friend?",
+      "body": [
+        "You could update your public review and tell your friend what happened. You could decide that punctuality matters very little compared with the course material. You could also remind yourself that the instructor arranged a useful introduction to another teacher.",
+        "These responses work in different ways. The first changes an action. The second reduces the weight of a concern. The third adds a belief that supports the original recommendation. Each might make your view of yourself easier to reconcile with what happened.",
+        "The added consideration could be sound. Perhaps the introduction really was the most valuable part of the course. One way to assess the reasoning is to ask what you would advise if someone else had written the review. Would you give the same weight to the introduction without a public commitment to defend?"
+      ]
+    },
+    {
+      "id": "1.14.4",
+      "title": "Why the smaller payment mattered",
+      "related": "1.19",
+      "prompt": "Why would a larger payment make it easier to keep a private opinion unchanged?",
+      "body": [
+        "In 1959 Leon Festinger and James Carlsmith reported an experiment involving deliberately dull tasks. Some participants were asked to tell a waiting person that the activities were interesting. One group received one US dollar for doing so, another received twenty. A comparison group evaluated the tasks without making that pitch.",
+        "Participants offered the smaller payment later rated the tasks more favourably than those offered the larger payment. The researchers proposed an explanation in terms of external justification. A substantial payment supplied an obvious reason for saying something positive about a dull activity. The smaller payment left more tension to resolve.",
+        "Under this account, revising a private opinion can bring it closer to a public statement. The finding concerns a particular request, incentive and judgement in a laboratory. It gives no general rule about how much people should be paid for their work."
+      ]
+    },
+    {
+      "id": "1.14.5",
+      "title": "A change of mind or a change of sample?",
+      "related": "1.10",
+      "prompt": "Why would the initial scores affect how you interpret the final ratings?",
+      "body": [
+        "A student magazine asks two groups to write a favourable paragraph about a short film. One group receives a small voucher and the other a large one. The editor notices that the small-voucher group ends up liking the film more. Before attributing this difference to the voucher, look at the private ratings collected earlier.",
+        "Switch between the measurements. How much did the typical score move in each group? The final difference looks intriguing until we ask how much of it was already present when the film ended.",
+        "A stronger test could assign voucher sizes randomly and include viewers who never write a recommendation. The latter would tell us how much opinions drift after a second viewing or simply after a little time to think. Asking for an initial rating could itself create a commitment worth studying."
+      ]
+    },
+    {
+      "id": "1.14.6",
+      "title": "Inferring an attitude from an action",
+      "related": "1.11",
+      "prompt": "When do you look at your own behaviour to work out what you like?",
+      "body": [
+        "Imagine being unsure how you feel about a long radio programme. A friend asks whether it is worth trying. You realise you have listened to every episode and usually stay in the car until the closing credits. “I suppose I do like it,” you answer.",
+        "In 1967 Daryl Bem offered a self-perception account of findings associated with dissonance. When internal cues are uncertain, people may infer their attitudes by observing their own behaviour and the circumstances surrounding it. A large payment offers an obvious explanation for a recommendation. A small payment makes the recommendation more informative about personal taste.",
+        "Both accounts can predict a similar rating. They differ in the role assigned to uncomfortable tension. Evidence about prior conviction, perceived choice and discomfort can therefore be more informative than a final opinion taken alone."
+      ]
+    },
+    {
+      "id": "1.14.7",
+      "title": "After an expensive choice",
+      "related": "2.4",
+      "prompt": "What new information would genuinely justify changing your evaluation?",
+      "body": [
+        "After weeks comparing two laptops, you choose the lighter one. The next day you notice how easily it fits in your bag and how rarely you use the extra ports on the other model. Your preference for the chosen laptop grows.",
+        "One possibility is that making a difficult choice prompted you to emphasise advantages of the selected model and drawbacks of the rejected one. Another is that carrying the new laptop across campus taught you something useful about weight. A third is that your early rating never captured how much you valued portability.",
+        "Save your original criteria and the evidence behind them before an important decision. When you revisit the list, mark what you learned through use. A change in judgement can then become a source of information for the next purchase, even if its psychological cause remains uncertain."
+      ]
+    },
+    {
+      "id": "1.14.8",
+      "title": "Making another answer possible",
+      "related": "1.7",
+      "prompt": "What would make a public correction easier in a group you belong to?",
+      "body": [
+        "A committee has publicly backed a venue. A member discovers that its only lift will be closed on the day of the event. Someone who worked hard to secure the booking may feel a strong pull to defend it. Another member may see a quick opportunity to protect guests.",
+        "The group could return to an earlier commitment that everyone still accepts, such as making the event accessible. Asking which venue meets that commitment today gives members a way to explain a change of plan without denying the work already done.",
+        "A listener should be careful about diagnosing dissonance in somebody who disagrees. The member defending the booking may know that repairs have been rescheduled. Ask what information they have and what would change their mind. An account of motivation cannot settle the factual question about the lift."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Mean enjoyment rating out of ten",
+    "left": "Small voucher",
+    "right": "Large voucher",
+    "states": [
+      {
+        "name": "Before writing",
+        "left": 7,
+        "right": 5,
+        "text": "There is already a two-point difference before anyone writes the recommendation.",
+        "max": 10,
+        "unit": ""
+      },
+      {
+        "name": "After writing",
+        "left": 8,
+        "right": 6,
+        "text": "Both groups gain one point. The final two-point gap gives no evidence of a larger gain in the small-voucher group.",
+        "max": 10,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.14.8",
+    "question": "A reviewer thinks, “I only praised it because I was paid a substantial fee.” What does the fee provide in the dissonance account?",
+    "answer": "An external reason for the statement",
+    "other": "Proof the reviewer privately enjoyed the product",
+    "reason": "The payment can explain the public statement while allowing the reviewer to keep a different private opinion. We still need separate evidence of enjoyment."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "1.13",
+  "parts": [
+    {
+      "id": "1.13.2",
+      "title": "The person across many mornings",
+      "related": "1.11",
+      "prompt": "What is the difference between describing this morning and describing the person?",
+      "body": [
+        "Your most punctual friend arrives late with a half-finished cup of coffee and no idea where the meeting is. Does the description “punctual” still fit? It depends on what you meant by it. A prediction about every single morning would be fragile. A description of how your friend usually behaves can accommodate an unusual day.",
+        "A personality trait describes a relatively enduring tendency to think, feel or behave in certain ways. A state is a person’s condition at a particular time. A normally sociable host can feel withdrawn after a long day and still organise next week’s gathering.",
+        "Imagine sampling many moments from two people’s weeks. Their most outgoing and quietest moments might overlap considerably. A difference could still emerge in how often each seeks company, how energetic they feel in groups and which situations bring out those responses."
+      ]
+    },
+    {
+      "id": "1.13.3",
+      "title": "Five broad dimensions",
+      "related": "6.8",
+      "prompt": "Which two features of a broad trait could vary independently in someone you know?",
+      "body": [
+        "Researchers noticed that descriptions of people often travel together. Someone described as organised might also be called dependable. By examining patterns of correlation across many ratings, researchers developed broad dimensions that summarise recurring clusters of differences. One influential description is the Big Five.",
+        "Openness includes curiosity and receptiveness to new experiences. Conscientiousness includes organisation and persistence. Extraversion covers aspects of sociability, assertiveness and energy. Agreeableness includes compassion and cooperation. Neuroticism, sometimes described from the opposite end as emotional stability, concerns the tendency to experience negative emotions.",
+        "Each dimension has finer facets. Someone may enjoy lively gatherings and dislike leading them. A single extraversion score compresses those details. A useful follow-up to any broad description is to ask which particular behaviours contributed most to it and which important differences have been averaged away."
+      ]
+    },
+    {
+      "id": "1.13.4",
+      "title": "How adults change over time",
+      "related": "1.2",
+      "prompt": "What advantage comes from following the same people as they age?",
+      "body": [
+        "If today’s older adults describe themselves as more organised than today’s younger adults, age is one possible explanation. The groups also grew up in different periods and may interpret questionnaire items differently. Longitudinal studies return to the same participants and ask how their own scores change.",
+        "In 2006 Brent Roberts, Kate Walton and Wolfgang Viechtbauer brought together 92 longitudinal samples in a meta-analysis of personality change. They found average increases in social dominance, conscientiousness and emotional stability, particularly in young adulthood. The patterns differed across traits and ages.",
+        "A meta-analysis combines estimates from multiple samples to examine patterns that can be difficult to see in one study. Its conclusions depend on who was studied, which measures were used and who stayed in the research. The average trend gives a point of comparison for individual stories, including stories that move in the opposite direction."
+      ]
+    },
+    {
+      "id": "1.13.5",
+      "title": "Moving up while staying in order",
+      "related": "1.3",
+      "prompt": "Can a group become more organised while preserving everyone’s relative position?",
+      "body": [
+        "Two students complete the same organisation questionnaire at the beginning and end of a placement. For this illustration the scale runs from zero to 100. Assume the questions have the same meaning at both times and that higher scores indicate more frequent planning.",
+        "Compare the two observations. Find the average at each time by adding the scores and dividing by two. Then ask who scores higher on each occasion. The answers illustrate two different ways to discuss stability.",
+        "Mean-level change concerns the movement of an average. Rank-order stability concerns whether people retain their relative positions. In an actual study scientists would need many more than two people to estimate how stable a ranking is. These two are enough to show why large average changes and stable ordering can coexist."
+      ]
+    },
+    {
+      "id": "1.13.6",
+      "title": "Where a questionnaire gets its evidence",
+      "related": "1.20",
+      "prompt": "Which behaviour could a close friend judge better than you could?",
+      "body": [
+        "A questionnaire asks whether you often take charge. You think of family outings where everyone expects you to plan. A classmate thinks of seminars where you rarely volunteer. Both accounts draw on genuine experience, and they sample different parts of your life.",
+        "A measure is reliable to the extent that it yields consistent information under appropriate repeat conditions. Validity concerns the evidence supporting an interpretation of the scores for a particular use. A questionnaire can consistently capture your confidence in describing yourself while doing a poor job of predicting who coordinates a group under pressure.",
+        "Compare self-reports with reports from people who see different settings, or with records of particular actions. Agreement can build confidence. Disagreement can be informative too, especially if it follows a pattern that points to roles, opportunities or different meanings of a word."
+      ]
+    },
+    {
+      "id": "1.13.7",
+      "title": "A careful reader of personality profiles",
+      "related": "1.6",
+      "prompt": "How could a tiny score difference produce dramatically different labels?",
+      "body": [
+        "Imagine a quiz that labels everyone scoring 50 or above a “planner” and everyone below 50 an “improviser”. A score of 49 and a score of 50 receive opposite descriptions. Scores of 50 and 90 receive the same one. Most of the numerical information has disappeared.",
+        "Now imagine the person at 49 answers one question differently after a busy week. The category may change even though the underlying tendency has barely moved. A continuous scale can show a small shift without implying a new identity.",
+        "Categories can be convenient for conversation. Before using one to assign responsibilities, ask whether there is evidence for a meaningful boundary at that score and whether the measure predicts the particular work. A short practice assignment may answer the practical question more directly."
+      ]
+    },
+    {
+      "id": "1.13.8",
+      "title": "The settings we choose",
+      "related": "1.21",
+      "prompt": "How might an early preference change the opportunities someone receives?",
+      "body": [
+        "Two people join a theatre group. One enjoys meeting strangers and volunteers to greet the audience. After a few weeks the organiser starts asking her to host discussions. The other enjoys arranging objects precisely and becomes the person everyone consults about stage props.",
+        "A preference can affect which experiences people seek. Other people respond to what they see and offer further chances to practise. A year later it may be difficult to separate differences present on arrival from skills developed through those opportunities.",
+        "A useful experiment in self-description is to replace a fixed label with a conditional statement. “I speak readily when I have prepared an example” suggests a prediction for the next meeting. Try it across several settings and look for exceptions. The result may help you describe both a tendency and the conditions that bring it out."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Organisation score out of 100",
+    "left": "Ari",
+    "right": "Jo",
+    "states": [
+      {
+        "name": "First week",
+        "left": 40,
+        "right": 60,
+        "text": "The pair averages 50. Jo is 20 points ahead.",
+        "max": 100,
+        "unit": ""
+      },
+      {
+        "name": "Final week",
+        "left": 60,
+        "right": 80,
+        "text": "The mean rises to 70. Each person gains 20 points and Jo is still ahead. The ranking stays the same.",
+        "max": 100,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.13.8",
+    "question": "Three people score 20, 40 and 60. Later the same people score 60, 40 and 20 respectively. What stayed the same?",
+    "answer": "The group mean",
+    "other": "The ranking of the three people",
+    "reason": "Both sets add up to 120, so the mean stays at 40. The highest and lowest scorers exchange places. A stable average can conceal individual change."
+  }
+}

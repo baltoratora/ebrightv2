@@ -1,0 +1,399 @@
+[
+  {
+    "id": "1.1",
+    "year": 1935,
+    "event": "Naming ink colours",
+    "sources": [
+      {
+        "label": "APA · Stroop and the colour-word task",
+        "url": "https://www.apa.org/research-practice/conduct-research/stroop-effect"
+      },
+      {
+        "label": "Noba · Attention",
+        "url": "https://nobaproject.com/modules/attention"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.1.1"
+  },
+  {
+    "id": "1.2",
+    "year": 2011,
+    "event": "Learning a city",
+    "sources": [
+      {
+        "label": "Woollett & Maguire · London taxi trainees",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/22169537/"
+      },
+      {
+        "label": "Lively and colleagues · Learning speech contrasts",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/8408964/"
+      },
+      {
+        "label": "BrainFacts · How the brain learns from experience",
+        "url": "https://www.brainfacts.org/thinking-sensing-and-behaving/learning-and-memory/2024/how-does-the-brain-learn-from-experience-052924"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.2.4"
+  },
+  {
+    "id": "1.3",
+    "year": 2003,
+    "event": "Changing task rules",
+    "sources": [
+      {
+        "label": "Monsell · Task switching",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12639695/"
+      },
+      {
+        "label": "Noba · Attention",
+        "url": "https://nobaproject.com/modules/attention"
+      }
+    ],
+    "kind": "Review",
+    "section": "1.3.4"
+  },
+  {
+    "id": "1.4",
+    "year": 2001,
+    "event": "Fear, anger and risk",
+    "sources": [
+      {
+        "label": "Lerner & Keltner · Risk perception",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/11474720/"
+      },
+      {
+        "label": "Review · Incidental emotion and risk",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/35838421/"
+      },
+      {
+        "label": "Lerner and colleagues · Emotion and decisions",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25251484/"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.4.4"
+  },
+  {
+    "id": "1.5",
+    "year": 2006,
+    "event": "Remembering after a delay",
+    "sources": [
+      {
+        "label": "Roediger & Karpicke · Retrieval practice",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/"
+      },
+      {
+        "label": "Noba · Encoding and retrieval",
+        "url": "https://nobaproject.com/modules/memory-encoding-storage-retrieval"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.5.4"
+  },
+  {
+    "id": "1.6",
+    "year": 1973,
+    "event": "Judging by ease of recall",
+    "sources": [
+      {
+        "label": "Tversky & Kahneman · Availability",
+        "url": "https://doi.org/10.1016/0010-0285(73)90033-9"
+      },
+      {
+        "label": "Tversky & Kahneman · Heuristics and biases",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17835457/"
+      },
+      {
+        "label": "OpenStax · Problem solving and bias",
+        "url": "https://openstax.org/books/psychology-2e/pages/7-3-problem-solving"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.6.4"
+  },
+  {
+    "id": "1.7",
+    "year": 1956,
+    "event": "One voice against a majority",
+    "sources": [
+      {
+        "label": "Noba · Asch and social conformity",
+        "url": "https://nobaproject.com/modules/conformity-and-obedience"
+      },
+      {
+        "label": "OpenStax · Groupthink and obedience",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-4-conformity-compliance-and-obedience"
+      },
+      {
+        "label": "Review · Cohesion and group decisions",
+        "url": "https://doi.org/10.1177/1046496494252003"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.7.4"
+  },
+  {
+    "id": "1.8",
+    "year": 2008,
+    "event": "Following hotel guests",
+    "sources": [
+      {
+        "label": "Goldstein and colleagues · Hotel towel reuse",
+        "url": "https://experts.umn.edu/en/publications/a-room-with-a-viewpoint-using-social-norms-to-motivate-environmen/"
+      },
+      {
+        "label": "Cialdini & Goldstein · Social influence",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14744228/"
+      },
+      {
+        "label": "Noba · Norms and conformity",
+        "url": "https://nobaproject.com/modules/conformity-and-obedience"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.8.4"
+  },
+  {
+    "id": "1.9",
+    "year": 1971,
+    "event": "Groups formed in minutes",
+    "sources": [
+      {
+        "label": "Tajfel and colleagues · Categorisation and rewards",
+        "url": "https://doi.org/10.1002/ejsp.2420010202"
+      },
+      {
+        "label": "Noba · The psychology of groups",
+        "url": "https://nobaproject.com/modules/the-psychology-of-groups"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.9.4"
+  },
+  {
+    "id": "1.10",
+    "year": 2005,
+    "event": "Reviewing teacher expectations",
+    "sources": [
+      {
+        "label": "Jussim & Harber · Expectations in classrooms",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/15869379/"
+      },
+      {
+        "label": "OpenStax · Analysing findings",
+        "url": "https://openstax.org/books/psychology-2e/pages/2-3-analyzing-findings"
+      }
+    ],
+    "kind": "Review",
+    "section": "1.10.4"
+  },
+  {
+    "id": "1.11",
+    "year": 1978,
+    "event": "Patterns of reunion",
+    "sources": [
+      {
+        "label": "Fraley · Attachment across life",
+        "url": "https://nobaproject.com/modules/attachment-through-the-life-course"
+      },
+      {
+        "label": "OpenStax · Attributing behaviour to causes",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-1-what-is-social-psychology"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.11.4"
+  },
+  {
+    "id": "1.12",
+    "year": 1965,
+    "event": "Learning by watching",
+    "sources": [
+      {
+        "label": "Bandura · Learning and performance",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14300234/"
+      },
+      {
+        "label": "OpenStax · Observational learning",
+        "url": "https://openstax.org/books/psychology-2e/pages/6-4-observational-learning-modeling"
+      },
+      {
+        "label": "OpenStax · Operant conditioning",
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.12.4"
+  },
+  {
+    "id": "1.13",
+    "year": 2006,
+    "event": "Traits across adulthood",
+    "sources": [
+      {
+        "label": "Roberts and colleagues · Change across the life course",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/16435954/"
+      },
+      {
+        "label": "Noba · Personality traits",
+        "url": "https://nobaproject.com/modules/personality-traits"
+      }
+    ],
+    "kind": "Meta-analysis",
+    "section": "1.13.4"
+  },
+  {
+    "id": "1.14",
+    "year": 1959,
+    "event": "A task and a small payment",
+    "sources": [
+      {
+        "label": "Festinger & Carlsmith · Forced compliance",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/13640824/"
+      },
+      {
+        "label": "OpenStax · Attitudes and persuasion",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion"
+      },
+      {
+        "label": "Bem · Self-perception",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/5342882/"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.14.4"
+  },
+  {
+    "id": "1.15",
+    "year": 2007,
+    "event": "A comparison on the doorstep",
+    "sources": [
+      {
+        "label": "Schultz and colleagues · Household energy use",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/17576283/"
+      },
+      {
+        "label": "OpenStax · Consequences and learning",
+        "url": "https://openstax.org/books/psychology-2e/pages/6-3-operant-conditioning"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.15.4"
+  },
+  {
+    "id": "1.16",
+    "year": 1981,
+    "event": "Choices described as gains or losses",
+    "sources": [
+      {
+        "label": "Tversky & Kahneman · Framing and choice",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7455683/"
+      },
+      {
+        "label": "Noba · Judgement and decision making",
+        "url": "https://nobaproject.com/modules/judgment-and-decision-making"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.16.4"
+  },
+  {
+    "id": "1.17",
+    "year": 2016,
+    "event": "Revisiting control and passivity",
+    "sources": [
+      {
+        "label": "Maier & Seligman · Fifty years of research",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4920136/"
+      },
+      {
+        "label": "Hiroto & Seligman · Generalisation in people",
+        "url": "https://doi.org/10.1037/h0076270"
+      }
+    ],
+    "kind": "Review",
+    "section": "1.17.4"
+  },
+  {
+    "id": "1.18",
+    "year": 1958,
+    "event": "Three routes to attitude change",
+    "sources": [
+      {
+        "label": "Kelman · Three processes of attitude change",
+        "url": "https://doi.org/10.1177/002200275800200106"
+      },
+      {
+        "label": "Cialdini & Goldstein · Social influence",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/14744228/"
+      },
+      {
+        "label": "OpenStax · Persuasion",
+        "url": "https://openstax.org/books/psychology-2e/pages/12-3-attitudes-and-persuasion"
+      }
+    ],
+    "kind": "Theory",
+    "section": "1.18.4"
+  },
+  {
+    "id": "1.19",
+    "year": 2000,
+    "event": "Different reasons for the same action",
+    "sources": [
+      {
+        "label": "Ryan & Deci · Intrinsic and extrinsic motivation (PDF)",
+        "url": "https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_IntExtDefs.pdf#page=1"
+      },
+      {
+        "label": "Deci and colleagues · Rewards review",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10589297/"
+      }
+    ],
+    "kind": "Review",
+    "section": "1.19.4"
+  },
+  {
+    "id": "1.20",
+    "year": 1976,
+    "event": "Hearing a face speak",
+    "sources": [
+      {
+        "label": "McGurk & MacDonald · Audiovisual speech",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/1012311/"
+      },
+      {
+        "label": "Basu Mallick and colleagues · Variation in the McGurk effect",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25802068/"
+      },
+      {
+        "label": "OpenStax · Gestalt perception",
+        "url": "https://openstax.org/books/psychology-2e/pages/5-6-gestalt-principles-of-perception"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.20.4"
+  },
+  {
+    "id": "1.21",
+    "year": 2010,
+    "event": "Following habits over time",
+    "sources": [
+      {
+        "label": "Lally and colleagues · Forming habits",
+        "url": "https://doi.org/10.1002/ejsp.674"
+      },
+      {
+        "label": "UCL · Time to form a habit",
+        "url": "https://blogs.ucl.ac.uk/bsh/2012/06/29/busting-the-21-days-habit-formation-myth/"
+      },
+      {
+        "label": "Wood & Rünger · Psychology of habit",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26361052/"
+      }
+    ],
+    "kind": "Study",
+    "section": "1.21.4"
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "id": "1.20",
+  "parts": [
+    {
+      "id": "1.20.2",
+      "title": "The mug behind the book",
+      "related": "1.3",
+      "prompt": "Which parts of a familiar object can you perceive even when they are hidden?",
+      "body": [
+        "A book stands upright in front of a mug. You see the handle on one side, a strip of colour on the other and a curved rim above the book. You experience one mug. If the book falls over and reveals two separate pieces of pottery, the discovery comes as a surprise.",
+        "Sensation concerns how sensory systems respond to physical stimulation. Perception concerns how that information becomes an experience of objects, events and relationships. In ordinary viewing the arrangement reaching the eyes leaves open many possible scenes. Some interpretations fit the visible edges and familiar shapes far better than others.",
+        "The fact that perception involves interpretation helps explain both its usefulness and its occasional failures. It lets us deal with partially hidden objects. It also creates expectations about what we will find when the obstruction moves."
+      ]
+    },
+    {
+      "id": "1.20.3",
+      "title": "Reading the marks in context",
+      "related": "6.4",
+      "prompt": "Can you keep seeing the first interpretation after the surrounding characters change?",
+      "body": [
+        "An old display has a broken segment. A symbol with a straight stroke and two curves could be a capital letter or a pair of digits. When the display shows a sequence of letters, one reading comes readily. A sequence of numbers invites the other.",
+        "Try switching the neighbours of the central mark below. The lines in the middle remain fixed. Look at the whole row, then cover the neighbours and concentrate on the small gap between the stroke and the curves. Which features support each reading?",
+        "Bottom-up processing draws on the features available in the signal, including edges and gaps. Top-down influences include expectations about which symbols belong in a sequence. Both contribute to reading. A clear enough mark can resist the surrounding suggestion, and a reader who already knows the trick may see both possibilities immediately."
+      ]
+    },
+    {
+      "id": "1.20.4",
+      "title": "When the mouth changes the sound",
+      "related": "6.3",
+      "prompt": "Why play the very same audio with more than one video?",
+      "body": [
+        "In 1976 Harry McGurk and John MacDonald described an unusual result from pairing a recording of one speech sound with video of a face producing another. Some listeners hearing a sound like “ba” while seeing the mouth form “ga” reported a sound more like “da”.",
+        "The result is known as the McGurk effect. What listeners see can contribute to what they report hearing. A visible mouth supplies information about articulation, and ordinary conversation usually provides matching clues from sight and sound. Carefully mismatching the clues makes their interaction easier to investigate.",
+        "Listeners vary, as do recordings and speakers. In 2015 Debshila Basu Mallick and colleagues found substantial variation both between listeners and across the clips used to test them. Someone who consistently reports the acoustic syllable on one clip may respond differently to another. A single demonstration cannot establish how well somebody understands everyday speech."
+      ]
+    },
+    {
+      "id": "1.20.5",
+      "title": "Listening at a busy counter",
+      "related": "1.5",
+      "prompt": "When would you expect seeing a speaker to supply the most useful information?",
+      "body": [
+        "A café plays recorded order numbers through a speaker while a screen shows either a still image or the speaker’s face saying the matching numbers. Customers write down what they heard. Half the trials include a recording of a noisy lunch crowd.",
+        "Compare correct responses with the room quiet and with the crowd audible. Within each condition, the audio is identical for the two display options. Ask how many extra correct responses accompany the moving face in each case.",
+        "This example concerns matching cues that might aid recognition. The original McGurk demonstration deliberately put cues into conflict. A person can benefit from seeing a speaker during ordinary conversation without frequently reporting a fused syllable in an artificial mismatch. The two procedures ask related but distinct questions."
+      ]
+    },
+    {
+      "id": "1.20.6",
+      "title": "Why spaces can change a menu",
+      "related": "8.12",
+      "prompt": "Which pair of items on a screen do you assume belong together because they sit close to each other?",
+      "body": [
+        "Imagine a menu printed in two columns. Each dish has a description and a price. When the prices sit halfway between neighbouring rows, customers often have to trace a line with a finger. Move each price closer to its dish and the pairing becomes easier to see.",
+        "Gestalt psychologists studied how separate elements are organised into perceived wholes. Proximity describes the tendency to group nearby elements. Similarity can unite items with matching shapes or colours. Good continuation favours paths that flow smoothly through intersections. Closure helps us experience a complete shape across small gaps.",
+        "Several principles can compete. A price printed in the same colour as the dish below it may suggest one pairing while spacing suggests another. Ask a reader to match prices quickly before deciding that a layout is obvious. A designer already knows the intended structure."
+      ]
+    },
+    {
+      "id": "1.20.7",
+      "title": "Seeing a face in the crowd",
+      "related": "1.16",
+      "prompt": "How could two observers see the same crowd equally well yet report different numbers of sightings?",
+      "body": [
+        "You are waiting for a friend in a crowded station. Every person in a green jacket catches your eye. After waving at two strangers you become cautious and wait until you recognise the face. This change could reduce both false alarms and successful early sightings.",
+        "Signal detection theory distinguishes sensitivity, the ability to discriminate a signal from background variation, from a decision criterion, the amount of evidence required before reporting it. Someone expecting a friend at any second may adopt a less demanding criterion than someone who knows the train is delayed.",
+        "To compare observers fairly, include occasions when the friend is present and occasions when the friend is absent. Record hits and false alarms. A larger number of “yes” responses alone cannot tell us whether the person discriminated more accurately or simply accepted weaker evidence."
+      ]
+    },
+    {
+      "id": "1.20.8",
+      "title": "Checking an uncertain reading",
+      "related": "1.6",
+      "prompt": "Which second observation would bring genuinely new information?",
+      "body": [
+        "A photograph of a parking sign seems to say B8. A second viewer reads 88. Enlarging the same blurry pixels might help you inspect the contours, but it cannot recover details that the camera never captured. Three friends primed by the same caption may repeat the same guess.",
+        "A photograph from another angle could show the hidden edge. A wider view might reveal nearby bay labels, giving a reason to expect a letter or a digit. A site plan provides an independent record of the numbering scheme. Each check addresses a different kind of uncertainty.",
+        "When descriptions conflict, first identify the signal each observer received. Then ask what context each brought and what standard each used before speaking. These questions let us investigate disagreement while keeping an external claim, such as the actual text of the sign, open to verification."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Orders correctly identified out of 100",
+    "left": "Still image",
+    "right": "Speaking face",
+    "states": [
+      {
+        "name": "Quiet café",
+        "left": 94,
+        "right": 97,
+        "text": "Seeing the matching face accompanies three extra correct responses. There is little room for improvement near 100.",
+        "max": 100,
+        "unit": ""
+      },
+      {
+        "name": "Lunch crowd",
+        "left": 55,
+        "right": 78,
+        "text": "The difference grows to 23 correct responses with background noise. Compare the two displays within the same noise level.",
+        "max": 100,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.20.8",
+    "question": "A guard reports more visitors correctly but also raises more false alarms after a new instruction. What could explain both increases even with unchanged sensitivity?",
+    "answer": "A lower threshold for saying someone is present",
+    "other": "A higher threshold for saying someone is present",
+    "reason": "Accepting weaker evidence can raise both hits and false alarms. The two counts together are more informative than the hit count alone."
+  }
+}

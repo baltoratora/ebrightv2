@@ -1,0 +1,112 @@
+{
+  "id": "1.8",
+  "parts": [
+    {
+      "id": "1.8.2",
+      "title": "The queue outside the kopitiam",
+      "related": "2.21",
+      "prompt": "What would the line tell you if every customer had received a free voucher?",
+      "body": [
+        "It is your first morning in Ipoh. Two stalls sell the same breakfast. A long queue curls around one of them. You have ten minutes to eat. Even before you see a menu, the line gives you two pieces of information. Other people have chosen this stall, and choosing it yourself will probably involve a wait.",
+        "Social proof describes using other people’s actions as evidence about what is good, sensible or appropriate. That can be efficient when others have useful experience and you lack it. The strength of the evidence depends on why they acted.",
+        "A queue of regular customers returning after comparing both stalls is informative about taste. A queue formed because only one cashier is on duty is informative about service capacity. From across the street the two lines may look identical."
+      ]
+    },
+    {
+      "id": "1.8.3",
+      "title": "What people do and what they approve of",
+      "related": "1.12",
+      "prompt": "Which of these two messages might a newcomer find easier to verify?",
+      "body": [
+        "A descriptive norm is a belief about what people commonly do. An injunctive norm concerns what people approve or disapprove of. In a university study area, students may agree that calls should be taken outside while regularly answering their phones at their desks.",
+        "A new student therefore has two questions. What usually happens? What reaction should I expect if I do the same? An observation of ten phone calls supplies evidence for the first question. A reminder from a librarian or a disapproving glance supplies different information about the second.",
+        "The gap matters when describing a problem publicly. A notice announcing that almost everybody is making noise might accidentally tell a newcomer that noise is normal. A more informative message would describe the desired behaviour and give a truthful account of the local pattern, with an explanation of where calls can be taken."
+      ]
+    },
+    {
+      "id": "1.8.4",
+      "title": "The other guests in this room",
+      "related": "9.11",
+      "prompt": "What makes one comparison group feel more relevant than another?",
+      "body": [
+        "In 2008 Noah Goldstein, Robert Cialdini and Vladas Griskevicius reported field experiments on towel reuse in hotels. Different messages invited guests to reuse towels. Some appealed to environmental protection. Others described what fellow guests had done.",
+        "In those settings, information about common behaviour encouraged more reuse than a general environmental appeal. A message referring to previous occupants of the very same room was particularly effective in one comparison. Sharing a room at different times is a surprisingly thin connection, yet it can make a group seem relevant.",
+        "There is a distinction between the measured outcome and its explanation. The researchers could observe reuse under different messages. They could not read each guest’s private reasoning from the towel rail. Someone might have inferred a social expectation, noticed a more concrete instruction or already planned to reuse a towel."
+      ]
+    },
+    {
+      "id": "1.8.5",
+      "title": "How a majority can shrink",
+      "related": "8.9",
+      "prompt": "Who disappears when you count only the people who replied?",
+      "body": [
+        "A club asks all 100 members whether to hold its dinner on Friday. Twenty respond. Sixteen favour Friday and four prefer Saturday. The organiser wants to announce that 80% of the club supports Friday.",
+        "Switch the denominator below. The first view answers a question about respondents. The second reports the share of the entire membership that has explicitly backed each date. The two bars in the second view leave a large unaccounted remainder. Those people have yet to express a preference.",
+        "Some members may not have seen the invitation. Others may only respond when a date is inconvenient. A large majority among respondents could still be real, but it is uncertain how well it represents the club. If the organiser advertises a settled majority now, later members may feel awkward being the first to challenge it."
+      ]
+    },
+    {
+      "id": "1.8.6",
+      "title": "A crowd can share one source",
+      "related": "6.12",
+      "prompt": "How many independent judgements went into the last recommendation you received?",
+      "body": [
+        "One early customer recognises the stall owner and joins the shorter line to say hello. The next customer guesses that somebody local knows what is good. A third sees two people waiting, and the line grows.",
+        "This is a simplified illustration of an information cascade. Under some conditions a person’s best guess from observing earlier choices can outweigh their own weak private evidence. Once later choices depend strongly on earlier ones, the line may grow without adding much independent information about the food.",
+        "Ask where each recommendation originated. Ten friends who tried the stall on separate visits supply something different from ten friends forwarding a single video. Both patterns tell you that the stall is getting attention. Only one necessarily includes many firsthand experiences."
+      ]
+    },
+    {
+      "id": "1.8.7",
+      "title": "When belonging is the real cost",
+      "related": "1.9",
+      "prompt": "How could someone decline a group activity without having to explain a private reason?",
+      "body": [
+        "A group of friends chooses a weekend outing. One person is saving money and would prefer a free picnic. They agree to the expensive plan because the previous person who declined was teased for a week. Nobody has explicitly ordered them to go.",
+        "Peer pressure can act through anticipated reactions, including exclusion, teasing or the loss of an opportunity to spend time together. The person may like the activity and still feel pressured by the price. A public yes is weak evidence about how freely the choice was made.",
+        "An organiser could collect budgets privately before naming venues, include a free option from the start and make the invitation easy to decline. The point of these changes is concrete. They reduce how much personal information someone must reveal in order to express a preference."
+      ]
+    },
+    {
+      "id": "1.8.8",
+      "title": "Would you still choose it alone?",
+      "related": "1.18",
+      "prompt": "What would you ask privately after observing a public choice?",
+      "body": [
+        "Imagine that every friend can submit a preference privately and still receive the next invitation. Would the dinner plan change? A shift would suggest the public setting mattered. It would leave several possibilities open, including embarrassment about money, deference to the organiser and a desire to avoid another argument.",
+        "Now imagine that the group can see a verified list of prices and reviews from people who paid their own way. A person may change their mind because the evidence improved. That is a different route to agreement.",
+        "To distinguish the routes, vary one piece at a time. Keep the information fixed while changing visibility, then keep the choice private while improving the information. This way the comparison can reveal what public approval and independent evidence each contribute."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Members who explicitly backed a date, percent",
+    "left": "Friday",
+    "right": "Saturday",
+    "states": [
+      {
+        "name": "Among 20 replies",
+        "left": 80,
+        "right": 20,
+        "text": "Sixteen divided by twenty is 80%. This is an accurate report about the people who replied.",
+        "max": 100,
+        "unit": "%"
+      },
+      {
+        "name": "Among all 100 members",
+        "left": 16,
+        "right": 4,
+        "text": "Sixteen members backed Friday and four backed Saturday. The other 80 have unknown preferences. Silence cannot be assigned to either date.",
+        "max": 100,
+        "unit": "%"
+      }
+    ]
+  },
+  "check": {
+    "id": "1.8.8",
+    "question": "A student privately selects the same stall after learning that regulars return every Friday. Which explanation is most directly supported?",
+    "answer": "The student treated repeated visits as evidence",
+    "other": "The student must be trying to avoid public teasing",
+    "reason": "The information about regulars offers a reason for the choice even in private. Pressure remains possible, but nothing here establishes a threatened social cost."
+  }
+}

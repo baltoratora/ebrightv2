@@ -1,0 +1,112 @@
+{
+  "id": "1.18",
+  "parts": [
+    {
+      "id": "1.18.2",
+      "title": "A rule at the rehearsal room door",
+      "related": "1.7",
+      "prompt": "How many motives could lead to exactly the same visible behaviour?",
+      "body": [
+        "Before rehearsal, every member of a choir puts their phone in a bag. One singer wants to avoid a public reminder from the conductor. Another admires the senior singers and copies their routines. A third has listened to the recording and heard how clearly a vibration travels through the wooden floor.",
+        "Social influence describes changes in thought, feeling or action connected to other people. A direct request is one route. An example, a relationship or an argument can also change what someone does. In the rehearsal room all three have produced a row of silent phones.",
+        "The distinction becomes useful when the situation changes. Which singers will silence their phones when another conductor visits? Who will do it at a poetry reading? To understand the influence, ask which parts of the original situation need to remain in place."
+      ]
+    },
+    {
+      "id": "1.18.3",
+      "title": "Who makes the request?",
+      "related": "5.18",
+      "prompt": "What makes a request legitimate within one role and questionable outside it?",
+      "body": [
+        "The conductor can reasonably ask for quiet during a recording. The same person asking to read everyone’s messages would be making a different kind of demand. A role can confer authority over a limited set of decisions, and listeners have to interpret where that authority ends.",
+        "Compliance usually refers to going along with a request. Obedience concerns a response to a command from someone perceived as having authority. Conformity concerns aligning with a group. An instruction from a conductor in a room full of cooperating singers could involve all three.",
+        "To distinguish the routes, change one feature at a time. Keep the wording and the audience the same but vary who makes the request. Then keep the speaker fixed and vary whether peers have already acted. Each comparison asks a more precise question about the source of the influence."
+      ]
+    },
+    {
+      "id": "1.18.4",
+      "title": "Three routes to a change of mind",
+      "related": "1.9",
+      "prompt": "What could keep a practice alive after the original speaker leaves?",
+      "body": [
+        "In 1958 Herbert Kelman proposed three processes of attitude change. In compliance, the response is tied to obtaining a favourable reaction or avoiding an unfavourable one. The person may give up the behaviour when the relevant consequences disappear.",
+        "In identification, the response helps sustain a valued relationship or a way of seeing oneself in relation to others. A new singer may adopt the routines of a section leader because becoming that kind of musician matters. In internalisation, the person accepts the content because it fits their own values or understanding.",
+        "Kelman’s framework suggests conditions under which a change might last. It offers hypotheses about motives that can coexist and shift over time. A rehearsal rule initially followed to avoid a reprimand could later make sense to someone who has heard the difference on a recording."
+      ]
+    },
+    {
+      "id": "1.18.5",
+      "title": "Who keeps the rule?",
+      "related": "1.21",
+      "prompt": "What could explain persistence after the conductor leaves, besides a change in values?",
+      "body": [
+        "Two choirs use the same phone rule for a month. One director checks every bag at the start of rehearsal. The other plays recordings that let members hear the effect of a vibrating phone on quiet passages. At the end of the month both choirs meet without their directors.",
+        "Compare the percentage who silence their phones in each setting. A similar public response can hide a difference in persistence. The second observation makes that difference visible while leaving its cause unsettled.",
+        "Perhaps one choir has a stronger routine, or a respected member continues to enforce the rule informally. A study could ask members privately why they follow it and check what happens in a different room with different peers. Each source of evidence has limits. In particular, reported reasons may reflect how members wish to be seen."
+      ]
+    },
+    {
+      "id": "1.18.6",
+      "title": "Arguments and cues",
+      "related": "6.12",
+      "prompt": "When is expertise a useful shortcut, and what should make you check it?",
+      "body": [
+        "A poster about room acoustics features a famous singer and a diagram of sound reflections. Someone in a hurry may recognise the singer and accept the recommendation. An engineer preparing to renovate the room might inspect the diagram, ask about the materials and request recordings made from several seats.",
+        "Research on persuasion distinguishes careful consideration of an argument from reliance on cues such as familiarity or apparent expertise. How much attention people give the reasoning can depend on the importance of the issue, available time and background knowledge.",
+        "A cue can carry real information. Experience performing in a room may help someone describe what singers hear on stage. The same experience may tell us little about structural alterations. Ask which part of the claim the source is in a position to evaluate."
+      ]
+    },
+    {
+      "id": "1.18.7",
+      "title": "When the group learns from one dissenter",
+      "related": "1.8",
+      "prompt": "What makes a minority suggestion easier to evaluate on its merits?",
+      "body": [
+        "A long-standing choir usually rehearses every piece from the beginning. A new member suggests starting with the difficult final page while voices are fresh. Few people support the idea aloud. During the following week several singers practise from the end at home.",
+        "A public vote would miss that private experiment. A minority suggestion can influence what people consider even if the group keeps its original rule. One person may copy the exact suggestion, while another adopts a broader principle of spending fresh attention on difficult passages.",
+        "The proposal also supplies a testable alternative. The choir can try both orders on comparable pieces and record the troublesome passages. Asking listeners who do not know the practice order to assess the recordings would give the group a reason to revise its method independently of who proposed the change."
+      ]
+    },
+    {
+      "id": "1.18.8",
+      "title": "An invitation with room to decline",
+      "related": "5.10",
+      "prompt": "How would you know whether somebody felt able to refuse a request?",
+      "body": [
+        "A club wants volunteers for a weekend performance. The chair asks for a show of hands while reminding everyone how much the club depends on them. Twelve people volunteer. Several later cancel. The chair wonders whether a public answer made it difficult to acknowledge a scheduling conflict.",
+        "An alternative invitation could specify the time, work involved and available support, then allow a private reply after members check their commitments. This changes several things at once. If cancellations fall, the extra information and time may matter alongside the reduction in public pressure.",
+        "Choose a measure that fits the purpose. A high number of raised hands is useful for a photograph. Reliable attendance and a genuine option to decline are better signs that a volunteer rota can work. Influence is easier to assess when the people affected can explain their own reasons safely."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Singers silencing their phones (%)",
+    "left": "Checks",
+    "right": "Recordings",
+    "states": [
+      {
+        "name": "Director present",
+        "left": 95,
+        "right": 95,
+        "text": "Both choirs look equally consistent during supervised rehearsals.",
+        "max": 100,
+        "unit": "%"
+      },
+      {
+        "name": "Director away",
+        "left": 55,
+        "right": 90,
+        "text": "The recording choir maintains more of the practice. Habit, peer expectations and personal conviction remain possible explanations.",
+        "max": 100,
+        "unit": "%"
+      }
+    ]
+  },
+  "check": {
+    "id": "1.18.8",
+    "question": "A former choir member silences her phone at a lecture because she now values keeping recordings clear. Which of Kelman’s processes best fits the reason she gives?",
+    "answer": "Internalisation",
+    "other": "Compliance to avoid the conductor’s criticism",
+    "reason": "She endorses the purpose herself and applies it in a new setting. The original authority is absent, and her stated reason concerns the value of the recording."
+  }
+}

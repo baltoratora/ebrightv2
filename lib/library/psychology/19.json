@@ -1,0 +1,112 @@
+{
+  "id": "1.19",
+  "parts": [
+    {
+      "id": "1.19.2",
+      "title": "Why keep practising?",
+      "related": "1.21",
+      "prompt": "Which part of an activity would you still choose if its usual reward disappeared?",
+      "body": [
+        "A photographer spends an hour adjusting the light on a ceramic cup because she enjoys watching the shadows change. She spends another hour naming the files so that a client can find them. She chose both activities freely and considers both worth doing. The source of satisfaction differs.",
+        "Intrinsic motivation concerns doing an activity for the interest or enjoyment found in doing it. Extrinsic motivation concerns doing it for an outcome separable from the activity. The organised archive serves a future purpose. A person can endorse that purpose deeply even if naming files is tedious.",
+        "A single activity can have several motives. The photographer might enjoy the puzzle of lighting and hope the photograph wins a commission. Asking which motive is present may reveal less than asking how the motives work together and which one changes when circumstances change."
+      ]
+    },
+    {
+      "id": "1.19.3",
+      "title": "From pressure to personal importance",
+      "related": "1.18",
+      "prompt": "Which freely chosen activity in your life is useful even though you rarely enjoy the process?",
+      "body": [
+        "Consider four reasons to take a first-aid class. An employer requires a certificate. You would feel guilty if you skipped it. You believe the skill matters because you lead walks. Caring for others is part of the kind of leader you have chosen to be.",
+        "Self-determination theory calls these forms of regulation external, introjected, identified and integrated. In introjection, the pressure has moved inside as guilt or a demand to prove oneself. Identification involves personally valuing the goal. Integration means the goal fits more fully with other values and commitments.",
+        "The distinctions describe reasons that can coexist. They need not appear in a fixed sequence. Even the most personally meaningful reason on this list concerns what the training enables. Enjoying the actual practice of solving a simulated problem would add an intrinsic reason."
+      ]
+    },
+    {
+      "id": "1.19.4",
+      "title": "A theory of everyday motivation",
+      "related": "1.9",
+      "prompt": "How could a demanding assignment support a sense of choice?",
+      "body": [
+        "In 2000 Richard Ryan and Edward Deci reviewed how the distinction between intrinsic and extrinsic motivation had developed. Their account made room for considerable variation in how willingly a person pursues an external outcome. It also emphasised three psychological needs in the social conditions that support motivation.",
+        "Autonomy concerns acting with a sense of willingness and ownership. Competence concerns feeling effective in meeting a challenge. Relatedness concerns connection with others. A photography teacher might explain why a constraint matters, show how to assess a difficult exposure and make time for classmates to discuss work respectfully.",
+        "A teacher can set a clear standard while supporting all three needs. Equally, handing out a long menu of choices without guidance can leave a beginner feeling lost. To understand whether students experience autonomy, ask how they make sense of the task and its purpose."
+      ]
+    },
+    {
+      "id": "1.19.5",
+      "title": "When the prize is gone",
+      "related": "1.12",
+      "prompt": "Which observation best matches a goal of encouraging voluntary practice?",
+      "body": [
+        "A drawing club offers one group a token for each completed sketch. Another receives the same materials and time without tokens. A week later everyone returns for a free session with sketchbooks, magazines and puzzles. No tokens are available and members can choose any activity.",
+        "Compare time spent drawing during the first session with time spent drawing in the later free period. A programme designed to collect sketches today might judge the results differently from one intended to sustain interest next week.",
+        "Time spent in a free period is an indirect indicator. One group might have finished its drawings earlier or grown tired from the additional effort. Ask about enjoyment and provide fresh tasks of comparable difficulty. Several measures can help distinguish a change in motivation from a change in what remains to be done."
+      ]
+    },
+    {
+      "id": "1.19.6",
+      "title": "Why the kind of reward matters",
+      "related": "1.15",
+      "prompt": "How could the same feedback feel informative to one learner and controlling to another?",
+      "body": [
+        "In 1999 Edward Deci, Richard Koestner and Richard Ryan reported a meta-analysis of 128 experiments on rewards and intrinsic motivation. In several conditions, expected tangible rewards tied to participation, completion or performance reduced subsequent free-choice engagement. Positive feedback could increase interest or freely chosen engagement.",
+        "One proposed explanation concerns what the reward communicates. A learner may hear a condition imposed by somebody else or receive useful evidence of growing competence. The task’s original appeal, the person’s age, the contingency and the way researchers measure motivation all matter when interpreting an average.",
+        "These experiments address particular outcomes under specific conditions. Fair payment for work raises questions of equity and livelihood that a short free-choice exercise cannot resolve. Before applying a result, specify what the reward is for and which consequence you actually want to understand."
+      ]
+    },
+    {
+      "id": "1.19.7",
+      "title": "Giving feedback someone can use",
+      "related": "B1.5",
+      "prompt": "What would specific evidence of progress sound like for a beginner?",
+      "body": [
+        "A learner submits a photograph of a busy pasar malam. The tutor replies, “Excellent, you’re talented.” The praise may be welcome, yet it gives the photographer little information about which decision worked or how to repeat it.",
+        "Another tutor points out that waiting until a vendor stepped into the pool of light separated the face from the crowded background. She asks whether the photographer wants to experiment with the same timing or try a wider frame. The comment identifies an action, a visible result and an opportunity to choose what to explore.",
+        "Even detailed feedback can feel controlling when every suggestion is treated as compulsory. Ask what the photographer was trying to show. A busy background might be the point of a photograph about the movement of a market."
+      ]
+    },
+    {
+      "id": "1.19.8",
+      "title": "Designing for the day after a deadline",
+      "related": "1.16",
+      "prompt": "How would you recognise a change from pressure to personal endorsement?",
+      "body": [
+        "Choose something you keep putting off. Write two possible answers to “Why do this?” One can name a consequence you would like to avoid. The other can name a goal you genuinely value. If the second answer is hard to find, that is useful information about the task.",
+        "For a week, alter one condition. A language learner might choose the passage to translate while keeping study time fixed. Record how often the session starts, how interesting it feels and whether the result serves the intended purpose. Changes in these measures can point in different directions.",
+        "When the deadline passes, observe what you return to voluntarily. A useful but dull task may remain worth scheduling. A newly interesting one may begin to draw you back on its own. Both outcomes can fit a plan you endorse."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Mean minutes spent drawing in a 30-minute session",
+    "left": "Token group",
+    "right": "No tokens",
+    "states": [
+      {
+        "name": "Initial session",
+        "left": 26,
+        "right": 19,
+        "text": "The token group spends seven more minutes drawing while tokens are available.",
+        "max": 30,
+        "unit": ""
+      },
+      {
+        "name": "Free session",
+        "left": 9,
+        "right": 15,
+        "text": "The former token group now spends six fewer minutes drawing. The reversal raises questions about later interest and fatigue.",
+        "max": 30,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.19.8",
+    "question": "A volunteer dislikes filing receipts but freely chooses to do it because transparent accounts matter to her. Which description fits?",
+    "answer": "Personally valued extrinsic motivation",
+    "other": "Intrinsic enjoyment of filing",
+    "reason": "She endorses the purpose of filing. The reason she gives is an outcome beyond the activity itself. Autonomy and intrinsic enjoyment answer different questions."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "1.21",
+  "parts": [
+    {
+      "id": "1.21.2",
+      "title": "A book beside the kettle",
+      "related": "1.1",
+      "prompt": "Which part of a familiar routine begins before you have decided to do it?",
+      "body": [
+        "For several evenings you decide to read while tea brews. At first you have to search for the book and remember your intention. A few weeks later you switch on the kettle and reach for the bookmark even on an evening when you were planning to make a phone call.",
+        "In psychological research a habit commonly refers to a learned tendency for a recurring context to cue a response relatively automatically. The cue can be a place, an object, a time or the previous action in a sequence. The response might be as small as reaching for the book.",
+        "Frequent behaviour can also be carefully planned every time. A pianist may practise daily because an audition is near and still have to negotiate a place and time each morning. Frequency tells us how often an action occurred. Automaticity concerns how it got started or carried out."
+      ]
+    },
+    {
+      "id": "1.21.3",
+      "title": "Learning a connection",
+      "related": "1.12",
+      "prompt": "What could remain the same on a day when your usual timetable changes?",
+      "body": [
+        "Suppose you read at eight every evening, always in the same chair, always after washing your cup. Which part of the situation starts the routine? Ordinary evenings supply the whole bundle together. A change in the timetable can reveal what the clock, the chair or the cup contributes.",
+        "Repeatedly acting in a stable context can strengthen the association between a cue and a response. Early on, wanting to finish a novel may carry much of the effort of remembering. Later, the familiar situation itself may bring the action to mind. The goal can still matter for deciding whether to continue.",
+        "This helps explain why replacing a book with another on the same table may preserve an evening reading routine, while moving the same book to a different room disrupts it. A small environmental change can remove the prompt without changing the reader’s opinion of the book."
+      ]
+    },
+    {
+      "id": "1.21.4",
+      "title": "Where the 66 days came from",
+      "related": "1.3",
+      "prompt": "Why would a model estimate a time longer than the study lasted?",
+      "body": [
+        "In a paper published in 2010, Phillippa Lally and colleagues reported a study in which 96 volunteers chose an everyday eating, drinking or activity routine to repeat in a consistent context. Over 12 weeks they recorded the behaviour and rated how automatic it felt. The researchers fitted curves to the reports where the data allowed it.",
+        "The often-quoted 66 days was the median estimated time to reach 95% of an individual’s modelled automaticity plateau among participants whose data fitted the model well. Estimates ranged from 18 to 254 days. The study lasted 84 days, so longer values required extrapolating a curve beyond the observations.",
+        "The threshold was a way to describe gradual change. It was neither a universal deadline nor a guarantee of lifelong persistence. The measurements were self-reports, and some people’s data could not support a clear curve. Those qualifications belong alongside the memorable number."
+      ]
+    },
+    {
+      "id": "1.21.5",
+      "title": "Same streak, different experience",
+      "related": "1.19",
+      "prompt": "Which reader would you expect to notice a missing reminder first?",
+      "body": [
+        "Two readers finish a page on six evenings out of seven. One keeps a checklist and decides when to read after checking the remaining tasks. The other usually finds the book already in hand when the kettle clicks. Both have completed the same number of pages.",
+        "Each evening they record whether they read and whether they began without a deliberate reminder. Compare the weekly counts below. The second question makes a difference visible that the completed-page count conceals.",
+        "A small diary depends on what each reader means by “without a reminder”. One might count the kettle as a reminder while the other means only an alarm. Agree on the wording before comparing people. Repeated observations of your own experience may be more useful than a contest between two readers."
+      ]
+    },
+    {
+      "id": "1.21.6",
+      "title": "Starting and finishing",
+      "related": "B1.3",
+      "prompt": "Where does a routine become a task that still needs deliberate thought?",
+      "body": [
+        "A writer opens the same document after breakfast every morning. On Monday she drafts three paragraphs. On Tuesday she deletes a weak introduction. On Wednesday she reads one difficult source and writes nothing. The first action is consistent, the work that follows varies considerably.",
+        "Habitual instigation describes the cue that starts an activity. Habitual execution concerns how automatically its component actions unfold. Opening the file may become routine while weighing evidence remains demanding. A skilled typist can also execute individual movements fluently while deciding very deliberately whether to begin.",
+        "Choose a measure that fits the part you hope to change. If the problem is getting started, record how often the document opens at the intended opportunity. If the problem is finishing an argument, count the questions resolved or ask a reader to explain the conclusion. A longer streak may say little about the quality of the work."
+      ]
+    },
+    {
+      "id": "1.21.7",
+      "title": "A missed evening and a new room",
+      "related": "1.2",
+      "prompt": "What would tell you that a routine depended on a cue you had overlooked?",
+      "body": [
+        "During a holiday the book stays packed for four days. On returning home you reach for it as soon as you make tea. The break interrupted the behaviour, but the familiar setting still seems able to bring it back.",
+        "In Lally and colleagues’ study, missing a single opportunity did not appear to make a material difference to the formation process. That finding offers limited information about longer interruptions or a permanent change of setting. A missed opportunity and the disappearance of the usual cue are different events.",
+        "If you move house, consider which parts of the old sequence are portable. The same kettle and bookmark may survive the move even when the chair does not. A small trial can tell you whether the old cue still helps or whether the new setting calls for a different routine."
+      ]
+    },
+    {
+      "id": "1.21.8",
+      "title": "A small study of your own",
+      "related": "1.5",
+      "prompt": "Which sign of progress would still matter if you stopped counting consecutive days?",
+      "body": [
+        "Choose one brief action that serves a purpose you value. Name an opportunity you can recognise, such as putting a cup beside the sink. Write down what you intend to do next and keep the materials in reach. Decide beforehand what counts as a day when the opportunity never arose.",
+        "For the next few opportunities, record whether the cue appeared, whether you began and how much deliberate effort starting required. Keep the record light enough that you can notice when the recording itself becomes the main prompt. A short observation period can reveal practical obstacles without establishing a settled habit.",
+        "When you review the record, ask whether the routine still serves its purpose. Reading a page automatically may have made starting easy. Choosing a book you genuinely want to finish remains a decision worth making."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Evenings out of seven",
+    "left": "Checklist reader",
+    "right": "Kettle reader",
+    "states": [
+      {
+        "name": "Page finished",
+        "left": 6,
+        "right": 6,
+        "text": "Each reader finished a page on six evenings. A completion record gives them identical totals.",
+        "max": 7,
+        "unit": ""
+      },
+      {
+        "name": "Started without planning",
+        "left": 1,
+        "right": 5,
+        "text": "The readers recall different numbers of spontaneous starts. This is a clue about automaticity, subject to how each interpreted the question.",
+        "max": 7,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.21.8",
+    "question": "A musician opens a score automatically after breakfast but carefully decides how to practise each bar. Which part appears habitual?",
+    "answer": "Starting the session",
+    "other": "Every decision about the music",
+    "reason": "The breakfast cue reliably leads to opening the score. Choosing how to practise still calls for judgement. Starting an activity and carrying out its details can differ."
+  }
+}

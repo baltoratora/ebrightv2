@@ -1,3 +1,11 @@
+import {
+  chapters,
+  closingQuestions,
+  comparisons,
+  bibliography,
+  timeline,
+} from "./psychology";
+import { psychologyTerms } from "./psychology/terms";
 import { books } from "./books";
 import { sections, guidePages } from "./catalogue";
 import { features, exercises } from "./sections";
@@ -30,7 +38,7 @@ describe("library catalogue", () => {
     });
   });
   it("resolves all references and reading paths to existing pages", () => {
-    expect(glossary).toHaveLength(topics.length);
+    expect(glossary).toHaveLength(topics.length + psychologyTerms.length);
     for (const entry of [...glossary, ...shortForms])
       expect(findPage(entry.id)).toBeDefined();
     for (const trail of trails)
@@ -86,7 +94,7 @@ describe("reading journal", () => {
 describe("Study pages and books", () => {
   it("gives each topic a separate example, choices and a related page", () => {
     expect([...exercises.keys()]).toEqual(topics.map((t) => t.id));
-    expect(sections).toHaveLength(165);
+    expect(sections).toHaveLength(305);
     for (const { id, related, answer, other, reason } of exercises.values()) {
       expect(findPage(id + ".1")).toBeDefined();
       expect(findPage(related)).toBeDefined();
@@ -110,5 +118,59 @@ describe("Study pages and books", () => {
       visits: [{ id: "1.1.1", time: 3 }],
     };
     expect(restore(JSON.stringify(journal))).toEqual(journal);
+  });
+});
+
+describe("Psychology chapters", () => {
+  const ids = volumes[0].topics.map((t) => t.id);
+  it("keeps existing examples first and gives every chapter eight ordered sections", () => {
+    expect(chapters.map((c) => c.id)).toEqual(ids.slice(1));
+    for (const id of ids) {
+      expect(searchLibrary(id).map((r) => r.id)).toEqual([
+        id,
+        ...Array.from({ length: 8 }, (_, i) => id + "." + (i + 1)),
+      ]);
+      const q = closingQuestions.get(id + ".8")!;
+      expect(q.answer).not.toEqual(q.other);
+      expect(q.reason.length).toBeGreaterThan(30);
+    }
+    for (const f of features) {
+      expect(f.body.length).toBeGreaterThan(1);
+      expect(f.prompt.trim().length).toBeGreaterThan(20);
+    }
+    expect(searchLibrary("1.21.8")[0].title).toBe("A small study of your own");
+    expect(searchLibrary("McGurk effect")[0].id).toBe("1.20.4");
+    expect(searchLibrary("2.1").map((t) => t.id)).toEqual(["2.1", "2.1.1"]);
+  });
+  it("keeps comparison values inside the labelled scales", () => {
+    expect(comparisons.size).toBe(20);
+    for (const [key, lab] of comparisons) {
+      expect(findPage(key)).toBeDefined();
+      expect(lab.states).toHaveLength(2);
+      expect(lab.states[0].name).not.toBe(lab.states[1].name);
+      for (const state of lab.states) {
+        expect(state.max).toBeGreaterThan(0);
+        expect(Math.min(state.left, state.right)).toBeGreaterThanOrEqual(0);
+        expect(Math.max(state.left, state.right)).toBeLessThanOrEqual(
+          state.max,
+        );
+        if (state.unit === "%") expect(state.max).toBe(100);
+        expect(state.text.length).toBeGreaterThan(30);
+      }
+    }
+  });
+  it("links the timeline and sources to the corresponding chapter", () => {
+    expect([...bibliography.keys()]).toEqual(ids);
+    expect(new Set(timeline.map((t) => t.id))).toEqual(new Set(ids));
+    let year = 0;
+    for (const entry of timeline) {
+      expect(entry.year).toBeGreaterThanOrEqual(year);
+      year = entry.year;
+      expect(entry.section.startsWith(entry.id + ".")).toBe(true);
+      expect(findPage(entry.section)).toBeDefined();
+      const refs = bibliography.get(entry.id)!;
+      expect(refs.length).toBeGreaterThanOrEqual(2);
+      for (const s of refs) expect(new URL(s.url).protocol).toBe("https:");
+    }
   });
 });

@@ -1,0 +1,112 @@
+{
+  "id": "1.4",
+  "parts": [
+    {
+      "id": "1.4.2",
+      "title": "Two people, one cancelled train",
+      "related": "1.16",
+      "prompt": "What part of the situation would you need to know before predicting either traveller’s choice?",
+      "body": [
+        "Two passengers learn that their train has been cancelled. One starts comparing replacement routes. The other walks straight to the service desk to complain. Both have the same announcement in front of them, and both have somewhere important to be.",
+        "The first passenger sees uncertainty. Will another train arrive in time? The second sees a broken commitment. Someone accepted payment for a service that will not run. Their emotions direct attention towards different aspects of the event and help explain why different next steps make sense to them.",
+        "An appraisal is an interpretation of what an event means in relation to a goal. It can involve responsibility, fairness, certainty and the possibility of changing the outcome. People can arrive at these interpretations quickly and revise them as evidence arrives. A new message promising an immediate replacement may change one appraisal while leaving the other untouched."
+      ]
+    },
+    {
+      "id": "1.4.3",
+      "title": "What a feeling contributes to a decision",
+      "related": "1.3",
+      "prompt": "When might a flash of concern point to something worth investigating?",
+      "body": [
+        "Imagine being offered a project you have wanted for years. The dates look possible. The pay is reasonable. While drafting an acceptance you notice an unexpected sense of reluctance. On closer inspection, the dates include the only week when your whole family can meet.",
+        "The emotion drew attention to a consequence missing from the original list. To evaluate a choice, we need some way to assign importance to its outcomes. A calculation of hours and ringgit can be accurate while leaving out a cost that matters deeply to the person deciding.",
+        "The next question is what the feeling is about. Reluctance might point towards the family commitment, uncertainty about a new role or fatigue from a difficult day. Each explanation suggests different information to gather. Treating an emotion as a starting point for inquiry preserves its usefulness while leaving room to revise the first interpretation."
+      ]
+    },
+    {
+      "id": "1.4.4",
+      "title": "Fear and anger can point in different directions",
+      "related": "1.6",
+      "prompt": "What would be lost if a survey grouped all unpleasant emotions together?",
+      "body": [
+        "One way to describe emotions is by how pleasant or unpleasant they feel. Psychologists call this dimension valence. The limitation becomes clear when two equally unpleasant states carry different expectations about what happens next.",
+        "In a 2001 study, Jennifer Lerner and Dacher Keltner examined fear and anger in relation to risk. Across their tasks, fear was associated with more pessimistic estimates and cautious choices, while anger was associated with more optimistic estimates and greater willingness to accept risk. Differences in perceived certainty and control helped explain the pattern.",
+        "A later review of experimental work found substantial variation across studies. The task, comparison condition and way a feeling is elicited all matter. A group average gives no licence to infer a particular individual’s risk preference from an expression on their face. The stronger lesson is methodological. Measure the specific feelings and appraisals your explanation depends on."
+      ]
+    },
+    {
+      "id": "1.4.5",
+      "title": "A forecast with two ingredients",
+      "related": "2.14",
+      "prompt": "If two people make the same choice, must they have assigned the same probability to the risk?",
+      "body": [
+        "A student society can hold a performance outdoors or pay to move inside. Everyone has the same weather report. Before the decision, the organisers privately estimate the chance of disruption and separately state whether they would move indoors.",
+        "In the invented comparison below, both teams have ten members. Switch from their average estimates to their votes. The values in both views are percentages, but only one is a probability judgement. The other tells you how many people made a particular choice.",
+        "A team might have a relatively low estimate of disruption and still favour the hall because a hired instrument would be difficult to replace. Another might expect rain but have a covered alternative. Asking what people believe and what they value can explain a disagreement that would otherwise look inconsistent."
+      ]
+    },
+    {
+      "id": "1.4.6",
+      "title": "When a feeling comes from somewhere else",
+      "related": "1.11",
+      "prompt": "Name a comparison that might help distinguish an effect of the proposal from an effect of the morning.",
+      "body": [
+        "A meeting starts just after a frustrating journey. An unfamiliar proposal appears on the screen and immediately feels like another obstacle. The frustration has a perfectly good explanation. The question is whether that explanation has anything to do with the proposal.",
+        "Researchers distinguish feelings that arise from the choice itself from incidental emotions carried into it. In practice, more than one source may be active. A confusing proposal may deserve criticism even on a good day. A bad journey might change which ambiguities attract attention and how much patience someone brings to resolving them.",
+        "To test the carry-over idea, keep the wording and alternatives fixed and compare responses under different preceding conditions. In a personal decision, one simpler check is to write down the specific objection now and revisit the same detail later. A change is a reason to investigate what shifted. It cannot prove that the journey caused the first judgement."
+      ]
+    },
+    {
+      "id": "1.4.7",
+      "title": "Reading a message twice",
+      "related": "6.9",
+      "prompt": "How could you ask for clarification without assuming the other person’s motive?",
+      "body": [
+        "Read the sentence “Can you send the report again?” Imagine you are waiting for feedback on a difficult piece of work. Now imagine a colleague just replaced a broken laptop. How does the request sound in each setting?",
+        "Write three short lines. Record what the sender actually wrote. Then name the explanation you supplied. Finally describe what you expect will happen if that explanation is true. The distinction is easiest to see when one of those lines contains a claim that can be checked.",
+        "A response such as “Of course. Do you need the same file or a revised copy?” is useful because the answer separates two possibilities. Even a clear reply will leave some things unknown. The immediate practical goal may be to determine which file is wanted, long before you can know how the sender felt."
+      ]
+    },
+    {
+      "id": "1.4.8",
+      "title": "A decision record you can learn from",
+      "related": "8.9",
+      "prompt": "Where would you record the difference between a poor decision and an unlucky outcome?",
+      "body": [
+        "Take an upcoming decision small enough to revisit. Record the alternatives, what you expect under each, the consequence you care about most and the feeling that is most noticeable. Give the feeling a possible source. Include a second explanation you regard as plausible.",
+        "Set a date to review the record. Imagine that you chose the hall and the afternoon turned out sunny. It is tempting to treat the unused protection as evidence of a mistake. Yet the original decision depended on the forecast, the potential damage and the cost of moving. Good choices under uncertainty can produce disappointing outcomes.",
+        "Compare the reasons you recorded with the information available at the time. Over several decisions you may notice a recurring omission, such as overestimating delays after a bad commute. A single vivid day can suggest a question. Repeated observations offer a better basis for answering it."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Rain estimates and votes (%)",
+    "left": "Team A",
+    "right": "Team B",
+    "states": [
+      {
+        "name": "Average rain estimate",
+        "left": 30,
+        "right": 50,
+        "text": "Team A assigns a lower average chance of disruption. The estimates alone do not say what each team stands to lose.",
+        "max": 100,
+        "unit": "%"
+      },
+      {
+        "name": "Vote for indoor venue",
+        "left": 80,
+        "right": 40,
+        "text": "Eight members of A and four of B want to move inside. Ask about costs, equipment and alternative shelter before attributing the difference to a feeling.",
+        "max": 100,
+        "unit": "%"
+      }
+    ]
+  },
+  "check": {
+    "id": "1.4.8",
+    "question": "Two organisers agree that the chance of rain is 30%. One wants shelter and one prefers the field. What is the most informative follow-up?",
+    "answer": "Ask what each expects to lose if it rains",
+    "other": "Assume that the cautious organiser secretly predicts a higher probability",
+    "reason": "Different consequences can justify different choices at the same probability. Ask about those consequences before treating disagreement as evidence of mistaken reasoning."
+  }
+}

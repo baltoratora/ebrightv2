@@ -1548,3 +1548,124 @@ body:has(.library.is-reading) {
 .notebook .lib-rows small {
   white-space: pre-line;
 }
+
+/* Psychology reading aids */
+.comparison {
+  font:
+    600 calc(0.94rem * var(--reading-scale))/1.55 var(--font-jakarta),
+    sans-serif;
+  overflow-wrap: anywhere;
+}
+.comparison figcaption {
+  font-weight: 750;
+  font-size: 1.12em;
+}
+.exercise-label {
+  display: block;
+  font:
+    600 0.77em/1.6 var(--font-mono),
+    monospace;
+  color: var(--red);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+.lab-controls {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fit, minmax(min(11em, 100%), 1fr));
+  margin-block: 16px;
+}
+.lab-controls .paper-btn {
+  justify-content: center;
+  font-size: 0.96em;
+  min-height: 44px;
+  line-height: 1.4;
+  white-space: normal;
+}
+.bar-row {
+  margin-top: 14px;
+}
+.bar-row > div:first-child {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  align-items: flex-end;
+}
+.bar-row strong {
+  font-family: var(--font-mono), monospace;
+  font-variant-numeric: tabular-nums;
+}
+.bar-track {
+  margin-top: 5px;
+  height: 0.7em;
+  background: #e5d6ba;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.bar-track span {
+  display: block;
+  height: 100%;
+  background: var(--red);
+}
+.bar-row + .bar-row .bar-track span {
+  background: #34685c;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bar-track span {
+    transition: width 0.24s ease-out;
+  }
+}
+.glyph-demo {
+  margin: 10px auto;
+  width: min(100%, 340px);
+  text-anchor: middle;
+  font:
+    56px var(--font-jakarta),
+    sans-serif;
+  fill: currentColor;
+}
+.research-timeline,
+.chapter-sources {
+  margin-top: 20px;
+  font-size: calc(0.96rem * var(--reading-scale, 1));
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.research-timeline summary,
+.chapter-sources summary {
+  padding-block: 12px;
+  font-weight: 700;
+  color: var(--red);
+  cursor: pointer;
+}
+.research-timeline summary:focus-visible,
+.chapter-sources summary:focus-visible {
+  outline: 3px solid #d59438;
+}
+.research-timeline ol {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.research-timeline a {
+  display: flex;
+  gap: 16px;
+  align-items: baseline;
+  border-top: 1px solid #996f4140;
+  padding: 12px 0;
+  font-weight: 700;
+}
+.research-timeline small {
+  display: block;
+  font-weight: 500;
+  color: #664832;
+}
+.chapter-sources .source {
+  display: block;
+  padding: 10px 0;
+  min-height: 44px;
+  color: var(--red);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
