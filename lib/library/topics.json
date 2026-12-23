@@ -1,0 +1,1424 @@
+[
+  {
+    "id": "1.1",
+    "title": "Consciousness and automatic processes",
+    "body": "Try reading a familiar word without hearing its meaning in your head. Consciousness is what you are aware of at a given moment. Some operations, including well-practised ones, can run with little deliberate attention, even when their results reach awareness.",
+    "heading": "When words get in the way",
+    "example": "Imagine the word BLUE printed in red ink. Naming the ink colour often takes longer than it would for a row of red squares. The unwanted answer competes with the one you need. This interference gives researchers a way to study automatic reading.",
+    "term": "Stroop effect",
+    "definition": "The delay or increase in errors when a word’s meaning conflicts with the response a task requires."
+  },
+  {
+    "id": "1.2",
+    "title": "Neuroplasticity",
+    "body": "Experience can change how networks of neurons respond. With practice, connections can strengthen or weaken, and the balance of activity across a network can shift. The kind of experience matters as much as repetition.",
+    "heading": "Learning a new sound",
+    "example": "Two sounds in an unfamiliar language may initially seem identical. Hearing them in contrasting words with feedback can sharpen the distinction. Testing with a new speaker reveals how much of that learning carries over.",
+    "term": "Synapse",
+    "definition": "A junction where one neuron passes a signal to another cell."
+  },
+  {
+    "id": "1.3",
+    "title": "Information processing",
+    "body": "Turning a sound into an answer involves several operations. The listener must pick out the sound, recognise a pattern, connect it to a stored meaning and choose a response. A mistake can arise at any step.",
+    "heading": "Where did the message change?",
+    "example": "A passenger hears “gate fifteen” and goes to gate fifty. Asking them to repeat the announcement immediately can help distinguish a misheard sound from a detail lost later.",
+    "term": "Encoding",
+    "definition": "Transforming incoming information into a representation that memory can retain."
+  },
+  {
+    "id": "1.4",
+    "title": "Emotion and reasoning",
+    "body": "Feelings can direct attention toward what matters and help us weigh consequences. They can also spill over from one situation into another, changing the apparent risk of an unrelated decision.",
+    "heading": "Two readings of one message",
+    "example": "A short “OK” may feel hostile after an argument and neutral after a pleasant lunch. The letters stayed the same. Identifying the source of a feeling helps separate the evidence in the message from the reader’s mood.",
+    "term": "Appraisal",
+    "definition": "An interpretation of what an event means for one’s goals or well-being."
+  },
+  {
+    "id": "1.5",
+    "title": "Memory and attention",
+    "body": "Attention selects some of the information around us for further processing. Working memory holds a limited amount available while we use it. Remembering later also depends on having cues that help retrieve what was stored.",
+    "heading": "The missing name",
+    "example": "You meet someone while rehearsing your own introduction. Seconds later, their name is gone. Your attention was divided at the moment when you needed to encode it. Using the name in a question gives it a second chance.",
+    "term": "Working memory",
+    "definition": "The limited mental workspace used to hold and manipulate information briefly."
+  },
+  {
+    "id": "1.6",
+    "title": "Cognitive biases",
+    "body": "Mental shortcuts help us make quick judgments. When a shortcut consistently pushes estimates in a particular direction, the error is called a bias. A useful test is to ask which evidence never entered the estimate.",
+    "heading": "The loudest review",
+    "example": "One vivid account of a broken screen may outweigh hundreds of quiet successes in your mind. Checking the number of failures against the number of devices sold changes the question from recall to frequency.",
+    "term": "Availability heuristic",
+    "definition": "Estimating frequency or likelihood by how readily examples come to mind."
+  },
+  {
+    "id": "1.7",
+    "title": "Conformity and groupthink",
+    "body": "People may align with a majority because they trust its knowledge or fear social costs. In a close decision-making group, pressure for agreement can suppress scrutiny of alternatives and produce groupthink.",
+    "heading": "A vote before the meeting",
+    "example": "A team leader praises one design before asking for feedback. Everyone nods. Collecting private rankings before discussion can reveal disagreement that a public show of hands conceals.",
+    "term": "Conformity",
+    "definition": "Changing behaviour or expressed judgment to align with a group."
+  },
+  {
+    "id": "1.8",
+    "title": "Social proof and peer pressure",
+    "body": "When evidence is scarce, other people’s choices can serve as clues. Peer pressure adds a different incentive by making approval or belonging depend on what you do.",
+    "heading": "Two reasons to queue",
+    "example": "You join a long food-stall queue because you assume the food is good. A friend joins because the group will tease anyone who leaves. The same visible choice carries different social motives.",
+    "term": "Social proof",
+    "definition": "Using other people’s behaviour as evidence of what is appropriate or effective."
+  },
+  {
+    "id": "1.9",
+    "title": "Social identity",
+    "body": "Part of a person’s sense of self comes from groups they belong to. Which identity feels relevant can shift with the setting, changing who seems like a teammate and what behaviour feels expected.",
+    "heading": "Rivals on the same side",
+    "example": "Students from rival faculties compete at a campus tournament. At an inter-university event they cheer together. A broader shared identity changes the boundary of the group.",
+    "term": "In-group",
+    "definition": "A group a person identifies with and experiences as “us”."
+  },
+  {
+    "id": "1.10",
+    "title": "Expectancy effect",
+    "body": "An expectation can change the way someone observes, treats or responds to another person. When that treatment helps produce the expected outcome, the original belief can appear to confirm itself.",
+    "heading": "Who gets a second try?",
+    "example": "A teacher expects a pupil to excel and waits longer for their answer. The extra time gives that pupil more chances to succeed. Recording waiting times can reveal a difference hidden in the final scores.",
+    "term": "Self-fulfilling prophecy",
+    "definition": "A prediction that helps bring about its own fulfilment by changing behaviour."
+  },
+  {
+    "id": "1.11",
+    "title": "Attribution and attachment",
+    "body": "Attribution concerns the causes we assign to behaviour. Attachment concerns bonds through which people seek comfort and security. Expectations shaped by relationships can influence how we explain an ambiguous event.",
+    "heading": "A late reply",
+    "example": "One person reads silence as rejection, another imagines a busy afternoon. These explanations can shape the next message. A single exchange gives too little evidence to infer anyone’s attachment pattern.",
+    "term": "Attribution",
+    "definition": "An explanation of behaviour in terms of personal qualities, circumstances or both."
+  },
+  {
+    "id": "1.12",
+    "title": "Social conditioning",
+    "body": "People learn social expectations through repeated consequences and by watching others. A behaviour can persist after the original reward is gone because the group continues to signal what counts as normal.",
+    "heading": "Who speaks first?",
+    "example": "A newcomer sees senior colleagues praised for speaking freely while junior staff are interrupted. After several meetings the newcomer waits to be invited, despite the absence of a written rule.",
+    "term": "Reinforcement",
+    "definition": "A consequence that increases the future likelihood of a behaviour."
+  },
+  {
+    "id": "1.13",
+    "title": "Personality",
+    "body": "Personality describes relatively enduring patterns of feeling, thinking and acting. Traits describe tendencies across occasions. The behaviour you see on one occasion also reflects the situation and the person’s current goals.",
+    "heading": "A quiet host",
+    "example": "Someone who loves company may sit quietly through a formal ceremony and talk to every guest at dinner. Estimating sociability from several settings gives a fuller picture.",
+    "term": "Trait",
+    "definition": "A relatively stable tendency that varies in degree across individuals."
+  },
+  {
+    "id": "1.14",
+    "title": "Cognitive dissonance",
+    "body": "When an action conflicts with a belief we care about, the mismatch can feel uncomfortable. People may change the action, reconsider the belief or find a justification that makes the conflict easier to live with.",
+    "heading": "The reusable cup",
+    "example": "A customer values reducing waste but keeps forgetting their cup. They might leave it beside their keys or decide that one more disposable cup makes little difference. Both responses can reduce discomfort.",
+    "term": "Dissonance",
+    "definition": "Tension arising from a perceived inconsistency among beliefs, attitudes or actions."
+  },
+  {
+    "id": "1.15",
+    "title": "Behavioral and social psychology",
+    "body": "Behavioural psychology examines how cues and consequences shape actions. Social psychology asks how the presence, judgments and behaviour of others influence us. Both perspectives can illuminate a single event.",
+    "heading": "Returning a tray",
+    "example": "A café offers a token for returning trays. It also shows diners a clear view of others doing so. Comparing days with each change separately helps distinguish the effect of a reward from that of a visible norm.",
+    "term": "Social norm",
+    "definition": "A shared expectation about how members of a group usually act or ought to act."
+  },
+  {
+    "id": "1.16",
+    "title": "Decision-making",
+    "body": "Choosing among options involves estimating possible outcomes, valuing them and accepting trade-offs. How options are presented can shape preferences even when their underlying consequences stay the same.",
+    "heading": "One result, two descriptions",
+    "example": "A programme can be described as having 90 completions per 100 entrants or 10 withdrawals per 100, assuming those are the only outcomes. Which wording makes you more willing to join?",
+    "term": "Framing effect",
+    "definition": "A change in judgment caused by how equivalent information is presented."
+  },
+  {
+    "id": "1.17",
+    "title": "Learned helplessness",
+    "body": "Repeated experiences in which actions seem unable to change an outcome can reduce later attempts to act. The expectation of low control can persist even after a new situation makes success possible.",
+    "heading": "A puzzle with a solution",
+    "example": "After a series of impossible puzzles, a player gives up quickly on a solvable one. Showing a small, reliable link between an action and a result offers evidence that the rules have changed.",
+    "term": "Perceived control",
+    "definition": "A person’s belief about how much their actions can influence outcomes."
+  },
+  {
+    "id": "1.18",
+    "title": "Social influence",
+    "body": "Other people can change what we believe, what we say in public and what we actually do. These changes can come apart. Private agreement may outlast the social setting that first prompted it.",
+    "heading": "After the organiser leaves",
+    "example": "Volunteers sort recyclables while an organiser watches. Some continue later because they now believe sorting helps. Others stop once the request is no longer reinforced by the organiser’s presence.",
+    "term": "Compliance",
+    "definition": "Acting in response to a request without necessarily changing one’s private view."
+  },
+  {
+    "id": "1.19",
+    "title": "Intrinsic and extrinsic motivation",
+    "body": "An activity can be rewarding in itself and also serve a separate goal. The balance can shift as a learner gains skill, earns recognition or begins to experience a reward as pressure.",
+    "heading": "Why keep practising?",
+    "example": "A pianist starts with a graded exam in mind and later spends evenings exploring melodies for pleasure. Both motives can operate during the same practice session.",
+    "term": "Intrinsic motivation",
+    "definition": "Doing an activity for the interest or enjoyment found in the activity itself."
+  },
+  {
+    "id": "1.20",
+    "title": "Perception of reality",
+    "body": "Perception combines signals from the senses with prior knowledge and context. This helps the brain interpret incomplete information quickly, while sometimes leading different people to see different things in the same input.",
+    "heading": "A letter or a number?",
+    "example": "Place a handwritten shape between A and C, then between 12 and 14. An ambiguous mark may appear to be B in one sequence and 13 in the other. Its neighbours supply a prediction.",
+    "term": "Top-down processing",
+    "definition": "Using expectations or existing knowledge to interpret sensory input."
+  },
+  {
+    "id": "1.21",
+    "title": "Habit formation",
+    "body": "Repeating an action in a stable context can strengthen the link between a cue and a response. Eventually the setting itself may bring the action to mind with little conscious planning.",
+    "heading": "A book by the kettle",
+    "example": "Reading a paragraph whenever the kettle starts to boil links an activity to a recurring event. Moving the book out of sight can reveal how strongly the routine depended on that setting.",
+    "term": "Cue",
+    "definition": "A feature of a situation that signals or prompts a learned response."
+  },
+{
+    "id": "2.1",
+    "title": "Microeconomics and Macroeconomics",
+    "body": "Microeconomics follows individual decisions and markets. Macroeconomics studies patterns such as national output, inflation and unemployment. A decision that works for one household can have surprising consequences when everyone makes it at once.",
+    "heading": "When everyone saves",
+    "example": "One family can build savings by cutting spending. If many families cut spending together, shops may lose sales and reduce hours, lowering the incomes from which families hoped to save.",
+    "term": "Aggregate demand",
+    "definition": "Total planned spending on domestic goods and services at a given price level."
+  },
+  {
+    "id": "2.2",
+    "title": "Supply and Demand",
+    "body": "Buyers and sellers respond to prices and other conditions. When a price makes the quantity buyers want equal to what sellers offer, the market clears. A change in weather can move that balance.",
+    "heading": "After a poor harvest",
+    "example": "Rain damages a mango crop. At yesterday’s price shoppers want more mangoes than growers can supply. If prices rise, some shoppers switch fruit and growers have a stronger incentive to bring stock to market.",
+    "term": "Equilibrium",
+    "definition": "A state in which opposing forces balance, such as equal quantities supplied and demanded."
+  },
+  {
+    "id": "2.3",
+    "title": "Inflation and Deflation",
+    "body": "Inflation is a sustained rise in the general price level. Deflation is a sustained fall. A slower rise still leaves most of the previous increase in place.",
+    "heading": "A basket of groceries",
+    "example": "A representative basket goes from RM100 to RM110, then RM112.20. The annual inflation rate fell from 10% to 2% while the basket became more expensive both years.",
+    "term": "Disinflation",
+    "definition": "A reduction in the rate at which the general price level rises."
+  },
+  {
+    "id": "2.4",
+    "title": "Interest Rates and Opportunity Cost",
+    "body": "An interest rate expresses the cost of borrowing or return on lending over time. Opportunity cost extends beyond money to the value of the best alternative forgone.",
+    "heading": "A workshop on Saturday",
+    "example": "A free workshop overlaps a paid shift. If that shift was the best alternative, the lost earnings are part of the cost of attending even though admission costs nothing.",
+    "term": "Opportunity cost",
+    "definition": "The value of the best alternative given up when making a choice."
+  },
+  {
+    "id": "2.5",
+    "title": "Market Structures",
+    "body": "The number of sellers, differences between products and ease of entering a market shape how much control firms have over price. A market with many sellers can still reward a distinctive product.",
+    "heading": "Two streets of cafés",
+    "example": "On one street every stall sells identical drinks. On another, each has a signature recipe. Customers who strongly prefer one recipe may tolerate a small price increase.",
+    "term": "Product differentiation",
+    "definition": "Features, reputation or service that make buyers see competing products as distinct."
+  },
+  {
+    "id": "2.6",
+    "title": "Fiscal and Monetary Policy",
+    "body": "Governments use spending and taxes to influence demand and provide services. Central banks use instruments such as policy rates to influence borrowing costs and financial conditions. Both can affect jobs and prices, often with delays.",
+    "heading": "Two routes to demand",
+    "example": "A public construction project pays workers directly. A lower policy rate might encourage borrowing for private projects, but the effect depends on lenders and borrowers responding.",
+    "term": "Fiscal policy",
+    "definition": "Government decisions about spending, taxes and borrowing."
+  },
+  {
+    "id": "2.7",
+    "title": "GDP and Economic Growth",
+    "body": "Gross domestic product measures the value of final goods and services produced within an economy over a period. Adjusting for price changes helps show whether production has grown.",
+    "heading": "Counting a loaf once",
+    "example": "A mill sells flour to a baker for RM2. The baker sells bread for RM5. Counting the entire RM5 final sale already includes the flour. Adding RM2 again would count it twice.",
+    "term": "Real GDP",
+    "definition": "Gross domestic product measured with the effect of price changes removed."
+  },
+  {
+    "id": "2.8",
+    "title": "Recessions and Economic Cycles",
+    "body": "Economic activity expands and contracts unevenly. During a recession, a broad decline in activity can spread through employment, spending and production as one person’s spending becomes another person’s income.",
+    "heading": "A factory cuts shifts",
+    "example": "Workers lose overtime and eat out less. Restaurants then order fewer supplies. Following this chain helps explain how a local shock can reach other sectors.",
+    "term": "Business cycle",
+    "definition": "Fluctuations in economic activity around its longer-term trend."
+  },
+  {
+    "id": "2.9",
+    "title": "Income Inequality",
+    "body": "Households receive unequal shares of income. Averages can hide this distribution, and the picture can change after taxes and public transfers are included.",
+    "heading": "The misleading average",
+    "example": "Five people earn 2, 2, 2, 2 and 12 units. The mean is 4, yet four people earn half that amount. The middle observation gives another view of a typical income.",
+    "term": "Median",
+    "definition": "The middle value in an ordered set, or the mean of the middle pair for an even count."
+  },
+  {
+    "id": "2.10",
+    "title": "Global Economy",
+    "body": "Goods, services, money and knowledge move between countries. Different steps in producing one item can take place under several currencies, labour markets and regulatory systems.",
+    "heading": "The journey of a shirt",
+    "example": "Cotton grows in one country, fabric is woven in another and a third assembles the garment. A port delay at any stage can leave a distant shop without stock.",
+    "term": "Global value chain",
+    "definition": "Production activities spread across countries that together create a product or service."
+  },
+  {
+    "id": "2.11",
+    "title": "Comparative Economic Systems",
+    "body": "Economic systems differ in who owns resources, sets priorities and decides how output is distributed. Most economies combine public planning, private decisions and community arrangements in different proportions.",
+    "heading": "Who runs the trains?",
+    "example": "A city might own rail tracks, contract a private operator and subsidise student fares. Ownership, operation and pricing are three separate decisions.",
+    "term": "Mixed economy",
+    "definition": "An economy in which market exchange and government coordination both play substantial roles."
+  },
+  {
+    "id": "2.12",
+    "title": "Classical and Keynesian Economics",
+    "body": "Classical traditions emphasise how prices and wages can coordinate markets. Keynesian approaches ask why weak overall spending can leave workers and equipment idle for extended periods. The speed of adjustment matters to both arguments.",
+    "heading": "An empty dining room",
+    "example": "Lower prices might attract diners. If households fear losing income, even discounted meals may go unsold. The two explanations suggest different reasons for idle tables.",
+    "term": "Price rigidity",
+    "definition": "A tendency for prices to adjust slowly when market conditions change."
+  },
+  {
+    "id": "2.13",
+    "title": "Behavioral Economics",
+    "body": "Behavioural economics studies how attention, habits and social context influence economic choices. Even small changes in how options are arranged can alter decisions without changing their prices.",
+    "heading": "The default lunch",
+    "example": "A cafeteria includes fruit unless customers ask to swap it. Customers may keep the default because choosing takes effort. Comparing selection rates under different defaults helps test that explanation.",
+    "term": "Default effect",
+    "definition": "The tendency to stick with a preselected option."
+  },
+  {
+    "id": "2.14",
+    "title": "Game Theory",
+    "body": "A strategic decision depends on what others are expected to do. Game theory describes the participants, their options and how each combination of choices determines outcomes.",
+    "heading": "Where to meet",
+    "example": "Two friends lose phone reception. Either entrance works if both choose it. A famous clock above one door can help them coordinate even without an agreement.",
+    "term": "Focal point",
+    "definition": "A conspicuous choice that helps people coordinate when communication is limited."
+  },
+  {
+    "id": "2.15",
+    "title": "Monopolies and Oligopolies",
+    "body": "A monopoly has a single supplier in a defined market. In an oligopoly a few large suppliers must weigh how rivals may react. Defining the market is crucial.",
+    "heading": "Which alternatives count?",
+    "example": "One cinema serves a town. It is the only seller of cinema tickets locally, yet it competes with games and concerts for leisure spending. The relevant alternatives depend on the question.",
+    "term": "Barrier to entry",
+    "definition": "A condition that makes it difficult for new suppliers to enter a market."
+  },
+  {
+    "id": "2.16",
+    "title": "Purchasing Power",
+    "body": "Money’s usefulness depends on what it can buy. Comparing incomes across time or place requires attention to prices and to the mix of goods people actually need.",
+    "heading": "Lunch money",
+    "example": "RM30 buys six RM5 lunches. At RM6 per lunch, it buys five. The amount printed on the notes stays the same while their purchasing power falls.",
+    "term": "Nominal value",
+    "definition": "An amount expressed in current money units without adjusting for price changes."
+  },
+  {
+    "id": "2.17",
+    "title": "Labor Economics",
+    "body": "Labour economics studies how workers and employers find each other, negotiate pay and decide working hours. Skills, travel time, bargaining power and care responsibilities all shape available choices.",
+    "heading": "Two identical wages",
+    "example": "Two jobs pay the same hourly rate. One requires a two-hour commute and the other is nearby. Their different demands on unpaid time can affect recruitment.",
+    "term": "Labour supply",
+    "definition": "The work people are willing and able to offer under particular conditions."
+  },
+  {
+    "id": "2.18",
+    "title": "Economic Development",
+    "body": "Development considers living conditions, capabilities and institutions alongside production. A country can grow rapidly while some communities still lack reliable access to education, water or transport.",
+    "heading": "A bridge to school",
+    "example": "A bridge shortens a journey that becomes dangerous in the rainy season. Its value may appear in school attendance and access to markets as well as construction spending.",
+    "term": "Human capital",
+    "definition": "Knowledge, skills and health that enable people to learn, work and participate."
+  },
+  {
+    "id": "2.19",
+    "title": "International Monetary Systems",
+    "body": "Countries organise currency exchange and international payments through different rules. A floating rate responds to market conditions, while a peg requires a commitment to keep a currency near a chosen value.",
+    "heading": "A changing invoice",
+    "example": "An importer owes 100 foreign currency units. If each unit moves from RM4 to RM4.50, the invoice rises from RM400 to RM450 in local terms.",
+    "term": "Exchange rate",
+    "definition": "The price of one currency expressed in another."
+  },
+  {
+    "id": "2.20",
+    "title": "Informal Economy",
+    "body": "Some work takes place outside standard registration, reporting or social protection systems. The activity may be legal while workers still lack formal contracts or predictable benefits.",
+    "heading": "Work that is hard to count",
+    "example": "A person repairs neighbours’ bicycles for cash from home. A survey of registered workshops may miss those hours. Household interviews can reveal work that business records overlook.",
+    "term": "Informal employment",
+    "definition": "Work that lacks some formal legal or social protections in practice or by arrangement."
+  },
+  {
+    "id": "2.21",
+    "title": "Consumer Behavior",
+    "body": "People choose bundles of goods under constraints of time, budget and information. The value of one more unit can change as a need is met.",
+    "heading": "A second umbrella",
+    "example": "The first umbrella during a downpour may be worth a great deal. A second identical umbrella for the same walk adds little unless a friend needs one.",
+    "term": "Marginal utility",
+    "definition": "The extra satisfaction from consuming one additional unit."
+  },
+  {
+    "id": "2.22",
+    "title": "Public Goods and Externalities",
+    "body": "A pure public good can be used by many people at once and is hard to withhold from non-payers. An externality arises when an activity affects others outside the transaction.",
+    "heading": "A noisy night market",
+    "example": "Stallholders and customers agree on the price of dinner. Nearby residents may still lose sleep from noise. That cost is missing from the price the two parties negotiated.",
+    "term": "Externality",
+    "definition": "A benefit or cost imposed on others outside a transaction."
+  },
+  {
+    "id": "2.23",
+    "title": "Scarcity",
+    "body": "Resources have competing uses. Scarcity persists even when goods are abundant because time, space and attention remain limited. Every allocation leaves something else undone.",
+    "heading": "One room, two clubs",
+    "example": "A music group and a debate team request the same hall at the same hour. A timetable, a lottery or a fee can allocate the room. Each rule favours a different priority.",
+    "term": "Allocation",
+    "definition": "The way available resources are divided among competing uses."
+  },
+{
+    "id": "3.1",
+    "title": "Mesopotamia",
+    "body": "Cities grew between and around the Tigris and Euphrates as people coordinated water, grain and labour. Different city-states and empires ruled this region over thousands of years. Clay tablets preserve unusually detailed evidence of ordinary transactions.",
+    "heading": "Reading a grain receipt",
+    "example": "A tablet lists grain delivered to a storehouse. Its quantities tell us about measurement. A seal can tell us who authorised the transaction. The record leaves open who actually grew the grain.",
+    "term": "Cuneiform",
+    "definition": "A writing system made with wedge-shaped impressions, used for several ancient languages."
+  },
+  {
+    "id": "3.2",
+    "title": "Byzantine Empire",
+    "body": "The eastern Roman Empire continued long after imperial rule ended in the west. Its capital, Constantinople, linked Mediterranean and Black Sea trade. Its citizens called themselves Romans, though historians often use a later name.",
+    "heading": "A name across time",
+    "example": "A Greek-speaking official could serve a Roman emperor in Constantinople. Language, political identity and the label on a modern map need not coincide.",
+    "term": "Byzantium",
+    "definition": "The ancient city on whose site Constantinople was developed, also a later name for the eastern Roman Empire."
+  },
+  {
+    "id": "3.3",
+    "title": "Ottoman Empire",
+    "body": "Emerging in Anatolia, the Ottoman state expanded across parts of Europe, Asia and Africa. Its rulers governed diverse populations through a changing combination of central administration and local authority.",
+    "heading": "A city changes hands",
+    "example": "The Ottoman conquest of Constantinople in 1453 made the former Byzantine capital a centre of Ottoman power. Markets, religious buildings and migration reshaped its urban life.",
+    "term": "Sultan",
+    "definition": "A title used by rulers of several Muslim states, including the Ottoman Empire."
+  },
+  {
+    "id": "3.4",
+    "title": "Mongol Empire",
+    "body": "Chinggis Khan united Mongol groups in the early thirteenth century. Conquests caused immense destruction and linked distant Eurasian regions under related rulers. Later khanates followed increasingly distinct paths.",
+    "heading": "A message across the steppe",
+    "example": "Relay stations supplied official messengers with fresh horses and provisions. The speed of a message depended on an organised chain of local support across great distances.",
+    "term": "Khanate",
+    "definition": "A territory governed by a khan."
+  },
+  {
+    "id": "3.5",
+    "title": "Persian Empire",
+    "body": "Several empires are called Persian. The Achaemenid dynasty governed territories from Egypt to parts of South Asia through provinces, tribute and communication routes. Local practices varied within this imperial structure.",
+    "heading": "One empire, many languages",
+    "example": "Royal inscriptions could present a message in several languages. Comparing their audiences shows how a ruler projected a common claim to authority across diverse communities.",
+    "term": "Satrap",
+    "definition": "A provincial governor in the Achaemenid Persian Empire."
+  },
+  {
+    "id": "3.6",
+    "title": "Gupta Empire",
+    "body": "The Gupta dynasty ruled large parts of northern India from the fourth to the sixth century CE. Sanskrit literature, mathematics and religious art flourished alongside regional traditions. Surviving works often reflect elite patronage.",
+    "heading": "Who funded the inscription?",
+    "example": "A court inscription praises a king’s success. Comparing it with coins and land grants can reveal how claims of power related to local administration.",
+    "term": "Patronage",
+    "definition": "Material or political support for artists, scholars, institutions or other dependants."
+  },
+  {
+    "id": "3.7",
+    "title": "Han Dynasty",
+    "body": "Han rulers developed an imperial bureaucracy, maintained agricultural tax systems and extended contacts across Inner Asia. The dynasty lasted from 206 BCE to 220 CE with an interruption under the Xin dynasty.",
+    "heading": "Silk changes hands",
+    "example": "A bolt of silk could pass through several traders and markets on its way west. Goods could travel farther than any merchant who carried them.",
+    "term": "Silk Roads",
+    "definition": "Networks of overland and maritime exchange linking societies across Eurasia and beyond."
+  },
+  {
+    "id": "3.8",
+    "title": "Aztec Civilization",
+    "body": "The Mexica and their allies built a powerful tributary empire in central Mexico. Its capital, Tenochtitlan, occupied islands in Lake Texcoco. Causeways, canals and intensive agriculture helped support the city.",
+    "heading": "Farms in a lake",
+    "example": "Farmers built raised plots in shallow water with channels between them. These productive fields helped supply urban markets with fresh food.",
+    "term": "Chinampa",
+    "definition": "A raised agricultural plot built in a shallow lake or wetland."
+  },
+  {
+    "id": "3.9",
+    "title": "Maya Civilization",
+    "body": "Maya communities built cities across Mesoamerica with distinct rulers, alliances and rivalries. Writing, astronomical observations and architecture preserve evidence of political and ritual life. Maya peoples and languages continue today.",
+    "heading": "A monument as evidence",
+    "example": "A carved monument can pair a calendar date with a ruler’s accession. Comparing inscriptions from neighbouring cities can reveal rival accounts of the same political relationship.",
+    "term": "Stela",
+    "definition": "An upright stone monument, often carved with images or inscriptions."
+  },
+  {
+    "id": "3.10",
+    "title": "Protestant Reformation",
+    "body": "Sixteenth-century disputes over salvation, church practices and authority fractured western European Christianity. Reform movements took different forms as printers, rulers and local communities helped shape the debate.",
+    "heading": "An argument travels",
+    "example": "A printed pamphlet could be copied, translated and read aloud. Print widened the audience for religious arguments beyond the people who could read the original language.",
+    "term": "Vernacular",
+    "definition": "The everyday language of a community, as distinct from a specialised or scholarly language."
+  },
+  {
+    "id": "3.11",
+    "title": "Transatlantic Slave Trade",
+    "body": "European and colonial traders forcibly transported millions of enslaved Africans across the Atlantic. Plantation economies extracted wealth from coerced labour. Enslaved people resisted, preserved relationships and created new cultural traditions under brutal conditions.",
+    "heading": "Reading beyond a ledger",
+    "example": "A ship’s ledger may record people only as numbers. Personal narratives, oral histories and community records recover names, choices and family ties that commercial accounts erased.",
+    "term": "Middle Passage",
+    "definition": "The forced Atlantic crossing of enslaved Africans to the Americas."
+  },
+  {
+    "id": "3.12",
+    "title": "Meiji Restoration",
+    "body": "The political change of 1868 ended Tokugawa shogunal rule and established a new government under imperial authority in Japan. Leaders centralised administration, reorganised schooling and promoted industry. The costs and benefits were uneven.",
+    "heading": "From domains to prefectures",
+    "example": "Replacing domains controlled by regional lords with prefectures helped the central government collect revenue and implement policies across the country.",
+    "term": "Shogunate",
+    "definition": "A system of military government headed by a shogun in Japan."
+  },
+  {
+    "id": "3.13",
+    "title": "Unification of Germany",
+    "body": "German-speaking states had long maintained separate governments. Economic integration, nationalist movements, Prussian leadership and wars helped produce the German Empire in 1871. Austria remained outside the new state.",
+    "heading": "Trade before political union",
+    "example": "A customs union reduced duties between member states before political unification. Merchants could experience a more integrated market while still living under different governments.",
+    "term": "Zollverein",
+    "definition": "The nineteenth-century customs union of German states led by Prussia."
+  },
+  {
+    "id": "3.14",
+    "title": "History of World Trade",
+    "body": "Long-distance exchange moved crops, technologies and beliefs alongside goods. Winds, transport costs, political protection and coercion shaped who traded and who benefited. Ports connected ocean routes with inland producers.",
+    "heading": "Waiting for the monsoon",
+    "example": "Indian Ocean merchants planned voyages around seasonal wind reversals. Months spent waiting in port helped create lasting communities of traders, translators and craftspeople.",
+    "term": "Entrepôt",
+    "definition": "A trading centre where goods are gathered and redistributed to other destinations."
+  },
+{
+    "id": "4.1",
+    "title": "Political Geography",
+    "body": "Political geography asks how power is organised across space. Distances, terrain and networks influence who can reach services, control resources or take part in decisions.",
+    "heading": "A river between neighbours",
+    "example": "Two towns are close on a map but the nearest bridge is far upstream. A new crossing could change trade, commuting and how residents understand their region.",
+    "term": "Territory",
+    "definition": "An area over which a political actor claims or exercises control."
+  },
+  {
+    "id": "4.2",
+    "title": "Nation-States and Sovereignty",
+    "body": "A nation is a community with a shared identity. A state is a political organisation governing territory. The nation-state ideal brings them together, although many states include several national communities.",
+    "heading": "Identity across a border",
+    "example": "A language community may live on both sides of an international boundary. Its cultural connections can extend farther than the authority of either government.",
+    "term": "Sovereignty",
+    "definition": "Supreme authority within a territory and independence in relations with other states."
+  },
+  {
+    "id": "4.3",
+    "title": "Geopolitical Power",
+    "body": "Resources become political power when actors can use them to shape outcomes. A large economy, skilled negotiators and trusted partnerships can matter in different ways depending on the issue.",
+    "heading": "The small port state",
+    "example": "A small state operating a major transshipment port may have significant influence over shipping rules. Its leverage falls if nearby ports offer similar services.",
+    "term": "Leverage",
+    "definition": "An advantage that can be used to influence another actor’s choices."
+  },
+  {
+    "id": "4.4",
+    "title": "UN, WTO, and IMF",
+    "body": "The United Nations provides a forum for cooperation on peace, development and other global concerns. The World Trade Organization administers trade agreements. The International Monetary Fund monitors economies and lends to members facing external payment problems.",
+    "heading": "Which forum fits?",
+    "example": "A disagreement about tariffs may enter the WTO dispute system. A shortage of foreign currency to pay for imports may lead a government to approach the IMF.",
+    "term": "Balance of payments",
+    "definition": "A record of economic transactions between an economy’s residents and the rest of the world."
+  },
+  {
+    "id": "4.5",
+    "title": "Diplomacy and Foreign Policy",
+    "body": "Foreign policy sets a government’s external goals. Diplomacy uses communication, bargaining and representation to pursue them. A public statement and a private negotiation can serve different audiences.",
+    "heading": "Sharing a river",
+    "example": "Upstream and downstream governments exchange rainfall data before negotiating water releases. Agreeing on the measurements can make a later argument about distribution more manageable.",
+    "term": "Diplomacy",
+    "definition": "Managing relations through representation, communication and negotiation."
+  },
+  {
+    "id": "4.6",
+    "title": "International Trade",
+    "body": "Countries exchange goods and services when relative costs, demand and access differ. Total gains can coexist with losses for particular workers or regions, making distribution central to trade politics.",
+    "heading": "Two kinds of advantage",
+    "example": "Suppose one country is faster at producing both cloth and tea. Trade can still benefit both partners if each specialises where it sacrifices less of the other product.",
+    "term": "Comparative advantage",
+    "definition": "The ability to produce something at a lower opportunity cost than another producer."
+  },
+  {
+    "id": "4.7",
+    "title": "Soft Power and Coercive Power",
+    "body": "Attraction can lead others to adopt a goal voluntarily. Coercion changes incentives by threatening or imposing costs. Governments often combine several forms of influence.",
+    "heading": "Learning from abroad",
+    "example": "Students seek out a country’s universities because of their reputation. A different government changes a policy to avoid a trade restriction. The first mechanism relies on attraction and the second on pressure.",
+    "term": "Soft power",
+    "definition": "The ability to shape others’ preferences through attraction and persuasion."
+  },
+  {
+    "id": "4.8",
+    "title": "Military Alliances",
+    "body": "Alliances are commitments between states concerning security. Their credibility depends on what partners promise, what they can deliver and whether others believe they will follow through.",
+    "heading": "The wording of a pledge",
+    "example": "A promise to consult leaves more room for choice than a commitment to provide assistance. Reading the precise terms helps explain why alliances differ.",
+    "term": "Collective defence",
+    "definition": "An arrangement in which members agree to assist one another against external attack."
+  },
+  {
+    "id": "4.9",
+    "title": "Territorial Disputes",
+    "body": "States may disagree about where a boundary lies or who holds title to an area. Historic maps, treaties, local use and administration can point in different directions.",
+    "heading": "A changing river",
+    "example": "A river used as a border shifts course. Whether the boundary moves too may depend on the agreement’s wording and how the change occurred.",
+    "term": "Delimitation",
+    "definition": "Defining a boundary through a legal description or an agreed map."
+  },
+  {
+    "id": "4.10",
+    "title": "Natural Resources and Energy",
+    "body": "Access to energy depends on extraction, processing, transport and storage. Control of one stage can create bargaining power even for a state with few deposits of its own.",
+    "heading": "A refinery matters",
+    "example": "A country exports crude oil yet imports fuel for vehicles because its refineries cannot meet domestic needs. Reserves alone reveal little about supply security.",
+    "term": "Energy security",
+    "definition": "Reliable access to sufficient energy at manageable prices."
+  },
+  {
+    "id": "4.11",
+    "title": "Economic Sanctions",
+    "body": "Sanctions restrict activities such as trade or financial transactions to pursue political goals. Their effects depend on participation, enforcement, alternatives and how costs are distributed across a population.",
+    "heading": "An uneven burden",
+    "example": "A restriction on a product may raise prices for households while a targeted industry finds another buyer. Assessing effectiveness requires separating economic costs from changes in policy.",
+    "term": "Sanctions",
+    "definition": "Restrictions imposed to influence conduct or express opposition to it."
+  },
+  {
+    "id": "4.12",
+    "title": "Shifts in Global Power",
+    "body": "Economic growth, technological change and new partnerships can redistribute influence. Power can shift at different speeds across finance, diplomacy and culture, making any single ranking incomplete.",
+    "heading": "Who sets the standard?",
+    "example": "A growing market adopts a product standard. Foreign manufacturers redesign goods to keep access, and the standard gradually spreads abroad.",
+    "term": "Polarity",
+    "definition": "The distribution of power among the main centres of influence in an international system."
+  },
+  {
+    "id": "4.13",
+    "title": "Realism and Liberalism",
+    "body": "Realist approaches emphasise survival, power and uncertainty about others’ intentions. Liberal approaches also examine domestic preferences, institutions and mutually beneficial cooperation. Each highlights different incentives.",
+    "heading": "Two readings of a treaty",
+    "example": "One analyst asks which state gains more relative power. Another asks whether inspections make cooperation reliable. Both are examining the same agreement.",
+    "term": "Realism",
+    "definition": "A family of theories that emphasises power and security in a world without a single overarching government."
+  },
+  {
+    "id": "4.14",
+    "title": "Borders and Maritime Routes",
+    "body": "Borders regulate movement across jurisdictions. Maritime routes link ports through networks shaped by sailing distance, geography and shipping infrastructure. Administrative delays can matter as much as physical distance.",
+    "heading": "The shortest trip",
+    "example": "A direct route with infrequent sailings may take longer than a route through a busy transfer port. The timetable changes the effective geography of trade.",
+    "term": "Transshipment",
+    "definition": "Moving cargo from one vessel or vehicle to another during a journey."
+  },
+  {
+    "id": "4.15",
+    "title": "Thucydides Trap",
+    "body": "This modern label describes the claim that a rising power can generate fear in an established one, increasing the risk of conflict. It is a debated historical analogy, and peaceful adjustments are possible.",
+    "heading": "Testing the comparison",
+    "example": "A persuasive comparison should examine peaceful transitions alongside violent ones. Selecting only conflicts makes the proposed pattern look stronger than it may be.",
+    "term": "Historical analogy",
+    "definition": "An inference about one situation drawn from similarities with an earlier case."
+  },
+  {
+    "id": "4.16",
+    "title": "Strategic Chokepoints",
+    "body": "A narrow passage can carry a large share of movement between regions. Its significance depends on the cost, capacity and availability of alternative routes.",
+    "heading": "The cost of a detour",
+    "example": "When a canal closes temporarily, ships travelling farther use more fuel and arrive later. A delayed vessel may also miss its next scheduled voyage.",
+    "term": "Chokepoint",
+    "definition": "A constrained passage through which traffic is concentrated."
+  },
+  {
+    "id": "4.17",
+    "title": "Nuclear Deterrence",
+    "body": "Deterrence theory asks whether fear of devastating consequences can discourage aggression. Its assumptions about communication, credibility and decision-making remain debated, especially under uncertainty.",
+    "heading": "The problem of evidence",
+    "example": "When a conflict never occurs, several explanations may fit. Leaders may have feared retaliation, preferred negotiation or never intended to fight. The missing alternative is hard to observe.",
+    "term": "Deterrence",
+    "definition": "Discouraging an action by making its expected costs outweigh its expected benefits."
+  },
+  {
+    "id": "4.18",
+    "title": "Regional Hegemony",
+    "body": "A particularly influential state may shape institutions and expectations in its neighbourhood. Other states can accept its leadership in one area while seeking different partners in another.",
+    "heading": "Convening a regional forum",
+    "example": "The largest economy funds meetings and proposes the agenda. Smaller members form a coalition to add their own priorities. Leadership still involves negotiation.",
+    "term": "Hegemony",
+    "definition": "Predominant influence over the rules and practices of a wider system."
+  },
+  {
+    "id": "4.19",
+    "title": "The Global South",
+    "body": "The Global South is a broad political and historical label associated with unequal development and colonial legacies. Its membership varies by context and spans both hemispheres.",
+    "heading": "Beyond latitude",
+    "example": "India lies north of the equator yet often appears in discussions of the Global South. Geography alone cannot explain the grouping or the diversity of interests within it.",
+    "term": "Global South",
+    "definition": "A flexible grouping used in debates about global inequality, development and political representation."
+  },
+  {
+    "id": "4.20",
+    "title": "Multilateralism",
+    "body": "Three or more states can coordinate through common rules or institutions. Shared procedures may make commitments more predictable while requiring compromise among members with different priorities.",
+    "heading": "Agreeing on one form",
+    "example": "Ports adopt a common customs document. Each authority gives up some freedom to design its own form, while traders spend less time translating between systems.",
+    "term": "Multilateralism",
+    "definition": "Coordination among several states through common arrangements or principles."
+  },
+  {
+    "id": "4.21",
+    "title": "International Law",
+    "body": "Treaties and customary rules help organise relations between states. Understanding an obligation requires asking who accepted it, what conduct it covers and which institutions can hear a dispute.",
+    "heading": "An agreement on paper",
+    "example": "Two neighbours agree to share river data. A clause specifying frequency, format and a process for disagreements makes it easier to identify failures of cooperation.",
+    "term": "Treaty",
+    "definition": "An international agreement governed by international law."
+  },
+  {
+    "id": "4.22",
+    "title": "Refugees",
+    "body": "People may leave home under pressure from persecution, conflict or danger. Crossing an international border matters to refugee protection. People displaced within their own country face a different institutional situation.",
+    "heading": "Two journeys",
+    "example": "One family seeks safety in another province. Another seeks protection across a border. Both may need housing and schooling, even though the procedures available to them differ.",
+    "term": "Internal displacement",
+    "definition": "Forced movement from home while remaining within one’s country."
+  },
+  {
+    "id": "4.23",
+    "title": "Economic Interdependence",
+    "body": "Economic ties create mutual exposure. The relationship can be unequal when one side can replace a supplier or buyer more quickly, cheaply or reliably than the other.",
+    "heading": "Finding a substitute",
+    "example": "A factory relies on a specialised component from one supplier. The supplier sells to many customers. A disruption affects both, but finding a replacement takes the factory much longer.",
+    "term": "Interdependence",
+    "definition": "A relationship in which the decisions or fortunes of each party affect the other."
+  },
+  {
+    "id": "4.24",
+    "title": "Security Dilemma",
+    "body": "Measures taken to feel safer can make others feel less secure. When intentions are difficult to observe, defensive steps may invite responses that leave both parties more anxious.",
+    "heading": "Explaining a change",
+    "example": "Two states each describe a new defence policy as precautionary. Regular communication and independent observation can help distinguish a precaution from a change in intent.",
+    "term": "Security dilemma",
+    "definition": "A cycle in which one actor’s pursuit of security creates insecurity for others."
+  },
+{
+    "id": "5.1",
+    "title": "Political Ideologies",
+    "body": "An ideology connects beliefs about society with ideas about how power and resources ought to be organised. People who use the same label may disagree about what their principles require.",
+    "heading": "Designing a school system",
+    "example": "One proposal prioritises family choice, another equal provision across districts. Ask which value each treats as most important when resources are limited.",
+    "term": "Ideology",
+    "definition": "A framework of ideas about how society works and how it should be organised."
+  },
+  {
+    "id": "5.2",
+    "title": "Democracy and Authoritarianism",
+    "body": "Political systems differ in how leaders are selected, how freely opponents can compete and how power is constrained. Elections alone reveal little without information about participation and competition.",
+    "heading": "Before polling day",
+    "example": "Consider whether opposition candidates can organise, reach voters and challenge unfair decisions. Those conditions shape the meaning of the final count.",
+    "term": "Political pluralism",
+    "definition": "The capacity of different interests and viewpoints to organise and compete for influence."
+  },
+  {
+    "id": "5.3",
+    "title": "Institutions and Separation of Powers",
+    "body": "Institutions are formal and informal rules that organise public decisions. Distributing authority among bodies can limit abuses by giving each some capacity to question the others.",
+    "heading": "Following public money",
+    "example": "One body approves spending, another administers it and an auditor checks the accounts. Independent review is harder if the spender can quietly dismiss the auditor.",
+    "term": "Checks and balances",
+    "definition": "Powers that let different parts of government limit or scrutinise one another."
+  },
+  {
+    "id": "5.4",
+    "title": "Constitutional Law",
+    "body": "Constitutional rules establish government institutions, distribute powers and protect rights. They often specify procedures that make fundamental changes harder to enact than ordinary legislation.",
+    "heading": "Changing the rules",
+    "example": "A legislature may pass a budget by simple majority but need a larger majority to amend a constitution. The different thresholds shape how much agreement is needed.",
+    "term": "Entrenchment",
+    "definition": "Special protection that makes a legal provision harder to amend or repeal."
+  },
+  {
+    "id": "5.5",
+    "title": "Legislative, Executive, and Judicial Branches",
+    "body": "Legislatures debate and enact laws, executives administer them and courts resolve legal disputes. Their personnel and responsibilities can overlap, particularly in parliamentary systems.",
+    "heading": "A new transit rule",
+    "example": "A legislature authorises a fare scheme. An agency issues passes. A court may later decide whether the agency applied the legislation correctly.",
+    "term": "Judiciary",
+    "definition": "The courts and judges responsible for interpreting and applying law in disputes."
+  },
+  {
+    "id": "5.6",
+    "title": "Electoral Systems",
+    "body": "Electoral rules convert votes into offices or seats. District boundaries, thresholds and counting methods can produce different outcomes even when voters’ preferences stay the same.",
+    "heading": "Winning without half",
+    "example": "Three candidates receive 40, 35 and 25 votes. The first wins under a plurality rule. A rule requiring a majority would need another step.",
+    "term": "Plurality",
+    "definition": "More votes than any individual rival, potentially less than half of all votes."
+  },
+  {
+    "id": "5.7",
+    "title": "Public Policies",
+    "body": "Public policy translates a problem into a course of action. Design, implementation and evaluation each involve choices about whose needs count and which outcomes matter.",
+    "heading": "Did the bus subsidy work?",
+    "example": "An agency counts discounted passes issued. To learn whether access improved, it also checks travel times, missed appointments and use by residents who previously lacked transport.",
+    "term": "Policy outcome",
+    "definition": "A change in conditions or behaviour that a policy aims to influence."
+  },
+  {
+    "id": "5.8",
+    "title": "Political Economy",
+    "body": "Political economy examines how political power shapes markets and how economic interests shape public decisions. A policy may survive because its beneficiaries are better organised than those who pay for it.",
+    "heading": "A small cost for many",
+    "example": "A rule gives a few producers a large benefit while adding a tiny amount to each household’s bill. Producers have a strong reason to campaign for it.",
+    "term": "Collective action",
+    "definition": "Coordinated effort by individuals or organisations pursuing a shared goal."
+  },
+  {
+    "id": "5.9",
+    "title": "Corruption and Governance",
+    "body": "Corruption involves misuse of entrusted power for private gain. Governance arrangements affect how easily decisions can be questioned, records inspected and conflicts of interest identified.",
+    "heading": "A public tender",
+    "example": "A procurement official has a financial stake in one bidder. Disclosing the link and stepping away from the evaluation helps protect the process even before misconduct occurs.",
+    "term": "Conflict of interest",
+    "definition": "A situation where a private interest could compromise a professional or public duty."
+  },
+  {
+    "id": "5.10",
+    "title": "Civil Liberties and Human Rights",
+    "body": "Civil liberties protect freedoms such as expression and association. Human rights also encompass wider claims to dignity and essential conditions of life. Practical access depends on institutions that can hear complaints and provide remedies.",
+    "heading": "Access to a hearing",
+    "example": "A complaints process exists only in a language a resident cannot read. Translation can change whether that formal opportunity is usable.",
+    "term": "Remedy",
+    "definition": "A means of addressing a wrong, such as compensation or correction of a decision."
+  },
+  {
+    "id": "5.11",
+    "title": "Political Representation",
+    "body": "Representatives can convey constituents’ preferences or exercise independent judgment on their behalf. Representation can also be assessed by who holds office and whose interests shape the result.",
+    "heading": "A difficult vote",
+    "example": "Voters favour a project, but their representative learns of costly maintenance problems. A delegate and a trustee might weigh those facts differently.",
+    "term": "Trustee model",
+    "definition": "An approach in which representatives use their judgment to pursue constituents’ interests."
+  },
+  {
+    "id": "5.12",
+    "title": "Federalism and a Unitary State",
+    "body": "Federal systems constitutionally divide authority between national and regional governments. In a unitary state, regional powers generally derive from the centre, though local authorities may still have extensive discretion.",
+    "heading": "Who can change the division?",
+    "example": "Two regions run their own schools. Ask whether the national legislature can withdraw that power by ordinary law. The answer reveals more than the school timetable.",
+    "term": "Federalism",
+    "definition": "A constitutional distribution of governing powers across national and regional levels."
+  },
+  {
+    "id": "5.13",
+    "title": "Populism and Nationalism",
+    "body": "Populism frames politics as a struggle between “the people” and an elite. Nationalism gives the nation special political significance. Movements may combine the two ideas or use either independently.",
+    "heading": "Listening for boundaries",
+    "example": "A speech may define the public by opposing powerful insiders or by invoking a shared national history. Identifying who is included helps distinguish the appeals.",
+    "term": "Nationalism",
+    "definition": "The view that a nation is a central source of political identity and self-government."
+  },
+  {
+    "id": "5.14",
+    "title": "Polarization",
+    "body": "Polarisation can describe growing distance between policy positions or growing hostility toward another group. The two can change independently.",
+    "heading": "Agreement behind labels",
+    "example": "Voters reject a proposal bearing a rival party’s name but approve the same wording without attribution. The difference suggests group feelings matter alongside policy preferences.",
+    "term": "Affective polarisation",
+    "definition": "Increasing dislike or distrust of members of opposing political groups."
+  },
+  {
+    "id": "5.15",
+    "title": "Interest Groups and Lobbying",
+    "body": "Associations seek to influence decisions between elections by sharing expertise, mobilising members and meeting officials. Unequal access can shape which costs and benefits decision-makers hear about.",
+    "heading": "A transport hearing",
+    "example": "A bus company submits operating costs. A disability association documents inaccessible stops. Both try to influence a decision by drawing attention to different evidence.",
+    "term": "Lobbying",
+    "definition": "Efforts to influence public decisions through communication with officials."
+  },
+  {
+    "id": "5.16",
+    "title": "Bureaucracy",
+    "body": "Public administration relies on specialised roles, records and procedures. Consistent rules can improve predictability, while individual cases often require judgment about how a rule applies.",
+    "heading": "A missing document",
+    "example": "An applicant lacks the usual proof of residence. A clerk authorised to accept equivalent evidence can handle the exception, but must record the reason for consistency.",
+    "term": "Administrative discretion",
+    "definition": "The latitude an official has to choose among permitted courses of action."
+  },
+  {
+    "id": "5.17",
+    "title": "Constitutional Review",
+    "body": "Constitutional review compares a law or government action with constitutional requirements. Systems vary in who may request review, when it happens and what follows a finding of incompatibility.",
+    "heading": "Before or after enactment",
+    "example": "One system allows a proposed law to be examined before it takes effect. Another waits for a dispute brought by someone affected. Timing changes who can raise objections.",
+    "term": "Judicial review",
+    "definition": "A court’s examination of whether a law or official action complies with higher law."
+  },
+  {
+    "id": "5.18",
+    "title": "Political Legitimacy",
+    "body": "A government can secure obedience through enforcement, public acceptance or both. Legitimacy concerns the belief that an authority has a rightful claim to govern.",
+    "heading": "Accepting a loss",
+    "example": "People may disagree with an election outcome yet accept the winner’s authority because they trust the procedures. Acceptance of the process can outlast approval of a particular decision.",
+    "term": "Legitimacy",
+    "definition": "A belief that an institution or exercise of power is rightful."
+  },
+  {
+    "id": "5.19",
+    "title": "Civil Disobedience",
+    "body": "Civil disobedience typically involves openly and deliberately breaking a rule for a conscientious political purpose. Many accounts emphasise nonviolence and a public appeal to shared principles.",
+    "heading": "An unjust restriction",
+    "example": "Participants peacefully sit in a space from which a rule excludes them. Their action publicly challenges the justification for the rule and asks others to reconsider it.",
+    "term": "Conscience",
+    "definition": "A person’s judgment about what they are morally obliged to do."
+  },
+  {
+    "id": "5.20",
+    "title": "Election Campaigns",
+    "body": "Election campaigns communicate priorities, organise supporters and encourage participation. Analysts distinguish changing someone’s preference from helping a person who already has a preference turn out.",
+    "heading": "Understanding a higher vote total",
+    "example": "A candidate gains votes while a survey finds stable preferences. Higher turnout among existing supporters could explain the change. Vote totals alone cannot distinguish the mechanisms.",
+    "term": "Turnout",
+    "definition": "The proportion of a defined electorate that casts a ballot."
+  },
+  {
+    "id": "5.21",
+    "title": "Decentralization",
+    "body": "Decentralisation moves responsibilities away from a central authority. The practical effect depends on whether decision-making power, staff and funding move with those responsibilities.",
+    "heading": "A local parks budget",
+    "example": "A council receives responsibility for parks but every purchase still needs central approval. Its new duties exceed its practical freedom to act.",
+    "term": "Devolution",
+    "definition": "Transfer of meaningful decision-making authority to a lower level of government."
+  },
+  {
+    "id": "5.22",
+    "title": "Accountability",
+    "body": "Accountability involves an obligation to explain decisions and a way to respond when performance falls short. Publishing records helps scrutiny, but someone must be able to act on the findings.",
+    "heading": "After an audit",
+    "example": "An audit identifies missing equipment. A hearing establishes responsibility and a follow-up review checks whether the inventory system changed.",
+    "term": "Answerability",
+    "definition": "A duty to provide information and reasons for decisions."
+  },
+  {
+    "id": "5.23",
+    "title": "Propaganda and Public Opinion",
+    "body": "Propaganda selectively presents messages to shape perceptions in service of a cause. Public opinion describes the distribution of views in a population. Visibility alone is a poor measure of agreement.",
+    "heading": "A photograph of a crowd",
+    "example": "A tightly cropped image suggests a packed meeting. A wider view reveals empty rows. The frame changes the impression even when every person in the image was present.",
+    "term": "Selection bias",
+    "definition": "A distortion that arises when the observations included differ systematically from the population of interest."
+  },
+  {
+    "id": "5.24",
+    "title": "Welfare State",
+    "body": "Welfare states pool resources to protect people against risks such as unemployment and loss of income in old age. Programmes vary in coverage, funding and eligibility.",
+    "heading": "Two ways to offer support",
+    "example": "One education benefit reaches every child. Another requires proof of low household income. The second concentrates funding but introduces paperwork that can exclude eligible families.",
+    "term": "Means testing",
+    "definition": "Assessing income or assets to decide eligibility for a benefit."
+  },
+{
+    "id": "6.1",
+    "title": "Linguistics",
+    "body": "Linguists study how human languages work, from the organisation of sounds and signs to the meanings people build in conversation. Describing patterns in everyday use can reveal rules that speakers know without consciously stating them.",
+    "heading": "A word you have never heard",
+    "example": "Imagine a newly discovered animal called a wug. Many English speakers immediately know how to say the plural. They can apply a pattern even without memorising that particular form.",
+    "term": "Morphology",
+    "definition": "The study of how meaningful parts combine to form words."
+  },
+  {
+    "id": "6.2",
+    "title": "Sociolinguistics",
+    "body": "Language varies with community, situation and identity. A form considered prestigious in one setting may signal distance or excessive formality in another.",
+    "heading": "One request, two audiences",
+    "example": "A student sends “Free later?” to a friend and “Would you have time this afternoon?” to a lecturer. The shift reflects the relationship as much as the information requested.",
+    "term": "Register",
+    "definition": "A style of language associated with a particular context, purpose or audience."
+  },
+  {
+    "id": "6.3",
+    "title": "Psycholinguistics",
+    "body": "Psycholinguistics studies how people understand and produce language in real time. Readers often build an interpretation before reaching the end of a sentence and revise it as new words arrive.",
+    "heading": "A sentence that changes course",
+    "example": "In “While Anna dressed the baby played,” readers may first treat “the baby” as the object of “dressed.” The final verb forces a new interpretation. A comma after “dressed” eases the shift.",
+    "term": "Garden-path sentence",
+    "definition": "A sentence that temporarily leads the reader toward an incorrect grammatical analysis."
+  },
+  {
+    "id": "6.4",
+    "title": "Language Acquisition",
+    "body": "Learners extract patterns from the language around them and test those patterns in interaction. Some errors reveal that a learner has discovered a productive rule.",
+    "heading": "Why a child says “goed”",
+    "example": "Adding the regular past-tense ending to “go” creates a form the child may never have heard. The mistake shows that a rule can be used beyond the contexts where it applies.",
+    "term": "Overgeneralisation",
+    "definition": "Extending a learned pattern to cases where another form is required."
+  },
+  {
+    "id": "6.5",
+    "title": "Shakespearean Literature",
+    "body": "Shakespeare’s plays use shifts between verse and prose, public speech and private reflection to shape what an audience knows. A performance adds choices about timing, movement and address.",
+    "heading": "Sharing a secret",
+    "example": "A character can speak directly to spectators while other characters remain unaware. Watch how that knowledge changes the audience’s interpretation of the next public exchange.",
+    "term": "Aside",
+    "definition": "A short remark conventionally heard by the audience but unheard by some characters on stage."
+  },
+  {
+    "id": "6.6",
+    "title": "Postcolonial Literature",
+    "body": "Postcolonial writing explores the effects of empire on identity, language, memory and place. Writers may reshape inherited forms to centre experiences that colonial accounts marginalised.",
+    "heading": "Who names the town?",
+    "example": "A narrator uses a local place name while an official map uses a colonial one. The choice can carry competing histories of belonging and ownership.",
+    "term": "Decolonisation",
+    "definition": "The ending of colonial rule and wider efforts to question its continuing structures."
+  },
+  {
+    "id": "6.7",
+    "title": "Literary Criticism",
+    "body": "Literary criticism develops interpretations that other readers can examine against a text. A strong reading moves from a visible feature to a claim and asks what evidence could complicate it.",
+    "heading": "A door that keeps appearing",
+    "example": "A story opens with a locked door and closes with one left ajar. Before calling the door a symbol of freedom, check who controls the key in each scene.",
+    "term": "Motif",
+    "definition": "A recurring image, phrase or situation that helps develop a work’s meaning."
+  },
+  {
+    "id": "6.8",
+    "title": "Semantics",
+    "body": "Semantics examines how words and grammatical combinations contribute to meaning. Comparing sentences can reveal what must be true if a statement is true.",
+    "heading": "Roses and flowers",
+    "example": "“A rose bloomed” implies that a flower bloomed. The reverse does not follow, because the flower might have been a lily. The relationship runs in one direction.",
+    "term": "Entailment",
+    "definition": "A relation in which the truth of one statement guarantees the truth of another."
+  },
+  {
+    "id": "6.9",
+    "title": "Pragmatics",
+    "body": "Pragmatics studies how people use context, shared knowledge and expectations to interpret what someone intends. A sentence can perform different actions on different occasions.",
+    "heading": "An open window",
+    "example": "“It’s cold in here” might report a temperature or politely request that someone close a window. The speaker’s glance and the listener’s position help distinguish the readings.",
+    "term": "Implicature",
+    "definition": "A meaning inferred from an utterance in context beyond what it explicitly says."
+  },
+  {
+    "id": "6.10",
+    "title": "Code-Switching Between Languages",
+    "body": "Multilingual speakers may switch languages within a conversation or a sentence. A switch can mark a quotation, signal familiarity or bring a different listener into the exchange.",
+    "heading": "Remembering a conversation",
+    "example": "A speaker tells a story in English but repeats a friend’s original words in Malay. The shift preserves the friend’s voice and signals where the quotation begins.",
+    "term": "Code-switching",
+    "definition": "Alternation between languages or language varieties during an interaction."
+  },
+  {
+    "id": "6.11",
+    "title": "The Evolution of Languages",
+    "body": "Pronunciation, vocabulary and grammar change as communities interact and generations learn from one another. Linguists compare regular patterns across related languages to reconstruct aspects of their earlier forms.",
+    "heading": "A family resemblance",
+    "example": "English “father” and Latin “pater” share a distant ancestor. Repeated sound correspondences across many words provide stronger evidence than a single resemblance.",
+    "term": "Cognate",
+    "definition": "A word related to a word in another language by common historical origin."
+  },
+  {
+    "id": "6.12",
+    "title": "Mass Media",
+    "body": "Mass media distribute messages to large audiences. Selection, prominence and repetition influence the issues audiences encounter and the questions they learn to ask.",
+    "heading": "Two headlines",
+    "example": "One headline emphasises the cost of a new rail line, another the hours commuters might save. Both can be accurate while directing attention to different measures of value.",
+    "term": "Agenda-setting",
+    "definition": "The influence media attention can have on which issues audiences consider important."
+  },
+  {
+    "id": "6.13",
+    "title": "Modern Poetry",
+    "body": "Modern poets experiment with line breaks, sound, voice and the white space around words. Even without regular metre, a poem can guide a reader’s breath and create expectations.",
+    "heading": "The pause on the page",
+    "example": "Read “I held the light / switch down” with a pause at the slash. For a moment, “light” seems like something a person can hold. The next word revises the image.",
+    "term": "Enjambment",
+    "definition": "A phrase or sentence continuing across a verse line without a full syntactic stop."
+  },
+{
+    "id": "7.1",
+    "title": "Genetics",
+    "body": "Genetics studies inheritance and variation. DNA carries information that cells use to make functional products. Many traits emerge from interactions among multiple genes and environmental conditions.",
+    "heading": "The height of a plant",
+    "example": "Two genetically similar plants grow to different heights under different light levels. Comparing several varieties under both conditions helps separate environmental effects from inherited differences.",
+    "term": "Allele",
+    "definition": "One of several possible versions of a DNA sequence at a particular position."
+  },
+  {
+    "id": "7.2",
+    "title": "Evolution",
+    "body": "Populations evolve when inherited characteristics change in frequency across generations. Natural selection occurs when heritable differences affect reproductive success. Chance can also alter which variants persist.",
+    "heading": "A windy island",
+    "example": "A few seeds reach an island by chance. The plants that grow from them may represent only a small part of the mainland population’s variation, even before local selection begins.",
+    "term": "Genetic drift",
+    "definition": "Random changes in the frequencies of genetic variants across generations."
+  },
+  {
+    "id": "7.3",
+    "title": "Neuroscience",
+    "body": "Neuroscience studies how nervous systems detect signals, coordinate movement and support thought. Behaviour emerges from interactions among networks of specialised cells.",
+    "heading": "Catching a ball",
+    "example": "Visual information about motion combines with signals about where your arm is. As the ball approaches, your nervous system adjusts your hand in response to changing information.",
+    "term": "Proprioception",
+    "definition": "The sense of the position and movement of one’s body."
+  },
+  {
+    "id": "7.4",
+    "title": "Human Physiology",
+    "body": "Physiology asks how organs and tissues work together. Many systems use feedback to keep internal conditions within ranges compatible with normal function.",
+    "heading": "Cooling after a walk",
+    "example": "As body temperature rises, sweating increases. Evaporation removes heat, reducing the original stimulus. In humid air, sweat evaporates less readily, so the same response cools less effectively.",
+    "term": "Negative feedback",
+    "definition": "A response that counteracts the change that triggered it."
+  },
+  {
+    "id": "7.5",
+    "title": "Microbiology",
+    "body": "Microbiology examines organisms and biological agents too small to study in detail with the unaided eye. Microbial communities contribute to nutrient cycles, digestion and the breakdown of dead material.",
+    "heading": "A fallen leaf",
+    "example": "Fungi and bacteria help break down organic material on a forest floor. Elements once locked in the leaf return to forms that other organisms can use.",
+    "term": "Decomposition",
+    "definition": "The breakdown of dead organic matter into simpler substances."
+  },
+  {
+    "id": "7.6",
+    "title": "Immunology",
+    "body": "The immune system detects threats while regulating responses to the body’s own tissues. Rapid innate defences interact with adaptive responses that can retain a memory of previous encounters.",
+    "heading": "Recognising a familiar signal",
+    "example": "Some immune cells remain after an initial response subsides. On a later encounter with the same target, these memory cells can help the body respond more quickly.",
+    "term": "Antigen",
+    "definition": "A molecular feature that can be specifically recognised by the adaptive immune system."
+  },
+  {
+    "id": "7.7",
+    "title": "Quantum Mechanics",
+    "body": "Quantum mechanics uses a mathematical state to predict probabilities of measurement outcomes. In bound systems such as atoms, only certain energy levels are allowed.",
+    "heading": "Lines of light",
+    "example": "An atom moving to a lower energy level can emit light with energy matching the difference. Distinct gaps produce a pattern of spectral lines that helps identify an element.",
+    "term": "Photon",
+    "definition": "A quantum of electromagnetic radiation whose energy depends on its frequency."
+  },
+  {
+    "id": "7.8",
+    "title": "Thermodynamics",
+    "body": "Thermodynamics tracks how energy moves as heat and work. Energy is conserved, yet the direction of spontaneous change limits how much useful work can be obtained from a process.",
+    "heading": "A cooling mug",
+    "example": "Hot tea transfers energy to cooler surroundings. The total energy is accounted for, but once the mug and room reach the same temperature, that temperature difference can no longer drive a heat engine.",
+    "term": "Thermal equilibrium",
+    "definition": "A condition in which objects in thermal contact have no net heat transfer between them."
+  },
+  {
+    "id": "7.9",
+    "title": "Astrophysics",
+    "body": "Astrophysicists apply physical laws to stars, galaxies and other objects. Light carries information about temperature, chemistry and motion even when the source is too distant to visit.",
+    "heading": "A moving star",
+    "example": "Compare a star’s absorption lines with laboratory wavelengths. A recurring shift toward shorter and longer wavelengths can indicate motion toward and away from the observer.",
+    "term": "Doppler shift",
+    "definition": "A change in observed wave frequency caused by relative motion along the line of sight."
+  },
+  {
+    "id": "7.10",
+    "title": "Climate Change",
+    "body": "Climate describes long-term patterns in weather. Human emissions of greenhouse gases reduce the rate at which Earth loses heat to space at a given temperature, driving warming and changes in other climate patterns.",
+    "heading": "A cold day in a warmer decade",
+    "example": "A single cold morning fits within a wide range of daily temperatures. Comparing distributions across decades reveals whether the average or frequency of extremes has shifted.",
+    "term": "Climate normal",
+    "definition": "A statistical description of climate conditions over a reference period, commonly 30 years."
+  },
+  {
+    "id": "7.11",
+    "title": "Biotechnology",
+    "body": "Biotechnology uses living systems or their products to meet human needs. Applications range from traditional food production to materials and industrial processes that use enzymes.",
+    "heading": "A detergent at work",
+    "example": "Some detergents contain enzymes that help break large stain molecules into smaller fragments. Different enzymes act on different materials, which explains why one formulation may combine several kinds.",
+    "term": "Enzyme",
+    "definition": "A biological catalyst that speeds a chemical reaction without being consumed in the overall process."
+  },
+{
+    "id": "8.1",
+    "title": "Computer Science",
+    "body": "Computer science studies how information can be represented, transformed and communicated. A central skill is choosing which details of a problem matter before deciding how to solve it.",
+    "heading": "A campus route map",
+    "example": "Represent buildings as points and paths as connections labelled with walking time. The map can answer which journey is quickest while leaving out the colour of each building.",
+    "term": "Abstraction",
+    "definition": "Representing the features relevant to a task while leaving other details aside."
+  },
+  {
+    "id": "8.2",
+    "title": "Programming Logic",
+    "body": "Programs use sequences, conditions and repetition to express rules. Precise choices about boundaries determine what happens when an input falls exactly on a threshold.",
+    "heading": "The sixth seat",
+    "example": "A class has room for six. Before adding a student, check whether the current count is less than six. Allowing a count equal to six would accidentally admit a seventh.",
+    "term": "Off-by-one error",
+    "definition": "A mistake that includes one extra item or excludes one required item at a boundary."
+  },
+  {
+    "id": "8.3",
+    "title": "Algorithms and Data Structures",
+    "body": "An algorithm specifies a method for solving a problem. A data structure organises the information it uses. The right pairing depends on which operations happen most often.",
+    "heading": "A waiting list",
+    "example": "A queue keeps sign-ups in arrival order. When a place opens, taking the earliest entry respects that order. A different structure may suit a list ordered by urgency.",
+    "term": "Queue",
+    "definition": "A collection whose standard removal operation takes the earliest item added."
+  },
+  {
+    "id": "8.4",
+    "title": "Artificial Intelligence",
+    "body": "Artificial intelligence studies systems that perform tasks such as planning, perception and language use. Some systems apply explicit rules, while others learn patterns from examples.",
+    "heading": "Scheduling a class",
+    "example": "A planner rules out rooms that are too small and times when a coach is unavailable. It can then compare valid options by the amount of travel required.",
+    "term": "Constraint",
+    "definition": "A condition that a proposed solution must satisfy."
+  },
+  {
+    "id": "8.5",
+    "title": "Machine Learning",
+    "body": "Machine learning uses data to fit a model that can make predictions or decisions on new inputs. Success depends on whether the patterns learned also hold beyond the training examples.",
+    "heading": "Tomorrow’s attendance",
+    "example": "A model learns from past attendance records. Evaluating it on a later month tests whether it can predict the future from information that was actually available at the time.",
+    "term": "Generalisation",
+    "definition": "A model’s ability to perform well on previously unseen examples."
+  },
+  {
+    "id": "8.6",
+    "title": "Deep Learning",
+    "body": "Deep learning builds representations through multiple layers of computation. During training, adjustments across many layers can make features useful for a particular prediction.",
+    "heading": "Recognising a bicycle",
+    "example": "An image model might combine local edges into curves and larger shapes. If all training bicycles appear beside trees, testing on indoor photographs can expose a misleading background cue.",
+    "term": "Neural network",
+    "definition": "A model built from connected units whose adjustable weights transform inputs into outputs."
+  },
+  {
+    "id": "8.7",
+    "title": "Cybersecurity",
+    "body": "Cybersecurity protects information and services against unauthorised use, unwanted changes and disruption. Clear responsibilities and limited access help reduce the impact of mistakes.",
+    "heading": "The guest lecturer",
+    "example": "A visiting lecturer needs one class list for one week. Giving access only to that class and ending it after the visit limits what an accidental edit could affect.",
+    "term": "Least privilege",
+    "definition": "Granting only the permissions needed for a task and only for as long as necessary."
+  },
+  {
+    "id": "8.8",
+    "title": "Cryptography",
+    "body": "Cryptography provides tools for keeping information confidential, detecting changes and authenticating messages. These goals are distinct, so the right protection depends on what the recipient needs to know.",
+    "heading": "A signed announcement",
+    "example": "A school publishes a timetable with a digital signature. Readers with the school’s trusted public key can check the signature on their copy, while the timetable remains readable by everyone.",
+    "term": "Digital signature",
+    "definition": "A cryptographic value used to verify the origin and integrity of signed data using a public key."
+  },
+  {
+    "id": "8.9",
+    "title": "Data Science",
+    "body": "Data science combines measurement, computation and reasoning to answer questions with evidence. Choices made when collecting and cleaning records can change what a result means.",
+    "heading": "Why did attendance fall?",
+    "example": "A dashboard shows a sudden decline. One branch stopped uploading registers that week. Distinguishing missing records from recorded absences changes the interpretation before any model is fitted.",
+    "term": "Missing data",
+    "definition": "Values that were expected for an observation but are unavailable."
+  },
+  {
+    "id": "8.10",
+    "title": "Cloud Computing",
+    "body": "Cloud computing delivers resources such as processing, storage and software through network services. Capacity can expand with demand and shrink when the work ends.",
+    "heading": "Registration day",
+    "example": "A booking site needs extra capacity when enrolment opens. It can add resources for the rush and release them afterward, provided the application can distribute the work.",
+    "term": "Elasticity",
+    "definition": "The ability to adjust computing resources as demand changes."
+  },
+  {
+    "id": "8.11",
+    "title": "Blockchain",
+    "body": "A blockchain groups records into linked blocks. Participants follow shared rules to agree on which additions count. A consistent history still depends on the quality of the information first entered.",
+    "heading": "Tracking a parcel",
+    "example": "Several companies record a handover. Their shared record can show which entry they accepted. A faulty sensor can still supply an incorrect temperature at the start.",
+    "term": "Consensus",
+    "definition": "The process through which participants in a distributed system agree on a shared state."
+  },
+  {
+    "id": "8.12",
+    "title": "Human–Computer Interaction",
+    "body": "Human–computer interaction studies how people use technology in real settings. A design succeeds when people can discover possible actions, carry them out and understand the result.",
+    "heading": "Did my form go through?",
+    "example": "After submission, a button becomes inactive but nothing else changes. A receipt with the time and reference number tells the user what happened and reduces duplicate attempts.",
+    "term": "Feedback",
+    "definition": "Information a system gives in response to a person’s action."
+  },
+{
+    "id": "9.1",
+    "title": "Petrology",
+    "body": "Petrology investigates the origins and histories of rocks. Mineral composition and texture record processes such as cooling, burial and recrystallisation. The same chemical ingredients can produce different textures under different conditions.",
+    "heading": "Crystals as clocks",
+    "example": "Magma cooling slowly below ground often grows large crystals. Lava cooling quickly at the surface commonly forms much finer grains. Texture supplies a clue to cooling history.",
+    "term": "Igneous rock",
+    "definition": "Rock formed by the cooling and solidification of molten material."
+  },
+  {
+    "id": "9.2",
+    "title": "Stratigraphy",
+    "body": "Stratigraphy studies the order, age and relationships of rock layers. In an undisturbed sedimentary sequence, lower beds are generally older. Erosion can remove entire chapters from the record.",
+    "heading": "The missing interval",
+    "example": "Tilted beds lie beneath horizontal layers. The lower beds formed, tilted and eroded before younger material accumulated across the older surface.",
+    "term": "Unconformity",
+    "definition": "A surface representing a gap in the geological record through erosion or non-deposition."
+  },
+  {
+    "id": "9.3",
+    "title": "Soil Science",
+    "body": "Soils develop as minerals, organic matter, water, air and organisms interact over time. Climate, slope and parent material help determine the layers that form and how water moves through them.",
+    "heading": "After the rain",
+    "example": "Water may drain rapidly through sandy soil while remaining longer in fine pores in clay-rich soil. Roots, organic matter and compaction can change that comparison.",
+    "term": "Soil horizon",
+    "definition": "A layer of soil distinguished by properties such as colour, structure or composition."
+  },
+  {
+    "id": "9.4",
+    "title": "Glaciology",
+    "body": "Glaciology studies ice, including how glaciers form, flow and lose mass. Snow added at higher elevations can slowly become dense ice that deforms and moves downslope.",
+    "heading": "A retreating glacier that moves forward",
+    "example": "Ice can flow downhill while the glacier’s front retreats. The front moves uphill when ice near the end disappears faster than incoming ice replaces it.",
+    "term": "Mass balance",
+    "definition": "The difference between a glacier’s gains and losses of mass over a period."
+  },
+  {
+    "id": "9.5",
+    "title": "Atmospheric Sciences",
+    "body": "Atmospheric scientists study how energy, water and moving air interact. Uneven heating creates differences in pressure, while Earth’s rotation and surface friction influence the resulting winds.",
+    "heading": "A breeze from the sea",
+    "example": "On a sunny day land often warms faster than nearby water. Air rises over warmer land and cooler marine air moves inland near the surface, forming a coastal circulation.",
+    "term": "Sea breeze",
+    "definition": "A local wind blowing from water toward land due to contrasting surface temperatures."
+  },
+  {
+    "id": "9.6",
+    "title": "Paleoclimatology",
+    "body": "Paleoclimatology reconstructs past climates from physical records such as ice, corals, sediments and tree rings. Researchers compare these records with observations to understand what each one measures.",
+    "heading": "A narrow tree ring",
+    "example": "A narrow ring may reflect drought, cold or other stress. Comparing several trees and nearby rainfall records helps identify which factor usually limits growth at that site.",
+    "term": "Proxy",
+    "definition": "An indirect indicator used to estimate a condition that was not measured directly."
+  },
+  {
+    "id": "9.7",
+    "title": "Biogeochemistry",
+    "body": "Biogeochemistry follows elements through living organisms, water, air and rocks. A reservoir stores material, while a flux describes how quickly material moves between reservoirs.",
+    "heading": "Carbon in a forest",
+    "example": "Trees take up carbon dioxide as they grow. Some carbon remains in wood, some moves into soil and some returns to the air through respiration and decay.",
+    "term": "Flux",
+    "definition": "The amount of a substance passing between reservoirs per unit time."
+  },
+  {
+    "id": "9.8",
+    "title": "Coastal Geomorphology",
+    "body": "Coasts change as waves, currents, tides and rivers move sediment. A beach grows when more material arrives than leaves. Changes at one site can alter the supply farther along the shore.",
+    "heading": "Sand on one side",
+    "example": "A structure interrupts sand moving along a beach. Sand accumulates on the incoming side while a beach farther down the coast receives less and may narrow.",
+    "term": "Longshore drift",
+    "definition": "The net movement of sediment along a coastline by waves and currents."
+  },
+  {
+    "id": "9.9",
+    "title": "Remote Sensing",
+    "body": "Remote sensing gathers information from a distance using instruments that detect reflected or emitted energy. Different wavelengths reveal features that can be difficult to distinguish in visible light.",
+    "heading": "Mapping a flood",
+    "example": "Analysts compare satellite observations before and after heavy rain. Cloud cover, shadows and sensor resolution can affect the boundary they draw around the water.",
+    "term": "Spatial resolution",
+    "definition": "The level of ground detail a sensor can distinguish in an image."
+  },
+  {
+    "id": "9.10",
+    "title": "Planetary Geology",
+    "body": "Planetary geologists compare landforms and materials across worlds to infer processes such as impacts, volcanism and erosion. Familiar shapes can have different origins under different gravity or atmospheric conditions.",
+    "heading": "Counting craters",
+    "example": "On comparable surfaces, an area with many preserved impacts has generally been exposed longer. Lava flows can bury older craters and reset the visible record.",
+    "term": "Resurfacing",
+    "definition": "Processes that cover, remove or substantially modify an older planetary surface."
+  },
+  {
+    "id": "9.11",
+    "title": "Natural Hazards",
+    "body": "A natural process becomes hazardous where it can cause harm. Risk depends on the event, who or what is exposed and how vulnerable those people or structures are.",
+    "heading": "Two floodplains",
+    "example": "Two valleys experience similar flood depths. One is mostly open wetland and the other contains homes and roads. Different exposure produces different potential losses.",
+    "term": "Exposure",
+    "definition": "The presence of people, infrastructure or other assets in places that could be affected by a hazard."
+  },
+  {
+    "id": "9.12",
+    "title": "Environmental Geology",
+    "body": "Environmental geology examines the relationship between Earth processes and human activities. Groundwater movement, slope stability and land use are connected through the properties of local rocks and soils.",
+    "heading": "Where does rain go?",
+    "example": "Paving a field can reduce infiltration and increase surface runoff. The change may affect groundwater recharge beneath the field and stream flow farther downhill.",
+    "term": "Aquifer",
+    "definition": "A body of permeable rock or sediment capable of yielding useful quantities of groundwater."
+  },
+  {
+    "id": "9.13",
+    "title": "Marine Geology",
+    "body": "Marine geology explores the structure and history of the seafloor. Mapping and sediment cores reveal how ocean basins form, accumulate material and change as tectonic plates move.",
+    "heading": "A pattern on the ocean floor",
+    "example": "Oceanic crust near a spreading ridge is generally younger than crust farther away. Matching magnetic patterns on opposite sides record the addition of new crust over time.",
+    "term": "Seafloor spreading",
+    "definition": "The creation and movement of oceanic crust away from a spreading ridge."
+  },
+  {
+    "id": "9.14",
+    "title": "Hydrometeorology",
+    "body": "Hydrometeorology connects atmospheric processes with water on and beneath the land. The same amount of rainfall can produce very different river responses depending on timing, terrain and earlier conditions.",
+    "heading": "Two storms in one week",
+    "example": "An initial storm fills much of the available storage in the soil. More of the second storm’s rain may then reach streams quickly, even if the totals are similar.",
+    "term": "Catchment",
+    "definition": "The area of land from which water drains toward a common outlet."
+  },
+  {
+    "id": "9.15",
+    "title": "Sedimentology",
+    "body": "Sedimentology studies how particles are produced, carried and deposited. Grain size, sorting and sedimentary structures preserve evidence of past rivers, deserts, beaches and deep-water environments.",
+    "heading": "A river slows down",
+    "example": "As a stream enters a quiet lake, coarser particles tend to settle first. Finer material can remain suspended longer and travel farther from the river mouth.",
+    "term": "Sorting",
+    "definition": "The degree of uniformity in the sizes of sediment grains."
+  },
+  {
+    "id": "9.16",
+    "title": "Geochemistry",
+    "body": "Geochemistry uses the distribution of elements and isotopes to reconstruct Earth processes. A chemical signature can reveal where a material came from or how it changed on its journey.",
+    "heading": "Tracing dissolved minerals",
+    "example": "Rainwater passes through limestone and takes up dissolved calcium. Comparing water chemistry upstream and downstream of a limestone outcrop can reveal the influence of local rock.",
+    "term": "Isotope",
+    "definition": "A form of an element with the same proton count but a different number of neutrons."
+  }
+]

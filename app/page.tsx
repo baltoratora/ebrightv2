@@ -30,6 +30,9 @@ export default function Home() {
       <QuoteOfDay />
       <TopicSelector active={topicId} onChange={setTopicId} />
       <PaperOfDay topic={topicId} />
+      <footer className="library-entry">
+        <Link href="/library" className="btn ghost">📚 Open Library →</Link>
+      </footer>
     </main>
   );
 }
