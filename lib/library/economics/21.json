@@ -1,0 +1,89 @@
+{
+  "id": "2.21",
+  "parts": [
+    {
+      "id": "2.21.2",
+      "title": "The menu and the budget",
+      "related": "2.23",
+      "prompt": "Which choice would disappear first if your budget fell by RM3?",
+      "body": [
+        "A student has RM24 to spend on food and drinks during a day at a festival. A bowl of noodles costs RM6 and a drink costs RM3. The menu lists everything for sale. The budget identifies combinations the student can afford.",
+        "Consumer theory often separates a feasible set from preferences. The feasible set contains affordable combinations. Preferences describe how someone ranks them. Two people facing the same prices and budget can sensibly choose different bundles because one has already eaten and the other plans to share.",
+        "A purchase reveals a choice among the available options. Before interpreting it as evidence of a strong preference, ask which options were sold out, difficult to find or unavailable in a suitable size."
+      ]
+    },
+    {
+      "id": "2.21.3",
+      "title": "The next drink",
+      "related": "2.4",
+      "prompt": "When would a second drink be worth more to you than the first?",
+      "body": [
+        "After a long walk the first cold drink feels especially valuable. The second is pleasant. A third is difficult to carry. Marginal utility describes the additional satisfaction from another unit, given what someone already has. Total satisfaction can keep rising while each extra unit adds less.",
+        "Diminishing marginal utility is a useful pattern in many settings. Context can reverse it. A second drink may be the one that lets you share with a friend. A left shoe becomes more useful when the matching right shoe arrives.",
+        "For a fixed budget, the comparison is between what another unit adds and what must be given up. A bowl costing twice as much as a drink has to compete with what two drinks could do. Ranking single items in isolation can miss that trade-off."
+      ]
+    },
+    {
+      "id": "2.21.4",
+      "title": "Deaton and the household shopping list",
+      "related": "2.9",
+      "prompt": "Why might a household spending more on food still devote a smaller share of its budget to food?",
+      "body": [
+        "Angus Deaton received the 2015 economics prize for work on consumption, poverty and welfare. One strand of that work, with John Muellbauer, developed a system for studying how households divide expenditure among categories as prices and resources change.",
+        "A household spending RM400 of RM1,000 on food devotes 40% to it. Another spending RM600 of RM2,000 buys more in money terms but devotes 30%. Looking only at the food bill would miss the difference in the share of resources committed.",
+        "Demand across categories is connected by the budget. If one share rises, the others together must fall. Household survey data help examine those patterns, but changes in family size, local prices and quality also matter when interpreting expenditure as evidence about living standards."
+      ]
+    },
+    {
+      "id": "2.21.5",
+      "title": "Build a festival basket",
+      "related": "2.2",
+      "prompt": "How many drinks must you give up for each additional bowl at the original prices?",
+      "body": [
+        "Keep the RM24 budget. Choose the number of noodle bowls and let the remainder buy as many whole drinks as possible. At RM6 a bowl and RM3 a drink, two bowls leave enough for four drinks. Each extra bowl costs two drinks.",
+        "Now switch the drink price to RM4. With two bowls you can afford three drinks. With three bowls the remaining RM6 buys one drink and leaves RM2. The affordable combinations now have little gaps because a drink cannot be split at the counter.",
+        "The calculator shows what is feasible. It cannot choose your favourite bundle. List the combinations you would actually consider, including keeping some cash for later. The value of an unspent ringgit depends on what else you could do with it."
+      ]
+    },
+    {
+      "id": "2.21.6",
+      "title": "Two effects of a price increase",
+      "related": "2.16",
+      "prompt": "How could a researcher separate a change in relative prices from a loss of buying power?",
+      "body": [
+        "A drink becomes more expensive while noodles stay at RM6. The relative price changes. It now takes fewer forgone drinks to afford an extra bowl. That creates an incentive to substitute towards noodles or another alternative.",
+        "The same RM24 also buys fewer combinations than before. This reduction in purchasing power can affect demand for both goods. Economists distinguish a substitution effect from an income effect to analyse these two forces.",
+        "As a thought experiment, give the student enough extra cash to afford the old bundle at the new prices. Would they still choose it? A change even when that bundle remains affordable points to the importance of relative prices. The adjustment is an analytical comparison, separate from anyone actually receiving compensation."
+      ]
+    },
+    {
+      "id": "2.21.7",
+      "title": "The value of another minute",
+      "related": "1.3",
+      "prompt": "Why might a shopper pay more at a stall with a shorter queue?",
+      "body": [
+        "A stall sells tea for RM3 with a twenty-minute queue. Another charges RM4 with no wait. A visitor about to miss a performance may gladly pay the extra ringgit. Someone enjoying a conversation in the queue might prefer to wait.",
+        "A money budget captures only part of the constraint. Time, carrying space, the effort of searching and uncertainty about quality can all affect a decision. A convenient location can be valuable even when the product inside the cup is identical.",
+        "To study a queue, record waiting times when the choice was made and how far the alternatives were. A busy stall may also attract customers who interpret a queue as evidence of quality. The observed line can affect decisions in more than one way."
+      ]
+    },
+    {
+      "id": "2.21.8",
+      "title": "What a purchase can reveal",
+      "related": "1.13",
+      "prompt": "Which details would you check before claiming a shopper has changed their tastes?",
+      "body": [
+        "On Saturday a visitor buys tea with coffee available at the same price. On Sunday the visitor buys coffee. A friend concludes that the visitor’s preferences have reversed. But perhaps they slept poorly, bought for someone else or learned that the stall changed its recipe.",
+        "Revealed preference reasoning uses choices from known opportunity sets to learn about rankings. A choice is especially informative when the alternative was genuinely affordable and available. Repeated choices are comparable when the circumstances that matter remain stable.",
+        "Keep a small decision diary for one familiar purchase. Note the price, alternatives, time available and who will use it. Look for occasions where a changed constraint explains an apparent change of taste before adding a new theory about the shopper."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.21.8",
+    "question": "You have RM24, buy three RM6 bowls and spend the rest on whole RM4 drinks. What remains?",
+    "answer": "One drink and RM2 in cash",
+    "other": "Two drinks and no cash",
+    "reason": "The bowls cost RM18, leaving RM6. One drink costs RM4. A second would exceed the budget by RM2."
+  }
+}

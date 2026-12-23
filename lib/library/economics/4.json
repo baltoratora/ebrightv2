@@ -1,0 +1,89 @@
+{
+  "id": "2.4",
+  "parts": [
+    {
+      "id": "2.4.2",
+      "title": "A choice with a date attached",
+      "related": "2.23",
+      "prompt": "What changes if Saturday is your only free day this month?",
+      "body": [
+        "You have one free Saturday and three invitations. One pays RM120 for helping at a fair. A workshop offers practice with a camera you have always wanted to use. A friend needs help moving. You cannot do more than one.",
+        "The opportunity cost of a choice is the value of the best alternative you give up. If helping your friend would have been your next choice, the cash payment alone cannot measure what attending the workshop costs you. Adding the value of both rejected invitations would count a day you never had.",
+        "Write down what you would actually do if your preferred option disappeared. That question often reveals an alternative you had left off the list, including resting."
+      ]
+    },
+    {
+      "id": "2.4.3",
+      "title": "A price for moving money through time",
+      "related": "2.3",
+      "prompt": "What makes the same ringgit useful in different ways today and next year?",
+      "body": [
+        "Suppose a certain RM100 today can become RM105 in one year. The extra RM5 is 5% of the initial amount. The rate lets you express two dated amounts in common units. At this rate RM105 a year from now has a present value of RM100.",
+        "Working backwards requires division. Divide the future amount by 1.05 for each year of waiting. Subtracting 5% of RM105 would remove RM5.25 and give the wrong starting point because it uses the later amount as the base.",
+        "Actual contracts can differ in fees, risk, payment dates and access to funds. A rate only makes sense alongside the terms it describes. The examples here keep the payment certain and the period fixed so the time comparison is visible."
+      ]
+    },
+    {
+      "id": "2.4.4",
+      "title": "Fisher’s two sides of waiting",
+      "related": "2.21",
+      "prompt": "How would access to a productive tool change the value of receiving money sooner?",
+      "body": [
+        "Irving Fisher’s 1930 book The Theory of Interest examined how preferences over time interact with opportunities to transform present resources into future output. The distinction matters because two people could value future consumption equally and still want funds at different dates.",
+        "A printer can use RM100 of materials now to fill a future order. A reader might want the same money now because a textbook is needed before an exam. The first has a productive opportunity. The second has a reason to value consumption at a particular time.",
+        "Imagine the printer loses the order. The ability to turn paper into future receipts changes, even if personal patience is unchanged. Explaining a market rate solely by how impatient people are would leave that change out."
+      ]
+    },
+    {
+      "id": "2.4.5",
+      "title": "What is a delayed payment worth?",
+      "related": "2.16",
+      "prompt": "At what annual rate does RM121 in two years equal RM100 today?",
+      "body": [
+        "Compare RM100 today with RM121 exactly two years from now. The slider sets the annual rate available on an equally certain alternative. The calculator compounds the first amount forward and discounts the second amount back to today.",
+        "At 10%, RM100 becomes RM110 after a year and RM121 after two. At a higher rate, the same current resources could produce more than the delayed offer. At a lower rate, the delayed offer becomes relatively more valuable.",
+        "Both comparisons should rank the offers in the same order. If one method says to prefer the first and the other says to prefer the second, check that the dates, units and rates match. The exercise leaves aside any need to pay an immediate bill."
+      ]
+    },
+    {
+      "id": "2.4.6",
+      "title": "A return measured in baskets",
+      "related": "2.3",
+      "prompt": "How could a positive money return leave someone able to buy less?",
+      "body": [
+        "An amount grows from RM100 to RM105 while a familiar basket rises from RM100 to RM108. The money amount has increased. In basket units it has fallen from one basket to about 0.972 of a basket.",
+        "The exact real growth factor divides the money growth factor by the price growth factor. Here 1.05 divided by 1.08 gives a real change of about negative 2.8%. Subtracting inflation from the nominal rate gives an approximation of negative three percentage points.",
+        "An expected real rate uses an inflation forecast. A realised real rate uses the price change that actually occurred. Writing the two separately helps explain why a choice that looked attractive in January can disappoint by December."
+      ]
+    },
+    {
+      "id": "2.4.7",
+      "title": "The cost of using something you own",
+      "related": "2.5",
+      "prompt": "When should a rent-free room still appear in a project comparison?",
+      "body": [
+        "A family converts an unused room into a small print studio. The project brings in RM800 each month after paper, electricity and other cash expenses. A neighbour had offered RM500 a month to rent the room on comparable terms.",
+        "Relative to renting it out, the studio contributes RM300 before accounting for the family’s time and equipment. The forgone rent is an implicit cost. No invoice arrives, yet the choice has used a resource that could have earned money elsewhere.",
+        "Suppose the room cannot legally or practically be rented. The hypothetical offer is no longer an available alternative. Revisit the next best feasible use. Opportunity cost depends on actual options, including restrictions on when and how a resource can be used."
+      ]
+    },
+    {
+      "id": "2.4.8",
+      "title": "Yesterday’s ticket",
+      "related": "1.14",
+      "prompt": "Which expenses can still change when you decide whether to attend?",
+      "body": [
+        "You bought a non-refundable ticket last month. On the day of the event you can attend or accept a rare invitation. If the ticket cannot be transferred, the money is already gone under either choice. Economists call it a sunk cost.",
+        "Travel expenses, the pleasure of attending and the value of the invitation still differ. If a friend can buy your ticket for RM40, attending also gives up that resale value. A change in the available alternatives has put a new amount into the decision.",
+        "A useful comparison gives every option the same starting date. List what can change from that point forward, include valuable uses of time and space, and explain any amounts you have left out."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.4.8",
+    "question": "A room could earn RM300 a month in rent. Using it for a project brings RM480 after other expenses. How much does the project add relative to renting it out?",
+    "answer": "RM180",
+    "other": "RM480",
+    "reason": "The rental opportunity disappears when the project uses the room. Subtract RM300 from RM480 to compare the two feasible uses over the same month."
+  }
+}

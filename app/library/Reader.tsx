@@ -9,13 +9,12 @@ import {
 import { books } from "@/lib/library/books";
 import { features, exercises } from "@/lib/library/sections";
 import type { Journal } from "@/lib/library/journal";
+import { models } from "@/lib/library/economics/models";
+import { closingQuestions as economicsQuestions } from "@/lib/library/economics";
+import { EconomicsLab } from "./EconomicsLab";
+import { ChapterSources, ResearchTimeline } from "./Research";
 import { comparisons, closingQuestions } from "@/lib/library/psychology";
-import {
-  Comparison,
-  ResearchTimeline,
-  ChapterSources,
-  AmbiguousSymbol,
-} from "./Psychology";
+import { Comparison, AmbiguousSymbol } from "./Psychology";
 import { ReadingTools, type useReadingType } from "./ReadingTools";
 import { Emblem } from "./BookCover";
 import { Check, ColourTask } from "./Practice";
@@ -57,7 +56,9 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
   const extra = features.find((f) => f.id === page.id);
   const study = exercises.get(parent);
   const comparison = comparisons.get(page.id);
-  const question = closingQuestions.get(page.id);
+  const question =
+    closingQuestions.get(page.id) ?? economicsQuestions.get(page.id);
+  const model = models[page.id];
   const detail = sectionsFor(parent);
   const sequence = book ? guidePages : pages;
   const i = sequence.findIndex((t) => t.id === parent);
@@ -226,7 +227,13 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
               <h2>
                 {detail.length > 1 ? "In this chapter" : "Explore the example"}
               </h2>
-              <Rows entries={detail} />
+              <Rows
+                entries={detail.map((entry) => ({
+                  id: entry.id,
+                  title: entry.title,
+                  detail: models[entry.id] ? "Interactive exercise" : undefined,
+                }))}
+              />
               {sequence[i + 1] && (
                 <a className="parent-link skip" href={"#" + sequence[i + 1].id}>
                   Skip to {sequence[i + 1].id} · {sequence[i + 1].title}
@@ -239,6 +246,7 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
                 <p key={p}>{highlight(p)}</p>
               ))}
               {comparison && <Comparison lab={comparison} />}
+              {model && <EconomicsLab model={model} />}
               {page.id === "1.20.3" && <AmbiguousSymbol />}
               {question && <Check item={question} />}
               <h2>For reflection</h2>
@@ -264,7 +272,7 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
         ) : (
           <>
             <p>{highlight(collection.intro)}</p>
-            {page.id === "1.0" && <ResearchTimeline />}
+            <ResearchTimeline volume={page.id} />
             <h2>Where to begin</h2>
             <p>
               Start with <a href={"#" + chapters[0].id}>{chapters[0].title}</a>{" "}

@@ -1,0 +1,89 @@
+{
+  "id": "2.20",
+  "parts": [
+    {
+      "id": "2.20.2",
+      "title": "Work behind a registered counter",
+      "related": "2.17",
+      "prompt": "Which details about a job would be missing from the business registration record?",
+      "body": [
+        "A registered bakery employs a regular team. During busy weeks it brings in an extra helper. Another baker sells from a home kitchen with help from a relative. A delivery rider serves both businesses. Where would a researcher look for evidence about the conditions of each person’s work?",
+        "The informal economy brings together several related statistical questions. One concerns the organisation of the enterprise. Another concerns the status and protections of a particular job. A registered business can have workers whose employment arrangements lack effective coverage.",
+        "Start by naming the unit being counted. A list of businesses, a count of jobs and a count of people can all produce different totals. A person with a main job and a second source of income illustrates why."
+      ]
+    },
+    {
+      "id": "2.20.3",
+      "title": "Beyond cash and uniforms",
+      "related": "5.16",
+      "prompt": "Why would an electronic transfer tell you little about a worker’s employment conditions?",
+      "body": [
+        "Imagine two workers paid by bank transfer every Friday. One receives regular paid leave and the employment protections relevant to the survey. The other has no such arrangements. The payment method is identical. It cannot resolve the classification.",
+        "Statisticians examine how a job or economic activity is covered in practice by relevant arrangements. The questions depend on employment status. An employee’s relationship with an employer differs from the situation of someone operating an enterprise on their own account.",
+        "Short hours, small scale and casual clothing are unreliable shortcuts. A short-term role may carry formal protections, and a person working regular hours may lack them. A statistical classification by itself is also insufficient to decide whether a particular activity is lawful."
+      ]
+    },
+    {
+      "id": "2.20.4",
+      "title": "A Malaysian survey and an international standard",
+      "related": "8.9",
+      "prompt": "What must stay consistent when comparing estimates for two different years?",
+      "body": [
+        "In October 2023 the International Conference of Labour Statisticians adopted a resolution on statistics of the informal economy. The framework helps distinguish the characteristics of productive units from the formal status of work. For a national estimate, the definitions and coverage of the particular survey remain essential.",
+        "Malaysia’s Department of Statistics reported that about 3.45 million employed people were in informal employment in 2023 when agriculture was included, equivalent to 21.8% of total employment. Its published breakdown includes informal employment within the formal sector. This is one reason business registration alone is insufficient.",
+        "The figures describe that survey year and scope. Before comparing another estimate, check whether agriculture is included, who counts as employed and how multiple jobs are handled. An international statistical decision and a national survey can share a date without every definition being identical."
+      ]
+    },
+    {
+      "id": "2.20.5",
+      "title": "Look outside the business register",
+      "related": "1.6",
+      "prompt": "Which people become invisible when a survey starts from a restricted list?",
+      "body": [
+        "A fictional town has 200 employed residents. A business register reaches 160 of them, including 20 with informal jobs under the survey definition. A household survey locates the other 40. The slider sets how many of those additional workers have informal jobs.",
+        "The register sample always gives 20 out of 160, or 12.5%. When 30 additional informal jobs appear, the town-wide estimate becomes 50 out of 200, or 25%. The missing group changes both the numerator and denominator.",
+        "Try setting the additional number to zero. The register now overstates the share. Missing people create a coverage problem whose direction depends on how they differ from those included. These invented counts are separate from the Malaysian figures."
+      ]
+    },
+    {
+      "id": "2.20.6",
+      "title": "Why households combine jobs",
+      "related": "2.8",
+      "prompt": "What risk might a weekend stall reduce, and what new risks could it create?",
+      "body": [
+        "A household earns most of its income from one employer. Weekend food sales bring in smaller amounts at different times. If regular shifts are cut, the stall might help cover groceries. If both sources depend on the same tourist season, their incomes could fall together.",
+        "Independent work can offer flexibility and a route into earning when regular jobs are difficult to reach. Workers may also face uncertain orders, unpaid preparation, unreliable collection of payments or limited access to protection against lost income.",
+        "Ask for a month of receipts and costs, the range of weekly earnings and the hours spent waiting or preparing. A single busy evening can exaggerate normal returns. A monthly average can hide a week when the household could not meet a fixed bill."
+      ]
+    },
+    {
+      "id": "2.20.7",
+      "title": "Activity outside a register and inside GDP",
+      "related": "2.7",
+      "prompt": "How might statisticians estimate output from workshops with no published accounts?",
+      "body": [
+        "A person repairs a bicycle for payment in a home workshop. The repair is a market service. Its absence from a particular business list does not automatically place it outside the production boundary of national accounts.",
+        "Statistical agencies can combine information from households, small-enterprise surveys and other sources to estimate activity that administrative records miss. Suppose a survey estimates 100 repairs at RM30 each. That gives RM3,000 in receipts. Purchased parts used in repairs must be accounted for when estimating value added.",
+        "The uncertainty is real. Workers may have seasonal activity, may not keep records or may have reasons to be cautious about disclosure. A higher measured total after a survey improvement can reflect better coverage as well as actual growth."
+      ]
+    },
+    {
+      "id": "2.20.8",
+      "title": "What would better protection look like?",
+      "related": "5.24",
+      "prompt": "Which outcome would show an improvement even if the number of registered firms stayed constant?",
+      "body": [
+        "A district offers a simpler registration process and information about worker protections. Registrations increase. Workers report that some conditions have improved while hours remain unpredictable. Several small enterprises were already active before they appeared on the new list.",
+        "Separate the programme’s outputs from outcomes. Forms completed are easy to count. Effective access to protection, continuity of earnings and the cost of participation require follow-up with workers and operators. Include people who left the programme or could not join it.",
+        "A useful evaluation respects privacy and records conditions without treating a label as a judgement about a worker. The aim is to learn which risks decreased, which remained and who was missing from the evidence."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.20.8",
+    "question": "A researcher counts registered businesses to estimate the number of people in informal employment. Which possibility most directly challenges the method?",
+    "answer": "A registered business may have an informal employment arrangement",
+    "other": "Some registered businesses have long names",
+    "reason": "Registration describes the enterprise. Assessing a job requires information about that person’s actual working arrangement. The two classifications can differ."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "2.3",
+  "parts": [
+    {
+      "id": "2.3.2",
+      "title": "One expensive ingredient",
+      "related": "2.2",
+      "prompt": "What would make a rise in the price of chillies part of a broader inflation story?",
+      "body": [
+        "After a storm, chillies cost twice as much at the market. A cook switches recipes. The advertised price of a bus ticket, a haircut and a room nearby stays the same. The storm has changed the price of chillies relative to other things the cook could buy.",
+        "Inflation measures how quickly a broad price level rises over a period. One item can move an index, particularly if it takes a large share of spending. Many items can also move in opposite directions. A headline number compresses all those movements.",
+        "Ask which index a speaker means. A household consumer price index follows a range of purchases by consumers. An index of prices received by producers follows a different set of transactions. Their movements need not coincide."
+      ]
+    },
+    {
+      "id": "2.3.3",
+      "title": "Building a basket",
+      "related": "8.9",
+      "prompt": "Why would a small increase in rent outweigh a large rise in the price of pepper?",
+      "body": [
+        "A household spends RM800 on rent, RM180 on food and RM20 on a spice blend in a deliberately tiny example. Rent rises 5%. The spice blend doubles in price. Buying the original quantities now costs an extra RM40 for rent and RM20 for spices.",
+        "The total rises from RM1,000 to RM1,060, giving a 6% increase. Averaging the three percentage changes equally would give a very different answer. Expenditure weights reflect how much of the original spending went to each category.",
+        "A fixed basket makes the calculation transparent. Actual statistical agencies need to sample outlets, replace disappearing products and update spending patterns. A shopper who switches to a cheaper blend may experience a different rise in spending from the cost of buying the old basket again."
+      ]
+    },
+    {
+      "id": "2.3.4",
+      "title": "Reading Malaysia’s CPI",
+      "related": "2.16",
+      "prompt": "If an index is 125, what extra information do you need to calculate annual inflation?",
+      "body": [
+        "The Department of Statistics Malaysia publishes a monthly Consumer Price Index series on OpenDOSM. In the linked series, the reference level for 2010 is 100. That choice gives readers a common scale. An index of 125 represents a price level 25% above that reference level for the series.",
+        "Imagine an index of 120 last March and 126 this March. The six-point gain is 5% of 120. A year-on-year comparison uses last March as the denominator. A month-on-month comparison would use this February. Neither rate can be read directly from 126.",
+        "Re-express both March values on a scale that makes last March equal to 100. The numbers become 100 and 105. Changing the reference scale alone leaves the percentage growth unchanged. Updating what is in a basket is a separate statistical decision."
+      ]
+    },
+    {
+      "id": "2.3.5",
+      "title": "Run the same rate for several years",
+      "related": "2.4",
+      "prompt": "How much would a basket cost after two years of 10% inflation?",
+      "body": [
+        "Set a starting basket of RM100 against a constant annual rate. Move the rate and the number of years. The calculation applies each change to the cost reached at the end of the previous year. Trace the year-by-year path below.",
+        "At 10%, the first increase is RM10. The second is RM11 because it applies to RM110. After two years the basket costs RM121. A fixed RM100 buys only about 83% of that basket if it can be divided into smaller portions.",
+        "Try a negative rate and compare the path. A 10% increase followed by a 10% decrease would leave RM99, since the second calculation starts from a larger amount. The constant-rate simulation isolates compounding and makes no prediction about Malaysian prices."
+      ]
+    },
+    {
+      "id": "2.3.6",
+      "title": "Cooling down and going backwards",
+      "related": "2.8",
+      "prompt": "Why could a family still feel squeezed after inflation falls sharply?",
+      "body": [
+        "Last year a basket rose from RM100 to RM110. This year the rate falls from 10% to 2%. The new bill is RM112.20. Disinflation describes a slowdown in inflation. Prices can still be rising, and a household whose pay is unchanged still has to find more money.",
+        "Deflation is a fall in the general price level. Falling electronics prices in an otherwise rising basket would describe relative price movements. A sustained decline across a broad index raises different questions about demand, incomes and debts.",
+        "Consider a fixed RM500 obligation while money income falls from RM2,500 to RM2,000. The payment rises from one fifth to one quarter of income. Declining prices can help buyers with stable incomes and put pressure on borrowers whose incomes fall."
+      ]
+    },
+    {
+      "id": "2.3.7",
+      "title": "Demand, costs and expectations",
+      "related": "2.6",
+      "prompt": "What observation would help distinguish a shortage of inputs from a surge in orders?",
+      "body": [
+        "Imagine hotels across a region are fully booked and visitors compete for the last rooms. Higher demand can lift room rates when space is limited. Now imagine a flood has closed half the rooms. Prices can also rise while the number of occupied rooms falls.",
+        "Across an economy, pressure on spending and constraints on supply can overlap. Energy costs can affect transport, refrigeration and manufacturing at once. Expectations matter when businesses set prices for long contracts and workers negotiate future pay.",
+        "A one-time cost increase can raise the price level and then drop out of the annual comparison a year later. Persistent inflation requires a story about why the level keeps rising. Check quantities, the timing of shocks and the breadth of price changes."
+      ]
+    },
+    {
+      "id": "2.3.8",
+      "title": "Your own basket",
+      "related": "2.9",
+      "prompt": "Which regular purchase would make your experience differ most from the national figure?",
+      "body": [
+        "Choose three things you bought regularly last year. Record the quantities, package sizes and prices. Price those same quantities again. A bag shrinking from 1 kg to 900 g at the same sticker price raises the cost per kilogram by about 11.1%.",
+        "Now compare what you actually spent. A higher bill could reflect more meals at home, an extra person in the household or a move to a more expensive area. Holding quantities fixed helps isolate part of the change.",
+        "Your calculation describes the purchases you selected. The national series answers a broader question. A household that spends more of its budget on transport will feel a fuel price change more strongly than an average with a smaller transport weight."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.3.8",
+    "question": "An index goes from 150 to 156 over a year. What is the annual inflation rate?",
+    "answer": "4%",
+    "other": "6%",
+    "reason": "The increase is six index points. Dividing six by the previous level of 150 gives 0.04, or 4%."
+  }
+}

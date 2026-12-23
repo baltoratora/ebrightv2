@@ -1,0 +1,89 @@
+{
+  "id": "2.7",
+  "parts": [
+    {
+      "id": "2.7.2",
+      "title": "Which year owns the table?",
+      "related": "2.10",
+      "prompt": "What new production occurs when a second-hand table changes hands?",
+      "body": [
+        "A carpenter in Johor builds a table in December. It sits in a showroom until February. Two years later the buyer sells it through a dealer. Which event belongs in gross domestic product?",
+        "GDP measures the value of final goods and services produced within an economy during a period. The finished table enters production when it is made. While unsold, it adds to inventories. When a customer buys it later, the fall in inventories offsets the purchase of the existing table in the production accounts.",
+        "The second-hand sale moves ownership of something already produced. A dealer’s newly provided service can still count. Dates and boundaries matter whenever a purchase and the work behind it occur at different times."
+      ]
+    },
+    {
+      "id": "2.7.3",
+      "title": "Three records of the same work",
+      "related": "2.6",
+      "prompt": "Why would adding the three records together overstate the size of the economy?",
+      "body": [
+        "Imagine a sawmill buys logs for RM100 and supplies wood for RM180. A carpenter turns that wood into a table worth RM450. Assume the logs were produced domestically with no purchased inputs and ignore other intermediate costs.",
+        "Value added is output less purchased inputs used up in production. The logging stage adds RM100, the mill adds RM80 and the workshop adds RM270. Together they give RM450. Adding every sales receipt would count the logs repeatedly.",
+        "The final purchaser’s spending supplies another view. A third traces the incomes generated, including pay, operating surplus and relevant taxes less subsidies. National accounts reconcile these views using data from different sources. Small statistical discrepancies can remain when records arrive at different times or cover different activities."
+      ]
+    },
+    {
+      "id": "2.7.4",
+      "title": "Kuznets and the missing national total",
+      "related": "3.14",
+      "prompt": "Which activities would a researcher struggle to observe using company accounts alone?",
+      "body": [
+        "During the Great Depression, statements about widespread hardship raised a measurement problem. How could an observer describe changes across industries when a railway reported freight volumes, a farm reported crops and an office reported wages?",
+        "In 1934 Simon Kuznets published National Income, 1929–1932 through the National Bureau of Economic Research. Combining information across activities helped make the scale and distribution of economic decline open to systematic examination. National income in that work and today’s GDP are related measures with different definitions.",
+        "The task still involves judgement. A public school provides services without selling each lesson at a market price. A family may prepare meals at home or buy similar meals outside. A production boundary determines how these activities appear in a total and what questions require additional information."
+      ]
+    },
+    {
+      "id": "2.7.5",
+      "title": "Price the same output twice",
+      "related": "2.3",
+      "prompt": "What happens to measured growth when only the current selling price changes?",
+      "body": [
+        "A workshop made 100 identical stools at RM50 each last year. This year it makes 110. The slider changes this year’s price without changing either quantity. Current-price GDP for this tiny economy multiplies 110 by the selected price.",
+        "To compare production at last year’s prices, multiply 110 by RM50. The real measure rises from RM5,000 to RM5,500, a 10% increase. At RM45 the current-price figure falls to RM4,950 even while production grows.",
+        "Economies produce many products, and relative prices change. Statistical agencies can link growth rates calculated with updated weights over time. This one-product example lets you see precisely what a price adjustment is trying to separate."
+      ]
+    },
+    {
+      "id": "2.7.6",
+      "title": "Why imports are subtracted",
+      "related": "2.19",
+      "prompt": "Where would a locally provided delivery service appear on an imported purchase?",
+      "body": [
+        "The expenditure approach combines household consumption, investment, government purchases and exports, then subtracts imports. That final subtraction can look puzzling. How could receiving a useful machine reduce what a country produces?",
+        "Consider a business buying an imported machine for RM10,000 and paying a domestic firm RM500 to install it. If the installed asset adds RM10,500 to investment and RM10,000 enters imports, the net addition from these entries is RM500. The imported part had already appeared in the investment total.",
+        "This bookkeeping removes foreign production included in other spending categories. Whether the machine raises future domestic production depends on what the business does with it. That is a separate question about productivity."
+      ]
+    },
+    {
+      "id": "2.7.7",
+      "title": "A growing total and a smaller share",
+      "related": "2.18",
+      "prompt": "Can real GDP rise while real GDP per person falls?",
+      "body": [
+        "An island produces RM1 million of output at constant prices for 1,000 residents. A year later output is RM1.05 million and there are 1,100 residents. The total has risen by 5%. Dividing by the new population gives about RM955 per person, down from RM1,000.",
+        "Real GDP per person helps compare the average scale of production across populations. It tells us little about how output is distributed. Some households could see their incomes grow while many others lose ground.",
+        "Over longer periods distinguish an increase in hours worked from an increase in output per hour. Both can raise the total. Only the latter directly indicates higher labour productivity, and even that can reflect better equipment or organisation as well as individual skill."
+      ]
+    },
+    {
+      "id": "2.7.8",
+      "title": "When rebuilding counts as growth",
+      "related": "9.11",
+      "prompt": "What would you measure alongside construction output after a disaster?",
+      "body": [
+        "A storm damages a town’s homes. Builders repair roofs and replace doors. The repair work contributes to current production. Yet many families end the month with homes that are only as sound as they were before the storm.",
+        "Production is a flow over time. The homes and equipment available on a particular date form part of a stock of assets. Damage to existing assets and new work repairing them answer different accounting questions. A busier construction industry alone cannot tell us whether residents are better off.",
+        "Pair the production figures with the value of assets lost, days spent without safe housing and services still disrupted. The extra information explains why a rise in measured activity can accompany a severe loss of welfare."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.7.8",
+    "question": "A firm imports a machine for RM8,000 and pays a local installer RM600. Both enter the installed investment value. What domestic contribution remains after accounting for imports?",
+    "answer": "RM600",
+    "other": "RM8,600",
+    "reason": "Investment includes RM8,600. Subtracting the RM8,000 imported machine leaves the domestic installation service, assuming it requires no further imports."
+  }
+}

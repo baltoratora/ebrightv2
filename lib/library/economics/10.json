@@ -1,0 +1,89 @@
+{
+  "id": "2.10",
+  "parts": [
+    {
+      "id": "2.10.2",
+      "title": "The passport of a circuit board",
+      "related": "4.6",
+      "prompt": "Which country would you name as the origin of a device with five production stages?",
+      "body": [
+        "A fictional electronics workshop in Penang receives sensors from abroad, mounts them on boards and sends the assemblies to a factory that makes kitchen appliances. Another firm designs the packaging and a distributor arranges delivery. The country printed beside the final assembly address tells only part of the story.",
+        "A global value chain divides production across locations. Design, fabrication, assembly, logistics and after-sales support can each generate income. Ownership of the brand, the location of the work and the destination of the goods can all differ.",
+        "Draw each stage on a separate card. Label the product crossing each border and the work performed before the next crossing. You now have two maps, one showing shipments and one showing contributions to production."
+      ]
+    },
+    {
+      "id": "2.10.3",
+      "title": "Who gives up less?",
+      "related": "2.23",
+      "prompt": "How could the faster workshop still gain from trading with the slower one?",
+      "body": [
+        "In one hour workshop A can make six cases or three boards. Workshop B can make four cases or one board. A has an absolute advantage in both activities because it can make more of either in the same time.",
+        "A board costs A two forgone cases. It costs B four. A has a comparative advantage in boards because its opportunity cost is lower. B gives up only a quarter of a board to make a case, compared with half a board at A.",
+        "If one board exchanges for three cases, A receives more cases than it gave up and B gives up fewer than it would sacrifice at home. Transport costs, different standards or delays could eat into that gain. The arithmetic shows room for exchange before those costs."
+      ]
+    },
+    {
+      "id": "2.10.4",
+      "title": "Trading tasks across borders",
+      "related": "2.18",
+      "prompt": "What capability would help an assembly workshop move into higher-value services?",
+      "body": [
+        "The World Bank’s World Development Report 2020 examined development through global value chains. One important implication is that a producer can join a stage of an international production process without building every capability needed to sell the finished product.",
+        "A workshop might begin by testing boards to a customer’s specifications. Over time it may learn to diagnose recurring faults and help redesign components. The change requires skills, equipment and a buyer willing to share information. A rising export total alone cannot establish that this learning occurred.",
+        "Look for changes in the tasks workers perform, the suppliers the workshop uses and the income retained locally. Also ask what happens if a major buyer changes the specification or moves a contract."
+      ]
+    },
+    {
+      "id": "2.10.5",
+      "title": "Count each border crossing",
+      "related": "2.7",
+      "prompt": "Why can recorded trade exceed the selling price of the finished product?",
+      "body": [
+        "A supplier ships parts worth RM400 to an assembly business abroad. The business adds testing and assembly work before exporting the finished unit to a third economy. The slider changes how much value the assembly stage adds.",
+        "At RM200 of additional work the finished shipment is worth RM600. Summing the two recorded exports gives RM1,000. The RM400 component is present in both shipments. Counting the contributions instead gives RM400 plus RM200.",
+        "Both totals answer useful questions. Freight operators care about goods moving through ports. Someone studying how much production took place at the assembly stage wants the value added there. Assume no other purchased inputs, taxes or margins in this example."
+      ]
+    },
+    {
+      "id": "2.10.6",
+      "title": "What the trade balance hides",
+      "related": "2.19",
+      "prompt": "How could two economies have identical trade balances and very different exposure to disruption?",
+      "body": [
+        "One economy exports RM100 million and imports RM90 million over a period. Another exports RM20 million and imports RM10 million. Both have a surplus of RM10 million. The first has a far larger volume of recorded transactions in money terms.",
+        "A trade balance subtracts imports from exports on a stated basis, such as goods and services. A measure of openness often adds them and compares the sum with GDP. Neither number tells us whether imports include an irreplaceable component.",
+        "Trace bilateral figures with care. A final assembly location may record a large export to the consumer’s country while purchasing components from several others. The balance between two partners can conceal the rest of the network."
+      ]
+    },
+    {
+      "id": "2.10.7",
+      "title": "Three suppliers, one fragile link",
+      "related": "4.16",
+      "prompt": "Which document would help you find a dependency shared by three separate suppliers?",
+      "body": [
+        "A manufacturer lists three suppliers for a small connector. Each runs a different warehouse and quotes a different price. All three buy a specialised coating from the same facility. A failure at that facility reaches the factory through every route.",
+        "Diversification depends on how failures are related. Separate warehouses can protect against a local fire while offering little protection against a shared upstream interruption. Ask about second-tier suppliers, transport routes, qualification times and available reserves.",
+        "Holding additional stock ties up space and funds. Qualifying a genuinely independent supplier may cost more per connector. Compare those costs with the output lost during a plausible interruption. The cheapest purchase order can be an expensive way to keep a line running."
+      ]
+    },
+    {
+      "id": "2.10.8",
+      "title": "Where the gains land",
+      "related": "2.17",
+      "prompt": "Which workers might face losses even if the economy gains from cheaper inputs?",
+      "body": [
+        "A cheaper imported component lets an appliance maker lower prices and increase sales. Households may gain from more affordable products. The local business that previously made the component may lose orders, and its workers may live far from the expanding factory.",
+        "The gain from exchange and the distribution of that gain require separate evidence. Measure price changes for customers, income changes across workplaces and how long displaced workers take to find other work. A new job elsewhere is more useful to someone who can reach it.",
+        "A claim about national benefit should identify which costs are temporary, which might persist and what assumptions are being made about people’s ability to move between jobs."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.10.8",
+    "question": "A workshop exports a device for RM900 after importing RM550 in components. With no other intermediate purchases, what value did it add locally?",
+    "answer": "RM350",
+    "other": "RM900",
+    "reason": "Subtract the imported inputs from the shipment value. RM900 records the outgoing goods, including work already done elsewhere."
+  }
+}

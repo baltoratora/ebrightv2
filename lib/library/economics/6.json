@@ -1,0 +1,89 @@
+{
+  "id": "2.6",
+  "parts": [
+    {
+      "id": "2.6.2",
+      "title": "Two desks, two decisions",
+      "related": "5.7",
+      "prompt": "Who would authorise a new school building, and who sets the policy rate?",
+      "body": [
+        "A school needs another block of classrooms. A budget allocation can pay a contractor to build it. A change in the central bank’s policy rate may affect the financing costs faced by many firms, including that contractor. Only the first decision specifies that classrooms should be built.",
+        "Fiscal policy works through public spending, taxation and transfers. Monetary policy works through central bank actions that influence financial conditions, spending and prices. Their effects can overlap even though the decisions are made through different institutions.",
+        "Trace the first transaction after each announcement. Does an agency place an order? Does a household receive a payment? Do short-term market rates change? The answer tells you where to look for the next effect."
+      ]
+    },
+    {
+      "id": "2.6.3",
+      "title": "Where the budget goes",
+      "related": "2.7",
+      "prompt": "Why could two programmes with the same cost generate different immediate demand?",
+      "body": [
+        "Suppose a council spends RM100,000 repairing roofs. A contractor receives an order for services. If the council instead transfers the same amount to residents, households decide how much to spend, save or use to repay existing obligations.",
+        "Public purchases enter expenditure on current output directly when the work is performed. A cash transfer redistributes purchasing power. Counting both the transfer and the goods later bought with it as new production would overstate output.",
+        "Some spending and revenue change without a new vote each time conditions shift. When taxable incomes fall, receipts from an income tax can fall too. Such automatic stabilisers can soften a decline in disposable income, depending on the design of the system."
+      ]
+    },
+    {
+      "id": "2.6.4",
+      "title": "Malaysia’s overnight rate",
+      "related": "2.4",
+      "prompt": "Why might a change in an overnight rate take months to affect a household?",
+      "body": [
+        "In April 2004 Bank Negara Malaysia announced a new interest rate framework that introduced the Overnight Policy Rate, or OPR, as the indicator of its monetary policy stance. The overnight market is where financial institutions manage very short-term funding needs.",
+        "A policy signal can influence short-term market rates and expectations about future funding costs. Banks then face decisions about pricing deposits and financing. Competition, risk, contract terms and the expected duration of the rate change can all affect the result.",
+        "A business considering new equipment may revise its plans as financing terms change. A household with an existing fixed payment may see little immediate difference. The OPR is a starting point for a transmission process. It does not specify the rate on every individual agreement."
+      ]
+    },
+    {
+      "id": "2.6.5",
+      "title": "Follow a transfer through two rounds",
+      "related": "2.1",
+      "prompt": "Which part of the transfer is counted as new local spending in the first round?",
+      "body": [
+        "Imagine 100 households each receive RM200. Together they receive RM20,000. Set the fraction spent immediately on locally produced goods and services. The remainder might be saved, spent elsewhere or used to reduce a balance owed.",
+        "Assume recipients of that first round of local purchases then spend half their additional income locally. At a household spending fraction of 60%, the first round is RM12,000 and the second is RM6,000. The transfer itself stays outside the total of purchases.",
+        "The model stops there. It treats each local sale as additional income and assumes enough capacity to meet orders. If a shop has to turn away ordinary customers to serve the extra ones, the increase in total activity will be smaller."
+      ]
+    },
+    {
+      "id": "2.6.6",
+      "title": "Why timing can reverse the result",
+      "related": "2.8",
+      "prompt": "Which date would you use to decide when a construction programme affected demand?",
+      "body": [
+        "A project can be announced in January, tendered in May, started in August and paid for the following year. A local supplier may recruit staff on receiving the order. The announcement date alone is a poor description of when resources are used.",
+        "Monetary decisions also reach the economy unevenly. Financial prices may respond to an expected change before a meeting. Investment and hiring often involve longer commitments. A rate change can affect a future expansion plan long before it affects the number of workers on site.",
+        "Draw separate dates for the signal, the commitment, the work and the payment. Different outcomes belong beside different dates. A budget designed during a downturn can reach its busiest stage when the economy is already recovering."
+      ]
+    },
+    {
+      "id": "2.6.7",
+      "title": "A supply shock complicates the choice",
+      "related": "2.3",
+      "prompt": "Why might extra spending raise prices more than output after a flood?",
+      "body": [
+        "A flood closes a road to a farming district. Vegetables become scarce in town. Helping households pay for food may protect access for those facing hardship. Additional purchasing power cannot by itself restore the road or replace the missing deliveries.",
+        "Repairs address supply more directly, though construction takes time. Tighter monetary conditions could restrain wider spending pressures while doing little to shorten the journey. Policymakers face a trade-off if the disruption has already reduced production.",
+        "Separate the immediate goal of protecting vulnerable households from the longer goal of stabilising prices across the economy. A targeted payment, an infrastructure project and a change in financial conditions reach different people at different times."
+      ]
+    },
+    {
+      "id": "2.6.8",
+      "title": "Reading a policy headline",
+      "related": "1.6",
+      "prompt": "Why might weak growth follow a policy that successfully softened a downturn?",
+      "body": [
+        "A headline says growth slowed after a policy rate cut. That sequence is consistent with several accounts. The central bank may have anticipated weak growth and acted early. The slowdown could have been even larger without the change.",
+        "Researchers try to identify the unexpected part of a policy decision and examine what else was happening. A new announcement may also reveal information about the central bank’s economic outlook. That information can move expectations independently of the rate itself.",
+        "When reading a claim about policy success, ask what outcome was targeted, when an effect was expected and what comparison represents the path without intervention. A single observation after a decision rarely answers all three."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.6.8",
+    "question": "A government pays RM1,000 to a household that buys RM600 of newly produced local services and saves the rest. How much new production is directly represented by those purchases?",
+    "answer": "RM600",
+    "other": "RM1,600",
+    "reason": "The transfer changes who holds the money. The RM600 purchase pays for a newly produced service. Adding the transfer again would count a payment with no separate output."
+  }
+}

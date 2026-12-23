@@ -1,0 +1,89 @@
+{
+  "id": "2.23",
+  "parts": [
+    {
+      "id": "2.23.2",
+      "title": "A room nobody pays for",
+      "related": "2.4",
+      "prompt": "What is scarce when an empty room is available every morning?",
+      "body": [
+        "A campus offers its rehearsal room free of charge. Three groups all want Thursday evening. The room stands empty most mornings, but almost every member has class then. The scarce resource is a suitable room at a time when the group can attend.",
+        "Scarcity arises because available resources cannot satisfy all the uses people value. A shortage has a narrower meaning in a market. At a particular price, the quantity people want exceeds the quantity offered. A change in price might clear a shortage while the underlying scarcity remains.",
+        "Write down which resource is limited, when it is needed and which alternatives are feasible. A count of empty rooms across the week can hide a very specific constraint on evening access."
+      ]
+    },
+    {
+      "id": "2.23.3",
+      "title": "The boundary of what is possible",
+      "related": "2.7",
+      "prompt": "Which changes would let a workshop produce more of one good without giving up another?",
+      "body": [
+        "A workshop has ten available labour hours. A poster takes one hour and a bound programme takes two. If everyone can perform both tasks equally well, the workshop can finish ten posters, five programmes or a combination such as six posters and two programmes.",
+        "A production possibilities frontier traces the maximum feasible combinations with current resources and methods. On this simple frontier, one extra programme costs two posters. A point inside it might indicate spare time, a broken machine or a task omitted from the diagram.",
+        "A faster binding tool expands what can be made. Moving workers from posters to binding moves production along the existing boundary. The distinction helps explain why reallocating resources and improving productivity are different sources of change."
+      ]
+    },
+    {
+      "id": "2.23.4",
+      "title": "Matching people to scarce places",
+      "related": "5.11",
+      "prompt": "Why can assigning available seats still leave some families and schools dissatisfied?",
+      "body": [
+        "Alvin Roth’s 2012 economics prize lecture described the design of matching markets, including school assignment. In these settings a price alone may be unavailable or inappropriate. People rank places, institutions have priorities and each place has limited capacity.",
+        "A matching is stable in a basic school assignment model when no student prefers a school that could accept them under its priorities in place of a lower-priority student or into a vacant seat. This idea builds on work by David Gale and Lloyd Shapley.",
+        "Stability takes the specified priorities as given. A community may still argue over those priorities, the information supplied to families or the distribution of school quality. A mechanism can implement a rule consistently while leaving the fairness of the rule open for debate."
+      ]
+    },
+    {
+      "id": "2.23.5",
+      "title": "Allocate ten hours",
+      "related": "2.10",
+      "prompt": "Which combinations use every hour, and which leave an hour unused?",
+      "body": [
+        "Choose how many posters the workshop should make. The remaining hours go to as many whole programmes as possible. With six posters, four hours remain, enough for two programmes. With seven posters only one programme fits and one hour is left.",
+        "Switch on the faster binding tool. A programme now takes one hour. Look at the combinations available for the same poster target. The maximum poster count stays at ten because the tool only helps with binding.",
+        "The straight boundary represents what would be possible if production could be divided continuously. The selected point counts whole items. A point slightly inside the boundary may reflect the need to finish an entire programme rather than careless use of resources."
+      ]
+    },
+    {
+      "id": "2.23.6",
+      "title": "Queues, lotteries and priorities",
+      "related": "5.6",
+      "prompt": "Who has an advantage when a booking link opens at exactly nine in the morning?",
+      "body": [
+        "A first-come rule gives people a clear procedure, yet the effective cost includes being free at the right time and having a reliable connection. A lottery gives eligible applicants an equal chance if each has one entry. A priority rule can favour groups facing an imminent performance.",
+        "Each rule uses different information. A lottery needs a trustworthy list of applicants. A priority system needs evidence about deadlines and a way to handle ties. A fee raises funds and can deter speculative bookings, while excluding groups with limited budgets.",
+        "Compare who receives the room, how much time applicants spend trying and how often a confirmed booking goes unused. A rule that appears fair at registration can produce a poor result if releasing an unwanted slot is difficult."
+      ]
+    },
+    {
+      "id": "2.23.7",
+      "title": "When the apparent constraint moves",
+      "related": "8.3",
+      "prompt": "How could giving a theatre a second stage leave the number of performances unchanged?",
+      "body": [
+        "A theatre has one stage, one lighting technician and one portable sound desk. A new stage opens. Two groups can rehearse silently at once, but a full evening performance still requires the technician and the desk.",
+        "A bottleneck is the constraint currently limiting an outcome. Adding more of another resource can be useful for other purposes without changing that outcome. Once a second technician is trained, sound equipment may become the next binding constraint.",
+        "List the resources required at the same time. Test what happens when each is increased separately, then together. A shared timetable can sometimes release capacity without a purchase. Staggered sound checks might allow a single technician to support two rehearsals even when simultaneous performances remain impossible."
+      ]
+    },
+    {
+      "id": "2.23.8",
+      "title": "The cost of keeping options open",
+      "related": "B2.1",
+      "prompt": "When would it be reasonable to leave a valuable evening slot unassigned?",
+      "body": [
+        "The campus now has one rehearsal room and two available evenings. Booking both immediately makes the timetable look efficient. Holding one for a day allows time to learn whether a visiting group has lost its venue. An unused slot can have value when future needs are uncertain.",
+        "Compare the benefit of a guaranteed rehearsal now with the chance that a more urgent need will appear later. A deadline for releasing the reserved slot reduces the risk of wasting it. A waiting list makes late allocation easier.",
+        "Return to the first question in this volume. An individual group has a reason to reserve as much time as possible. If every group does so, the shared calendar becomes unreliable. Scarcity connects individual decisions, the rules people choose and the outcomes they produce together."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.23.8",
+    "question": "With ten hours, each poster taking one hour and each programme two, which combination is feasible?",
+    "answer": "Four posters and three programmes",
+    "other": "Five posters and three programmes",
+    "reason": "Four plus twice three uses exactly ten hours. The other combination requires eleven. The limit concerns the mix of outputs as well as their total number."
+  }
+}

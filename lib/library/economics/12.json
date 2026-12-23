@@ -1,0 +1,89 @@
+{
+  "id": "2.12",
+  "parts": [
+    {
+      "id": "2.12.2",
+      "title": "A hall full of empty tables",
+      "related": "2.8",
+      "prompt": "What would you expect to see if the problem were a lack of cooks rather than customers?",
+      "body": [
+        "Three restaurants shorten their opening hours. Their kitchens can produce more meals, several trained cooks are available and food deliveries are regular. Owners report few bookings. A fourth restaurant has a full waiting list but cannot replace a broken oven.",
+        "The first three businesses point to a possible spending constraint. The fourth faces a production constraint. A voucher campaign could fill empty tables where capacity is available. Sending more customers to the fourth door might lengthen its waiting list.",
+        "Disputes between economic schools often turn on questions like these at a larger scale. What keeps output below its potential? How quickly can wages and prices respond? Which adjustments are feasible over the period we care about?"
+      ]
+    },
+    {
+      "id": "2.12.3",
+      "title": "The case for adjustment",
+      "related": "2.5",
+      "prompt": "Which price would need to change to attract resources into an expanding industry?",
+      "body": [
+        "A classical line of reasoning emphasises how prices, wages and returns guide resources among uses. If customers want more repairs and fewer new appliances, repair businesses may earn more, attract workers and invest in training. Over time productive possibilities depend on skills, equipment and technology.",
+        "In a simplified flexible-price model, a fall in demand for one service can release resources to produce something else. Falling prices may attract buyers. Changes in financing conditions can connect saving with investment. Each adjustment requires assumptions about information, mobility and available opportunities.",
+        "Classical writers differed among themselves. Modern neoclassical models also differ from those early accounts. The useful exercise is to make the adjustment process explicit. A tailor losing orders today may need months of training before a repair shop can employ them."
+      ]
+    },
+    {
+      "id": "2.12.4",
+      "title": "The Depression as a test",
+      "related": "3.14",
+      "prompt": "Why is prolonged unemployment hard to explain using a story about one declining trade?",
+      "body": [
+        "The US economic contraction that began in 1929 developed into the Great Depression. Bank failures, falling incomes and collapsing activity forced economists to ask how a system with people willing to work and machinery available could remain depressed for so long.",
+        "A Keynesian account focuses on effective demand. A business hires workers when it expects customers for their output. If many businesses cut pay or jobs at once, household purchases can fall and weaken the very sales on which new hiring depends.",
+        "Banking distress and monetary contraction are important parts of the historical record too. A collapse in lending can restrict production and purchases simultaneously. The episode gives several mechanisms to investigate, and its severity cannot be assigned to one equation by looking at unemployment alone."
+      ]
+    },
+    {
+      "id": "2.12.5",
+      "title": "Add orders to a limited kitchen",
+      "related": "2.6",
+      "prompt": "At what point do extra orders stop producing extra meals today?",
+      "body": [
+        "A dining hall can serve 100 meals during one lunch period. It expects 65 ordinary orders. A conference organiser considers booking extra meals. Prices, workers and kitchen equipment are fixed during this short period.",
+        "Add the conference orders below. The first 35 can use spare capacity. Once the kitchen reaches 100, additional requests become unmet orders. There is no price adjustment or second sitting in this deliberately short experiment.",
+        "Imagine a month’s notice instead. The hall might rent equipment or hire another cook. What looked like an unmovable supply limit becomes a decision about investment. The impact of demand depends on how much adjustment time is available."
+      ]
+    },
+    {
+      "id": "2.12.6",
+      "title": "Why a price can stay put",
+      "related": "1.19",
+      "prompt": "Which costs might make a restaurant reluctant to change its menu every week?",
+      "body": [
+        "A restaurant has agreed prices for a semester of student meals. The landlord expects fixed monthly rent. Staff have arranged their budgets around agreed wages. Changing all these terms takes time even if the owner knows bookings have weakened.",
+        "Price or wage rigidity describes a slow response to changing conditions. Contracts are one source. Customer expectations, the effort of updating catalogues and the risk of losing experienced staff are others. Firms may adjust hours or quantities first.",
+        "A lower price could attract people away from the café next door. If every café cuts prices and staff income also falls, the effect on total spending is harder to determine. A strategy that works for one firm need not resolve an economy-wide shortfall."
+      ]
+    },
+    {
+      "id": "2.12.7",
+      "title": "Different horizons on the same diagram",
+      "related": "2.7",
+      "prompt": "Why could stronger spending raise output this year and mostly prices several years later?",
+      "body": [
+        "Imagine a graph with total real output along the bottom and an overall price index on the side. A short-run supply relationship describes how much firms are willing and able to produce under existing costs and commitments. Aggregate demand describes planned purchases at different price levels.",
+        "When plenty of capacity is idle, extra spending can bring people back to work. Near capacity, firms compete for scarce inputs and extra spending can put greater pressure on prices. Productive capacity itself can change with investment, training and technology.",
+        "The two perspectives draw attention to different mechanisms. A short-run spending problem can have long consequences if businesses cancel investment or workers lose skills. A long-run capacity limit can shape how much a short-run intervention achieves."
+      ]
+    },
+    {
+      "id": "2.12.8",
+      "title": "Ask for a prediction",
+      "related": "1.16",
+      "prompt": "What observation would make you switch from a demand explanation to a capacity explanation?",
+      "body": [
+        "A town wants to revive its restaurants. Before choosing a response, collect bookings, vacant shifts, supplier delays, rejected orders and recent menu prices. Speak to businesses that closed as well as those still trading. Survivors alone may give a misleading picture.",
+        "Under a spending constraint, extra bookings should put available equipment and staff back to use fairly quickly. Under a bottleneck, the same bookings may increase waiting times or overtime costs. Specify a period over which the comparison makes sense.",
+        "A good explanation can survive a change in vocabulary. Ask each proposed account to identify what is scarce, what can adjust and which observation would count against it. Those answers make a disagreement about theory useful for a real decision."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.12.8",
+    "question": "An order arrives for 30 meals when an otherwise fully booked kitchen has only ten slots left. With fixed capacity and no displaced bookings, how much can output rise today?",
+    "answer": "Ten meals",
+    "other": "Thirty meals",
+    "reason": "Only ten unused slots remain. The full demand increase could affect future investment, but today’s additional production is limited to ten meals."
+  }
+}

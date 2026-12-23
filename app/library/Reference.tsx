@@ -6,7 +6,7 @@ import {
   volumes,
   findPage,
 } from "@/lib/library/catalogue";
-import { ResearchTimeline } from "./Psychology";
+import { ResearchTimeline } from "./Research";
 import { Rows } from "./shared";
 export const referenceTabs = {
   glossary: "Glossary",
@@ -70,7 +70,7 @@ export function Reference({ route }: { route: string }) {
                 </a>
               </h3>
               <p>{v.note}</p>
-              {v.id === "1.0" && <ResearchTimeline />}
+              <ResearchTimeline volume={v.id} />
               {v.sources.map(([title, url]) => (
                 <a
                   className="source"

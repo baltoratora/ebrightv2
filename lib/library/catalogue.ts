@@ -1,5 +1,6 @@
 import { books } from "./books";
 import { features } from "./sections";
+import { economicsTerms } from "./economics/terms";
 import { psychologyTerms } from "./psychology/terms";
 import topics from "./topics.json";
 
@@ -196,23 +197,31 @@ export const volumes = subjects.map((subject, i) => ({
   topics: topics.filter((t) => t.id.startsWith(i + 1 + ".")),
 }));
 export type Volume = (typeof volumes)[number];
-export const glossary = [...topics, ...psychologyTerms].sort((a, b) =>
-  a.term.localeCompare(b.term, "en"),
+export const glossary = [...topics, ...psychologyTerms, ...economicsTerms].sort(
+  (a, b) => a.term.localeCompare(b.term, "en"),
 );
 
 export const shortForms = [
   ["AI", "Artificial intelligence", "8.4"],
+  ["BNM", "Bank Negara Malaysia", "2.6.4"],
   ["BCE", "Before Common Era", "3.7"],
   ["CE", "Common Era", "3.7"],
+  ["CPI", "Consumer Price Index", "2.3.4"],
+  ["DOSM", "Department of Statistics Malaysia", "2.20.4"],
   ["DNA", "Deoxyribonucleic acid", "7.1"],
   ["GDP", "Gross domestic product", "2.7"],
+  ["HDI", "Human Development Index", "2.18.4"],
   ["HCI", "Human–computer interaction", "8.12"],
+  ["ILO", "International Labour Organization", "2.20.4"],
   ["IMF", "International Monetary Fund", "4.4"],
   ["IT", "Information technology", "8.0"],
   ["MRI", "Magnetic resonance imaging", "1.2.4"],
   ["kWh", "Kilowatt-hour", "1.15.5"],
   ["ML", "Machine learning", "8.5"],
   ["NATO", "North Atlantic Treaty Organization", "4.8"],
+  ["NBER", "National Bureau of Economic Research", "2.8.4"],
+  ["OPR", "Overnight Policy Rate", "2.6.4"],
+  ["PPP", "Purchasing power parity", "2.16.4"],
   ["OPEC", "Organization of the Petroleum Exporting Countries", "4.10"],
   ["RM", "Malaysian ringgit", "2.16"],
   ["UN", "United Nations", "4.4"],
@@ -221,8 +230,11 @@ export const shortForms = [
     "United Nations Educational, Scientific and Cultural Organization",
     "4.20",
   ],
+  ["UNDP", "United Nations Development Programme", "2.18.4"],
   ["WTO", "World Trade Organization", "4.4"],
-].map(([term, definition, id]) => ({ term, definition, id }));
+]
+  .map(([term, definition, id]) => ({ term, definition, id }))
+  .sort((a, b) => a.term.localeCompare(b.term, "en"));
 
 export const trails = [
   {
@@ -291,7 +303,7 @@ export function searchLibrary(query: string) {
     return results.filter((r) => r.id === qId || r.id.startsWith(prefix));
   }
   results.push(
-    ...[...shortForms, ...psychologyTerms].map((s) => ({
+    ...[...shortForms, ...psychologyTerms, ...economicsTerms].map((s) => ({
       id: s.id,
       title: s.term,
       detail: s.definition,

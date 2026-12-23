@@ -1,0 +1,89 @@
+{
+  "id": "2.16",
+  "parts": [
+    {
+      "id": "2.16.2",
+      "title": "The same salary in two towns",
+      "related": "2.9",
+      "prompt": "What expense might reverse your ranking of two otherwise similar job offers?",
+      "body": [
+        "One employer offers RM3,000 a month near a railway station. Another offers RM3,300 in a town where the available room is more expensive and the commute requires a car. The second offer pays 10% more in money terms. Which leaves more room for the rest of life?",
+        "Purchasing power describes the goods and services an amount of money can command. A comparison needs both an amount and a set of prices. Begin with a basket that has a clear purpose, such as a month of housing, food and transport of comparable quality.",
+        "A job near family might also change unpaid travel or care time. Keep those differences visible alongside the money comparison. Trying to put them into a single price can hide the assumption that matters most."
+      ]
+    },
+    {
+      "id": "2.16.3",
+      "title": "Deflating a pay packet",
+      "related": "2.3",
+      "prompt": "When does a 5% rise in pay leave real purchasing power unchanged?",
+      "body": [
+        "A worker earns RM2,000 when an index of prices is 100. Later the worker earns RM2,100 when the same index is 105. Divide the new pay by 1.05 to express it in the earlier period’s purchasing power. The result is RM2,000.",
+        "Economists call this adjustment deflating a nominal amount. If an index uses a base of 100, multiply the nominal amount by 100 divided by the index. To compare two arbitrary dates, multiply by the ratio of the earlier index to the later one.",
+        "Use a price measure relevant to the comparison. A construction cost index might help price a building contract. A household trying to compare grocery budgets needs prices closer to the products it buys."
+      ]
+    },
+    {
+      "id": "2.16.4",
+      "title": "A shared measuring stick across countries",
+      "related": "2.19",
+      "prompt": "Why might a haircut cost very different amounts after conversion at market exchange rates?",
+      "body": [
+        "The World Bank’s International Comparison Program collects comparable price information across economies. Its results for the 2021 reference year, released in 2024, provide purchasing power parities, often abbreviated PPPs. These conversion factors help compare the volume of goods and services represented by spending in different currencies.",
+        "A haircut requires local time and space. It cannot generally be shipped from a cheaper country to a customer abroad. Its price may differ considerably across locations even where the same imported device costs a similar amount after currency conversion.",
+        "A PPP for total GDP covers a much broader mix of expenditure than one for household consumption. Pick the comparison that fits the question. A travelling student still needs the exchange rate actually available for exchanging money and prices in the places they will visit."
+      ]
+    },
+    {
+      "id": "2.16.5",
+      "title": "Can pay keep up?",
+      "related": "2.4",
+      "prompt": "What price increase exactly cancels a 6% rise in money income?",
+      "body": [
+        "Start with monthly pay of RM3,000 and a reference basket costing RM100. Next year pay rises 6% to RM3,180. Move the basket’s price change and watch how many baskets the new income buys.",
+        "At a 6% price increase the count remains 30. At 10% the count drops below 29 even though money income has risen by RM180. The change in purchasing power comes from dividing the pay growth factor by the price growth factor.",
+        "The basket is divisible in this exercise. If you need whole monthly passes or complete sacks of rice, round down when counting what you can purchase and record any cash left over. A fractional result is still useful for comparing buying power."
+      ]
+    },
+    {
+      "id": "2.16.6",
+      "title": "Unit prices and shrinking packs",
+      "related": "2.21",
+      "prompt": "Which comparison would expose a price increase disguised as a smaller package?",
+      "body": [
+        "A shop sells 500 g of coffee for RM20. A redesigned pack costs RM19 and contains 450 g. The sticker price suggests a saving. Divide the price by the weight and multiply by 100 to compare identical amounts.",
+        "The first pack costs RM4 per 100 g. The second costs about RM4.22. At a fixed consumption rate the smaller pack will run out sooner. A shopper looking only at today’s receipt may miss the increase.",
+        "A larger package can still be a poor choice if the contents spoil, storage is limited or paying for it would crowd out something essential. Compare the cost of the amount you can actually use. Unit prices clarify a trade-off without deciding it for every household."
+      ]
+    },
+    {
+      "id": "2.16.7",
+      "title": "Indexing a payment",
+      "related": "2.6",
+      "prompt": "Who carries the cost of an unexpected price rise between adjustment dates?",
+      "body": [
+        "A study allowance is revised each January using last year’s measured inflation. When prices rise sharply in February, recipients face higher costs for almost a year before the next revision. Even a full annual adjustment can leave a gap during the year.",
+        "Indexation links a money amount to an observable measure. The index chosen, the adjustment date, any ceiling and the treatment of price declines all matter. Two agreements described as inflation-linked can deliver different purchasing power over the same period.",
+        "A student paying rent near campus may face a different mix of increases from the general population. Check whether the programme aims to preserve an average purchasing standard or cover a set of specific expenses."
+      ]
+    },
+    {
+      "id": "2.16.8",
+      "title": "A comparison you can audit",
+      "related": "8.9",
+      "prompt": "Which single assumption would be most useful to change before trusting your result?",
+      "body": [
+        "Return to the two job offers. Price the same set of essential purchases in both towns and keep a separate list of one-off costs such as deposits. A refundable deposit ties up cash even when it is eventually returned.",
+        "Calculate what remains under a low and a high estimate of transport costs. If the ranking changes within a realistic range, better information about the commute is valuable. If the ranking stays the same, investigate the next largest uncertainty.",
+        "A transparent comparison tells the reader which prices were used, where they came from and when they were observed. Two people can reasonably reach different choices because the baskets that fit their lives differ."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.16.8",
+    "question": "Income rises 10% while a fixed basket rises 10%. How does the number of baskets affordable change?",
+    "answer": "It stays the same",
+    "other": "It rises by 10%",
+    "reason": "Both the numerator and denominator are multiplied by 1.10. The factors cancel, leaving the original number of baskets."
+  }
+}
