@@ -1,0 +1,112 @@
+{
+  "id": "1.7",
+  "parts": [
+    {
+      "id": "1.7.2",
+      "title": "The vote that looked unanimous",
+      "related": "5.11",
+      "prompt": "What would you need to know before calling a unanimous decision a success?",
+      "body": [
+        "Seven students have twenty minutes to choose a venue for a debate. The chair names the grand hall first. Two friends nod. Everyone else agrees. By the door, someone finally asks whether anybody checked the date of the hall’s renovation.",
+        "A public decision and a distribution of private beliefs are two different things. The people who nodded may have known the hall well. The quiet members may have assumed the others had checked the booking. One member might have known about the renovation but feared delaying a decision everyone seemed happy with.",
+        "Conformity describes a change towards a group’s apparent position. A unanimous vote alone cannot establish that anyone changed. We need a comparison with what people thought or would have done before they heard the group. The missing comparison is a recurring problem in the study of collective decisions."
+      ]
+    },
+    {
+      "id": "1.7.3",
+      "title": "Two routes to the same answer",
+      "related": "1.8",
+      "prompt": "How would you tell whether a person accepted an argument or wanted to avoid an awkward moment?",
+      "body": [
+        "You see experienced hikers stop at a fork. All of them point left. Your map is unclear and you take the left trail. Their experience gives you a reason to update your own judgement. This is informational influence.",
+        "Now imagine you know the left trail makes a longer loop. Everyone else seems keen and you do not want to be the only person asking to turn back. You follow. This time a possible social cost carries more weight. Researchers use the term normative influence for pressures involving acceptance and approval.",
+        "The two motives can coexist. A newcomer can trust the group and worry about fitting in. Asking for a private answer later gives a clue about what persisted. It still cannot fully reconstruct the person’s reasoning at the fork."
+      ]
+    },
+    {
+      "id": "1.7.4",
+      "title": "When everyone else names a different line",
+      "related": "1.20",
+      "prompt": "Why would a researcher deliberately choose a task with a fairly obvious answer?",
+      "body": [
+        "Solomon Asch studied what people would do when a unanimous majority contradicted their own judgement. In the classic line task, a participant compared a standard line with several candidates. Others in the room had been instructed to give particular answers. On selected trials they publicly chose an incorrect match.",
+        "The visual comparison was usually straightforward when made independently. That made it possible to examine what changed when a conflicting answer came from a group. Some participants went along on some trials. Many responses remained independent, a part of the results that disappears in retellings where everybody follows the crowd.",
+        "Asch’s 1956 account examined independence as well as conformity. An important variation involved the presence of a dissenting voice. Once unanimity breaks, the participant faces a different social situation. Speaking up no longer means being the only person to question the majority."
+      ]
+    },
+    {
+      "id": "1.7.5",
+      "title": "The information hidden in a show of hands",
+      "related": "8.9",
+      "prompt": "How many members changed their votes, and how much can you infer about why?",
+      "body": [
+        "At the debate meeting, imagine collecting private choices before the chair speaks. Keep the options and voters fixed. After discussion, record the public vote. The figures below are hypothetical.",
+        "The first count reveals that the eventual winner began with a minority. The second tells you that at least some people changed their expressed positions. Neither count records whether the chair supplied new information, whether the alternatives were discussed fairly or whether a member felt free to object.",
+        "One useful addition is a short private reason attached to each initial choice. After the meeting, ask which reasons were considered. If the grand hall really was available, an updated booking record could give everyone a good reason to agree. The same final vote would then tell a different story."
+      ]
+    },
+    {
+      "id": "1.7.6",
+      "title": "What makes groupthink a harder claim",
+      "related": "5.14",
+      "prompt": "Could a group reach a bad outcome after a careful discussion?",
+      "body": [
+        "Groupthink is a proposed account of how a group’s pursuit of agreement can undermine critical examination. It concerns the way a decision is made. Private doubts may stay unspoken, outside warnings may be dismissed and silence may be taken as proof of consensus.",
+        "A close friendship among members is not enough to establish the pattern. A 1994 analysis of group cohesion and decision quality found that the relationship depended on other features, including directive leadership. Friends may also know each other well enough to disagree comfortably.",
+        "It is easy to start with a failure and reconstruct a story that makes it look inevitable. A better investigation collects meeting records, discarded options and warnings available before the result was known. Compare the same group’s successful decisions too. If the alleged warning signs appear just as often there, the explanation needs work."
+      ]
+    },
+    {
+      "id": "1.7.7",
+      "title": "A meeting that can use disagreement",
+      "related": "B1.6",
+      "prompt": "Which part of this meeting design protects a viewpoint that only one member holds?",
+      "body": [
+        "Give everyone two minutes to write one preferred venue, one worry and the evidence that could settle it. Read the concerns before revealing how many people chose each venue. The order matters. It gives the renovation warning a chance to be checked before the hall becomes the public favourite.",
+        "Next assign someone to verify each disputed fact. A member who favours the hall can check the booking. A member who favours the theatre can check the sound system. Both return with evidence that could change their own position.",
+        "A final private vote can then record the decision. Keep a note of unresolved risks and the point at which the group would reopen the question. This method costs time. A small routine choice may need little more than a quick check, while a non-refundable booking makes the extra minutes easier to justify."
+      ]
+    },
+    {
+      "id": "1.7.8",
+      "title": "The dissent that improved a good plan",
+      "related": "1.10",
+      "prompt": "Which evidence would make you less confident that pressure drove the final vote?",
+      "body": [
+        "Suppose the hall is available after all. The member who raised the renovation question was mistaken about the dates. Was the intervention a waste of time?",
+        "A dissenting claim can be wrong about a fact and still improve the process. The group now has confirmation of a detail on which the entire plan depends. What matters for future meetings is how members responded to the mistaken warning. Public embarrassment might teach people to stay quiet until they are absolutely certain, precisely when early warnings lose much of their value.",
+        "Write two possible minutes for the meeting. One records only the vote. The other records the uncertainty, the document checked and why the alternative was rejected. Which account would let a new chair understand the decision next year?"
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Votes among seven members",
+    "left": "Grand hall",
+    "right": "Small theatre",
+    "states": [
+      {
+        "name": "Private first choices",
+        "left": 3,
+        "right": 4,
+        "text": "The theatre leads by one vote. No information about confidence or reasons appears in this count.",
+        "max": 7,
+        "unit": ""
+      },
+      {
+        "name": "Public final choices",
+        "left": 7,
+        "right": 0,
+        "text": "Four people who initially chose the theatre now publicly choose the hall. The change is observable. The motives still require evidence.",
+        "max": 7,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.7.8",
+    "question": "Everyone switched after seeing a dated letter confirming only the hall was available. Which explanation has the strongest direct support?",
+    "answer": "Members received new relevant evidence",
+    "other": "Every member privately preferred the unavailable theatre and feared exclusion",
+    "reason": "The letter changes what is feasible. Social pressure remains possible, but unanimity following a useful correction cannot establish it by itself."
+  }
+}

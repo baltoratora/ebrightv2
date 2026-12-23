@@ -1,0 +1,112 @@
+{
+  "id": "1.17",
+  "parts": [
+    {
+      "id": "1.17.2",
+      "title": "When an action stops making a difference",
+      "related": "1.19",
+      "prompt": "What would make stopping a reasonable response to an unresponsive system?",
+      "body": [
+        "A puzzle app offers a hint button. Sometimes a clue appears immediately after a tap. Other times it appears while the player is doing nothing. After ten minutes the player puts the phone down and waits for clues. A developer watching only the last minute might conclude that the player lacks curiosity.",
+        "Research on learned helplessness grew from a question about the effects of experiencing events one cannot control. Could that history affect attempts to act later, even in a new situation where action would work? Distinguishing the old situation from the new one is essential.",
+        "Waiting could be an efficient response if tapping has no effect. The interesting problem arises after the developer repairs the button. How will the player discover the repair if experience has already supplied good reasons to stop testing it?"
+      ]
+    },
+    {
+      "id": "1.17.3",
+      "title": "Control is a comparison",
+      "related": "1.12",
+      "prompt": "What would happen without the action you think produced a result?",
+      "body": [
+        "Suppose a clue follows eight out of ten taps. At first glance the button looks excellent. Now learn that clues also appear in eight out of ten comparable intervals without a tap. The high success rate tells us that clues are frequent. It offers little evidence that tapping changes their arrival.",
+        "A simple measure of contingency compares the probability of an outcome when an action occurs with its probability when the action is absent. The difference can be positive, zero or negative. The intervals must be comparable. If players tap only on the hardest puzzles, difficulty could obscure a genuinely useful effect.",
+        "Control and predictability can come apart. A clue that arrives exactly every minute is predictable even if nothing can bring it sooner. An action that raises a chance from one in ten to six in ten offers substantial influence while leaving the next outcome uncertain."
+      ]
+    },
+    {
+      "id": "1.17.4",
+      "title": "A theory revised after fifty years",
+      "related": "7.3",
+      "prompt": "Which part of the original explanation changed when researchers examined control more closely?",
+      "body": [
+        "Early experiments found that animals exposed to unavoidable aversive events could later have difficulty learning an effective escape response. An influential interpretation held that they had learned that their actions were ineffective. Human research, including work by Donald Hiroto and Martin Seligman in 1975, also examined how experience with uncontrollable tasks could carry over to later tasks.",
+        "In a 2016 review, Steven Maier and Martin Seligman reconsidered the animal evidence in light of research on neural circuits. In their revised account, passivity during prolonged aversive stimulation could arise by default. Learning that an action provides control could instead engage processes that protect against later passivity.",
+        "This change matters because two accounts can predict similar outward behaviour while locating the learning in different experiences. The circuit evidence came largely from animal studies. It does not establish why any particular person feels discouraged or how they should be treated."
+      ]
+    },
+    {
+      "id": "1.17.5",
+      "title": "Two versions of a hint button",
+      "related": "8.12",
+      "prompt": "Which comparison would you show a player who thinks the repair changed nothing?",
+      "body": [
+        "The developer builds a harmless simulation. On randomly selected rounds a test script taps once. On the remaining rounds it waits. In both cases it records whether a hint appears within five seconds. Each version uses the same mix of puzzles and equal numbers of tap and wait rounds.",
+        "Switch between versions. Notice that the probability of a hint after a tap stays exactly the same. What changes is how often a clue arrives on its own. Subtract the waiting percentage from the tapping percentage to find the added chance associated with the action.",
+        "A real product evaluation would also ask whether the new button makes the game better. Reducing free hints can increase the advantage of tapping while leaving some players worse off. Greater control and a better overall experience are separate design goals."
+      ]
+    },
+    {
+      "id": "1.17.6",
+      "title": "Why a lesson might travel",
+      "related": "1.2",
+      "prompt": "What cue would help you realise that a new rule applies?",
+      "body": [
+        "After weeks using a form that discards every attachment, a student starts bringing printed documents to the office. A second department adopts a different system with the same colours, layout and button labels. The student brings paper there too.",
+        "Generalisation describes a response learned in one setting extending to another. Shared features can make an earlier expectation a reasonable starting point. The cost of testing matters as well. If a failed upload risks missing a deadline, carrying a paper copy may remain sensible even after the website improves.",
+        "A small test upload with an immediate, verifiable receipt gives the student information at low cost. A message saying “Try harder” supplies no evidence about the connection between uploading and delivery. The important change is whether the user can safely observe what the system now does."
+      ]
+    },
+    {
+      "id": "1.17.7",
+      "title": "Looking for the actual barrier",
+      "related": "5.16",
+      "prompt": "Which obstacle could make a working service unusable for one person?",
+      "body": [
+        "A community centre offers an online room booking system. Several groups have stopped submitting requests. An organiser wonders whether repeated rejection discouraged them. One group reports that the form closes at noon while its volunteers are at work. Another cannot provide a required registration number.",
+        "A person can understand a process perfectly and still lack an available action that produces the desired result. Begin by checking the practical route through the system. Who is eligible? When can they act? What does an unsuccessful response reveal? Are suitable rooms available at all?",
+        "If the centre extends its hours, track whether previously excluded groups can now complete the form and obtain a room. Counting attempts alone can reward a frustrating process that requires people to try repeatedly. A fair evaluation includes what they were trying to accomplish."
+      ]
+    },
+    {
+      "id": "1.17.8",
+      "title": "What a second chance can tell us",
+      "related": "1.10",
+      "prompt": "How could you distinguish uncertainty about a button from a decision that the prize is uninteresting?",
+      "body": [
+        "Return to the player who waits. Offer a practice screen where one tap reliably changes a visible tile and a reset makes it possible to repeat the test. Ask the player to predict what will happen first, then observe how the prediction changes with experience.",
+        "A revised prediction followed by a decision to keep waiting might mean the clues have little value. Continued uncertainty after a successful tap might mean that one success looks like luck. A player who never sees the button has a different problem altogether.",
+        "The label “helpless” erases these distinctions when used casually. The more informative account specifies the earlier conditions, the available action, the expected outcome and what the person could observe when conditions changed. That account can be checked without assigning a fixed quality to the person."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Rounds with a hint within five seconds (%)",
+    "left": "Tap",
+    "right": "Wait",
+    "states": [
+      {
+        "name": "Version A",
+        "left": 80,
+        "right": 80,
+        "text": "The difference is zero percentage points. Hints are common either way.",
+        "max": 100,
+        "unit": "%"
+      },
+      {
+        "name": "Version B",
+        "left": 80,
+        "right": 20,
+        "text": "The difference is 60 percentage points. Now tapping has a large advantage even though the success rate after a tap is unchanged.",
+        "max": 100,
+        "unit": "%"
+      }
+    ]
+  },
+  "check": {
+    "id": "1.17.8",
+    "question": "In one game a light appears in 90% of rounds whether you press or wait. In another it appears after 60% of presses and 10% of waits. Which offers more control over the light?",
+    "answer": "The second game",
+    "other": "The first game",
+    "reason": "Pressing adds 50 percentage points in the second game and zero in the first. Frequent success alone is a poor measure of influence."
+  }
+}

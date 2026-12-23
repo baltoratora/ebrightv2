@@ -1,16 +1,17 @@
 import { useState } from "react";
 import type study from "@/lib/library/study.json";
 
-export function Check({ item }: { item: (typeof study)[number] }) {
+export function Check({
+  item,
+}: {
+  item: Omit<(typeof study)[number], "related">;
+}) {
   const [chosen, setChosen] = useState("");
   const [reveal, setReveal] = useState(false);
   const options = [item.answer, item.other];
   // Alternate positions consistently, including when a page is revisited.
-  if (
-    (Number(item.id.split(".")[1]) * 7 + Number(item.id.split(".")[0])) % 11 <
-    5
-  )
-    options.reverse();
+  const [volume, topic, section = 0] = item.id.split(".").map(Number);
+  if ((topic * 7 + volume + section) % 11 < 5) options.reverse();
   return (
     <section className="exercise">
       <h2>Check your understanding</h2>

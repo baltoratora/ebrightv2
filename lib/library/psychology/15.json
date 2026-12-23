@@ -1,0 +1,112 @@
+{
+  "id": "1.15",
+  "parts": [
+    {
+      "id": "1.15.2",
+      "title": "A door held open",
+      "related": "1.12",
+      "prompt": "Which parts of a brief act of courtesy could two observers agree on?",
+      "body": [
+        "A student holds a heavy door for the next person. A warm thank-you follows. The next morning the same student glances behind her before letting the door swing shut. How could we study the brief interaction without assuming we already know why it happened?",
+        "Behavioural psychology pays close attention to observable responses, their antecedents and their consequences. Social psychology asks how people think about and respond to other people, including those who are only imagined or implied. In the doorway both approaches have something to contribute.",
+        "The thank-you may be a rewarding consequence. Seeing a uniform may suggest that someone is watching. Distance matters too. Holding a door for a person thirty metres away can make them feel obliged to run. The same action acquires a different meaning as the situation changes."
+      ]
+    },
+    {
+      "id": "1.15.3",
+      "title": "Turning a question into a record",
+      "related": "8.9",
+      "prompt": "How might the definition of a helpful act change the conclusion?",
+      "body": [
+        "Two observers stand near different library entrances. One counts every held door. The other counts only occasions when someone deliberately slows down to help the next visitor. Their totals differ sharply. Has one entrance attracted more considerate visitors?",
+        "An operational definition states how a concept will be recognised in a particular study. For example, count an opportunity when a second visitor comes within two metres before the first lets go. Record whether the first maintains contact until the second reaches the door. Decide in advance how to handle a queue.",
+        "Have both observers score the same sample independently and compare their records. Agreement makes the measure easier to reproduce. It still leaves a question about meaning. Someone may hold a door to avoid pinching a finger or because a sign asks them to. Observable behaviour can support a narrower claim than a judgement about character."
+      ]
+    },
+    {
+      "id": "1.15.4",
+      "title": "What the neighbours used",
+      "related": "1.8",
+      "prompt": "Why might a message intended to reduce consumption increase it in some homes?",
+      "body": [
+        "In 2007 P. Wesley Schultz and colleagues reported a field experiment with household electricity use. Residents received feedback comparing their use with a neighbourhood average. Some also received a simple signal of approval or disapproval alongside the comparison.",
+        "Households using more than average tended to reduce use after receiving the comparison. Among the lighter users a comparison alone could move consumption upwards. An indication of approval for low use helped prevent that rebound. The same reference point could pull people in opposite directions depending on where they started.",
+        "The researchers distinguished descriptive information about what others do from an injunctive signal about what others approve. The study is particularly useful because the outcome came from meter readings. A statement that someone intends to save energy and a later change in measured use answer different questions."
+      ]
+    },
+    {
+      "id": "1.15.5",
+      "title": "When the average barely moves",
+      "related": "2.22",
+      "prompt": "Whose behaviour would disappear in a report containing only the overall average?",
+      "body": [
+        "Imagine two equally sized groups of households receive a note reporting typical daily electricity use. The households are grouped using an earlier month of meter readings. The chart compares their mean daily consumption before and after receiving the note.",
+        "Compute the overall mean for each period. Because the groups have equal numbers of households, give each mean equal weight. If the groups were different sizes, the larger group would have to contribute more to the combined figure.",
+        "Now imagine a council judging the programme by the overall change alone. The total answers a legitimate question about electricity demand. The two groups tell the designer something else about how to revise the message. An intervention may deserve a closer look even when the total change is zero."
+      ]
+    },
+    {
+      "id": "1.15.6",
+      "title": "Why extremes drift back",
+      "related": "1.6",
+      "prompt": "How could weather create a misleading impression of success?",
+      "body": [
+        "Suppose a family hosts relatives during the week used to identify unusually high electricity users. Fans, lights and cooking equipment run for longer hours. The visitors leave the day a feedback note arrives. Use falls, even if the note goes straight into a drawer.",
+        "Regression towards the mean can arise when we select extreme observations that partly reflect temporary fluctuations. The next measurement will often be less extreme. A household selected during a week away could show the reverse pattern on returning.",
+        "One safeguard is to compare similar households selected by the same rule and randomly assign the feedback within each starting group. Both sets can experience temporary fluctuations. A difference in their later changes is more informative about the message than a single before-and-after comparison among the most extreme households."
+      ]
+    },
+    {
+      "id": "1.15.7",
+      "title": "A neighbourhood test",
+      "related": "5.7",
+      "prompt": "What might happen if people in different conditions compare their notices?",
+      "body": [
+        "A residents’ association wants fewer disposable cups left beside a water dispenser. It could install a more visible return rack, show a message about shared responsibility or try both. These changes address different possibilities. People may struggle to find the rack or feel that clearing the area is someone else’s job.",
+        "With enough comparable buildings, assign each building one of four arrangements. Keep some unchanged, give some only the rack, some only the message and some both. Count discarded cups per hundred drinks served on comparable days. The result can show whether the message works differently when a rack is available.",
+        "Residents may share information across buildings. A cleaner might also move cups before the count. Record such events and avoid singling out individuals. A practical study can measure the condition of a shared space while protecting the privacy of the people using it."
+      ]
+    },
+    {
+      "id": "1.15.8",
+      "title": "Choosing what counts as success",
+      "related": "5.22",
+      "prompt": "Which unintended cost would persuade you to redesign a successful intervention?",
+      "body": [
+        "The association reports a dramatic fall in cups left near the dispenser. A cleaner points out that the bins beside the lift now overflow. The intervention may have improved one space by moving the problem down the corridor.",
+        "Revisit the original aim. If it was to keep the dispenser accessible, the improvement matters. If it was to reduce disposable waste, the association needs to measure how many cups are taken, where they end up and whether reusable alternatives are practical.",
+        "A useful evaluation includes an outcome that matters, a check for displaced costs and a later observation after the novelty wears off. It also asks whose effort produced the change. A tidy corridor that requires an extra hour of unpaid work each evening would tell a different story about the programme."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Daily electricity use in kWh per home",
+    "left": "Higher initial use",
+    "right": "Lower initial use",
+    "states": [
+      {
+        "name": "Before feedback",
+        "left": 18,
+        "right": 6,
+        "text": "Equal numbers of homes in each group give a combined mean of 12 kWh per home each day.",
+        "max": 20,
+        "unit": ""
+      },
+      {
+        "name": "After feedback",
+        "left": 15,
+        "right": 9,
+        "text": "One group falls by 3 and the other rises by 3. The combined mean stays at 12 kWh. This example alone cannot establish the cause of either change.",
+        "max": 20,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.15.8",
+    "question": "A hall displays “Most visitors bring their own cup”. Which additional message conveys approval?",
+    "answer": "“Thank you for bringing yours.”",
+    "other": "“Seven in ten brought one yesterday.”",
+    "reason": "A thank-you expresses approval. The fraction supplies another description of what people did. The two messages can carry different social information."
+  }
+}

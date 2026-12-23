@@ -1,0 +1,112 @@
+{
+  "id": "1.11",
+  "parts": [
+    {
+      "id": "1.11.2",
+      "title": "Two questions about a missed call",
+      "related": "1.10",
+      "prompt": "Which part of your first explanation could a phone record confirm?",
+      "body": [
+        "You ring a close friend after a difficult presentation. The phone goes to voicemail. An hour passes. “She is tied up at work” and “I must have annoyed her yesterday” are both explanations for the silence. “Will someone be there when I need help?” is a different question.",
+        "Attribution is the process of explaining why an event or action occurred. Attachment research examines close bonds and the ways people seek security, especially when distressed. A belief about another person’s availability can shape which explanation comes to mind. Events and their explanations can in turn influence that belief.",
+        "Keeping the questions separate gives us a useful discipline. We can ask what actually delayed the call, what the caller concluded, and what previous experiences might have made that conclusion feel plausible. A single time stamp cannot answer all three."
+      ]
+    },
+    {
+      "id": "1.11.3",
+      "title": "Person, situation and pattern",
+      "related": "1.6",
+      "prompt": "How does a change in the comparison group change your explanation?",
+      "body": [
+        "A colleague arrives late to a weekly rehearsal. A dispositional explanation points to something about the colleague, perhaps a tendency to underestimate travel time. A situational explanation points to circumstances, perhaps the timetable of the last class before rehearsal. The two can work together.",
+        "Ask three questions. Do other people travelling from that class arrive late too? Is the colleague late for other commitments? Does it happen every time the rehearsal is held at this hour? These comparisons are often called consensus, distinctiveness and consistency.",
+        "It is easy for an observer to see a person hurrying into the room and miss the earlier class running over. The tendency to give too little weight to circumstances when judging others is often called the fundamental attribution error. Its strength depends on context, including what information observers have and what their culture encourages them to notice."
+      ]
+    },
+    {
+      "id": "1.11.4",
+      "title": "Coming back into the room",
+      "related": "1.5",
+      "prompt": "Why would a researcher watch exploration as well as distress?",
+      "body": [
+        "John Bowlby proposed that proximity to a familiar caregiver can serve a protective function. Mary Ainsworth and colleagues developed a structured way to observe how young children use a caregiver for security. Their 1978 book Patterns of Attachment described work with a procedure known as the Strange Situation.",
+        "In an unfamiliar room, researchers observed exploration, brief separations and reunions. The reunion mattered because it gave the child a chance to seek contact, accept comfort and perhaps return to play. A caregiver can be a safe haven in distress and a secure base from which to explore.",
+        "The pattern across episodes supplied more information than the volume of crying in any one moment. A trained observation of a particular child and caregiver under structured conditions has a specific scope. It cannot be recreated by picking a few moments from a family video or by timing an adult’s replies."
+      ]
+    },
+    {
+      "id": "1.11.5",
+      "title": "A late train and two travellers",
+      "related": "1.3",
+      "prompt": "Whose usual journey would you want to observe next?",
+      "body": [
+        "Mira and Chen have eight early meetings on days when the train runs normally and eight on days with a long service interruption. Their manager remembers seeing Mira arrive late several times. She wonders whether Mira needs help planning her mornings.",
+        "Compare both travellers under each condition. A pattern shared by two people when a particular circumstance changes gives that circumstance a place in the explanation. A remaining difference between people in the same conditions might point to additional factors.",
+        "This example offers evidence about journeys. It contains no measure of trust, security or attachment. That boundary is useful in relationships too. When a delayed arrival feels like a sign of indifference, establishing the practical cause is often a separate and much simpler task."
+      ]
+    },
+    {
+      "id": "1.11.6",
+      "title": "How expectations travel across relationships",
+      "related": "1.9",
+      "prompt": "What could change a person’s expectation of support in one relationship?",
+      "body": [
+        "Repeated experiences of asking for help and receiving a response can contribute to what attachment researchers call an internal working model. This is an expectation about how others may respond and how welcome one’s needs will be. Such expectations can guide attention and action when the next uncertain moment arrives.",
+        "Many studies of adult close relationships describe variation along two dimensions. Attachment anxiety concerns worries about rejection or abandonment. Avoidance concerns discomfort with dependence and closeness. A person can be relatively high or low on either dimension. A single label loses some of that information.",
+        "People may also report different expectations about different relationships. A reliable friend can become a source of reassurance even if another important relationship has felt unpredictable. Continuity across time is a research question that requires repeated observations."
+      ]
+    },
+    {
+      "id": "1.11.7",
+      "title": "The story that changes the next exchange",
+      "related": "1.18",
+      "prompt": "What reply would leave room for a mistaken interpretation to be corrected?",
+      "body": [
+        "Imagine the caller decides the unanswered call was deliberate. When the friend rings back, the caller answers abruptly. The friend hears the sharp tone, assumes the caller wants to be left alone and ends the conversation quickly. Both now have fresh evidence for an interpretation that began with a missed call.",
+        "Walk through the exchange again with a different first attribution. Expecting the friend to have been occupied, the caller explains that the presentation went badly and asks whether now is a good time. The friend can answer the immediate question and explain the delay.",
+        "Either conversation could still end poorly. An alternative interpretation is a way to obtain information, and persistent patterns of unreliability deserve attention. The useful move is to give each person a chance to describe the event before treating an inference as a shared fact."
+      ]
+    },
+    {
+      "id": "1.11.8",
+      "title": "Evidence across time",
+      "related": "1.13",
+      "prompt": "What would you need to observe before describing a stable pattern?",
+      "body": [
+        "Suppose a researcher wants to know whether concerns about rejection predict how couples interpret delays. A questionnaire can record expectations. A diary can record what each person thought happened after a delay. A later account from the partner may clarify the practical circumstances.",
+        "Timing matters. Asking about general trust immediately after a serious argument may capture some of that day’s distress. Repeating the measures during ordinary weeks helps separate a temporary reaction from a more enduring expectation. Even then, the partners may share pressures affecting both the missed calls and their interpretations.",
+        "For personal reflection, a brief record of your own experience can use three headings. Write down what you observed, the meaning you gave it and what you learned later. Leave the final entry open when the explanation remains unknown."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Late arrivals out of eight meetings",
+    "left": "Mira",
+    "right": "Chen",
+    "states": [
+      {
+        "name": "Normal service",
+        "left": 1,
+        "right": 0,
+        "text": "Both usually arrive on time. A single late arrival separates their records.",
+        "max": 8,
+        "unit": ""
+      },
+      {
+        "name": "Long disruption",
+        "left": 7,
+        "right": 6,
+        "text": "Each has six more late arrivals on disruption days. A shared circumstance deserves attention before judging either person’s reliability.",
+        "max": 8,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.11.8",
+    "question": "During a reunion a toddler seeks comfort, settles and returns to the toys. What does the return to play help illustrate?",
+    "answer": "Using a caregiver as a secure base for exploration",
+    "other": "How the child will respond to every future friendship",
+    "reason": "Returning to exploration after comfort illustrates one function of a secure base. A full assessment takes more observations, and future relationships have their own histories."
+  }
+}

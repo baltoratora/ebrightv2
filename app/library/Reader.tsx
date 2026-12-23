@@ -9,6 +9,13 @@ import {
 import { books } from "@/lib/library/books";
 import { features, exercises } from "@/lib/library/sections";
 import type { Journal } from "@/lib/library/journal";
+import { comparisons, closingQuestions } from "@/lib/library/psychology";
+import {
+  Comparison,
+  ResearchTimeline,
+  ChapterSources,
+  AmbiguousSymbol,
+} from "./Psychology";
 import { ReadingTools, type useReadingType } from "./ReadingTools";
 import { Emblem } from "./BookCover";
 import { Check, ColourTask } from "./Practice";
@@ -49,6 +56,8 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
   const chapter = book?.chapters.find((c) => c.id === page.id);
   const extra = features.find((f) => f.id === page.id);
   const study = exercises.get(parent);
+  const comparison = comparisons.get(page.id);
+  const question = closingQuestions.get(page.id);
   const detail = sectionsFor(parent);
   const sequence = book ? guidePages : pages;
   const i = sequence.findIndex((t) => t.id === parent);
@@ -229,6 +238,9 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
               {extra.body.map((p) => (
                 <p key={p}>{highlight(p)}</p>
               ))}
+              {comparison && <Comparison lab={comparison} />}
+              {page.id === "1.20.3" && <AmbiguousSymbol />}
+              {question && <Check item={question} />}
               <h2>For reflection</h2>
               <p>{extra.prompt}</p>
               <Related id={extra.related} />
@@ -252,6 +264,7 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
         ) : (
           <>
             <p>{highlight(collection.intro)}</p>
+            {page.id === "1.0" && <ResearchTimeline />}
             <h2>Where to begin</h2>
             <p>
               Start with <a href={"#" + chapters[0].id}>{chapters[0].title}</a>{" "}
@@ -259,6 +272,7 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
             </p>
           </>
         )}
+        <ChapterSources id={parent} />
         <Notes id={page.id} paragraphs={paragraphs} notebook={notebook} />
         <div className="page-options">
           {book ? (

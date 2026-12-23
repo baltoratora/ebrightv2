@@ -1,0 +1,112 @@
+{
+  "id": "1.9",
+  "parts": [
+    {
+      "id": "1.9.2",
+      "title": "Who belongs in “we”?",
+      "related": "1.8",
+      "prompt": "What makes a group important to the way you see yourself?",
+      "body": [
+        "At a library counter someone asks, “Do we have a printer?” A visitor might mean everyone in the building. A librarian might hear a question about equipment available to staff. The word “we” quietly draws a boundary, even when the speaker has no particular interest in excluding anyone.",
+        "Social identity is the part of a person’s understanding of themselves that comes from belonging to social groups, including the value and emotional significance of that membership. There is a difference between being listed on a register and feeling personally implicated when the group succeeds or fails.",
+        "Think of the first time a school result, a sporting defeat or an insult to your hometown felt personal. Which connection made the event feel like something that happened to you? The answer helps explain why an event can matter even when it changes none of your individual prospects."
+      ]
+    },
+    {
+      "id": "1.9.3",
+      "title": "How a boundary becomes visible",
+      "related": "1.20",
+      "prompt": "Which comparison would bring a different part of your identity forward?",
+      "body": [
+        "A Penang student arriving at a university in Selangor might suddenly notice how often people ask about northern food. On a visit abroad the same student might join classmates from several states in looking for Malaysian food. Both memberships remain available. The comparison has changed.",
+        "Categorisation sorts people into groups. Identification describes what a membership means to a person. Social comparison gives the group a position relative to others on some dimension, such as generosity, skill or tradition. These processes can interact. A competition makes a boundary visible, and the visible boundary makes a small difference in scores seem important.",
+        "They also leave room for disagreement. One member may value a society for its prize record while another values how it welcomes beginners. They can care deeply about the same society and argue passionately over what would make it successful."
+      ]
+    },
+    {
+      "id": "1.9.4",
+      "title": "What a label alone can do",
+      "related": "1.7",
+      "prompt": "Why remove friendships and personal gain from a study of favouritism?",
+      "body": [
+        "In 1971 Henri Tajfel, Michael Billig, Robert Bundy and Claude Flament reported experiments in which schoolboys were assigned to groups on a slender basis, such as an apparent preference between painters. They allocated rewards to anonymous people identified by codes and group membership. Their decisions did not directly award points to themselves.",
+        "The researchers offered choices where different ideas of a good outcome pulled apart. Some participants favoured their own group and sometimes accepted fewer points for it in exchange for a wider advantage over the other group. Fair allocations also mattered. A simple wish to produce the largest possible joint reward could not explain all the choices.",
+        "These “minimal groups” helped researchers ask how little shared history a group distinction might require. The narrow sample and unusual reward task matter. People could also have inferred that comparing groups was expected of them. The experiment leaves open how powerful a label will be in a different setting."
+      ]
+    },
+    {
+      "id": "1.9.5",
+      "title": "A choice between two scoreboards",
+      "related": "2.14",
+      "prompt": "Which allocation maximises the total, and which maximises the lead?",
+      "body": [
+        "Imagine you are asked to distribute points between two student teams. The points buy minutes in a recording studio. You represent Cedar and somebody else represents Pine. Neither of you will use the studio yourself. Take a moment to decide what you want your choice to accomplish.",
+        "Compare the two offers below. Both give Cedar more time. One produces a bigger lead while leaving even Cedar with less time to record. This is a simplified way to separate an interest in relative advantage from an interest in the absolute welfare of members.",
+        "Now suppose a producer will only consider the team with the most studio time, and a third team is also competing. The value of a lead changes again. To make sense of an allocation, a researcher needs to know what the chooser thinks the points will do."
+      ]
+    },
+    {
+      "id": "1.9.6",
+      "title": "Helping and harming are different questions",
+      "related": "5.11",
+      "prompt": "What would count as evidence that the outsiders were deliberately disadvantaged?",
+      "body": [
+        "A mentor circulates a scholarship notice among alumni of her own school. More of them apply. It is tempting to conclude that the mentor dislikes students from other schools. The same result could arise simply because her old school has an active chat group and she has no contacts elsewhere.",
+        "Preferential help can create a substantial gap even without active hostility. Look separately at whom the mentor tells, whom she discourages and what happens when two equally eligible students ask directly. Each observation addresses a different possible mechanism.",
+        "There is still a practical problem if access to public opportunities depends on knowing the right people. Publishing the notice through a common channel could reduce the gap while an investigation into individual motives remains unsettled. An explanation of intent and a remedy for unequal access can proceed separately."
+      ]
+    },
+    {
+      "id": "1.9.7",
+      "title": "When memberships cross",
+      "related": "5.14",
+      "prompt": "When might emphasising a shared identity leave an important concern unheard?",
+      "body": [
+        "Two campus societies compete every year for a hall booking. A volunteer from each also belongs to the same accessible transport committee. The committee needs to know which evening events end after the last bus. Suddenly a member of the rival society becomes a useful collaborator with information nobody else has.",
+        "A cross-cutting membership connects people who fall on opposite sides of another boundary. A broader identity, such as everyone who uses the campus, can also make a common interest visible. Either approach may change what counts as a successful outcome.",
+        "A broad label can conceal real differences in needs. A booking rule that treats all societies identically may be difficult for a group whose members travel from far away. Ask who gets to define the shared interest and whether people can keep a meaningful subgroup identity while cooperating."
+      ]
+    },
+    {
+      "id": "1.9.8",
+      "title": "Testing the boundary",
+      "related": "1.10",
+      "prompt": "How would you separate knowledge of a person from knowledge of their group?",
+      "body": [
+        "A panel gives higher scores to proposals from its own faculty. Before attributing that gap to identity, look at the contents of the proposals. Perhaps the panel understands familiar technical terms more easily or has more experience recognising the value of certain projects.",
+        "One test would prepare identical fictional proposals with different faculty labels. Randomly vary the label across readers, keeping the wording and scoring rules fixed. A systematic change in marks would show that the label affected judgement under these conditions.",
+        "It would take another comparison to distinguish loyalty from a belief that one faculty has better equipment. Supply the same detailed information about equipment and examine the remaining difference. A broad question about bias has become a sequence of questions with different observable predictions."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Minutes of studio time",
+    "left": "Cedar",
+    "right": "Pine",
+    "states": [
+      {
+        "name": "Larger total",
+        "left": 16,
+        "right": 15,
+        "text": "Together they have 31 minutes. Cedar leads by one and has the most time it could get in these two offers.",
+        "max": 16,
+        "unit": ""
+      },
+      {
+        "name": "Wider lead",
+        "left": 12,
+        "right": 6,
+        "text": "The lead grows to six. Cedar gives up four minutes of its own to gain that advantage, and the joint total falls to 18.",
+        "max": 16,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.9.8",
+    "question": "Two awards give your club either 10 points against 9, or 8 against 3. Which choice gives your club the larger absolute reward?",
+    "answer": "10 against 9",
+    "other": "8 against 3",
+    "reason": "Absolute reward counts the points your club receives. Choosing 8 would increase the lead to five at a cost of two points to your own club."
+  }
+}

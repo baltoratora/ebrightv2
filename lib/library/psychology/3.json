@@ -1,0 +1,112 @@
+{
+  "id": "1.3",
+  "parts": [
+    {
+      "id": "1.3.2",
+      "title": "The journey from sound to action",
+      "related": "1.5",
+      "prompt": "Which part of an announcement could you repeat without understanding it?",
+      "body": [
+        "At KL Sentral you hear an announcement about a platform change. You recognise the station name, pick out a number and start walking. A companion catches up to tell you that the number was a departure time. You heard the digits correctly. How did you end up walking the wrong way?",
+        "Information processing is a way to describe what happens between an event and a response. It invites us to identify the transformations involved. A pressure wave at the ear has to become a pattern of neural activity. A listener groups sounds into words, connects them with a situation and decides what action follows.",
+        "One advantage of this perspective is that a mistake becomes a clue. Someone who reports the wrong number has a different problem from someone who reports the correct number but attaches it to the wrong part of the journey. A single count of missed trains hides that distinction."
+      ]
+    },
+    {
+      "id": "1.3.3",
+      "title": "Why a diagram needs arrows in both directions",
+      "related": "1.20",
+      "prompt": "When does knowing the topic of a conversation make it easier to hear?",
+      "body": [
+        "A simple sketch might put detection first, recognition second, interpretation third and action last. That order gives us useful questions to ask. It can also suggest that each operation waits politely until the previous one has finished.",
+        "Think about a noisy café where a server asks whether you would like something hot or iced. A few fragments may be enough to understand the last word. If you heard those same fragments while watching a repair technician, different possibilities might come to mind. The words you expect affect how you interpret the sound as it arrives.",
+        "Psychologists distinguish the contribution of incoming evidence from the contribution of prior knowledge and expectations. Both are usually useful. A confident expectation can also lead you to supply a familiar ending when the speaker has said something unusual. In your sketch, draw a return arrow from the developing interpretation to the possible words."
+      ]
+    },
+    {
+      "id": "1.3.4",
+      "title": "The cost of changing a rule",
+      "related": "8.2",
+      "prompt": "Why might a correct response still tell us that a switch took effort?",
+      "body": [
+        "Take the digit 7. Under one rule you answer whether it is odd or even. Under another you answer whether it is above or below five. Both decisions are easy. A mixed sequence asks for something more. You must keep track of which question is currently being asked.",
+        "Stephen Monsell’s 2003 review of task-switching studies describes a recurring pattern. A response just after a rule change often takes longer and can be more prone to error than a response when the rule stays the same. Advance warning can reduce the cost, although some difference often remains.",
+        "Several mechanisms might contribute. The previous rule can still influence you. The current instruction may need to be retrieved and the relevant response selected. A time difference gives evidence of an extra demand, but it cannot on its own reveal exactly how much of the delay belongs to each operation."
+      ]
+    },
+    {
+      "id": "1.3.5",
+      "title": "Read a reaction-time comparison",
+      "related": "8.9",
+      "prompt": "What would you want to know about mistakes before deciding which condition was easier?",
+      "body": [
+        "Suppose the same students perform both digit tasks. Before each digit, a symbol tells them which rule to use. Sometimes it appears early and sometimes it appears just as the digit arrives. The graph shows invented average response times measured from the appearance of the digit.",
+        "For each view, subtract the repeat time from the switch time. The result is a switch cost. Now compare those two differences. This changes the question from “Which condition was fastest?” to “Was the extra time associated with changing rules smaller when people could prepare?”",
+        "A careful report would also show error rates and variability. If students simply started guessing, an attractive reduction in response time could come at a cost. A mean can also hide a small number of unusually slow responses. Looking at both speed and accuracy makes the explanation more informative."
+      ]
+    },
+    {
+      "id": "1.3.6",
+      "title": "A number with two possible meanings",
+      "related": "6.8",
+      "prompt": "How could a spoken number be correct and still lead to the wrong action?",
+      "body": [
+        "Return to the passenger. A colleague suggests turning up the volume. That might help if digits are being misheard, but the passenger can already repeat them. What seems to be missing is the relationship between the number and its role.",
+        "Consider the difference between remembering that a display contained 15 and 50 and remembering which was the gate and which was the minute of departure. Memory for the items and memory for their association can come apart. A person may even recognise both numbers as familiar while assigning them to the wrong fields.",
+        "A useful check asks the passenger to explain the instruction in their own words. “The train leaves at 9.50 from platform 15” reveals more than repeating two numbers. It tests how the details have been organised into a plan."
+      ]
+    },
+    {
+      "id": "1.3.7",
+      "title": "Design a handover that survives interruption",
+      "related": "8.12",
+      "prompt": "What information would you need if you returned halfway through someone else’s task?",
+      "body": [
+        "Imagine organising a university event. Halfway through checking a registration list, you answer a question about room keys. When you return, one row is selected. Does that mean it has already been checked, or that it is next?",
+        "Notice how much information the interface has quietly asked you to remember. It preserves the row but loses the state of the task. One improvement is to display the last completed item and give the next action an explicit label. A second is to make a repeated action easy to recognise and reverse.",
+        "To evaluate the change, arrange a realistic interruption in both versions. Count repeated or skipped rows as well as time to resume. A few extra seconds spent checking a clear record might be worthwhile if fewer people are left off the list. The right measure depends on the consequences of an error."
+      ]
+    },
+    {
+      "id": "1.3.8",
+      "title": "Locate the first point of disagreement",
+      "related": "1.10",
+      "prompt": "Which observation would make you abandon your first explanation?",
+      "body": [
+        "Start with two people who disagree about what happened. Ask each to give the exact words they remember, the meaning they took from the words and the action they thought was expected. Keep their first accounts separate until both have been recorded.",
+        "If the words differ, investigate what was audible and what each person attended to. If the accounts match on words but differ on meaning, inspect the surrounding context and the assumptions each brought. If they agree about the instruction but did different things, examine the layout, available choices and interruptions.",
+        "These are leads rather than a diagnostic test. Asking someone to describe an earlier event is itself a fresh memory task. When possible, compare the report with a recording or a time-stamped trace. A process model earns its place by helping you design an observation that could prove your explanation wrong."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Average response time in milliseconds",
+    "left": "Repeat rule",
+    "right": "Switch rule",
+    "states": [
+      {
+        "name": "Cue with digit",
+        "left": 510,
+        "right": 680,
+        "text": "The extra time associated with a switch is 170 ms. Both conditions include reading a digit and making a response.",
+        "max": 700,
+        "unit": ""
+      },
+      {
+        "name": "Early cue",
+        "left": 490,
+        "right": 560,
+        "text": "The switch cost is now 70 ms. The 100 ms reduction is larger than the improvement on repeat trials alone. Preparation time before the digit is outside this measure.",
+        "max": 700,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.3.8",
+    "question": "A passenger repeats the announcement accurately but labels the departure time as the platform. What would best distinguish an interpretation problem from an action slip?",
+    "answer": "Ask them to identify each field before moving",
+    "other": "Increase the loudspeaker volume immediately",
+    "reason": "Labelling the fields checks the meaning attached to the words before a direction is chosen. Louder audio changes the signal without locating the point of disagreement."
+  }
+}

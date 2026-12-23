@@ -1,5 +1,6 @@
 import { books } from "./books";
 import { features } from "./sections";
+import { psychologyTerms } from "./psychology/terms";
 import topics from "./topics.json";
 
 export type Topic = (typeof topics)[number];
@@ -195,7 +196,7 @@ export const volumes = subjects.map((subject, i) => ({
   topics: topics.filter((t) => t.id.startsWith(i + 1 + ".")),
 }));
 export type Volume = (typeof volumes)[number];
-export const glossary = [...topics].sort((a, b) =>
+export const glossary = [...topics, ...psychologyTerms].sort((a, b) =>
   a.term.localeCompare(b.term, "en"),
 );
 
@@ -208,6 +209,8 @@ export const shortForms = [
   ["HCI", "Human–computer interaction", "8.12"],
   ["IMF", "International Monetary Fund", "4.4"],
   ["IT", "Information technology", "8.0"],
+  ["MRI", "Magnetic resonance imaging", "1.2.4"],
+  ["kWh", "Kilowatt-hour", "1.15.5"],
   ["ML", "Machine learning", "8.5"],
   ["NATO", "North Atlantic Treaty Organization", "4.8"],
   ["OPEC", "Organization of the Petroleum Exporting Countries", "4.10"],
@@ -288,7 +291,7 @@ export function searchLibrary(query: string) {
     return results.filter((r) => r.id === qId || r.id.startsWith(prefix));
   }
   results.push(
-    ...shortForms.map((s) => ({
+    ...[...shortForms, ...psychologyTerms].map((s) => ({
       id: s.id,
       title: s.term,
       detail: s.definition,

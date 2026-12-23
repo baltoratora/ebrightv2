@@ -1,0 +1,112 @@
+{
+  "id": "1.12",
+  "parts": [
+    {
+      "id": "1.12.2",
+      "title": "Learning the rules nobody wrote down",
+      "related": "1.8",
+      "prompt": "Which rule in a familiar place did you learn without being told?",
+      "body": [
+        "On the first evening of a ceramics class, a newcomer carries a wet bowl towards an empty shelf. Every experienced potter puts a small slip of paper under the bowl first. The newcomer finds the paper, writes a name and follows suit. Nobody has yet explained what happens to an unlabelled bowl.",
+        "“Social conditioning” is a broad everyday expression for learning that occurs in a social environment. To explain a particular change it helps to identify a process. Someone may learn that a sound predicts an event, that an action brings a consequence or that another person’s technique is worth trying.",
+        "Those processes can coexist. The newcomer copies a procedure, later receives the correct fired bowl and eventually feels a little thrill at the sound of the kiln room opening. Each part of the story raises a different question about learning."
+      ]
+    },
+    {
+      "id": "1.12.3",
+      "title": "Signals and consequences",
+      "related": "1.21",
+      "prompt": "What would you measure to find out whether an event reinforced an action?",
+      "body": [
+        "Consider the tone before a station announcement. After many journeys the tone alone may make you look up in anticipation. In classical conditioning, a cue acquires predictive significance through its relation to another event. Listening harder does nothing to make the scheduled announcement happen.",
+        "Operant conditioning concerns the relation between an action and what follows it. If checking a board reliably reveals the right platform, that useful outcome may increase checking on later journeys. A consequence counts as reinforcement when it increases the future likelihood of the behaviour under comparable conditions.",
+        "Positive and negative describe addition and removal. Adding a welcome response can reinforce a question. Ending an irritating alert can reinforce pressing a button. Punishment is defined by a reduction in future behaviour. To classify a consequence, observe what changes on later occasions as well as what the person giving it intended."
+      ]
+    },
+    {
+      "id": "1.12.4",
+      "title": "What children learned by watching",
+      "related": "1.5",
+      "prompt": "Why offer every child the same incentive in a second test?",
+      "body": [
+        "If someone watches a demonstration and never repeats it, did they miss the details or decide against performing it? Albert Bandura designed a 1965 study to separate these possibilities. Children watched a filmed adult model perform aggressive actions. The consequences for the model differed across groups.",
+        "Children who saw the model punished reproduced fewer of the actions spontaneously than children in the other conditions. Later the researchers offered incentives for demonstrating what they had seen. The earlier group differences in imitation largely disappeared.",
+        "A change in the reason to perform brought previously unobserved learning into view. Watching what happened to someone else had affected what the children were willing to display. The study concerns particular actions reproduced soon after a film. It cannot by itself tell us how a child usually behaves with friends or how durable the learning was."
+      ]
+    },
+    {
+      "id": "1.12.5",
+      "title": "The silent trainee",
+      "related": "1.19",
+      "prompt": "What other test could reveal knowledge without requiring a public performance?",
+      "body": [
+        "Two groups watch a demonstration of six ways to fold a napkin. In one video the demonstrator’s attempts receive encouraging comments. In the other a reviewer laughs at each attempt. Afterwards participants can try any folds they like in front of a small audience.",
+        "The organisers then give each person a private table and ask them to reproduce every fold they remember. Compare the average number of distinct folds performed in the two settings. The second test changes what we can infer from the first.",
+        "Several things changed together. Participants gained privacy, received a direct request and had more time to think. To isolate the effect of privacy, give the same request to two randomly assigned groups with the same amount of time and change only the presence of an audience."
+      ]
+    },
+    {
+      "id": "1.12.6",
+      "title": "When relief strengthens a routine",
+      "related": "8.12",
+      "prompt": "What would be an example of negative reinforcement in an app you use?",
+      "body": [
+        "An app adds a red badge whenever an announcement arrives. Opening the app immediately clears the badge. A reader finds the badge distracting, opens the app to remove it and begins checking every time a dot appears. The announcements themselves are rarely interesting.",
+        "This is a possible example of negative reinforcement. An action removes something unwelcome, and the action becomes more frequent. The word negative sometimes leads people to imagine a penalty. Here the important outcome is relief, which can make future checking more likely.",
+        "There is a competing explanation. Occasionally an announcement contains a message the reader wanted. To distinguish the two, imagine a setting that hides the dot while leaving every message available. Predict which kinds of checking might decline and which would continue."
+      ]
+    },
+    {
+      "id": "1.12.7",
+      "title": "Passing a practice along",
+      "related": "6.2",
+      "prompt": "How could a newcomer reproduce a custom while misunderstanding its purpose?",
+      "body": [
+        "At a neighbourhood gotong-royong, volunteers arrange bags along one side of a lane. A newcomer follows their example. Later a coordinator explains that the other side must remain clear for residents leaving their homes. The newcomer now has a reason that can guide action in a different lane.",
+        "Observation can transmit the visible sequence very effectively. What remains hidden is which parts are essential. A volunteer may remember the left side of the first lane and copy it exactly when the gates are on the opposite side at the next location.",
+        "A useful demonstration includes a contrast. Walk to a second lane, point out the gates and ask where the bags should go. Successful adaptation gives evidence that the learner has extracted a rule that extends beyond the original arrangement."
+      ]
+    },
+    {
+      "id": "1.12.8",
+      "title": "Changing the response of the room",
+      "related": "1.15",
+      "prompt": "What might a quiet audience have learned even if only one speaker changes?",
+      "body": [
+        "A workshop leader wants more questions from newcomers. She begins by answering the first basic question carefully, thanking the person who asked it and leaving time for a follow-up. Questions increase. Several processes might explain the change.",
+        "The original questioner may have found the answer useful and returned. Other people may have watched the exchange and revised their expectations of embarrassment. Longer pauses may simply have made it possible to interrupt. Each explanation suggests a different pattern in who speaks next.",
+        "Record the number of distinct speakers alongside the number of questions. A rise from three questions to ten by the same person differs from ten people asking once. Add the length of the waiting period and the number of newcomers present. A claim about a changing group culture becomes easier to evaluate when the record captures who had a chance to act."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Mean number of folds shown out of six",
+    "left": "Encouraged model",
+    "right": "Mocked model",
+    "states": [
+      {
+        "name": "Public choice",
+        "left": 5,
+        "right": 2,
+        "text": "The gap could reflect willingness to perform, memory for the folds or both.",
+        "max": 6,
+        "unit": ""
+      },
+      {
+        "name": "Private request",
+        "left": 6,
+        "right": 6,
+        "text": "Both groups can now demonstrate all six. The earlier silence concealed a skill. Several changes in the test could explain why it appeared.",
+        "max": 6,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.12.8",
+    "question": "A reminder tone ends as soon as a trainee submits a log. Submitting promptly becomes more frequent. Which process fits?",
+    "answer": "Negative reinforcement",
+    "other": "Punishment",
+    "reason": "Submitting removes the sound, and prompt submissions increase. Punishment would mean the behaviour became less frequent."
+  }
+}

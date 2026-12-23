@@ -1,0 +1,112 @@
+{
+  "id": "1.2",
+  "parts": [
+    {
+      "id": "1.2.2",
+      "title": "A sound you can learn to hear",
+      "related": "6.4",
+      "prompt": "What could change in a listener while the recording remains identical?",
+      "body": [
+        "A friend plays two words in a language you have just started learning. You hear the same word twice. Three months later you find the original recording and wonder how you ever confused them. The difference was present in the sound all along. What changed was the use you could make of it.",
+        "Neuroplasticity describes the capacity of the nervous system to change its organisation or function with experience. At the level of everyday life we see the result as a new discrimination, a smoother movement or a more reliable memory. At the level of the nervous system, many different changes might contribute to that result.",
+        "It helps to keep those levels separate. A listening score tells you which sounds a learner can identify under particular conditions. It cannot show you a picture of the connections that changed. To connect the two claims, we need evidence about behaviour and evidence about the nervous system itself."
+      ]
+    },
+    {
+      "id": "1.2.3",
+      "title": "Changing the weight of a signal",
+      "related": "7.3",
+      "prompt": "Which detail might you learn to ignore as you become better at a task?",
+      "body": [
+        "Imagine recognising a friend’s voice over a poor phone connection. The pitch might vary with excitement, and the line might remove some of the higher frequencies. Several other clues still point to the same person. Recognition depends partly on how much weight the listener gives each clue.",
+        "A useful starting model is a network in which many inputs contribute to a response. At a synapse, activity in one neuron can affect another. Experience can change how effectively signals pass between cells. Changes in the timing and coordination of activity across a network can also alter the result. A useful response may depend on reducing the influence of an unreliable input as well as strengthening a reliable one.",
+        "The model explains why the word “more” can mislead. If a listener is putting too much weight on one speaker’s unusual pronunciation, amplifying that clue would make the original mistake more reliable. Learning can involve becoming less sensitive to differences that carry no useful information for the task."
+      ]
+    },
+    {
+      "id": "1.2.4",
+      "title": "What London’s taxi trainees learned",
+      "related": "9.9",
+      "prompt": "Why does a scan taken before training change what researchers can conclude?",
+      "body": [
+        "An experienced taxi driver may know a city unusually well. If drivers and other people differ on a brain scan, one possibility is that years of navigating produced the difference. Another is that people who already differed found the occupation more attractive or easier to enter.",
+        "In 2011 Katherine Woollett and Eleanor Maguire reported a study that followed adults learning London’s demanding taxi routes. They compared scans taken across training. Trainees who qualified showed an increase in grey matter volume in a rear portion of the hippocampus, a structure involved in memory and navigation. The same pattern was absent in the comparison groups.",
+        "That design allows a question about change within a person. It still leaves questions about why some trainees qualified, how intensely they studied and which processes underlie an MRI measurement. The result concerns a particular skill and region. It would be a leap to say that expertise improved every kind of memory or that the scan revealed a count of newly formed synapses."
+      ]
+    },
+    {
+      "id": "1.2.5",
+      "title": "Testing a skill away from practice",
+      "related": "8.5",
+      "prompt": "Which result would persuade you to try a new practice routine?",
+      "body": [
+        "A language club wants members to recognise a contrast in speech. One group practises with a single narrator. A second group hears the same number of examples spread across several narrators. Everyone receives the same kind of feedback. At the end, each person hears familiar words, then new words read by a voice they have never heard.",
+        "The first test asks whether the practice session worked on its own terms. The second asks about transfer, meaning how far the learning carries into a changed situation. Compare the two views below. Decide which group you would choose to teach a learner preparing for a conversation with a stranger.",
+        "A real comparison would need similar starting levels and equally challenging lists. If the unfamiliar voice were also quieter, the difference could partly reflect audibility. Make a list of everything that changed before deciding which change mattered."
+      ]
+    },
+    {
+      "id": "1.2.6",
+      "title": "The familiar voice advantage",
+      "related": "6.3",
+      "prompt": "How could a learner score well by following the wrong clue?",
+      "body": [
+        "In a series of speech studies, Scott Lively and colleagues investigated how Japanese listeners learned to distinguish English speech sounds represented by r and l. A 1993 study examined variation in the surrounding sounds and the people speaking. A useful result was that the range of examples heard during practice mattered for how learning extended beyond them.",
+        "Imagine that one narrator consistently makes the first category louder. A learner could follow loudness and receive a great deal of encouraging feedback. A new narrator who speaks both categories equally loudly removes that shortcut. Hearing a range of voices during practice can make speaker-specific clues less useful and draw attention to more dependable differences.",
+        "It does not follow that beginners should be presented with every possible variation at once. Different material can make the task harder for reasons unrelated to the target sound. Start by specifying which feature should be recognised across which kinds of change."
+      ]
+    },
+    {
+      "id": "1.2.7",
+      "title": "A map of the neighbourhood",
+      "related": "4.1",
+      "prompt": "Where does your knowledge of a familiar place stop being useful?",
+      "body": [
+        "Picture a student who can walk from an LRT station to a café in Kuala Lumpur without thinking about the turns. The usual exit closes for repairs. At another exit the student has no idea which direction to take, even though the café is only a few streets away.",
+        "One kind of learning might have linked a sequence of landmarks to actions. See the pharmacy, turn left. Reach the covered walkway, cross the road. Another might have captured relationships among locations well enough to plan a fresh path. The ordinary walk would look much the same under either explanation.",
+        "Try drawing the area from memory. Then predict a route from a different starting point and check it against a map. A mistake can tell you something specific about your representation. Perhaps you remember the correct order of landmarks but have compressed the distance between them. That observation suggests a more useful practice target than repeating the original walk."
+      ]
+    },
+    {
+      "id": "1.2.8",
+      "title": "Retention after the lesson ends",
+      "related": "1.5",
+      "prompt": "When would you measure a skill that you hope to keep for a year?",
+      "body": [
+        "A learner can improve during a lesson because the teacher gives a hint just before each difficult item. The resulting performance is real, but its conditions include a teacher who knows when to intervene. The distinction matters if the goal is later independent use.",
+        "Plan three observations. Near the end of the lesson, ask for a response with the usual support. After a delay, ask for the same skill without hints. Finally change one feature of the situation, such as the speaker or the starting point. These observations address supported performance, retention and transfer respectively.",
+        "The results may disagree. A learner who remembers every example but struggles with a new speaker needs a different opportunity from one who has forgotten the original contrast. Neither profile tells us that an adult brain has stopped changing. Both tell us where to look more closely at the relationship between practice and the task we value."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Correct identifications out of 100",
+    "left": "One voice in practice",
+    "right": "Several voices in practice",
+    "states": [
+      {
+        "name": "Familiar speaker",
+        "left": 94,
+        "right": 87,
+        "text": "The single-voice group leads by seven correct responses here. For a task involving only that speaker, the advantage could matter.",
+        "max": 100,
+        "unit": ""
+      },
+      {
+        "name": "Unfamiliar speaker",
+        "left": 61,
+        "right": 79,
+        "text": "The ranking reverses. The several-voice group now leads by 18 responses. The result illustrates why the choice of test belongs in the definition of success.",
+        "max": 100,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.2.8",
+    "question": "A learner recognises the same recorded words a month later. Which claim does that observation most directly support?",
+    "answer": "Retention of the practised items",
+    "other": "Transfer to speakers the learner has never heard",
+    "reason": "The delay tests persistence. Change the speaker while holding other conditions as steady as possible to investigate transfer. A test can examine both dimensions, but only if the design actually varies them."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "1.10",
+  "parts": [
+    {
+      "id": "1.10.2",
+      "title": "When a forecast enters the room",
+      "related": "1.6",
+      "prompt": "Which decisions could turn a forecast into a cause?",
+      "body": [
+        "A music teacher hears a student play eight bars and predicts that she will soon be ready for a solo. Two months later she performs one beautifully. The prediction came true. How much credit should go to the prediction itself?",
+        "Perhaps the teacher recognised skill that was already developing. Perhaps being picked for a solo led to extra rehearsals and detailed feedback. Perhaps the performance sounded better to a judge who had heard the teacher’s enthusiastic introduction. All three stories lead to a favourable evaluation.",
+        "Expectancy effects concern what changes because somebody holds an expectation. Start by locating the possible change. It might occur in the opportunities someone receives, in that person’s responses, or in an observer’s judgement of an unchanged performance. The evidence needed depends on which claim we want to test."
+      ]
+    },
+    {
+      "id": "1.10.3",
+      "title": "Following a prediction through a lesson",
+      "related": "1.12",
+      "prompt": "Which link in the sequence could be recorded during an ordinary lesson?",
+      "body": [
+        "Picture two beginners who hesitate during a recital. The teacher expects one to recover quickly and waits for her to find the next note. For the other, he plays the missing phrase himself. Both students reach the end of the piece. Only one practises recovering without help.",
+        "Over several weeks the student given more time may become more fluent. The teacher hears the difference and takes it as confirmation of his original judgement. This feedback loop is one route to a self-fulfilling prophecy, where an initially mistaken belief helps bring about the outcome it predicted.",
+        "Each step could go differently. An interruption may supply exactly the guidance a novice needs. A student left waiting might feel exposed and practise less. The proposed mechanism makes a specific prediction about the value of independent practice. It deserves a direct check."
+      ]
+    },
+    {
+      "id": "1.10.4",
+      "title": "What decades of classroom research found",
+      "related": "1.13",
+      "prompt": "How could a strong prediction coexist with a small expectancy effect?",
+      "body": [
+        "Early enthusiasm for raising pupil achievement through teacher expectations gave researchers a tricky problem. Teachers usually know something about a student’s work. Their expectations can be based on information that also predicts later results, even if the teacher never acts on those expectations.",
+        "In 2005 Lee Jussim and Kent Harber reviewed roughly 35 years of classroom research. They concluded that self-fulfilling effects do occur but were generally small in the research they examined. Much predictive accuracy could reflect teachers recognising existing differences. They also considered evidence that some pupils from stigmatised groups could be more vulnerable to these effects.",
+        "An average covers classrooms with different resources, periods of contact and student histories. A small average gives little information about one particular child. Equally, one memorable success after a change of teacher tells us little about the typical size of the effect."
+      ]
+    },
+    {
+      "id": "1.10.5",
+      "title": "Counting the chances to answer",
+      "related": "2.9",
+      "prompt": "What information disappears when you report only a percentage?",
+      "body": [
+        "A debate coach describes Hana as the more reliable speaker because she has given more correct answers in practice. The log records 20 questions for Hana and 10 for Lim. All were drawn from a shared pool of short factual questions.",
+        "Look first at the number answered correctly, then at the percentage of each speaker’s opportunities. The first view tells you who contributed more correct answers. The second asks how often each answered correctly when given the chance. Notice how differently a coach might describe the pair after switching views.",
+        "Equal percentages would still leave important questions. Were the hardest questions shared evenly? Did a hint count as help? Did Hana volunteer more? A difference in opportunities is worth investigating even if the reason for it is unknown."
+      ]
+    },
+    {
+      "id": "1.10.6",
+      "title": "Hearing what you expect",
+      "related": "1.20",
+      "prompt": "How could two listeners receive different information about an identical performance?",
+      "body": [
+        "A speech contest gives judges a short biography for each entrant. One introduction mentions a national prize. A judge may listen particularly closely for evidence of an accomplished delivery, giving an ambiguous pause the benefit of the doubt. Another judge might hold a prizewinner to a stricter standard.",
+        "To isolate the effect of the introduction, use the same recorded speech with different descriptions for randomly assigned listeners. Ask for separate scores on pacing, clarity and persuasiveness. This design holds the delivered speech constant. A difference therefore points to something about the listener’s experience or scoring.",
+        "A recorded speech also closes off a path available in a live audition. In person a judge can smile or look away, affecting what the speaker does next. Removing that interaction helps answer one question while making another harder to study."
+      ]
+    },
+    {
+      "id": "1.10.7",
+      "title": "Keeping an expectation open to revision",
+      "related": "5.22",
+      "prompt": "What observation could persuade the teacher to revise an early assessment?",
+      "body": [
+        "A writing tutor sorts first drafts into two piles. Confident writers receive comments about structure and argument. Less confident writers receive mainly corrections of spelling and punctuation. At the next assignment the first group improves more in structure.",
+        "One way to investigate is to make a small record of the feedback each writer actually receives. Include the skill addressed, a chance to try it again and the result on a new paragraph. Offer everyone an opportunity to revise an argument while keeping individual support where it helps.",
+        "It is reasonable to adjust instruction to learners’ needs. The important distinction is between an adjustment that responds to current evidence and a rule that prevents new evidence from appearing. A student who is never asked to construct an argument has few chances to show that the original assessment has grown stale."
+      ]
+    },
+    {
+      "id": "1.10.8",
+      "title": "What would have happened otherwise?",
+      "related": "1.15",
+      "prompt": "What could a second class tell you about a surprising improvement?",
+      "body": [
+        "A school gives teachers an encouraging report about a class. Reading scores rise over the term. During that same term pupils receive more books, spend more hours reading and become familiar with the format of the test. Which of these changes explains the rise?",
+        "The missing comparison is how the pupils would have done under otherwise similar conditions without the report. Researchers call this a counterfactual. We cannot observe both histories for the same class at the same time. A comparison group can help estimate the missing one.",
+        "For a fair study, researchers could randomly assign a supportive planning activity across many classes, check what teachers do differently and arrange independent scoring. That would estimate the effect of offering the activity. Showing that changed beliefs carried the effect would require evidence about the teachers’ expectations as well."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Correct answers in a practice session",
+    "left": "Hana",
+    "right": "Lim",
+    "states": [
+      {
+        "name": "Number correct",
+        "left": 16,
+        "right": 8,
+        "text": "Hana gave eight more correct answers. She also faced twice as many questions.",
+        "max": 20,
+        "unit": ""
+      },
+      {
+        "name": "Percentage correct",
+        "left": 80,
+        "right": 80,
+        "text": "Hana answered 16 of 20 correctly and Lim answered 8 of 10. Both rates are 80%. The difference in opportunities remains.",
+        "max": 100,
+        "unit": "%"
+      }
+    ]
+  },
+  "check": {
+    "id": "1.10.8",
+    "question": "Judges hear an identical recording but award higher marks when it is labelled “finalist”. What changed in this comparison?",
+    "answer": "The evaluation of the recording",
+    "other": "The performance captured in the recording",
+    "reason": "The sound was fixed before the judges received the label. Their scores can reveal an effect on evaluation. They cannot show the speaker performed differently."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "1.16",
+  "parts": [
+    {
+      "id": "1.16.2",
+      "title": "Choosing before you know the result",
+      "related": "2.4",
+      "prompt": "What could make a sensible decision turn out badly?",
+      "body": [
+        "You can take a direct bus to a recital or change trains twice. The bus usually arrives early, though a single traffic jam could make you miss the first piece. The train journey takes longer on an ordinary day but has a convenient alternative route if one line stops. Your friend wants to know which is better.",
+        "Start with the consequences that matter. A musician playing in the first piece faces a different cost of lateness from a visitor who can enter during the interval. The probability of a delay could be identical for both travellers and still support different choices.",
+        "A good outcome can follow a careless decision, and an unlucky outcome can follow a careful one. To assess the decision, recover what was known when the choice was made, what alternatives were available and which losses mattered most to that traveller."
+      ]
+    },
+    {
+      "id": "1.16.3",
+      "title": "The meaning of an expected value",
+      "related": "2.23",
+      "prompt": "What feature of a one-off choice could a long-run average overlook?",
+      "body": [
+        "A club can take a guaranteed donation of RM60 or toss a fair coin for RM120 on heads and nothing on tails. The expected monetary value of the toss is half of RM120 plus half of zero, or RM60. Both choices have the same expected monetary value.",
+        "That expectation is a probability-weighted average. The coin can never actually pay RM60 on a single toss. Across many independent opportunities the average payment tends towards the expected value. On the day the hall deposit is due, the club faces just one outcome.",
+        "If a guaranteed RM60 secures the hall, losing the booking could cost far more than the extra money would help. If the club needs RM100 and has no other source of funds, only the toss offers a chance. The value of money depends partly on what each possible amount makes possible."
+      ]
+    },
+    {
+      "id": "1.16.4",
+      "title": "A different description of the same choice",
+      "related": "1.4",
+      "prompt": "How can two accurate descriptions make different consequences feel central?",
+      "body": [
+        "Amos Tversky and Daniel Kahneman reported a striking example of framing in 1981. Participants considered responses to a hypothetical outbreak threatening 600 people. One group saw outcomes described in terms of lives saved. Another saw the corresponding outcomes described in terms of deaths.",
+        "In the first presentation a certain 200 survivors was attractive to many participants compared with a gamble offering a one-in-three chance that everyone would survive and otherwise no survivors. Describing the certain option as 400 deaths and translating the gamble into deaths shifted preferences towards the gamble.",
+        "The numerical outcomes match across descriptions when the scenarios are read as complete statements of the possibilities. The study shows a change in the distribution of choices across groups. It gives us no reason to assume every individual will reverse their preference, or that every pair of apparently similar messages communicates exactly the same thing."
+      ]
+    },
+    {
+      "id": "1.16.5",
+      "title": "Two ways to count a cancelled event",
+      "related": "1.6",
+      "prompt": "Which information would you request before choosing the uncertain recovery?",
+      "body": [
+        "A festival has 300 bookings threatened by a venue closure. A smaller hall guarantees places for 100. An appeal has a one-in-three chance of securing all 300 places and otherwise secures none. The organiser wants to describe both options fairly to the ticket holders.",
+        "Switch from places kept to places lost. The bars compare expected counts. For the appeal, multiply each possible count by its probability and add the products. A bar at 100 kept compresses two very different possible results into one number.",
+        "Try giving both descriptions together. Then list the worst outcome under each option. If you still have a strong preference, identify the cost or benefit driving it. The people travelling furthest may value a guarantee for reasons missing from the booking total."
+      ]
+    },
+    {
+      "id": "1.16.6",
+      "title": "Whose reference point?",
+      "related": "2.21",
+      "prompt": "Which number would you use as the starting point for judging the deal?",
+      "body": [
+        "A camera costs RM900. One shopper expected RM1,200 after seeing an early listing. A second saved RM750 after checking second-hand prices. The first experiences a saving and the second experiences a shortfall, even though the shop asks both for the same amount.",
+        "A reference point provides the baseline against which an outcome is experienced as a gain or a loss. An expectation, a previous price or a current possession can each supply one. Prospect theory describes how people may evaluate changes around such a baseline, including giving particular weight to losses.",
+        "The early listing could also contain useful information about quality or scarcity. To examine the role of framing, keep the model, warranty, alternatives and actual cost fixed. Changing the product while changing the comparison price would make the explanation ambiguous."
+      ]
+    },
+    {
+      "id": "1.16.7",
+      "title": "How much is another fact worth?",
+      "related": "2.1",
+      "prompt": "When could perfect information have little value for a particular choice?",
+      "body": [
+        "A stallholder must decide how many drinks to prepare for a school fair. Attendance depends partly on whether an outdoor game goes ahead. Before paying for a detailed weather forecast, the stallholder writes down what she would prepare if the game happened and what she would prepare if it was cancelled.",
+        "If both answers are the same because her cooler is small or unused stock keeps well, the forecast has limited value for that preparation decision. If a cancellation would change the order substantially, a timely reliable forecast may be worth something.",
+        "The arrival time of information matters. A perfect report delivered after the supplier takes the order has little value for changing that order. It could still guide staffing. Always name the decision and the last moment at which it can change."
+      ]
+    },
+    {
+      "id": "1.16.8",
+      "title": "A decision record you can revisit",
+      "related": "1.5",
+      "prompt": "What would persuade you to revise a rule after several decisions?",
+      "body": [
+        "Before an uncertain choice, make a short record of the options and the evidence. Write a prediction precise enough to check later. “The bus will reach the hall by seven on roughly eight of ten similar evenings” is easier to evaluate than “the bus is usually fine”.",
+        "Add one reason the forecast could fail and the point at which you would switch plans. After the event, record the result separately. Keeping the first entry intact protects against quietly replacing an uncertain memory with what now seems obvious.",
+        "A single trip supplies little evidence about the accuracy of an eight-in-ten forecast. Repeated comparable trips give more. When reviewing them, look for changing conditions such as a new timetable. Yesterday’s sensible rule can lose its usefulness when the world that supported it changes."
+      ]
+    }
+  ],
+  "lab": {
+    "measure": "Expected number of bookings out of 300",
+    "left": "Smaller hall",
+    "right": "Appeal",
+    "states": [
+      {
+        "name": "Places kept",
+        "left": 100,
+        "right": 100,
+        "text": "The hall keeps 100 for certain. The appeal keeps 300 one-third of the time and zero otherwise, averaging 100.",
+        "max": 300,
+        "unit": ""
+      },
+      {
+        "name": "Places lost",
+        "left": 200,
+        "right": 200,
+        "text": "The hall loses 200 for certain. The appeal loses all 300 two-thirds of the time and none otherwise, averaging 200. The uncertainty is unchanged.",
+        "max": 300,
+        "unit": ""
+      }
+    ]
+  },
+  "check": {
+    "id": "1.16.8",
+    "question": "A club needs at least RM80 today. Which offer guarantees it can pay, even though both have the same expected value?",
+    "answer": "RM90 for certain",
+    "other": "A 50% chance of RM180 and otherwise zero",
+    "reason": "Both offers average RM90. Only the certain one always clears the RM80 threshold. A threshold changes the practical importance of the possible outcomes."
+  }
+}
