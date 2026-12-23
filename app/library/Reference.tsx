@@ -43,7 +43,8 @@ export function Reference({ route }: { route: string }) {
           <h2>Reading paths</h2>
           <p>
             Follow a question across volumes. The number 1.0 opens a volume, 1.1
-            opens its first topic, and 1.1.1 points to the example on that page.
+            opens its first topic, and 1.1.1 opens its first study section. B1
+            and B2 identify reading guides on the Books shelf.
           </p>
           {trails.map((t) => (
             <section className="trail" key={t.title}>

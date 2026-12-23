@@ -1,29 +1,81 @@
 import { useEffect, useRef, useState } from "react";
-import { pages, type Volume, type Topic } from "@/lib/library/catalogue";
+import {
+  volumes,
+  findPage,
+  pages,
+  sectionsFor,
+  guidePages,
+} from "@/lib/library/catalogue";
+import { books } from "@/lib/library/books";
+import { features, exercises } from "@/lib/library/sections";
 import type { Journal } from "@/lib/library/journal";
 import { ReadingTools, type useReadingType } from "./ReadingTools";
-import { Icon } from "./shared";
+import { Emblem } from "./BookCover";
+import { Check, ColourTask } from "./Practice";
+import { Notes, type useNotebook } from "./Notebook";
+import { Icon, Rows } from "./shared";
 
 type Props = {
+  notebook: ReturnType<typeof useNotebook>;
   readingType: ReturnType<typeof useReadingType>;
-  volume: Volume;
-  topic?: Topic;
+  page: { title: string; id: string };
   journal: Journal;
   flip: (key: "read" | "saved", id: string) => void;
 };
 
-export function Reader({ readingType, volume, topic, journal, flip }: Props) {
+function Related({ id }: { id: string }) {
+  const t = findPage(id)!;
+  return (
+    <p className="connection">
+      Related reading ·{" "}
+      <a href={"#" + id}>
+        {t.id} {t.title}
+      </a>
+    </p>
+  );
+}
+
+export function Reader({ page, readingType, journal, flip, notebook }: Props) {
   const [open, setOpen] = useState(false);
   const menu = useRef<HTMLButtonElement>(null);
   const contents = useRef<HTMLDivElement>(null);
-  const footnote = useRef<HTMLElement>(null);
-  const page = topic ?? volume;
-  const position = pages.findIndex((p) => p.id === page.id);
-  const previous = pages[position - 1],
-    next = pages[position + 1];
-  const count = volume.topics.filter((t) => journal.read.includes(t.id)).length;
+  const [code, n, sub] = page.id.split(".");
+  const parent = code + "." + n;
+  const volume = volumes.find((v) => v.id === code + ".0");
+  const book = books.find((b) => b.id === code + ".0");
+  const collection = book ?? volume!;
+  const chapters = book?.chapters ?? volume!.topics;
+  const topic = volume?.topics.find((t) => t.id === parent);
+  const chapter = book?.chapters.find((c) => c.id === page.id);
+  const extra = features.find((f) => f.id === page.id);
+  const study = exercises.get(parent);
+  const detail = sectionsFor(parent);
+  const sequence = book ? guidePages : pages;
+  const i = sequence.findIndex((t) => t.id === parent);
+  const step = Number(sub || 0);
+  const paragraphs = extra?.body ?? [
+    chapter?.body ??
+      (topic ? (sub ? topic.example : topic.body) : collection.intro),
+  ];
+  const highlight = (p: string) =>
+    notebook.notes[page.id]?.marked.includes(p) ? <mark>{p}</mark> : p;
+  const prior = sequence[i - 1];
+  const previous =
+    step === 1
+      ? topic
+      : step > 1
+        ? detail[step - 2]
+        : prior
+          ? (sectionsFor(prior.id).at(-1) ?? prior)
+          : undefined;
+  const next = detail[step] ?? sequence[i + 1];
+  const count = chapters.filter((t) => journal.read.includes(t.id)).length;
   const saved = journal.saved.includes(page.id);
-  const read = journal.read.includes(page.id);
+  const read = journal.read.includes(parent);
+  const list = [
+    collection,
+    ...chapters.flatMap((t) => [t, ...(t.id === parent ? detail : [])]),
+  ];
   useEffect(() => {
     setOpen(false);
   }, [page.id]);
@@ -45,17 +97,17 @@ export function Reader({ readingType, volume, topic, journal, flip }: Props) {
     >
       <aside className="contents">
         <div className="volume-name">
-          <a href={"#" + volume.id}>
-            {volume.id} · {volume.title}
+          <a href={"#" + collection.id}>
+            {collection.id} · {collection.title}
           </a>
         </div>
         <div className="fraction">
-          {count} of {volume.topics.length} topics read
+          {count} of {chapters.length} {book ? "sections" : "topics"} read
         </div>
         <progress
           value={count}
-          max={volume.topics.length}
-          aria-label="Volume progress"
+          max={chapters.length}
+          aria-label="Reading progress"
         />
         <button
           ref={menu}
@@ -66,20 +118,21 @@ export function Reader({ readingType, volume, topic, journal, flip }: Props) {
           <Icon name="list" />
           Contents{" "}
           <span className="mobile-volume">
-            {volume.id} · {volume.title}
+            {collection.id} · {collection.title}
           </span>
           <span aria-hidden="true">{open ? "−" : "+"}</span>
         </button>
         <div id="page-list" className={open ? "expanded" : ""} ref={contents}>
-          {[volume, ...volume.topics].map((t) => (
+          {list.map((t) => (
             <a
+              className={t.id.split(".").length > 2 ? "nested" : undefined}
               key={t.id}
-              aria-current={page.id === t.id ? "page" : undefined}
               href={"#" + t.id}
+              aria-current={page.id === t.id ? "page" : undefined}
               onClick={() => setOpen(false)}
             >
               <span className="folio">{t.id}</span>
-              <span>{t.id === volume.id ? "Overview" : t.title}</span>
+              <span>{t.id === collection.id ? "Overview" : t.title}</span>
               {journal.read.includes(t.id) && <span aria-label="Read">✓</span>}
             </a>
           ))}
@@ -88,7 +141,7 @@ export function Reader({ readingType, volume, topic, journal, flip }: Props) {
       <article
         className="leaf"
         key={page.id}
-        data-volume={volume.id[0]}
+        data-volume={code}
         tabIndex={0}
         aria-labelledby="reading-title"
       >
@@ -106,59 +159,123 @@ export function Reader({ readingType, volume, topic, journal, flip }: Props) {
             <Icon name="bookmark" filled={saved} />
           </button>
         </div>
-        {!topic && <span className="plate" aria-hidden="true" />}
+        {n === "0" &&
+          (book ? (
+            <Emblem id={book.id} />
+          ) : (
+            <span className="plate" aria-hidden="true" />
+          ))}
+        {topic && sub && (
+          <a className="parent-link" href={"#" + topic.id}>
+            {topic.id} · {topic.title}
+          </a>
+        )}
+        {book && (
+          <div className="guide-line">
+            {chapter ? book.title + " · " : "Reading guide · "}
+            {book.author}
+          </div>
+        )}
         <h1 id="reading-title">{page.title}</h1>
-        {topic ? (
-          <>
-            <p>
-              {topic.body}
-              <sup>
-                <button
-                  className="foot-link"
-                  aria-label={"Footnote 1, " + topic.term}
-                  onClick={() => {
-                    footnote.current?.focus({ preventScroll: true });
-                    footnote.current?.scrollIntoView({ block: "center" });
-                  }}
-                >
-                  [1]
-                </button>
-              </sup>
-            </p>
-            <section id="example" tabIndex={-1}>
+        {book ? (
+          chapter ? (
+            <>
+              <p>{highlight(chapter.body)}</p>
+              <h2>For reflection</h2>
+              <p>{chapter.prompt}</p>
+              <Related id={chapter.related} />
+            </>
+          ) : (
+            <>
+              <p>{highlight(book.intro)}</p>
+              <h2>In this guide</h2>
+              <Rows entries={book.chapters} />
+            </>
+          )
+        ) : topic ? (
+          !sub ? (
+            <>
+              <p>
+                {highlight(topic.body)}
+                <sup>
+                  <button
+                    className="foot-link"
+                    aria-label={"Footnote 1, " + topic.term}
+                    onClick={() => {
+                      const el = document.getElementById("definition");
+                      el?.focus({ preventScroll: true });
+                      el?.scrollIntoView({ block: "center" });
+                    }}
+                  >
+                    [1]
+                  </button>
+                </sup>
+              </p>
+              <aside id="definition" className="footnote" tabIndex={-1}>
+                <strong>1. {topic.term}</strong> — {topic.definition}
+              </aside>
               <h2>
-                <a href={"#" + topic.id + ".1"}>
-                  <span className="folio">{topic.id}.1</span> {topic.heading}
-                </a>
+                {detail.length > 1 ? "In this chapter" : "Explore the example"}
               </h2>
-              <p>{topic.example}</p>
-            </section>
-            <aside className="footnote" tabIndex={-1} ref={footnote}>
-              <strong>1. {topic.term}</strong> — {topic.definition}
-            </aside>
-          </>
+              <Rows entries={detail} />
+              {sequence[i + 1] && (
+                <a className="parent-link skip" href={"#" + sequence[i + 1].id}>
+                  Skip to {sequence[i + 1].id} · {sequence[i + 1].title}
+                </a>
+              )}
+            </>
+          ) : extra ? (
+            <>
+              {extra.body.map((p) => (
+                <p key={p}>{highlight(p)}</p>
+              ))}
+              <h2>For reflection</h2>
+              <p>{extra.prompt}</p>
+              <Related id={extra.related} />
+            </>
+          ) : (
+            <>
+              <p>{highlight(topic.example)}</p>
+              {parent === "1.1" && <ColourTask />}
+              {study && (
+                <>
+                  <Check item={study} />
+                  <Related id={study.related} />
+                </>
+              )}
+              <details className="footnote">
+                <summary>{topic.term}</summary>
+                {topic.definition}
+              </details>
+            </>
+          )
         ) : (
           <>
-            <p>{volume.intro}</p>
+            <p>{highlight(collection.intro)}</p>
             <h2>Where to begin</h2>
             <p>
-              Start with{" "}
-              <a href={"#" + volume.topics[0].id}>{volume.topics[0].title}</a>{" "}
-              or choose any of the {volume.topics.length} topics in the
-              contents.
+              Start with <a href={"#" + chapters[0].id}>{chapters[0].title}</a>{" "}
+              or choose any of the {chapters.length} topics in the contents.
             </p>
           </>
         )}
+        <Notes id={page.id} paragraphs={paragraphs} notebook={notebook} />
         <div className="page-options">
-          <a href={"#note-" + volume.id[0]}>Endnotes &amp; further reading</a>
-          {topic && (
+          {book ? (
+            <a href={book.source} target="_blank" rel="noopener noreferrer">
+              {book.sourceTitle} ↗
+            </a>
+          ) : (
+            <a href={"#note-" + code}>Endnotes &amp; further reading</a>
+          )}
+          {n !== "0" && (
             <button
               className="paper-btn"
               aria-pressed={read}
-              onClick={() => flip("read", page.id)}
+              onClick={() => flip("read", parent)}
             >
               {read && <Icon name="check" />}
-              {read ? "Read" : "Mark as read"}
+              {read ? "Read" : sub ? "Mark topic as read" : "Mark as read"}
             </button>
           )}
         </div>
@@ -175,13 +292,14 @@ export function Reader({ readingType, volume, topic, journal, flip }: Props) {
             href={"#" + next.id}
             title={next.title}
           >
-            {topic ? "Next" : "Start reading"}
+            {n === "0" ? "Start reading" : "Next"}
             <span className="next-id"> · {next.id}</span>
             <Icon name="arrow" />
           </a>
         ) : (
-          <a className="paper-btn primary" href="#shelf">
-            All volumes <Icon name="arrow" />
+          <a className="paper-btn primary" href={book ? "#books" : "#shelf"}>
+            {book ? "All books" : "All volumes"}
+            <Icon name="arrow" />
           </a>
         )}
       </nav>

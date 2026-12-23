@@ -1318,3 +1318,233 @@ body:has(.library.is-reading) {
     max-width: 64%;
   }
 }
+
+/* The shelves share the search bar and journal. */
+.shelves {
+  display: flex;
+  margin: 26px auto 0;
+  padding: 4px;
+  width: fit-content;
+  background: #120e0cdb;
+  border: 1px solid #e1bc7c69;
+  border-radius: 12px;
+}
+.shelves a {
+  padding: 0 20px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 8px;
+}
+.shelves a[aria-current] {
+  background: #efd7a4;
+  color: #3c2316;
+}
+.shelves a:hover {
+  box-shadow: 0 0 0 1px #f5d39c88 inset;
+}
+.shelves + .shelf-heading {
+  margin-top: 18px;
+}
+.guide-cover[data-guide="B1.0"] {
+  --cloth: #23525d;
+}
+.guide-cover[data-guide="B2.0"] {
+  --cloth: #873b2b;
+}
+.guide-cover .emblem {
+  position: absolute;
+  right: 3%;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #ecc485;
+  width: 30%;
+  z-index: -1;
+}
+.guide-cover .volume-id {
+  font-size: 18px;
+}
+.guide-cover .volume-id:after {
+  display: none;
+}
+.guide-cover .cover-title {
+  max-width: 66%;
+  line-height: 1.1;
+}
+@media (min-width: 651px) {
+  .books-shelf {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .library .guide-cover {
+    min-height: 225px;
+  }
+}
+.leaf .emblem {
+  margin: 0 auto 16px;
+  width: clamp(66px, 12vh, 125px);
+  color: #825326;
+}
+.leaf .guide-line,
+.leaf .parent-link {
+  display: block;
+  color: var(--red);
+  font-weight: 600;
+  margin: 6px 0 10px;
+  line-height: 1.6;
+  font-size: 14px;
+}
+.leaf .skip {
+  margin-top: 16px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#page-list a.nested {
+  font-size: 13px;
+  padding-left: 24px;
+}
+#page-list .nested .folio {
+  min-width: 45px;
+}
+.exercise {
+  margin: 24px 0;
+  padding: 18px clamp(12px, 2.5vw, 26px);
+  background: #fbf1da;
+  border: 1px solid #8a60394f;
+  border-radius: 10px;
+}
+.exercise h2 {
+  margin-top: 0;
+  font-size: 20px;
+}
+.exercise p,
+.leaf p.connection {
+  text-align: left;
+}
+.answers {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+.answers button.paper-btn {
+  min-height: 44px;
+  text-align: left;
+  width: 100%;
+  font-size: calc(1rem * var(--reading-scale));
+  overflow-wrap: anywhere;
+  line-height: 1.55;
+}
+.library .inline-action {
+  font-weight: 700;
+  font-size: 14px;
+  min-height: 44px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  color: var(--red);
+  margin-top: 8px;
+}
+.feedback {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid #996f414f;
+  line-height: 1.6;
+}
+.feedback p {
+  margin-top: 6px;
+}
+.colour-word {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+.colour-word strong {
+  font-size: 32px;
+}
+.colour-choices {
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.colour-choices button.paper-btn {
+  justify-content: center;
+  padding-inline: 3px;
+  font-size: 16px;
+}
+.footnote summary {
+  cursor: pointer;
+  min-height: 44px;
+  color: var(--red);
+  font-weight: 700;
+}
+@media (max-height: 500px) {
+  .leaf .emblem {
+    display: none;
+  }
+}
+@media (max-width: 370px) {
+  .shelves a {
+    padding-inline: 12px;
+  }
+  .shelves + .shelf-heading h2 {
+    font-size: 23px;
+  }
+}
+.leaf mark {
+  background: #f8d780a3;
+  color: inherit;
+}
+.notes {
+  margin-top: 24px;
+  border-block: 1px solid #996f413b;
+  padding: 6px 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.notes summary {
+  font-weight: 700;
+  color: var(--red);
+  cursor: pointer;
+  padding: 12px 0;
+}
+.notes textarea {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+  resize: vertical;
+  border: 1px solid #996f4177;
+  border-radius: 6px;
+  color: var(--ink);
+  background: #fffcf5;
+  font: 16px/1.55 var(--reading-font);
+}
+.notes fieldset {
+  border: 0;
+  padding: 0;
+  margin: 18px 0 10px;
+  min-width: 0;
+}
+.notes legend {
+  font-weight: 700;
+  padding: 0;
+}
+.notes fieldset label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  padding: 8px 0;
+  cursor: pointer;
+}
+.notes input {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  accent-color: var(--red);
+}
+.notebook .lib-rows small {
+  white-space: pre-line;
+}

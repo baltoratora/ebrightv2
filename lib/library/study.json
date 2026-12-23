@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "1.1",
+    "related": "1.5",
+    "question": "The word GREEN appears in blue ink. What should you say in an ink-naming task?",
+    "answer": "Blue",
+    "other": "Green",
+    "reason": "The ink is blue. Reading supplies a competing response even when you understand the instruction. To isolate the interference, compare trials with the same colours and different words."
+  },
+  {
+    "id": "1.2",
+    "related": "6.4",
+    "question": "Which test better measures transfer after practising a new vowel?",
+    "answer": "New words spoken by a different person",
+    "other": "Replaying the same recording",
+    "reason": "A learner might memorise one speaker’s pitch or timing. A fresh voice and new words test whether the learner can recognise the sound across changes."
+  },
+  {
+    "id": "1.3",
+    "related": "8.12",
+    "question": "A passenger repeats the right gate immediately but forgets it later. What would you investigate first?",
+    "answer": "Retention over the delay",
+    "other": "Initial detection of sound",
+    "reason": "An accurate first repetition suggests the sound was registered. Checking recall after a delay helps separate what was heard from what stayed available."
+  },
+  {
+    "id": "1.4",
+    "related": "6.9",
+    "question": "A text reads “We need to talk.” What can you observe directly?",
+    "answer": "The message supplies no reason",
+    "other": "The sender is disappointed",
+    "reason": "The same words could precede a celebration or an argument. The emotion you feel supplies a clue to your interpretation, while the sender’s motive remains uncertain."
+  },
+  {
+    "id": "1.5",
+    "related": "1.3",
+    "question": "What does using a new acquaintance’s name immediately help you check?",
+    "answer": "Whether you heard it correctly",
+    "other": "Whether you will remember it next year",
+    "reason": "Immediate use gives the person a chance to correct you. Testing recall later asks a different question about retention."
+  },
+  {
+    "id": "1.6",
+    "related": "2.13",
+    "question": "Which report lets you calculate a complaint rate?",
+    "answer": "12 complaints in 600 orders",
+    "other": "12 detailed complaints alone",
+    "reason": "The 600 orders supply the denominator. The reported rate is 2%. Unreported problems may make the underlying rate different."
+  },
+  {
+    "id": "1.7",
+    "related": "5.14",
+    "question": "Which process better preserves independent first judgements?",
+    "answer": "Write privately before discussion",
+    "other": "Vote after hearing the team leader",
+    "reason": "Collecting initial responses limits pressure to agree. Comparing them with a later vote can uncover disagreements that a unanimous public decision conceals."
+  },
+  {
+    "id": "1.8",
+    "related": "1.18",
+    "question": "Which reason for joining a queue best illustrates peer pressure?",
+    "answer": "Avoiding teasing from friends",
+    "other": "Trusting the regular customers’ judgement",
+    "reason": "Fear of a social cost suggests a wish to fit in. Trusting regulars uses other people’s behaviour as information."
+  },
+  {
+    "id": "1.9",
+    "related": "5.13",
+    "question": "Two rival students become teammates in an inter-university debate. What changed most directly?",
+    "answer": "Which shared identity matters now",
+    "other": "Their entire personalities",
+    "reason": "A student can belong to a faculty and a university simultaneously. The comparison that matters at a given moment helps define who counts as a teammate."
+  },
+  {
+    "id": "1.10",
+    "related": "8.5",
+    "question": "What would help examine whether expectations affected results?",
+    "answer": "Compare support given to learners with similar starting scores",
+    "other": "Compare only final scores",
+    "reason": "A prediction may change who receives hints and second chances. Tracking those opportunities helps explain how early differences could grow."
+  },
+  {
+    "id": "1.11",
+    "related": "1.4",
+    "question": "What can one unanswered message establish?",
+    "answer": "A reply had not arrived by a particular time",
+    "other": "The recipient’s attachment style",
+    "reason": "A busy day, a flat battery and relationship worries could all produce silence. A relationship pattern requires evidence across occasions and contexts."
+  },
+  {
+    "id": "1.12",
+    "related": "1.21",
+    "question": "Which observation supports reinforcement of interruptions?",
+    "answer": "Interruptions become more frequent after receiving attention",
+    "other": "Someone intended attention as a reward",
+    "reason": "Reinforcement is identified by what happens to later behaviour. An intended reward might have no effect."
+  },
+  {
+    "id": "1.13",
+    "related": "1.9",
+    "question": "What gives a better picture of a broad personality trait?",
+    "answer": "Observations across situations over time",
+    "other": "One memorable performance",
+    "reason": "A usually quiet person may lead a lively workshop when the subject is familiar. Repeated observations help distinguish tendencies from the demands of one role."
+  },
+  {
+    "id": "1.14",
+    "related": "2.21",
+    "question": "Which response changes the behaviour itself?",
+    "answer": "Using the reusable cup tomorrow",
+    "other": "Deciding that disposable cups hardly matter",
+    "reason": "Both responses might ease discomfort. One changes the action. The other revises a belief surrounding it."
+  },
+  {
+    "id": "1.15",
+    "related": "5.7",
+    "question": "How could a café isolate the effect of a tray-return sign?",
+    "answer": "Keep the layout fixed and vary the sign",
+    "other": "Move the racks and add the sign together",
+    "reason": "A visible rack makes returning trays easier. A sign can communicate a social expectation. Changing both together makes their contributions difficult to distinguish."
+  },
+  {
+    "id": "1.16",
+    "related": "2.4",
+    "question": "In a group of 100 with two outcomes, what matches 90 successes?",
+    "answer": "10 failures in that group",
+    "other": "10 failures in another sample",
+    "reason": "A different frame can describe the same result when the group, time period and possible outcomes stay the same."
+  },
+  {
+    "id": "1.17",
+    "related": "1.19",
+    "question": "What best demonstrates that a choice now matters?",
+    "answer": "A clear consequence that reliably follows the choice",
+    "other": "Praise unrelated to the decision",
+    "reason": "After repeated failures, a person may expect that effort changes nothing. A dependable link between action and outcome offers new evidence about control."
+  },
+  {
+    "id": "1.18",
+    "related": "4.7",
+    "question": "Which observation better supports private acceptance?",
+    "answer": "Applying the principle independently in another setting",
+    "other": "Agreeing while the organiser watches",
+    "reason": "Public agreement can reflect politeness or pressure. Applying the reasoning elsewhere gives stronger evidence that the person has adopted it."
+  },
+  {
+    "id": "1.19",
+    "related": "2.17",
+    "question": "Which reason for practising piano is intrinsic?",
+    "answer": "Enjoying how the harmonies sound",
+    "other": "Earning a required certificate",
+    "reason": "Enjoyment comes from the activity itself. A certificate is a separate outcome. A musician can value both at once."
+  },
+  {
+    "id": "1.20",
+    "related": "6.3",
+    "question": "To test whether context changes how people read an ambiguous B or 13, what should stay identical?",
+    "answer": "The central mark",
+    "other": "The surrounding characters",
+    "reason": "Copy the same mark into A–C and 12–14 sequences. Changing only its neighbours helps isolate the effect of expectation."
+  },
+  {
+    "id": "1.21",
+    "related": "B1.3",
+    "question": "Which observation most suggests a habit is forming?",
+    "answer": "Reaching for a book as the kettle boils without a reminder",
+    "other": "Finishing a long book on one free weekend",
+    "reason": "A stable cue and an increasingly effortless start reveal more about automaticity than the total number of pages read."
+  },
+  {
+    "id": "2.1",
+    "related": "2.8",
+    "question": "Which question is macroeconomic?",
+    "answer": "How does higher saving across households affect national output?",
+    "other": "What does one family save by skipping lunch out?",
+    "reason": "A household’s spending is a seller’s revenue. The national question involves feedback between households, businesses and other spenders."
+  },
+  {
+    "id": "2.2",
+    "related": "7.10",
+    "question": "A stall has 60 mangoes. Buyers want 100 at the current price. What is the shortage?",
+    "answer": "40",
+    "other": "60",
+    "reason": "Subtract the 60 available from the 100 wanted. A higher price may change how many people want to buy, so the shortage is specific to this price."
+  },
+  {
+    "id": "2.3",
+    "related": "2.16",
+    "question": "What describes a fall in annual inflation from 10% to 2%?",
+    "answer": "Disinflation",
+    "other": "Deflation",
+    "reason": "A basket rising from RM100 to RM110 and then RM112.20 still costs more each year. Deflation would require a decline in the overall price level."
+  },
+  {
+    "id": "2.4",
+    "related": "B1.3",
+    "question": "Which alternative determines the opportunity cost of attending the workshop?",
+    "answer": "The best feasible alternative given up",
+    "other": "Every rejected option added together",
+    "reason": "If you can only work one shift or visit a friend, adding both benefits would count the same afternoon twice."
+  },
+  {
+    "id": "2.5",
+    "related": "2.15",
+    "question": "What makes it easier for customers to switch?",
+    "answer": "A comparable stall opens next door",
+    "other": "The closest alternative moves farther away",
+    "reason": "Competition depends on how easily buyers can substitute one offer for another. Travel time is part of the cost of switching."
+  },
+  {
+    "id": "2.6",
+    "related": "5.7",
+    "question": "Which is monetary policy?",
+    "answer": "A central bank changes its policy rate",
+    "other": "A legislature funds a railway extension",
+    "reason": "Interest rates can influence borrowing and spending. The railway appropriation uses public spending, a fiscal tool."
+  },
+  {
+    "id": "2.7",
+    "related": "2.3",
+    "question": "A bakery sells 100 identical loaves each year. Only prices rise. What happens to output at constant prices?",
+    "answer": "It stays the same",
+    "other": "It rises with revenue",
+    "reason": "Valuing both years at the same price removes price changes from the comparison. Each year still has 100 loaves."
+  },
+  {
+    "id": "2.8",
+    "related": "2.17",
+    "question": "What is stronger evidence of an economy-wide slowdown?",
+    "answer": "A sustained fall across several sectors",
+    "other": "One shop closing for renovation",
+    "reason": "Breadth and duration help distinguish a general downturn from a change specific to one firm."
+  },
+  {
+    "id": "2.9",
+    "related": "8.9",
+    "question": "Only the highest of five incomes doubles. Which measure stays unchanged?",
+    "answer": "Median",
+    "other": "Mean",
+    "reason": "The third income stays in the same position. The larger total raises the mean and can widen the gap between the two measures."
+  },
+  {
+    "id": "2.10",
+    "related": "4.23",
+    "question": "Which record could reveal a shared supply bottleneck?",
+    "answer": "A map of suppliers and their suppliers",
+    "other": "A list of retail prices",
+    "reason": "Rival brands can depend on the same textile mill. Final prices rarely reveal which upstream producer they share."
+  },
+  {
+    "id": "2.11",
+    "related": "5.8",
+    "question": "Can a publicly owned railway employ a private operator?",
+    "answer": "Yes",
+    "other": "No",
+    "reason": "Owning an asset, operating a service and setting fares can be assigned to different organisations under one arrangement."
+  },
+  {
+    "id": "2.12",
+    "related": "2.1",
+    "question": "Which pattern supports a broad fall in spending?",
+    "answer": "Customers cut purchases across many industries",
+    "other": "Customers switch to the café next door",
+    "reason": "Switching cafés redistributes spending locally. Widespread cuts are more consistent with weak overall demand."
+  },
+  {
+    "id": "2.13",
+    "related": "1.6",
+    "question": "What should change when testing a lunch default?",
+    "answer": "Only the preselected side dish",
+    "other": "The side dish and its price",
+    "reason": "A change in price provides another reason to choose differently. Keep the options and prices constant to isolate the default."
+  },
+  {
+    "id": "2.14",
+    "related": "4.24",
+    "question": "Which landmark better supports coordination without communication?",
+    "answer": "A clock both friends know",
+    "other": "A mural only one has seen",
+    "reason": "A shared landmark lets each friend anticipate what the other might consider obvious."
+  },
+  {
+    "id": "2.15",
+    "related": "5.15",
+    "question": "What best reveals a close substitute for cinema tickets?",
+    "answer": "Many buyers switch after a small relative price rise",
+    "other": "Another service has a similar logo",
+    "reason": "Observing where customers go after the price changes helps define which alternatives actually constrain the cinema."
+  },
+  {
+    "id": "2.16",
+    "related": "2.3",
+    "question": "Lunch rises from RM5 to RM6. Your budget rises from RM30 to RM33. Can you still buy six lunches?",
+    "answer": "No",
+    "other": "Yes",
+    "reason": "Six lunches now cost RM36. The amount of money grew by 10% while the price rose by 20%."
+  },
+  {
+    "id": "2.17",
+    "related": "2.4",
+    "question": "An eight-hour shift pays RM80 and needs two hours of travel. What is the pay per hour of total time committed?",
+    "answer": "RM8",
+    "other": "RM10",
+    "reason": "Divide RM80 by ten hours. The contracted hourly rate uses eight paid hours and answers a different question."
+  },
+  {
+    "id": "2.18",
+    "related": "5.24",
+    "question": "Which measure best tests a bridge’s proposed educational benefit?",
+    "answer": "Rainy-season school attendance",
+    "other": "The weight of concrete used",
+    "reason": "Attendance is an outcome along the proposed path. Compare changes with similar communities to check for wider trends."
+  },
+  {
+    "id": "2.19",
+    "related": "4.6",
+    "question": "An invoice is 100 foreign units. The price per unit rises from RM4 to RM4.50. What extra amount is needed?",
+    "answer": "RM50",
+    "other": "RM4.50",
+    "reason": "The additional RM0.50 applies to each of the 100 units. The local bill rises from RM400 to RM450."
+  },
+  {
+    "id": "2.20",
+    "related": "8.9",
+    "question": "Who could a survey using registered workshop lists miss?",
+    "answer": "A home repairer outside the register",
+    "other": "A workshop listed under its own name",
+    "reason": "The sampling list determines who can be counted directly. Asking households about their work can capture activities missing from business records."
+  },
+  {
+    "id": "2.21",
+    "related": "1.16",
+    "question": "What does marginal utility describe?",
+    "answer": "Satisfaction from one additional unit",
+    "other": "The cost of all units together",
+    "reason": "Compare having one umbrella with having two. An extra umbrella might have little value until a friend joins the walk."
+  },
+  {
+    "id": "2.22",
+    "related": "5.7",
+    "question": "Which effect falls outside a market dinner transaction?",
+    "answer": "Noise disturbing neighbours",
+    "other": "The amount paid for dinner",
+    "reason": "Residents bear a cost despite having no part in the agreement between buyer and seller."
+  },
+  {
+    "id": "2.23",
+    "related": "5.11",
+    "question": "Which rule gives two clubs equal chances by design?",
+    "answer": "One ticket each in a fair draw",
+    "other": "First email received wins",
+    "reason": "An arrival-based rule can favour those who learn of the opening earlier. An equal draw gives each club a one-half probability."
+  },
+  {
+    "id": "3.1",
+    "related": "8.9",
+    "question": "What do grain receipts establish most directly?",
+    "answer": "Quantities recorded at one storehouse",
+    "other": "The city’s entire harvest",
+    "reason": "Other stores, family reserves and lost records may be missing. A transaction can be recorded precisely while representing only part of a city’s economy."
+  },
+  {
+    "id": "3.2",
+    "related": "6.2",
+    "question": "What best reveals how a Byzantine official described their own state?",
+    "answer": "Their correspondence",
+    "other": "A label in a modern atlas",
+    "reason": "The atlas shows how a later editor organised history. The official’s words are closer to the categories used at the time."
+  },
+  {
+    "id": "3.3",
+    "related": "4.14",
+    "question": "What would show how a district changed over decades?",
+    "answer": "Comparable records from several dates",
+    "other": "One account of the siege",
+    "reason": "The change in sovereignty can be dated. Changes in trade, language and settlement may unfold at different speeds."
+  },
+  {
+    "id": "3.4",
+    "related": "2.22",
+    "question": "What would reveal a local cost of the Mongol relay system?",
+    "answer": "Records of supplies communities provided",
+    "other": "Distance between capitals",
+    "reason": "Someone had to raise horses and supply food. A fast journey for the messenger could involve substantial work for people along the route."
+  },
+  {
+    "id": "3.5",
+    "related": "6.10",
+    "question": "Does a multilingual royal monument prove each reader knew every language on it?",
+    "answer": "No",
+    "other": "Yes",
+    "reason": "A ruler might address several audiences at once. Letters and local contracts offer different evidence about daily language use."
+  },
+  {
+    "id": "3.6",
+    "related": "5.18",
+    "question": "What can court praise tell us most directly?",
+    "answer": "How the patron wanted the ruler remembered",
+    "other": "Whether every village followed every order",
+    "reason": "Praise reveals an intended public image. Local administration is better investigated through records of actual decisions and transactions."
+  },
+  {
+    "id": "3.7",
+    "related": "2.10",
+    "question": "Does a silk find far from its origin establish a direct trip by one merchant?",
+    "answer": "No",
+    "other": "Yes",
+    "reason": "The silk might have changed hands at several markets. A distant find connects places without identifying every intermediary."
+  },
+  {
+    "id": "3.8",
+    "related": "9.3",
+    "question": "Why might a blocked channel matter to a chinampa farmer with a healthy crop?",
+    "answer": "It could interrupt deliveries",
+    "other": "It would change the crop’s species",
+    "reason": "Raised plots and waterways formed a connected system. Access to markets affected the value of what grew on the plots."
+  },
+  {
+    "id": "3.9",
+    "related": "5.23",
+    "question": "Does a monument’s silence prove a defeat never happened?",
+    "answer": "No",
+    "other": "Yes",
+    "reason": "A royal monument commemorates selected events. Neighbouring accounts can offer other perspectives on what its patron left out."
+  },
+  {
+    "id": "3.10",
+    "related": "6.12",
+    "question": "Could one printed pamphlet reach several people who could not read it?",
+    "answer": "Yes, through reading aloud",
+    "other": "No, every listener needed a copy",
+    "reason": "The circulation of a physical text and the social circulation of its arguments can differ considerably."
+  },
+  {
+    "id": "3.11",
+    "related": "6.6",
+    "question": "Which source most directly illuminates a person’s experience of forced family separation?",
+    "answer": "Their account of the separation",
+    "other": "A shipping total",
+    "reason": "A commercial ledger can document scale. Testimony can recover experiences, relationships and choices that its categories leave out."
+  },
+  {
+    "id": "3.12",
+    "related": "5.21",
+    "question": "What is stronger evidence of centralisation?",
+    "answer": "The centre takes over appointments",
+    "other": "A district changes its emblem",
+    "reason": "Appointment power changes who can direct administration. A new symbol may leave those relationships untouched."
+  },
+  {
+    "id": "3.13",
+    "related": "4.23",
+    "question": "What does the removal of internal customs duties establish directly?",
+    "answer": "A change in trading arrangements",
+    "other": "The adoption of a single constitution",
+    "reason": "Different governments can maintain shared trade rules. Economic integration may precede political union without making it inevitable."
+  },
+  {
+    "id": "3.14",
+    "related": "9.5",
+    "question": "What helped merchants make use of months waiting for seasonal winds?",
+    "answer": "Storage and local trading networks",
+    "other": "Isolation from buyers",
+    "reason": "Port services let merchants protect and exchange cargo while waiting. Long stays also created opportunities for enduring local relationships."
+  },
+  {
+    "id": "4.1",
+    "related": "8.1",
+    "question": "What better predicts which jobs a commuter can reach?",
+    "answer": "Travel times on usable routes",
+    "other": "Straight-line distances alone",
+    "reason": "A crossing or detour can change which journeys are feasible even when the towns stay in exactly the same places."
+  },
+  {
+    "id": "4.2",
+    "related": "1.9",
+    "question": "Does a shared language identify a single state?",
+    "answer": "No",
+    "other": "Yes",
+    "reason": "A language community may cross political borders. Political jurisdiction and cultural belonging answer different questions."
+  },
+  {
+    "id": "4.3",
+    "related": "2.15",
+    "question": "Which change weakens a port’s bargaining position?",
+    "answer": "A nearby substitute gains capacity",
+    "other": "All alternative ports become costlier",
+    "reason": "When switching becomes easier, shippers depend less on the original port."
+  },
+  {
+    "id": "4.4",
+    "related": "2.19",
+    "question": "Where might a member seek financing for a balance-of-payments need?",
+    "answer": "IMF",
+    "other": "WTO dispute settlement body",
+    "reason": "Financing an external payments gap is a different task from settling a dispute over trade obligations."
+  },
+  {
+    "id": "4.5",
+    "related": "5.22",
+    "question": "What can a shared river gauge settle most directly?",
+    "answer": "The measured water level",
+    "other": "The fairest distribution of water",
+    "reason": "Common measurements can narrow disagreement. How to share the water still requires an agreed principle."
+  },
+  {
+    "id": "4.6",
+    "related": "2.4",
+    "question": "A makes 10 baskets of tea or 5 rolls of cloth daily. B makes 6 or 2. At constant trade-offs, who sacrifices less tea per roll?",
+    "answer": "A",
+    "other": "B",
+    "reason": "A gives up two baskets per roll. B gives up three. Comparing the sacrifices reveals comparative advantage."
+  },
+  {
+    "id": "4.7",
+    "related": "1.18",
+    "question": "Which example best illustrates attraction?",
+    "answer": "A university model is copied because it is admired",
+    "other": "A rule changes under threat of a penalty",
+    "reason": "A similar policy can spread through appeal or pressure. Studying the incentives helps identify which mechanism operated."
+  },
+  {
+    "id": "4.8",
+    "related": "4.21",
+    "question": "What does a promise to consult explicitly require?",
+    "answer": "Discussion between the parties",
+    "other": "An identical response by every party",
+    "reason": "Consultation describes a process. Separate language would be needed to specify a particular joint response."
+  },
+  {
+    "id": "4.9",
+    "related": "9.15",
+    "question": "What identifies the agreed definition of a river boundary?",
+    "answer": "The agreement and its maps",
+    "other": "Only a recent photograph",
+    "reason": "A new image can show where the channel lies. The agreement tells us whether the parties used a moving channel or fixed coordinates."
+  },
+  {
+    "id": "4.10",
+    "related": "2.10",
+    "question": "What better indicates fuel available to motorists today?",
+    "answer": "Usable stocks at distribution points",
+    "other": "Estimated crude reserves underground",
+    "reason": "Extraction, refining and delivery are different stages. A surplus at one can coexist with a shortage at another."
+  },
+  {
+    "id": "4.11",
+    "related": "5.7",
+    "question": "What directly addresses whether sanctions achieved a stated policy goal?",
+    "answer": "Evidence about the targeted decision over time",
+    "other": "One retail price increase",
+    "reason": "Economic costs and political outcomes need separate measures. Attributing a change also requires considering alternative causes."
+  },
+  {
+    "id": "4.12",
+    "related": "6.12",
+    "question": "Why might producers apply a large market’s standard elsewhere?",
+    "answer": "Maintaining two production lines costs more",
+    "other": "Foreign regulators automatically gain global jurisdiction",
+    "reason": "Commercial incentives can spread standards without extending the formal reach of the original regulator."
+  },
+  {
+    "id": "4.13",
+    "related": "2.14",
+    "question": "Which finding bears most directly on the role of verification in cooperation?",
+    "answer": "Compliance shifts when independent inspections begin",
+    "other": "The countries have different populations",
+    "reason": "Timing lets you investigate a monitoring mechanism. You still need to check for other simultaneous changes."
+  },
+  {
+    "id": "4.14",
+    "related": "8.3",
+    "question": "Cargo is ready Monday. A connection takes five days starting Monday. A direct ship takes three days starting Friday. Which arrives earlier?",
+    "answer": "Monday connection",
+    "other": "Friday direct ship",
+    "reason": "Four days waiting plus three sailing exceed five days with the transfer. Total journey time includes the wait."
+  },
+  {
+    "id": "4.15",
+    "related": "1.6",
+    "question": "Which sample better tests a claim that power transitions lead to war?",
+    "answer": "Transitions identified independently of their outcomes",
+    "other": "Only wars between rising and established powers",
+    "reason": "Selecting only wars excludes peaceful cases that could challenge the claim."
+  },
+  {
+    "id": "4.16",
+    "related": "2.10",
+    "question": "What belongs in a door-to-door delay estimate?",
+    "answer": "Extra travel and missed connections",
+    "other": "Only the length of the detour",
+    "reason": "A ship arriving slightly late can miss an infrequent service. The timetable can amplify a short disruption."
+  },
+  {
+    "id": "4.17",
+    "related": "5.7",
+    "question": "Why is successful deterrence difficult to establish?",
+    "answer": "The alternative course of events cannot be observed directly",
+    "other": "Peace can have only one cause",
+    "reason": "Preferences, diplomacy and fears about consequences can all fit a peaceful outcome. Historians compare competing explanations using contemporary evidence."
+  },
+  {
+    "id": "4.18",
+    "related": "5.15",
+    "question": "What more directly shows influence on an agreement’s content?",
+    "answer": "A coalition’s proposal appears in the final text",
+    "other": "A member supplied the venue",
+    "reason": "Hosting a meeting, setting the agenda and securing a decision are different forms of influence."
+  },
+  {
+    "id": "4.19",
+    "related": "2.18",
+    "question": "Can latitude alone define the Global South?",
+    "answer": "No",
+    "other": "Yes",
+    "reason": "The label refers to political and historical relationships. It includes countries north of the equator with diverse economic interests."
+  },
+  {
+    "id": "4.20",
+    "related": "8.12",
+    "question": "What should accompany a shared customs form’s weight field?",
+    "answer": "An agreed measurement unit",
+    "other": "Matching background colours",
+    "reason": "Identical boxes still produce incomparable records if one port records kilograms and another expects tonnes."
+  },
+  {
+    "id": "4.21",
+    "related": "4.5",
+    "question": "What does a dated receipt for a monthly water report establish most directly?",
+    "answer": "When the report arrived",
+    "other": "Whether every reading was accurate",
+    "reason": "Timeliness and measurement quality are distinct obligations. Each needs its own evidence."
+  },
+  {
+    "id": "4.22",
+    "related": "5.10",
+    "question": "Which family is internally displaced?",
+    "answer": "A family forced by conflict into another province of the same country",
+    "other": "A family that flees across an international border",
+    "reason": "Internal displacement involves remaining inside the country. Crossing a border alone does not settle a person’s protection status."
+  },
+  {
+    "id": "4.23",
+    "related": "2.15",
+    "question": "Which fact reveals a greater difficulty adapting to supply disruption?",
+    "answer": "Replacement approval takes a year",
+    "other": "The part is inexpensive",
+    "reason": "A low-cost component can still halt production. The time and expense of finding alternatives help reveal dependence."
+  },
+  {
+    "id": "4.24",
+    "related": "1.11",
+    "question": "What creates the security dilemma?",
+    "answer": "Efforts to feel safer can increase mutual fear",
+    "other": "Both sides must want confrontation",
+    "reason": "Each side knows more about its own intention than the other’s. Reciprocal reactions can create an outcome neither side sought."
+  },
+  {
+    "id": "5.1",
+    "related": "2.11",
+    "question": "Which statement makes a testable prediction?",
+    "answer": "The proposal will shorten average travel time",
+    "other": "Local choice matters more than uniformity",
+    "reason": "Travel times can be compared. The other statement ranks values, which can remain contested even after the evidence is in."
+  },
+  {
+    "id": "5.2",
+    "related": "5.20",
+    "question": "Which fact directly addresses political competition?",
+    "answer": "Whether opposition candidates can campaign freely",
+    "other": "The number of ballot boxes",
+    "reason": "A vote count describes the choices on the ballot. It cannot recover alternatives excluded before voting."
+  },
+  {
+    "id": "5.3",
+    "related": "5.22",
+    "question": "What most limits independent scrutiny?",
+    "answer": "The audited office can suppress any report",
+    "other": "Auditors publish their findings directly",
+    "reason": "A veto can prevent uncomfortable findings from reaching anyone able to respond."
+  },
+  {
+    "id": "5.4",
+    "related": "5.17",
+    "question": "A hypothetical amendment needs two thirds of all 90 seats. Are 55 votes enough?",
+    "answer": "No",
+    "other": "Yes",
+    "reason": "Two thirds of 90 is 60. The denominator is all seats even when attendance is lower."
+  },
+  {
+    "id": "5.5",
+    "related": "5.16",
+    "question": "Which task illustrates administration?",
+    "answer": "Processing a pass under existing rules",
+    "other": "Passing the law authorising the programme",
+    "reason": "Applying an existing programme to an individual application is an administrative task."
+  },
+  {
+    "id": "5.6",
+    "related": "2.14",
+    "question": "Votes split 40, 35 and 25. Does the leader have an absolute majority?",
+    "answer": "No",
+    "other": "Yes",
+    "reason": "Forty is the largest share, a plurality. An absolute majority requires more than 50 of these 100 votes."
+  },
+  {
+    "id": "5.7",
+    "related": "8.9",
+    "question": "Which measure captures improved access to jobs?",
+    "answer": "More residents can reach work within an hour",
+    "other": "More passes were printed",
+    "reason": "Passes are an output. Reachable jobs measure a proposed outcome of the subsidy."
+  },
+  {
+    "id": "5.8",
+    "related": "2.22",
+    "question": "Ten firms each gain RM1,000. Ten thousand households each lose RM1. Who has a larger individual incentive to organise?",
+    "answer": "A firm",
+    "other": "A household",
+    "reason": "The aggregate amounts match. Per participant, the firm has a thousand times as much at stake."
+  },
+  {
+    "id": "5.9",
+    "related": "1.6",
+    "question": "What does an official’s stake in a bidding firm establish on its own?",
+    "answer": "A potential conflict of interest",
+    "other": "Proof of a rigged outcome",
+    "reason": "A financial link creates a risk. Evidence about the decision itself is needed to establish misconduct."
+  },
+  {
+    "id": "5.10",
+    "related": "8.12",
+    "question": "What best tests practical access to a complaint process?",
+    "answer": "Whether intended users can complete it",
+    "other": "How often the policy mentions a right",
+    "reason": "Language, submission requirements and inaccessible forms can prevent people from using a formal protection."
+  },
+  {
+    "id": "5.11",
+    "related": "1.16",
+    "question": "Which action best illustrates a trustee model?",
+    "answer": "Rejecting a popular project after independently assessing its costs",
+    "other": "Following constituents’ instructions exactly",
+    "reason": "A trustee exercises judgement. A delegate model places more weight on constituents’ expressed preferences."
+  },
+  {
+    "id": "5.12",
+    "related": "5.21",
+    "question": "Which question helps distinguish federal from delegated regional authority?",
+    "answer": "Who can change the division of powers?",
+    "other": "Do the school days start at the same hour?",
+    "reason": "Two regions can operate identical services while holding their authority on different constitutional terms."
+  },
+  {
+    "id": "5.13",
+    "related": "1.9",
+    "question": "Which contrast is characteristic of populist rhetoric?",
+    "answer": "The people against a corrupt elite",
+    "other": "Urban routes compared with rural routes",
+    "reason": "The first makes a moral claim about who legitimately speaks for the public."
+  },
+  {
+    "id": "5.14",
+    "related": "1.7",
+    "question": "What should stay fixed in a test of party labels?",
+    "answer": "The wording of the proposal",
+    "other": "The name of the party",
+    "reason": "Vary the label while keeping policy constant. A change in support could reflect distrust or group feeling, which further questions can explore."
+  },
+  {
+    "id": "5.15",
+    "related": "4.18",
+    "question": "How could a hearing identify missing perspectives?",
+    "answer": "Compare participants with the affected population",
+    "other": "Count the longest submission’s pages",
+    "reason": "Participation depends on time, information and resources. The quantity of testimony may conceal absent groups."
+  },
+  {
+    "id": "5.16",
+    "related": "8.2",
+    "question": "What makes a discretionary decision easier to review?",
+    "answer": "A record of the evidence accepted and why",
+    "other": "A count of staff on duty",
+    "reason": "Written reasons help reviewers check consistency across cases without removing room for exceptions."
+  },
+  {
+    "id": "5.17",
+    "related": "5.4",
+    "question": "Which illustrates review before enactment?",
+    "answer": "Examining a bill before it becomes law",
+    "other": "Considering a challenge after enforcement",
+    "reason": "Timing is one dimension of review. Who can request it and what remedy follows are separate features."
+  },
+  {
+    "id": "5.18",
+    "related": "1.18",
+    "question": "What more directly indicates perceived legitimacy?",
+    "answer": "A losing participant accepts the authority as rightful",
+    "other": "A person complies only when watched",
+    "reason": "Compliance can reflect fear or convenience. Accepting a disliked outcome because the procedure is seen as rightful offers different evidence."
+  },
+  {
+    "id": "5.19",
+    "related": "5.10",
+    "question": "What distinguishes a public conscientious protest from an accidental violation?",
+    "answer": "Deliberate communication of an objection",
+    "other": "Crowd size",
+    "reason": "Purpose helps classify the action. Whether it was justified remains a separate ethical question."
+  },
+  {
+    "id": "5.20",
+    "related": "8.9",
+    "question": "The same group of supporters casts 750 votes instead of 600 with no change of preference. What rose?",
+    "answer": "Participation",
+    "other": "The necessary number of converts",
+    "reason": "Mobilisation can raise vote totals by bringing existing supporters to the polls without changing their preference."
+  },
+  {
+    "id": "5.21",
+    "related": "2.11",
+    "question": "Which change increases a council’s discretion?",
+    "answer": "Letting it allocate an agreed budget",
+    "other": "Adding more centrally specified tasks",
+    "reason": "Responsibility for work and authority to decide how resources are used can move separately."
+  },
+  {
+    "id": "5.22",
+    "related": "8.9",
+    "question": "What tests whether missing equipment is now tracked better?",
+    "answer": "A new count matched against the revised register",
+    "other": "The publication date of the first audit",
+    "reason": "A later comparison checks whether the original discrepancy persists after the proposed remedy."
+  },
+  {
+    "id": "5.23",
+    "related": "6.12",
+    "question": "What best tests a claim about peak attendance?",
+    "answer": "Wide views taken throughout the event",
+    "other": "A close-up of the busiest row",
+    "reason": "Coverage across both space and time reduces the influence of selective framing."
+  },
+  {
+    "id": "5.24",
+    "related": "2.9",
+    "question": "Which count helps reveal exclusion from a targeted benefit?",
+    "answer": "Eligible families receiving nothing",
+    "other": "Forms printed",
+    "reason": "A programme can direct more money to each eligible household yet miss people who cannot supply documents."
+  },
+  {
+    "id": "6.1",
+    "related": "6.4",
+    "question": "A child makes the plural of an invented word. What does this suggest?",
+    "answer": "They can extend a pattern beyond memorised words",
+    "other": "They must have heard that exact plural before",
+    "reason": "New nouns let us test productive rules. Try saying “mips” and “zibs” aloud and listen to how the ending changes."
+  },
+  {
+    "id": "6.2",
+    "related": "1.9",
+    "question": "What changes when the same request becomes more formal for a lecturer?",
+    "answer": "Register",
+    "other": "The speaker’s ability to tell time",
+    "reason": "The form of address, length and explanation can vary with the audience and situation."
+  },
+  {
+    "id": "6.3",
+    "related": "1.20",
+    "question": "In “While Anna dressed the baby played,” what forces a new reading?",
+    "answer": "Played",
+    "other": "While",
+    "reason": "Played needs a subject. A reader may have initially treated the baby as the object of dressed. A comma after dressed supplies the missing boundary earlier."
+  },
+  {
+    "id": "6.4",
+    "related": "1.2",
+    "question": "What does a child’s “goed” suggest?",
+    "answer": "A familiar rule applied too widely",
+    "other": "Only exact repetition of adult phrases",
+    "reason": "The child can build a new combination from a verb and a regular ending. The error reveals something about the rule being learned."
+  },
+  {
+    "id": "6.5",
+    "related": "1.10",
+    "question": "Who conventionally hears an aside addressed only to spectators?",
+    "answer": "The audience",
+    "other": "Every character on stage",
+    "reason": "An aside lets spectators interpret later dialogue with information another character lacks."
+  },
+  {
+    "id": "6.6",
+    "related": "3.11",
+    "question": "What would support a reading of competing perspectives on a town?",
+    "answer": "Different voices consistently choose different names",
+    "other": "The book has a long index",
+    "reason": "Look at who uses each name, which one the narrator translates and what knowledge the text assumes of its reader."
+  },
+  {
+    "id": "6.7",
+    "related": "6.13",
+    "question": "How can you test whether a recurring door represents freedom?",
+    "answer": "Examine scenes that appear to contradict the reading too",
+    "other": "Keep only scenes that agree",
+    "reason": "Who can open the door, and when? A convincing interpretation should account for difficult passages as well as obvious ones."
+  },
+  {
+    "id": "6.8",
+    "related": "8.2",
+    "question": "What follows from “A rose bloomed”?",
+    "answer": "A flower bloomed",
+    "other": "Every flower bloomed",
+    "reason": "A rose is a flower. The sentence leaves the other flowers unspecified. A blooming tulip also shows why the converse need not hold."
+  },
+  {
+    "id": "6.9",
+    "related": "1.4",
+    "question": "What makes “It’s cold in here” a possible request?",
+    "answer": "A glance toward an open window",
+    "other": "An explicit command in the words",
+    "reason": "In a weather report the sentence may simply describe temperature. The situation supplies the possible request."
+  },
+  {
+    "id": "6.10",
+    "related": "1.9",
+    "question": "Why might an English story preserve a friend’s exact Malay reply?",
+    "answer": "To recreate the speaker’s voice",
+    "other": "It must mean the storyteller forgot English",
+    "reason": "Switching at a quotation boundary can preserve a shared memory. The choice alone cannot establish a vocabulary gap."
+  },
+  {
+    "id": "6.11",
+    "related": "3.7",
+    "question": "Which pattern better supports shared linguistic ancestry?",
+    "answer": "Systematic sound correspondences in many inherited words",
+    "other": "A single shared modern brand name",
+    "reason": "Recent names can spread through contact. A recurring historical sound pattern across many words is more informative."
+  },
+  {
+    "id": "6.12",
+    "related": "5.23",
+    "question": "Which observation concerns framing?",
+    "answer": "The headline emphasises cost over time saved",
+    "other": "Transport appears on the front page every day",
+    "reason": "Framing concerns the angle taken. Repeated prominence is relevant to agenda-setting."
+  },
+  {
+    "id": "6.13",
+    "related": "6.3",
+    "question": "Which feature defines enjambment?",
+    "answer": "A phrase continues through a line ending",
+    "other": "Every line ends in rhyme",
+    "reason": "Try pausing at the line end, then reading straight through. The pause may briefly suggest a meaning that the next line revises."
+  },
+  {
+    "id": "7.1",
+    "related": "1.13",
+    "question": "Can plant height alone establish identical alleles?",
+    "answer": "No",
+    "other": "Yes",
+    "reason": "Several genes and environmental conditions can contribute to the same visible trait. Similar heights can have different causes."
+  },
+  {
+    "id": "7.2",
+    "related": "8.9",
+    "question": "A few random seeds start an island population. What explains a different initial mix of variants?",
+    "answer": "Chance sampling",
+    "other": "A demonstrated survival advantage",
+    "reason": "The founder effect can occur before any variant has a selective advantage. Survival differences would require additional evidence."
+  },
+  {
+    "id": "7.3",
+    "related": "1.20",
+    "question": "What helps you sense your hands’ position with eyes closed?",
+    "answer": "Proprioception",
+    "other": "Colour vision",
+    "reason": "Signals about body position and movement contribute to the sense of where your limbs are. During movement these combine with vision and predictions."
+  },
+  {
+    "id": "7.4",
+    "related": "7.8",
+    "question": "Why is cooling by sweating negative feedback?",
+    "answer": "Evaporation tends to reduce the initial rise in temperature",
+    "other": "Sweat output increases",
+    "reason": "Follow the effect back to the regulated variable. Negative describes the direction of the response relative to the disturbance."
+  },
+  {
+    "id": "7.5",
+    "related": "9.7",
+    "question": "Where can a decomposing leaf’s carbon go?",
+    "answer": "Soil, organisms and atmospheric carbon dioxide",
+    "other": "It disappears along with the leaf’s shape",
+    "reason": "Decomposition rearranges matter. Some carbon enters decomposers, some remains in soil and some returns to the air through respiration."
+  },
+  {
+    "id": "7.6",
+    "related": "1.5",
+    "question": "What does immune memory describe?",
+    "answer": "A changed response capacity following a previous encounter",
+    "other": "A conscious recollection of illness",
+    "reason": "Specialised cells can persist after a response. The term refers to properties of an immune system, and the effects vary across circumstances."
+  },
+  {
+    "id": "7.7",
+    "related": "7.9",
+    "question": "An atom has levels at 1, 3 and 7 energy units. Which transition emits the more energetic single photon?",
+    "answer": "7 to 3",
+    "other": "3 to 1",
+    "reason": "The first gap is 7 − 3 = 4 units. The second is 3 − 1 = 2. It is the difference between levels that determines the photon’s energy."
+  },
+  {
+    "id": "7.8",
+    "related": "9.5",
+    "question": "What vanishes at thermal equilibrium between a cup and table?",
+    "answer": "Net heat flow between them",
+    "other": "All microscopic motion",
+    "reason": "A common temperature removes the difference driving net heat flow. The two objects can still have different internal energies."
+  },
+  {
+    "id": "7.9",
+    "related": "7.7",
+    "question": "What does a simple Doppler measurement reveal?",
+    "answer": "Motion along the line of sight",
+    "other": "The entire three-dimensional path",
+    "reason": "A shift from 500 to 501 nanometres is a redshift. In a simple Doppler interpretation this indicates recession and leaves sideways motion unspecified."
+  },
+  {
+    "id": "7.10",
+    "related": "9.6",
+    "question": "Which comparison better examines climate trends?",
+    "answer": "Decades of comparable observations in the same season",
+    "other": "One morning in two cities",
+    "reason": "Two temperature distributions can overlap while their centres shift. Cold days remain possible when the long-term average increases."
+  },
+  {
+    "id": "7.11",
+    "related": "2.21",
+    "question": "Why might a detergent work differently on two stains?",
+    "answer": "The chemical components differ",
+    "other": "Every enzyme works equally on every substance",
+    "reason": "A catalyst can be selective about the reaction it accelerates. A stain may contain several components with different properties."
+  },
+  {
+    "id": "8.1",
+    "related": "4.1",
+    "question": "What should a walking map add for step-free directions?",
+    "answer": "Whether each path has steps",
+    "other": "Building colours",
+    "reason": "A map storing only times can find a fast but inaccessible path. A good abstraction retains the details needed for the intended decision."
+  },
+  {
+    "id": "8.2",
+    "related": "8.3",
+    "question": "Which condition permits adding one student to a six-seat class?",
+    "answer": "Count is less than six",
+    "other": "Count is less than or equal to six",
+    "reason": "At six, the second test admits a seventh person. Check values just below, at and above the boundary."
+  },
+  {
+    "id": "8.3",
+    "related": "2.23",
+    "question": "A, B and C join a first-in, first-out queue. B withdraws. Who is next?",
+    "answer": "A",
+    "other": "C",
+    "reason": "Removing a middle entry preserves the order of the others. Choosing by urgency would involve a different rule."
+  },
+  {
+    "id": "8.4",
+    "related": "1.16",
+    "question": "Two schedules meet all the constraints. What helps select one?",
+    "answer": "An objective such as minimising walking time",
+    "other": "Checking the same room limit again",
+    "reason": "Constraints decide feasibility. An objective ranks the remaining choices."
+  },
+  {
+    "id": "8.5",
+    "related": "1.10",
+    "question": "What can a model use to forecast Monday’s attendance before the lesson?",
+    "answer": "Last month’s attendance",
+    "other": "A note written after Monday’s lesson",
+    "reason": "The later note leaks information into an earlier prediction. Evaluation should use only information available at the time of the forecast."
+  },
+  {
+    "id": "8.6",
+    "related": "1.20",
+    "question": "How can you tell whether a bicycle model relies on a blue background?",
+    "answer": "Compare bicycles and empty scenes against several backgrounds",
+    "other": "Repeat only the original photographs",
+    "reason": "Varying object and background separately reveals whether the model learned a visual shortcut."
+  },
+  {
+    "id": "8.7",
+    "related": "5.9",
+    "question": "Which access follows least privilege for a visiting teacher?",
+    "answer": "Viewing the assigned class for one week",
+    "other": "Permanent editing rights across the school",
+    "reason": "The narrower grant covers the required action, records and duration."
+  },
+  {
+    "id": "8.8",
+    "related": "8.11",
+    "question": "Does a valid digital signature alone make a timetable confidential?",
+    "answer": "No",
+    "other": "Yes",
+    "reason": "A signature supports authenticity and integrity. Signed information can be public, and an authorised publisher could still enter the wrong room."
+  },
+  {
+    "id": "8.9",
+    "related": "2.20",
+    "question": "One branch has not uploaded its register. How should its attendance be recorded initially?",
+    "answer": "Missing pending confirmation",
+    "other": "Everyone absent",
+    "reason": "Missing evidence cannot establish zero attendance. Display data coverage alongside the rate so readers can spot a change in the comparison group."
+  },
+  {
+    "id": "8.10",
+    "related": "2.5",
+    "question": "Which measure helps locate a capacity bottleneck?",
+    "answer": "Time spent waiting at each processing stage",
+    "other": "The number of colours on the website",
+    "reason": "If all requests wait on the same database, more application servers may have little effect. Measurements help identify which stage is limiting throughput."
+  },
+  {
+    "id": "8.11",
+    "related": "3.1",
+    "question": "What does agreement on a ledger entry show?",
+    "answer": "Participants accepted a record under the system’s rules",
+    "other": "The parcel definitely contained the advertised item",
+    "reason": "A mislabelled parcel can produce a consistent but inaccurate record. Independent checks connect the digital entry with the object."
+  },
+  {
+    "id": "8.12",
+    "related": "1.3",
+    "question": "What best helps a user confirm the intended booking?",
+    "answer": "A receipt with class, date and status",
+    "other": "A button that silently turns grey",
+    "reason": "Disabling a button can discourage repeated taps while leaving the result unknown. A receipt lets users compare the result with their goal."
+  },
+  {
+    "id": "9.1",
+    "related": "7.8",
+    "question": "What might two contrasting crystal sizes in one volcanic rock suggest?",
+    "answer": "Several cooling stages",
+    "other": "The precise eruption date",
+    "reason": "Large crystals may have grown slowly before the remaining melt cooled quickly. Other conditions influence growth too. Dating requires separate evidence."
+  },
+  {
+    "id": "9.2",
+    "related": "3.1",
+    "question": "Can a thin boundary between layers represent a long interval?",
+    "answer": "Yes",
+    "other": "No",
+    "reason": "An interval of erosion or non-deposition can leave little local record. Nearby exposures may preserve what is absent here."
+  },
+  {
+    "id": "9.3",
+    "related": "9.14",
+    "question": "What affects how readily water moves besides total soil pore volume?",
+    "answer": "Pore size and connectivity",
+    "other": "The name on the sample bag",
+    "reason": "Water needs connected pathways. Fine pores can retain water while larger openings allow rapid flow."
+  },
+  {
+    "id": "9.4",
+    "related": "7.10",
+    "question": "Can a glacier’s front retreat while a marker on the ice moves downhill?",
+    "answer": "Yes",
+    "other": "No",
+    "reason": "The marker follows moving ice. The edge is a changing boundary and retreats if ice disappears there faster than incoming flow replaces it."
+  },
+  {
+    "id": "9.5",
+    "related": "3.14",
+    "question": "Which direction describes a daytime sea breeze at the surface?",
+    "answer": "From water toward land",
+    "other": "From land toward water",
+    "reason": "Warmer air rising over land can draw cooler surface air inland. A strong background wind can overwhelm this local pattern."
+  },
+  {
+    "id": "9.6",
+    "related": "8.9",
+    "question": "How could scientists calibrate a tree-ring record?",
+    "answer": "Compare recent rings with local instrumental records",
+    "other": "Assume each narrow ring means drought",
+    "reason": "A narrow ring can reflect different stresses. Overlapping measurements help reveal whether local growth tracks rainfall, temperature or other conditions."
+  },
+  {
+    "id": "9.7",
+    "related": "7.5",
+    "question": "A forest receives 12 carbon units and loses 10. How much does its stock grow?",
+    "answer": "2 units",
+    "other": "12 units",
+    "reason": "The stock is the amount stored. Its change equals inflow minus outflow over the same interval and boundary."
+  },
+  {
+    "id": "9.8",
+    "related": "9.15",
+    "question": "Where can sand build up when a barrier interrupts steady transport along a beach?",
+    "answer": "On the incoming side",
+    "other": "Only on the side receiving less sand",
+    "reason": "Material can accumulate where onward movement is blocked. A wider beach locally can coincide with reduced supply farther along the coast."
+  },
+  {
+    "id": "9.9",
+    "related": "8.6",
+    "question": "What can help distinguish a narrow stream in satellite data?",
+    "answer": "Smaller ground dimensions per pixel",
+    "other": "Enlarging the same image onscreen",
+    "reason": "A coarse pixel can mix signals from water, soil and vegetation. Display zoom enlarges existing measurements. Finer sampling can add information."
+  },
+  {
+    "id": "9.10",
+    "related": "9.2",
+    "question": "What could a low crater count on an old planet mean?",
+    "answer": "Relatively recent resurfacing",
+    "other": "The planet must be newly formed",
+    "reason": "Lava can cover older craters. Counts concern the exposed surface and its preservation history, which can differ from the age of deeper material."
+  },
+  {
+    "id": "9.11",
+    "related": "5.7",
+    "question": "What increases exposure if flood depth stays unchanged?",
+    "answer": "More buildings in the affected area",
+    "other": "Repainting the same buildings",
+    "reason": "Exposure concerns the assets and people in the affected area. Rising losses can have causes beyond changes in rainfall."
+  },
+  {
+    "id": "9.12",
+    "related": "9.3",
+    "question": "What does tracing the drains help establish?",
+    "answer": "Where redirected runoff goes",
+    "other": "The age of underlying rock",
+    "reason": "Paving can divert water from one plot. Drains may route it to a stream or somewhere else where it enters the ground."
+  },
+  {
+    "id": "9.13",
+    "related": "9.1",
+    "question": "Where is oceanic crust typically youngest near a spreading ridge?",
+    "answer": "Near the active ridge axis",
+    "other": "Farthest from the axis",
+    "reason": "Crust forms at the axis and moves away. Magnetic patterns and age measurements can provide independent evidence about the process."
+  },
+  {
+    "id": "9.14",
+    "related": "9.12",
+    "question": "Which starting condition helps explain different runoff from similar storms?",
+    "answer": "Soil moisture before each storm",
+    "other": "The river’s name",
+    "reason": "A wet catchment may have less storage left in the soil. Rainfall intensity, vegetation and drainage also matter."
+  },
+  {
+    "id": "9.15",
+    "related": "9.8",
+    "question": "What should stay similar when examining grain size and settling?",
+    "answer": "Particle density",
+    "other": "Distance to a town",
+    "reason": "Density can affect settling independently of size. Under comparable conditions, larger grains often settle faster."
+  },
+  {
+    "id": "9.16",
+    "related": "9.6",
+    "question": "What would strengthen a proposed limestone source for dissolved calcium?",
+    "answer": "Consistent chemical changes where a stream crosses limestone",
+    "other": "A single calcium value with no location",
+    "reason": "Upstream and downstream comparisons connect the pattern to a possible source. Other minerals and independent tracers can help test alternatives."
+  }
+]
