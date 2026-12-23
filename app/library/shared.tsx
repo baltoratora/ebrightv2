@@ -68,3 +68,30 @@ export function Rows({
     </ul>
   );
 }
+
+export function Switcher({
+  labels,
+  active,
+  choose,
+  label,
+}: {
+  labels: string[];
+  active: number;
+  choose: (i: number) => void;
+  label: string;
+}) {
+  return (
+    <div className="lab-controls" role="group" aria-label={label}>
+      {labels.map((text, i) => (
+        <button
+          className="paper-btn"
+          key={text}
+          aria-pressed={active === i}
+          onClick={() => choose(i)}
+        >
+          {text}
+        </button>
+      ))}
+    </div>
+  );
+}

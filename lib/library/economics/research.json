@@ -1,0 +1,477 @@
+[
+  {
+    "id": "2.1",
+    "year": 1936,
+    "kind": "Book",
+    "event": "Keynes and economy-wide spending",
+    "section": "2.1.4",
+    "sources": [
+      {
+        "label": "IMF · The micro and macro divide",
+        "url": "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/Micro-and-Macro"
+      },
+      {
+        "label": "OpenStax · Microeconomics and macroeconomics",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/1-2-microeconomics-and-macroeconomics"
+      },
+      {
+        "label": "OpenStax · Demand in Keynesian analysis",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/25-1-aggregate-demand-in-keynesian-analysis"
+      }
+    ]
+  },
+  {
+    "id": "2.2",
+    "year": 1890,
+    "kind": "Book",
+    "event": "Marshall’s two blades",
+    "section": "2.2.4",
+    "sources": [
+      {
+        "label": "Econlib · Alfred Marshall",
+        "url": "https://www.econlib.org/library/Enc/bios/Marshall.html"
+      },
+      {
+        "label": "OpenStax · Demand supply and equilibrium in markets for goods and services",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/3-1-demand-supply-and-equilibrium-in-markets-for-goods-and-services"
+      },
+      {
+        "label": "OpenStax · Shifts in demand and supply for goods and services",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/3-2-shifts-in-demand-and-supply-for-goods-and-services"
+      }
+    ]
+  },
+  {
+    "id": "2.3",
+    "year": 2010,
+    "kind": "Index base",
+    "event": "A reference year for Malaysian prices",
+    "section": "2.3.4",
+    "sources": [
+      {
+        "label": "OpenDOSM · Monthly consumer prices",
+        "url": "https://open.dosm.gov.my/data-catalogue/cpi_headline?visual=index"
+      },
+      {
+        "label": "OpenStax · Tracking inflation",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/22-1-tracking-inflation"
+      },
+      {
+        "label": "OpenStax · How to measure changes in the cost of living",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/22-2-how-to-measure-changes-in-the-cost-of-living"
+      }
+    ]
+  },
+  {
+    "id": "2.4",
+    "year": 1930,
+    "kind": "Book",
+    "event": "Fisher on choices across time",
+    "section": "2.4.4",
+    "sources": [
+      {
+        "label": "Irving Fisher · The Theory of Interest",
+        "url": "https://www.econlib.org/library/YPDBooks/Fisher/fshToI.html?chapter_num=11"
+      },
+      {
+        "label": "OpenStax · How individuals make choices based on their budget constraint",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint"
+      },
+      {
+        "label": "OpenStax · Demand and supply in financial markets",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/4-2-demand-and-supply-in-financial-markets"
+      }
+    ]
+  },
+  {
+    "id": "2.5",
+    "year": 1933,
+    "kind": "Book",
+    "event": "Chamberlin and distinct products",
+    "section": "2.5.4",
+    "sources": [
+      {
+        "label": "Edward Chamberlin · The Theory of Monopolistic Competition",
+        "url": "https://books.google.com/books/about/The_Theory_of_Monopolistic_Competition.html?id=mn7QwwEACAAJ"
+      },
+      {
+        "label": "OpenStax · Monopolistic competition",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/10-1-monopolistic-competition"
+      },
+      {
+        "label": "OpenStax · Perfect competition and why it matters",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/8-1-perfect-competition-and-why-it-matters"
+      }
+    ]
+  },
+  {
+    "id": "2.6",
+    "year": 2004,
+    "kind": "Policy change",
+    "event": "Malaysia introduces the OPR",
+    "section": "2.6.4",
+    "sources": [
+      {
+        "label": "Bank Negara Malaysia · The new interest rate framework",
+        "url": "https://www.bnm.gov.my/news/bnm-introduces-new-interest-rate-framework/"
+      },
+      {
+        "label": "OpenStax · Monetary policy and economic outcomes",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/28-4-monetary-policy-and-economic-outcomes"
+      },
+      {
+        "label": "OpenStax · Using fiscal policy to fight recession unemployment and inflation",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/30-4-using-fiscal-policy-to-fight-recession-unemployment-and-inflation"
+      }
+    ]
+  },
+  {
+    "id": "2.7",
+    "year": 1934,
+    "kind": "Report",
+    "event": "Measuring national income",
+    "section": "2.7.4",
+    "sources": [
+      {
+        "label": "Kuznets · National Income, 1929–1932",
+        "url": "https://www.nber.org/books-and-chapters/national-income-1929-1932"
+      },
+      {
+        "label": "OpenStax · Measuring gross domestic product",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/19-1-measuring-the-size-of-the-economy-gross-domestic-product"
+      },
+      {
+        "label": "OpenStax · Adjusting nominal values to real values",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/19-2-adjusting-nominal-values-to-real-values"
+      }
+    ]
+  },
+  {
+    "id": "2.8",
+    "year": 2020,
+    "kind": "Business cycle",
+    "event": "An unusually short US recession",
+    "section": "2.8.4",
+    "sources": [
+      {
+        "label": "NBER · Dating the April 2020 trough",
+        "url": "https://www.nber.org/news/business-cycle-dating-committee-announcement-july-19-2021"
+      },
+      {
+        "label": "OpenStax · Tracking real GDP over time",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/19-3-tracking-real-gdp-over-time"
+      },
+      {
+        "label": "OpenStax · What causes changes in unemployment over the short run",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/21-3-what-causes-changes-in-unemployment-over-the-short-run"
+      }
+    ]
+  },
+  {
+    "id": "2.9",
+    "year": 1905,
+    "kind": "Paper",
+    "event": "Lorenz plots the distribution",
+    "section": "2.9.4",
+    "sources": [
+      {
+        "label": "M. O. Lorenz · Measuring concentration",
+        "url": "https://www.jstor.org/stable/2276207"
+      },
+      {
+        "label": "OpenDOSM · Income inequality in Malaysia",
+        "url": "https://open.dosm.gov.my/data-catalogue/hh_inequality"
+      },
+      {
+        "label": "OpenStax · Income inequality measurement and causes",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/15-4-income-inequality-measurement-and-causes"
+      }
+    ]
+  },
+  {
+    "id": "2.10",
+    "year": 2020,
+    "kind": "Report",
+    "event": "Production across borders",
+    "section": "2.10.4",
+    "sources": [
+      {
+        "label": "World Bank · Trading for Development",
+        "url": "https://www.worldbank.org/en/publication/wdr2020"
+      },
+      {
+        "label": "OpenStax · Absolute and comparative advantage",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/33-1-absolute-and-comparative-advantage"
+      },
+      {
+        "label": "OpenStax · Measuring trade balances",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/23-1-measuring-trade-balances"
+      }
+    ]
+  },
+  {
+    "id": "2.11",
+    "year": 2009,
+    "kind": "Research prize",
+    "event": "Ostrom and the commons",
+    "section": "2.11.4",
+    "sources": [
+      {
+        "label": "Nobel Prize · Economic governance (PDF)",
+        "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2009.pdf#page=1"
+      },
+      {
+        "label": "OpenStax · How to organize economies an overview of economic systems",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/1-4-how-to-organize-economies-an-overview-of-economic-systems"
+      },
+      {
+        "label": "OpenStax · Public goods",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods"
+      }
+    ]
+  },
+  {
+    "id": "2.12",
+    "year": 1929,
+    "kind": "Historical event",
+    "event": "The Great Depression begins in the US",
+    "section": "2.12.4",
+    "sources": [
+      {
+        "label": "Federal Reserve History · The Great Depression",
+        "url": "https://www.federalreservehistory.org/essays/great-depression"
+      },
+      {
+        "label": "OpenStax · Say’s law and Keynes’ law",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/24-6-keynes-law-and-says-law-in-the-ad-as-model"
+      },
+      {
+        "label": "OpenStax · Keynesian and neoclassical perspectives",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/26-3-balancing-keynesian-and-neoclassical-models"
+      }
+    ]
+  },
+  {
+    "id": "2.13",
+    "year": 2000,
+    "kind": "Working paper",
+    "event": "What happens when enrolment is automatic?",
+    "section": "2.13.4",
+    "sources": [
+      {
+        "label": "Madrian & Shea · The power of suggestion",
+        "url": "https://www.nber.org/papers/w7682"
+      },
+      {
+        "label": "OpenStax · Behavioural economics",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/6-3-behavioral-economics-an-alternative-framework-for-consumer-choice"
+      }
+    ]
+  },
+  {
+    "id": "2.14",
+    "year": 1950,
+    "kind": "Paper",
+    "event": "Nash and mutual best responses",
+    "section": "2.14.4",
+    "sources": [
+      {
+        "label": "John Nash · Equilibrium points in games",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1063129/"
+      },
+      {
+        "label": "OpenStax · Oligopoly",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/10-2-oligopoly"
+      }
+    ]
+  },
+  {
+    "id": "2.15",
+    "year": 2014,
+    "kind": "Research prize",
+    "event": "Tirole on power and regulation",
+    "section": "2.15.4",
+    "sources": [
+      {
+        "label": "Jean Tirole · Market failures and public policy (PDF)",
+        "url": "https://www.nobelprize.org/uploads/2018/06/tirole-lecture.pdf#page=1"
+      },
+      {
+        "label": "OpenStax · How monopolies form barriers to entry",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/9-1-how-monopolies-form-barriers-to-entry"
+      },
+      {
+        "label": "OpenStax · Regulating natural monopolies",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/11-3-regulating-natural-monopolies"
+      }
+    ]
+  },
+  {
+    "id": "2.16",
+    "year": 2021,
+    "kind": "Reference year",
+    "event": "Comparing prices across economies",
+    "section": "2.16.4",
+    "sources": [
+      {
+        "label": "World Bank · 2021 International Comparison Program results",
+        "url": "https://www.worldbank.org/en/news/press-release/2024/05/30/global-purchasing-power-parities-data-released-for-2021"
+      },
+      {
+        "label": "OpenStax · Comparing GDP among countries",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/19-4-comparing-gdp-among-countries"
+      },
+      {
+        "label": "OpenStax · Indexing and its limitations",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/22-5-indexing-and-its-limitations"
+      }
+    ]
+  },
+  {
+    "id": "2.17",
+    "year": 1993,
+    "kind": "Working paper",
+    "event": "Comparing pay across a state border",
+    "section": "2.17.4",
+    "sources": [
+      {
+        "label": "Card & Krueger · Minimum wages and employment",
+        "url": "https://www.nber.org/papers/w4509"
+      },
+      {
+        "label": "OpenStax · The theory of labor markets",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/14-1-the-theory-of-labor-markets"
+      },
+      {
+        "label": "OpenStax · Wages and employment in an imperfectly competitive labor market",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/14-2-wages-and-employment-in-an-imperfectly-competitive-labor-market"
+      }
+    ]
+  },
+  {
+    "id": "2.18",
+    "year": 1990,
+    "kind": "Report",
+    "event": "The first Human Development Report",
+    "section": "2.18.4",
+    "sources": [
+      {
+        "label": "UNDP · Human Development Report 1990",
+        "url": "https://hdr.undp.org/content/human-development-report-1990"
+      },
+      {
+        "label": "OpenStax · How well GDP measures the well being of society",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/19-5-how-well-gdp-measures-the-well-being-of-society"
+      },
+      {
+        "label": "OpenStax · Improving living standards",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/32-2-improving-countries-standards-of-living"
+      }
+    ]
+  },
+  {
+    "id": "2.19",
+    "year": 1944,
+    "kind": "Conference",
+    "event": "Designing the Bretton Woods system",
+    "section": "2.19.4",
+    "sources": [
+      {
+        "label": "Federal Reserve History · Bretton Woods",
+        "url": "https://www.federalreservehistory.org/essays/bretton-woods-created"
+      },
+      {
+        "label": "OpenStax · How the foreign exchange market works",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/29-1-how-the-foreign-exchange-market-works"
+      },
+      {
+        "label": "OpenStax · Exchange rate policies",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/29-4-exchange-rate-policies"
+      }
+    ]
+  },
+  {
+    "id": "2.20",
+    "year": 2023,
+    "kind": "Statistical standard",
+    "event": "Measuring informal work",
+    "section": "2.20.4",
+    "sources": [
+      {
+        "label": "ILO · Resolution on the informal economy",
+        "url": "https://www.ilo.org/resource/resolution-concerning-statistics-informal-economy"
+      },
+      {
+        "label": "DOSM · Malaysia’s 2023 informal employment survey (PDF)",
+        "url": "https://www.dosm.gov.my/site/downloadrelease?id=informal-sector-and-informal-employment-survey-report-&lang=English#page=1"
+      },
+      {
+        "label": "OpenStax · How economists define and compute unemployment rate",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/21-1-how-economists-define-and-compute-unemployment-rate"
+      }
+    ]
+  },
+  {
+    "id": "2.21",
+    "year": 2015,
+    "kind": "Research prize",
+    "event": "Deaton on consumption and welfare",
+    "section": "2.21.4",
+    "sources": [
+      {
+        "label": "Nobel Prize · Consumption, poverty and welfare (PDF)",
+        "url": "https://www.nobelprize.org/uploads/2018/06/popular-economicsciences2015-2.pdf#page=1"
+      },
+      {
+        "label": "OpenStax · Consumption choices",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/6-1-consumption-choices"
+      },
+      {
+        "label": "OpenStax · How changes in income and prices affect consumption choices",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/6-2-how-changes-in-income-and-prices-affect-consumption-choices"
+      }
+    ]
+  },
+  {
+    "id": "2.22",
+    "year": 1960,
+    "kind": "Paper",
+    "event": "Coase on the cost of conflict",
+    "section": "2.22.4",
+    "sources": [
+      {
+        "label": "Ronald Coase · The problem of social cost (PDF)",
+        "url": "https://www2.econ.iastate.edu/classes/tsc220/hallam/Coase.pdf#page=1"
+      },
+      {
+        "label": "OpenStax · The economics of pollution",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/12-1-the-economics-of-pollution"
+      },
+      {
+        "label": "OpenStax · Public goods",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/13-3-public-goods"
+      }
+    ]
+  },
+  {
+    "id": "2.23",
+    "year": 2012,
+    "kind": "Prize lecture",
+    "event": "Roth on matching people and places",
+    "section": "2.23.4",
+    "sources": [
+      {
+        "label": "Alvin Roth · Market design (PDF)",
+        "url": "https://www.nobelprize.org/uploads/2018/06/roth-lecture.pdf#page=1"
+      },
+      {
+        "label": "OpenStax · The production possibilities frontier and social choices",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/2-2-the-production-possibilities-frontier-and-social-choices"
+      },
+      {
+        "label": "OpenStax · How individuals make choices based on their budget constraint",
+        "url": "https://openstax.org/books/principles-economics-3e/pages/2-1-how-individuals-make-choices-based-on-their-budget-constraint"
+      }
+    ]
+  }
+]

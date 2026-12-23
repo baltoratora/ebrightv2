@@ -1,32 +1,6 @@
 import { useState } from "react";
-import { bibliography, timeline, type Lab } from "@/lib/library/psychology";
-
-function Switcher({
-  labels,
-  active,
-  choose,
-  label,
-}: {
-  labels: string[];
-  active: number;
-  choose: (i: number) => void;
-  label: string;
-}) {
-  return (
-    <div className="lab-controls" role="group" aria-label={label}>
-      {labels.map((text, i) => (
-        <button
-          className="paper-btn"
-          key={text}
-          aria-pressed={active === i}
-          onClick={() => choose(i)}
-        >
-          {text}
-        </button>
-      ))}
-    </div>
-  );
-}
+import type { Lab } from "@/lib/library/psychology";
+import { Switcher } from "./shared";
 
 export function Comparison({ lab }: { lab: Lab }) {
   const [active, setActive] = useState(0);
@@ -104,49 +78,5 @@ export function AmbiguousSymbol() {
           : "Between A and C, the mark can read as B."}
       </p>
     </figure>
-  );
-}
-
-export function ResearchTimeline() {
-  return (
-    <details className="research-timeline">
-      <summary>Research timeline · {timeline.length} publications</summary>
-      <ol>
-        {timeline.map((item) => (
-          <li key={item.id}>
-            <a href={"#" + item.section}>
-              <span className="folio">{item.year}</span>
-              <span>
-                {item.event}
-                <small>
-                  {item.kind} · {item.section}
-                </small>
-              </span>
-            </a>
-          </li>
-        ))}
-      </ol>
-    </details>
-  );
-}
-
-export function ChapterSources({ id }: { id: string }) {
-  const sources = bibliography.get(id);
-  if (!sources) return null;
-  return (
-    <details className="chapter-sources">
-      <summary>Sources &amp; further reading · {sources.length}</summary>
-      {sources.map((s) => (
-        <a
-          className="source"
-          key={s.url}
-          href={s.url}
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          {s.label} ↗
-        </a>
-      ))}
-    </details>
   );
 }

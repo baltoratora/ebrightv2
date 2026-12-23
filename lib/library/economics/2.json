@@ -1,0 +1,89 @@
+{
+  "id": "2.2",
+  "parts": [
+    {
+      "id": "2.2.2",
+      "title": "What the queue leaves out",
+      "related": "2.23",
+      "prompt": "Who is missing from a record of completed sales?",
+      "body": [
+        "A stall prepares 50 packets of nasi lemak for the morning rush. They sell out by eight. The owner knows exactly how many packets changed hands and almost nothing about how many more customers would have bought one at the advertised price.",
+        "Quantity demanded is what buyers are willing and able to buy at a particular price over a specified period. Quantity supplied is what sellers are willing and able to offer on the same terms. Actual sales can fall short of either plan. A customer who sees an empty tray and walks away leaves no receipt.",
+        "Demand describes a whole relationship between possible prices and quantities. To sketch it, imagine running the same morning several times with only the price changed. Keep the day of the week, rival stalls and customer budgets fixed."
+      ]
+    },
+    {
+      "id": "2.2.3",
+      "title": "Moving along a curve",
+      "related": "2.21",
+      "prompt": "What could make the last ten packets cost more to prepare than the first ten?",
+      "body": [
+        "At RM6 some customers bring breakfast from home. At RM4 some of them join the queue. The price difference changes the attraction of alternatives and how far a fixed budget will stretch. A downward demand curve summarises this response for an ordinary good.",
+        "On the other side, preparing extra packets might require paying a helper or using a second kitchen. A higher selling price could make that extra effort worthwhile. This is one reason an upward supply curve can be useful.",
+        "The time horizon matters. After the stall has packed the food, a higher price cannot instantly create another pot of rice. With a week’s notice the owner may arrange extra help. The curve you need depends on which decisions are still open."
+      ]
+    },
+    {
+      "id": "2.2.4",
+      "title": "Marshall’s scissors",
+      "related": "2.5",
+      "prompt": "Which decisions become possible if the seller has a month to prepare?",
+      "body": [
+        "In his 1890 Principles of Economics, Alfred Marshall used a pair of scissors to explain why arguments over whether usefulness or cost alone determines price can be misleading. Both blades participate in a cut. In a market, buyers’ valuations and sellers’ costs meet through the quantities each is prepared to trade.",
+        "Think about fish already landed at a jetty. The morning catch is largely fixed and time is short. A sudden crowd of buyers can bid up the price without bringing much more fish to the jetty that morning.",
+        "Over a longer period boats can change schedules and traders can arrange deliveries from elsewhere. The supply response changes the price effect. Marshall’s treatment of time helps explain why the same rise in demand can have different consequences over a morning and a season."
+      ]
+    },
+    {
+      "id": "2.2.5",
+      "title": "Find the clearing price",
+      "related": "8.2",
+      "prompt": "Can you get the same equilibrium price from two different shocks?",
+      "body": [
+        "In this imaginary market a price of RM1 attracts buyers for 90 packets while sellers offer 10. Each extra ringgit reduces planned purchases by ten and raises planned supply by ten. Read price on the vertical axis and packets on the horizontal axis.",
+        "Move the posted price until the two quantities agree. That is the clearing price in this model. Below it, some buyers cannot buy the quantity they want. Above it, some sellers are left with stock. Follow the horizontal price line to see the gap.",
+        "Now switch to a busier morning or a supply disruption. One adds demand for 20 packets at every price. The other removes 20 packets of supply wherever possible. Compare the two new intersections. Prices alone will leave you guessing which shock occurred."
+      ]
+    },
+    {
+      "id": "2.2.6",
+      "title": "A shift or a slide?",
+      "related": "2.10",
+      "prompt": "Where would a higher packaging cost appear on the graph?",
+      "body": [
+        "A new office opens next door. At yesterday’s RM5 price an extra 20 packets would sell. That is a shift of demand because desired purchases change even before the stall adjusts its price. As the price rises, sellers move along their existing supply curve.",
+        "A higher cost for packaging changes the other side. At a given selling price some packets may no longer cover their additional cost. The supply curve shifts towards smaller quantities. A subsequent price rise encourages some customers to switch breakfast, a movement along demand.",
+        "Both stories predict a higher clearing price in the simple graph. The office raises the traded quantity while the cost shock lowers it. If both events occur together, the direction of the quantity change depends on their relative size."
+      ]
+    },
+    {
+      "id": "2.2.7",
+      "title": "How responsive are buyers?",
+      "related": "2.15",
+      "prompt": "When could a lower selling price increase total sales revenue?",
+      "body": [
+        "Suppose a price drop from RM5 to RM4 raises sales from 50 packets to 70. Daily revenue rises from RM250 to RM280. If sales rise only to 55, revenue falls to RM220. An identical change in the price tag can lead to opposite results.",
+        "Price elasticity of demand compares the percentage change in quantity demanded with the percentage change in price. Using the average of the two quantities and the average of the two prices as bases makes the comparison symmetric. In the first case the quantity changes by about 33% and the price by about 22%.",
+        "The magnitude of the ratio is about 1.5. Demand over that interval is elastic. Revenue rises with the price cut, but extra ingredients and labour could still reduce profit."
+      ]
+    },
+    {
+      "id": "2.2.8",
+      "title": "What an intersection cannot promise",
+      "related": "2.9",
+      "prompt": "Which buyers might be left out even when there is no shortage at the posted price?",
+      "body": [
+        "At the intersection every packet offered finds a willing buyer under the model’s assumptions. A student with RM3 may still go without breakfast. The graph records willingness backed by the ability to pay. It has no direct measure of hunger.",
+        "If the campus sets a maximum price below the clearing level, more people may want packets than sellers offer. The next question is who receives them. Early arrival, a coupon or a lottery each allocates the available food differently.",
+        "A subsidised breakfast programme could change what sellers receive as well as what students pay. Draw the two prices separately and identify who funds the difference before predicting how much food will be prepared."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.2.8",
+    "question": "A busier morning and a supply disruption each raise the clearing price. In the simple model, which result points to the busier morning?",
+    "answer": "More packets trade than before",
+    "other": "Fewer packets trade than before",
+    "reason": "Additional demand moves the intersection up the supply curve. A fall in supply moves it up the demand curve. Tracking quantity helps separate the stories."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "2.17",
+  "parts": [
+    {
+      "id": "2.17.2",
+      "title": "An hour sold and an hour spent",
+      "related": "2.4",
+      "prompt": "Which part of a workday would a payslip fail to record?",
+      "body": [
+        "A student accepts a four-hour shift at a book fair. It takes an hour to travel each way and the last bus leaves shortly after closing. The employer buys four hours of work. The student sets aside six hours and gives up the chance to attend an evening class.",
+        "Labour supply describes the work people are willing and able to offer on particular terms. Wages matter, alongside travel, care responsibilities, safety, predictability and access to transport. A person can want additional hours and be unable to accept the particular hours offered.",
+        "A higher hourly rate can make paid time more attractive relative to leisure. It can also let someone reach an income target with fewer hours. These substitution and income effects can pull in different directions."
+      ]
+    },
+    {
+      "id": "2.17.3",
+      "title": "Why a business hires one more person",
+      "related": "2.5",
+      "prompt": "How could a second oven change the value of hiring another baker?",
+      "body": [
+        "A bakery considers adding a worker to its morning shift. With space available, the extra person can prepare 30 additional loaves that customers will buy. Each loaf contributes RM3 after additional ingredients and packaging. The extra output contributes RM90 before the new worker’s pay and other hiring costs.",
+        "If the oven is already full, another baker may produce only ten additional loaves. A second oven could raise the worker’s contribution. Equipment and labour can complement each other, even though other machines substitute for particular tasks.",
+        "The demand for labour is derived from what people want to buy and how the work is organised. The calculation describes a hiring decision under specified conditions. Actual pay can also depend on bargaining, institutions and alternative employers."
+      ]
+    },
+    {
+      "id": "2.17.4",
+      "title": "Two sides of a state border",
+      "related": "1.15",
+      "prompt": "What makes a neighbouring region a useful comparison, and when could that comparison fail?",
+      "body": [
+        "In a 1993 working paper David Card and Alan Krueger examined fast-food restaurants before and after a minimum wage increase in New Jersey. They compared employment changes with nearby Pennsylvania, where the minimum stayed unchanged. Their analysis found no relative decline in employment in the New Jersey restaurants.",
+        "The comparison asks how employment changed in one group relative to the change in another. A difference in differences design can remove a common trend if the groups would otherwise have followed similar paths. A local shock affecting only one side of the border would complicate the interpretation.",
+        "The result concerned a particular change, industry, place and period. Generalising to a different labour market requires evidence about wages, employers’ options, demand and measurement. The comparison is worth understanding even when the next study concerns a different policy."
+      ]
+    },
+    {
+      "id": "2.17.5",
+      "title": "A shift after travel costs",
+      "related": "2.16",
+      "prompt": "How long can the return journey take before the effective rate falls below RM10?",
+      "body": [
+        "A shift pays RM96 for eight hours. The return fare costs RM6. Set the total time spent travelling there and back. The calculator divides RM90 remaining after travel by all hours committed to the shift.",
+        "With one hour of travel the result is RM10 per hour of committed time. With two hours it is RM9. The contractual rate remains RM12 per paid hour in both cases. The two rates answer different questions.",
+        "Use this comparison for understanding a time trade-off. It leaves out benefits, taxes, training, the value of flexibility and other expenses. It is also a separate calculation from any statutory definition of paid hours or minimum pay."
+      ]
+    },
+    {
+      "id": "2.17.6",
+      "title": "When workers have few alternatives",
+      "related": "2.15",
+      "prompt": "What could give an employer bargaining power even in a city with many vacancies?",
+      "body": [
+        "A technician has a long list of potential employers but only one within reach before childcare closes. A second firm offers a comparable wage with unpredictable late shifts. For this worker the first employer may face little immediate competition.",
+        "Search takes time. Employers know different things about a vacancy from applicants, and moving jobs may mean losing a useful schedule or starting another training period. When a firm faces an upward-sloping supply of labour, raising its offer can attract more workers.",
+        "An employer with hiring power may employ fewer people at a lower wage than in a competitive benchmark. In some such models a moderate wage floor can increase hiring. The size of the change and the surrounding conditions determine the prediction."
+      ]
+    },
+    {
+      "id": "2.17.7",
+      "title": "A fall in unemployment",
+      "related": "2.8",
+      "prompt": "Can the unemployment rate fall without anyone finding a job?",
+      "body": [
+        "In a simplified survey, 90 people have jobs and ten are available and actively looking. The labour force is 100 and the unemployment rate is 10%. Five of the jobseekers then leave the labour force to study and stop looking.",
+        "The rate becomes five divided by 95, about 5.3%. Employment is still 90. The denominator changed along with the number of unemployed people. Comparing the employment count with the working-age population helps uncover what happened.",
+        "Actual surveys specify reference periods and criteria for availability and job search. Underemployment adds another question about people who have jobs but want more hours. A headline rate is a starting point for reading those records."
+      ]
+    },
+    {
+      "id": "2.17.8",
+      "title": "What a wage gap can establish",
+      "related": "5.10",
+      "prompt": "Which differences between two job offers could themselves be consequences of unequal opportunity?",
+      "body": [
+        "A report compares average earnings across two groups. Before interpreting the gap, check whether it measures hourly pay, monthly income or total compensation. Differences in hours, occupations and access to bonuses can move each figure differently.",
+        "Comparing people in similar roles with similar hours answers a narrower question about pay within those roles. It can leave out differences in who gets hired, who receives training and who can accept a promotion. Those earlier choices may also reflect barriers.",
+        "A useful investigation keeps the overall gap visible alongside comparisons within roles. Identify what the records capture and what remains unknown. Explaining a statistical difference is a separate task from deciding which opportunities people ought to have."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.17.8",
+    "question": "A workshop has 80 employed people and 20 active jobseekers. Ten jobseekers leave the labour force. What is the new unemployment rate?",
+    "answer": "About 11.1%",
+    "other": "10%",
+    "reason": "Ten people remain unemployed and the labour force has fallen to 90. The rate is ten divided by 90, with no change in the number employed."
+  }
+}

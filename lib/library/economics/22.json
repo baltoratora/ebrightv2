@@ -1,0 +1,89 @@
+{
+  "id": "2.22",
+  "parts": [
+    {
+      "id": "2.22.2",
+      "title": "Who else is in the transaction?",
+      "related": "5.7",
+      "prompt": "Which effects of a night market reach people who buy nothing there?",
+      "body": [
+        "A stallholder pays rent, buys ingredients and sells dinner. Upstairs a resident closes the windows against smoke. Around the corner another resident enjoys the extra lighting on the walk home. Neither resident has ordered a meal.",
+        "An externality arises when an action affects others in a way that is not fully reflected in the decision maker’s costs or benefits. Smoke can impose an external cost. Extra lighting can provide an external benefit. The same activity can do both.",
+        "Draw a boundary around the buyer and seller. Mark payments crossing it and effects that reach further. Ordinary competition can reduce another stall’s revenue through prices. Distinguish that market effect from smoke entering a neighbour’s room."
+      ]
+    },
+    {
+      "id": "2.22.3",
+      "title": "Two questions about access",
+      "related": "2.11",
+      "prompt": "How does an empty public park change when it reaches capacity?",
+      "body": [
+        "A good is rival when one person’s use reduces what remains available to someone else. It is excludable when access can feasibly be restricted. A bowl of soup is both. A warning siren can alert many people at once and it is difficult to exclude a nearby listener.",
+        "A pure public good combines low rivalry with difficulty of exclusion. A fish stock in an open lake is different. Restricting access can be difficult, yet fish caught by one person are unavailable to others. This is a common-pool resource.",
+        "A subscription stream can restrict access while serving another viewer at low additional cost. Congestion or a technical limit can change that comparison. Public ownership alone tells us little about rivalry and exclusion. Test the features of use."
+      ]
+    },
+    {
+      "id": "2.22.4",
+      "title": "Coase and the cost of reaching agreement",
+      "related": "5.4",
+      "prompt": "Why would an agreement between two neighbours be harder to reproduce across a whole district?",
+      "body": [
+        "In his 1960 paper The Problem of Social Cost, Ronald Coase examined conflicts between incompatible uses of resources. Protecting residents from noise has value. Restricting an evening performance also gives up something valued by performers and visitors. The question is which arrangement avoids the greater cost.",
+        "When rights are clear and bargaining is costless under idealised conditions, parties may negotiate a mutually beneficial change. Who holds the initial right can still matter for who pays and who receives compensation.",
+        "Finding everyone affected, measuring noise and enforcing promises take resources. Coase’s emphasis on these transaction costs helps explain why private agreements, shared rules and public decisions can perform differently. A hypothetical bargain is a starting point for examining real institutions."
+      ]
+    },
+    {
+      "id": "2.22.5",
+      "title": "The last hour of a market",
+      "related": "2.4",
+      "prompt": "At what level of outside cost would the community gain from closing an hour earlier?",
+      "body": [
+        "Keeping a small market open for one extra hour gives customers and traders a combined additional benefit of RM240. The extra staffing, energy and supplies use RM150 of resources. Assume no other direct effects. The participants together gain RM90.",
+        "Move the estimated cost of noise and smoke to residents. At RM60 the combined gain across everyone is RM30. At RM120 the combined result is a loss of RM30 even though buyers and sellers still benefit. The break-even point is RM90.",
+        "Money values here are teaching assumptions. Disturbed sleep is difficult to price and different households bear different amounts of it. A total can show a potential gain while leaving an important question about who carries the burden."
+      ]
+    },
+    {
+      "id": "2.22.6",
+      "title": "Why a shared light may go unfunded",
+      "related": "1.8",
+      "prompt": "When could every resident value a project while nobody wants to fund it alone?",
+      "body": [
+        "A lane has ten households. Each would value an extra light at RM30 over a period. Installation and operation over that period cost RM200. The combined value of RM300 exceeds the cost, yet no single household would gain enough to justify paying the whole bill.",
+        "Once the light is on, households can benefit whether they contributed or not. A free rider can wait for others to pay. If many households wait, the project may fail despite the potential gain.",
+        "A neighbourhood agreement, a common budget or a conditional pledge can change incentives. A pledge collected only if enough others join reduces the risk of making a contribution to an unfinished project. It still requires trust, administration and a way to maintain the light."
+      ]
+    },
+    {
+      "id": "2.22.7",
+      "title": "Three responses to the same smoke",
+      "related": "9.12",
+      "prompt": "Which evidence would help decide between an equipment rule and a charge for emissions?",
+      "body": [
+        "A market committee could require filters, charge for measured emissions or reorganise stall placement. The first gives inspectors a visible rule. The second gives each stall a reason to find cheaper ways to reduce smoke. The third may change who is exposed without changing the total emitted.",
+        "Monitoring matters. An emissions charge needs a credible measure. A filter rule needs maintenance checks. Relocation requires evidence that smoke has not simply moved to another household. Compare enforcement costs alongside the intended improvement.",
+        "An ideal corrective charge reflects the additional harm caused by one more unit of the activity at the relevant level. Average harm per stall could be a poor guide if wind direction, hours and equipment differ substantially."
+      ]
+    },
+    {
+      "id": "2.22.8",
+      "title": "A quieter solution",
+      "related": "2.14",
+      "prompt": "Which proposal might improve the result for residents and traders together?",
+      "body": [
+        "The committee considers closing an hour earlier. A cook suggests moving the loudest preparation work to the afternoon and keeping a smaller evening menu. A third option is shared ventilation. Each proposal changes a different part of the conflict.",
+        "Estimate the cost of each change, the benefits retained and the remaining exposure. Ask separately who would pay for installation and whether any residents would still experience severe disturbance. A positive total alone cannot settle obligations to particular people.",
+        "Try collecting observations before and during a short trial. Record service hours, complaints, measured conditions and visitors. Compare similar evenings. The best evidence may come from discovering an alternative that preserves much of the market while reducing the harm per meal."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.22.8",
+    "question": "An extra service creates RM70 of benefit after its direct costs and RM90 of harm to neighbours. What is the combined net effect?",
+    "answer": "A loss of RM20",
+    "other": "A gain of RM70",
+    "reason": "Subtract the RM90 external cost from the RM70 already net of direct costs. The parties to the transaction can benefit while the wider total is negative."
+  }
+}

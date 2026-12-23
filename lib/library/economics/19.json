@@ -1,0 +1,89 @@
+{
+  "id": "2.19",
+  "parts": [
+    {
+      "id": "2.19.2",
+      "title": "Which currency is the price?",
+      "related": "2.16",
+      "prompt": "If the number on an exchange board rises, what else must you know before interpreting it?",
+      "body": [
+        "A Malaysian publisher agrees to pay a printer 1,000 units of a foreign currency. The invoice is fixed. At RM4 per foreign unit the publisher needs RM4,000. At RM4.50 the bill becomes RM4,500. From the printer’s point of view the invoice has stayed exactly the same.",
+        "An exchange rate is a price expressed in another currency. State the quote in words before multiplying. A rise in ringgit per foreign unit means that unit costs more ringgit. The ringgit has depreciated against it.",
+        "Reverse the quote and the direction changes. At RM4 per unit, RM1 buys 0.25 foreign units. At RM4.50 it buys about 0.222. Both descriptions refer to the same change, viewed from different sides."
+      ]
+    },
+    {
+      "id": "2.19.3",
+      "title": "What creates demand for a currency?",
+      "related": "2.10",
+      "prompt": "Why could a currency move on a day when few goods cross a border?",
+      "body": [
+        "A retailer paying an overseas supplier needs access to the agreed currency. An exporter receiving payment may want to convert the proceeds into ringgit to pay local wages. Travellers, investors and borrowers also create demand for exchanges.",
+        "A change in expectations can shift financial flows before trade quantities change. Someone expecting to pay an invoice next month may arrange the exchange earlier. A fund reconsidering risk may change its holdings. Their actions can move the price at which others exchange.",
+        "An international monetary system includes arrangements for settlement, the rules governing exchange rates and institutions that help countries manage external payments. Those arrangements influence which participants absorb a sudden imbalance and how visible it is in the quoted price."
+      ]
+    },
+    {
+      "id": "2.19.4",
+      "title": "The Bretton Woods agreement",
+      "related": "4.4",
+      "prompt": "Why might countries want both stable exchange rates and a way to adjust them?",
+      "body": [
+        "In July 1944 delegates met at Bretton Woods in the United States to design post-war monetary arrangements. The agreements provided for the International Monetary Fund and the International Bank for Reconstruction and Development. The proposed system aimed to support stable international payments while allowing changes under specified conditions.",
+        "In the system that developed, countries maintained agreed currency values around a dollar-centred arrangement. The United States maintained official dollar convertibility into gold for foreign monetary authorities. Countries facing external pressure could draw on reserves and seek financial support.",
+        "A fixed relationship required credible commitments and resources. When domestic objectives and the external commitment pulled in different directions, adjustment became difficult. The historical system illustrates a design problem that survives changes in the particular anchor currency."
+      ]
+    },
+    {
+      "id": "2.19.5",
+      "title": "Who carries the currency risk?",
+      "related": "2.5",
+      "prompt": "How does the choice of invoice currency affect which party faces uncertainty?",
+      "body": [
+        "The publisher and printer can agree on 1,000 foreign units or a fixed RM4,000. Both are worth the same at the initial rate of RM4 per unit. Move the settlement rate below to compare the two contracts. Assume no fees or other expenses.",
+        "With the foreign invoice, multiply 1,000 by the new rate to find the publisher’s ringgit cost. With the ringgit invoice, divide RM4,000 by the rate to find the printer’s foreign receipts. At RM5 per unit the printer would receive only 800 foreign units under the second arrangement.",
+        "The fixed amount protects one side’s quoted sum. Actual exposure also depends on the currency of each party’s other receipts and costs. A publisher earning foreign revenue might already have funds in the currency it owes."
+      ]
+    },
+    {
+      "id": "2.19.6",
+      "title": "A peg, a float and the space between",
+      "related": "2.6",
+      "prompt": "What might a central bank give up to maintain a particular currency price?",
+      "body": [
+        "Under a floating arrangement, changes in buying and selling pressure can move the exchange rate. Under a peg, an authority commits to maintaining a specified relationship with another currency or basket. Actual arrangements range from narrow bands to occasional intervention.",
+        "Suppose sellers offer more domestic currency than buyers want at the target price. The authority can buy domestic currency using foreign reserves. Persistent pressure can reduce those reserves and make other adjustments necessary. A stable displayed rate may conceal considerable activity behind it.",
+        "A float permits movement in the price itself, exposing importers and exporters to changes. A comparison should include reserve use, domestic policy flexibility and the costs of uncertainty for businesses. Neither label fully describes how an authority responds in a crisis."
+      ]
+    },
+    {
+      "id": "2.19.7",
+      "title": "From an invoice to a shelf price",
+      "related": "2.3",
+      "prompt": "Why might a 10% currency movement produce a much smaller change at a shop?",
+      "body": [
+        "A product costs a retailer RM60 in imported components and RM40 in local work. If the foreign currency becomes 10% more expensive and the supplier’s price stays unchanged, the imported part rises to RM66. Total cost becomes RM106, a 6% increase.",
+        "Exchange rate pass-through describes how much a currency change appears in prices farther along the chain. Existing inventory, contract dates and competition may delay or absorb some of the change. Domestic costs might also change later.",
+        "Inspect a dated sequence of contracts, deliveries and retail prices. A currency chart beside a shelf price can suggest a connection, but the route from one to the other depends on the composition of costs and who adjusts a margin."
+      ]
+    },
+    {
+      "id": "2.19.8",
+      "title": "Two ways to compare countries",
+      "related": "2.18",
+      "prompt": "Which conversion would you choose to compare an invoice and which to compare living standards?",
+      "body": [
+        "A student comparing a foreign tuition invoice with money held in ringgit needs a rate available for the transaction and any applicable fees. A researcher comparing living standards across economies needs a way to account for different local price levels.",
+        "Market exchange rates and purchasing power parities serve these different tasks. A conversion designed for a broad basket of local goods cannot guarantee that a bank will exchange money at that rate. A market quote may make a local service appear very cheap while saying little about what residents can afford.",
+        "Write the units beside every answer. Ringgit per currency unit, units per ringgit and the local cost of a comparable basket are easy to confuse when the figures appear in adjacent columns."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.19.8",
+    "question": "A contract fixes payment at RM4,000. At settlement one foreign unit costs RM5. How many foreign units does the seller receive before fees?",
+    "answer": "800",
+    "other": "20,000",
+    "reason": "Divide RM4,000 by RM5 per unit. The ringgit units cancel, leaving 800 units of the seller’s currency."
+  }
+}

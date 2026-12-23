@@ -1,0 +1,89 @@
+{
+  "id": "2.13",
+  "parts": [
+    {
+      "id": "2.13.2",
+      "title": "A choice made by doing nothing",
+      "related": "1.21",
+      "prompt": "What happens to someone who opens a registration form and changes nothing?",
+      "body": [
+        "A cycling club asks members to choose between printed and digital newsletters. The digital option is already selected. A rider completing the form on a crowded train presses submit without reading the last line. The club records a digital preference.",
+        "Behavioural economics examines how attention, judgement and the presentation of choices affect decisions. A standard comparison might start with costs, benefits and available options. Here the cost of both versions to the reader is zero. The effort of noticing and changing a preselected box is different.",
+        "A default specifies the outcome when someone takes no further action. Its influence can reflect convenience, uncertainty or the impression that an organiser has recommended a particular answer."
+      ]
+    },
+    {
+      "id": "2.13.3",
+      "title": "The hidden price of a click",
+      "related": "8.12",
+      "prompt": "Why might a free change on paper be costly in practice?",
+      "body": [
+        "Changing a setting takes ten seconds if you know where it is. Finding the right screen, remembering a password and checking whether a change is reversible may take much longer. A person facing several such decisions may reasonably put one off.",
+        "Limited attention can also change what a person notices. A bright button emphasises one action while a faint link hides another. If more people choose the prominent option, it is worth asking which users even saw the alternative.",
+        "A useful investigation separates what people want from the process of acting on it. Give some users a clear side-by-side choice and others the original screen. Record time, mistakes and what they understand will happen next. A higher completion rate alone can hide confusion."
+      ]
+    },
+    {
+      "id": "2.13.4",
+      "title": "A change in enrolment rules",
+      "related": "1.12",
+      "prompt": "Why would an unusually popular contribution rate attract a researcher’s attention?",
+      "body": [
+        "In a 2000 working paper Brigitte Madrian and Dennis Shea studied a change to a US employer’s retirement plan. New hires who previously needed to sign up were enrolled automatically under the new arrangement unless they opted out.",
+        "Participation was higher under automatic enrolment. Many employees also retained the preset contribution rate and allocation. The change affected both whether people participated and which terms they used. Those are different outcomes with different implications for the participants.",
+        "The comparison involved groups of workers hired at different times in one organisation. It provides evidence from actual decisions, while leaving questions about how the results would travel to a different workforce or plan. A popular preset is weak evidence that it fits everyone equally well."
+      ]
+    },
+    {
+      "id": "2.13.5",
+      "title": "The newsletter experiment",
+      "related": "2.21",
+      "prompt": "How large can the gap become if nobody changes their underlying preference?",
+      "body": [
+        "Imagine 100 members. Some leave the delivery setting untouched. The rest split evenly between print and digital, regardless of the preset. Use the slider to change how many leave it alone. The two totals below count digital subscriptions under opposite defaults.",
+        "When 40 people leave the box alone, the 60 active choosers divide into two groups of 30. A digital preset produces 70 digital subscriptions. A print preset produces 30. A change in form design has moved the recorded share by 40 percentage points.",
+        "The model deliberately holds active choices fixed. A real preset might also signal quality, changing what people actively choose. Ask members later which version they remember selecting and which they would now keep."
+      ]
+    },
+    {
+      "id": "2.13.6",
+      "title": "A loss measured from where?",
+      "related": "1.16",
+      "prompt": "Why might losing a discount feel different from paying a fee of the same size?",
+      "body": [
+        "One shop advertises a RM10 meal with a RM1 discount for bringing a container. Another advertises RM9 plus RM1 for a disposable container. Either way the customer pays RM9 with a container and RM10 without one.",
+        "The first description makes RM10 a natural starting point. The second makes RM9 salient and presents the extra ringgit as a charge. A person who experiences a loss more strongly than an equivalent gain may respond differently. The descriptions can also signal different expectations about acceptable behaviour.",
+        "To separate those explanations, vary the wording while keeping prices, service and container availability fixed. Ask what customers expected to pay before they saw the notice. That expectation may be more influential than the number printed in large type."
+      ]
+    },
+    {
+      "id": "2.13.7",
+      "title": "An experiment worth trusting",
+      "related": "1.10",
+      "prompt": "What would go wrong if only weekday visitors saw the revised form?",
+      "body": [
+        "A library compares two renewal screens for one week each. More people renew during the second week, which also happens to fall just before exams. The improvement could come from the screen, the calendar or a different mix of visitors.",
+        "Randomly assigning eligible visitors during the same period helps balance those influences. Keep the assignment consistent for repeat visitors and decide in advance what counts as success. If a renewal is accidental, a later cancellation or a support request may reveal the problem.",
+        "Examine who benefits. A screen that is quick for regular users can be difficult for a first-time visitor using enlarged type. An average improvement deserves a second look if it conceals a substantial barrier for one group."
+      ]
+    },
+    {
+      "id": "2.13.8",
+      "title": "A choice people can correct",
+      "related": "5.22",
+      "prompt": "Which evidence would persuade you to remove a useful-looking preset?",
+      "body": [
+        "A good default can save time on a routine decision. It can also impose a cost on someone who missed a detail. The consequences matter. Selecting a newsletter format and authorising a recurring charge deserve different levels of attention.",
+        "Consider how clearly the outcome is described, how easily a person can choose otherwise and what happens after a mistake. An active choice may be useful when people have very different needs or the consequences are substantial.",
+        "Return to the cycling club. A confirmation showing the delivery method and an easy way to change it would reveal how many members willingly keep the outcome. Success can mean fewer unwanted deliveries even if the original sign-up figure falls."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.13.8",
+    "question": "Thirty of 100 readers accept whichever preset they see. The other 70 split equally. How many receive digital copies with a digital preset?",
+    "answer": "65",
+    "other": "35",
+    "reason": "Thirty accept the preset and 35 actively choose digital. The other 35 select print. The subscription count combines active selections and inaction."
+  }
+}

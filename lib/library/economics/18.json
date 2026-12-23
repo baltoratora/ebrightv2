@@ -1,0 +1,89 @@
+{
+  "id": "2.18",
+  "parts": [
+    {
+      "id": "2.18.2",
+      "title": "The road after the ribbon cutting",
+      "related": "9.11",
+      "prompt": "Which change would show that a new road expanded people’s opportunities?",
+      "body": [
+        "A village gets an all-weather road. Construction creates paid work. Travel to the nearest school becomes quicker. A produce buyer can now reach farms during the rainy season. A year later the bus still runs only twice a week and some families cannot afford the fare.",
+        "Economic development concerns sustained improvements in people’s opportunities and living conditions. Growth in real output can provide resources for those improvements. The path from producing more to living better depends on access, institutions and how the gains are used.",
+        "Separate the road itself, the services using it and the outcomes people experience. A contractor can deliver the first without guaranteeing the other two. The most useful measurement depends on which link is uncertain."
+      ]
+    },
+    {
+      "id": "2.18.3",
+      "title": "Why skills and equipment work together",
+      "related": "2.17",
+      "prompt": "When could a new machine sit idle in a place where workers want jobs?",
+      "body": [
+        "A cooperative buys a dryer so fruit can be sold later in the season. Operators need to recognise suitable moisture levels, maintain the equipment and meet buyers’ standards. A working machine has limited value on a day when nobody can repair a damaged seal.",
+        "Physical capital includes equipment and infrastructure. Human capital includes skills, knowledge and capacities that support productive activity. Reliable electricity, transport and contracts can raise the usefulness of both. Complementarity means the return to one input depends on another.",
+        "Before expanding the equipment budget, ask which constraint stops an additional batch reaching the buyer today. A small stock of spare parts, a repair course or an agreement on collection times could matter more than another dryer."
+      ]
+    },
+    {
+      "id": "2.18.4",
+      "title": "The first Human Development Report",
+      "related": "5.24",
+      "prompt": "Which choices could expand even in a year when measured income changes little?",
+      "body": [
+        "In 1990 the United Nations Development Programme published its first Human Development Report. It placed people’s choices at the centre of development and introduced a composite Human Development Index. The framework drew attention to the ability to live a long life, gain knowledge and command resources.",
+        "The index brings health, education and living standards into a common summary. Its construction has evolved over time. When comparing years, use a consistent series and check how the underlying indicators are defined.",
+        "A single figure cannot show whether children in a remote district can attend school regularly or whether a new service is accessible to people with disabilities. Look at the components and their distribution. A ranking is most informative when it leads to a question about a specific obstacle."
+      ]
+    },
+    {
+      "id": "2.18.5",
+      "title": "From a faster journey to hours saved",
+      "related": "2.4",
+      "prompt": "How does poor reliability reduce the benefit of a shorter route?",
+      "body": [
+        "A new crossing could save 15 minutes each way for 60 pupils on 180 school days. The slider controls how many of those days the connecting bus actually runs. On other days pupils use the old route and save no time.",
+        "At 120 service days, each pupil saves 60 hours and the group saves 3,600 pupil-hours. The calculation multiplies the two daily journeys by minutes saved, service days and pupils, then divides by 60. It assumes everyone takes both trips on every service day.",
+        "The total measures time made available. It says nothing by itself about attendance, learning or how pupils use the time. If attendance is the objective, keep a separate record of absences and reasons."
+      ]
+    },
+    {
+      "id": "2.18.6",
+      "title": "Growth within and between activities",
+      "related": "2.10",
+      "prompt": "What could raise average productivity even if every workplace kept the same methods?",
+      "body": [
+        "A district has 100 workers. Eighty produce RM50 of value added each day and twenty produce RM100 each. Average output is RM60 per worker. Suppose ten people move from the first activity to the second, where equipment and customers are available.",
+        "Average output becomes RM65 even though productivity within each activity is unchanged. This sort of reallocation is one part of structural transformation. Another route to growth is to improve methods within the original workplaces.",
+        "Changing jobs involves costs that the arithmetic leaves out. Workers may have to move, pay rent or acquire new qualifications. A rise in average production can coexist with difficult transitions. Include those costs when evaluating who benefits and how quickly."
+      ]
+    },
+    {
+      "id": "2.18.7",
+      "title": "Who keeps the crossing open?",
+      "related": "2.11",
+      "prompt": "Why can a project with a generous construction budget fail after a few years?",
+      "body": [
+        "A bridge needs periodic inspections, drainage work and a plan for repairs. The organisation that paid for construction may have no operating budget. A village committee may know where water collects but lack authority to arrange the work.",
+        "Institutions shape who can act, who pays and who answers for failures. Write down the person or organisation responsible for each recurring task, the funding source and how residents can report a problem. A missing link can turn a technically successful project into an unreliable service.",
+        "Maintenance competes with visible new projects for resources. Compare a plan that adds another crossing with a plan that keeps the first one open year-round. Count the expected days of usable access under each option."
+      ]
+    },
+    {
+      "id": "2.18.8",
+      "title": "Did the road cause the improvement?",
+      "related": "1.10",
+      "prompt": "Which observations would help separate a transport effect from a change in teaching?",
+      "body": [
+        "Attendance rises after the crossing opens. During the same term the school introduces breakfast and a new attendance policy. A comparison with a similar school receiving those two changes without a new crossing could help isolate the role of transport.",
+        "Check trends before construction. If the first village was chosen because attendance had just fallen unusually far, some improvement might have happened anyway. A neighbouring school might also benefit from the crossing, weakening its usefulness as a comparison.",
+        "Pair the numbers with accounts from families. Who can now travel, whose fare remains too high and which days still cause problems? A meaningful evaluation should explain both average results and the barriers that remain."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.18.8",
+    "question": "A crossing saves 10 minutes each way for 30 pupils over 100 days. What aggregate saving does that represent?",
+    "answer": "1,000 pupil-hours",
+    "other": "500 pupil-hours",
+    "reason": "Two journeys save 20 minutes per pupil each day. Multiply by 30 pupils and 100 days, then divide by 60 to convert 60,000 minutes into hours."
+  }
+}

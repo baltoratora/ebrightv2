@@ -1,0 +1,89 @@
+{
+  "id": "2.14",
+  "parts": [
+    {
+      "id": "2.14.2",
+      "title": "A choice with another chooser",
+      "related": "1.18",
+      "prompt": "How does planning a meeting differ from predicting the weather?",
+      "body": [
+        "Two friends lose their phone connection at a festival. They can meet at the brightly lit clock tower or the quieter north gate. The tower is easy to find, but the gate is close to the bus home. The best destination depends on where each expects the other to go.",
+        "A strategic situation arises when the outcome of your decision depends on another decision maker who may be thinking about you. A weather forecast affects your umbrella choice. The weather does not revise its plans because it expects you to bring one.",
+        "To describe a game, identify the players, their possible actions, the order of decisions, what each can observe and how they value each outcome. A change in any of these details can change the prediction."
+      ]
+    },
+    {
+      "id": "2.14.3",
+      "title": "Reading a payoff table",
+      "related": "2.16",
+      "prompt": "What is your best response if you know your friend is already at the gate?",
+      "body": [
+        "Give both friends four points each for meeting at the tower and three each for meeting at the gate. If they go to different places both receive zero. The points represent the values assigned in this exercise, including the importance of finding each other.",
+        "Imagine fixing your friend’s choice at the gate. Choosing the gate gives you three, choosing the tower gives you zero. Your best response is the gate. Fix the other choice at the tower and your best response switches.",
+        "A payoff table records those four combinations. Read one player’s numbers at a time while holding the other action fixed. The highest number anywhere on the page may be unattainable through your choice alone. Both players need a reason to choose the combination that produces it."
+      ]
+    },
+    {
+      "id": "2.14.4",
+      "title": "Nash and a stable pair of choices",
+      "related": "4.24",
+      "prompt": "Can a stable outcome leave everyone wishing they had coordinated differently?",
+      "body": [
+        "In 1950 John Nash published a short paper on equilibrium points in games with multiple players. A Nash equilibrium is a set of strategies in which no player can gain by changing only their own strategy while the others keep theirs.",
+        "Both friends at the tower meet the condition. So do both friends at the gate. Starting from the gate, one friend walking alone to the tower would lose three points. Yet if the pair could change together, each would gain a point.",
+        "The definition tests unilateral departures. It can identify several stable outcomes and still leave open which one people will reach. A memorable landmark, a previous meeting or a convention may help select among them. Those details supply information beyond the numerical payoffs."
+      ]
+    },
+    {
+      "id": "2.14.5",
+      "title": "How confident are you about the tower?",
+      "related": "1.16",
+      "prompt": "At roughly what probability do the two expected scores cross?",
+      "body": [
+        "Give the tower meeting four points and the gate meeting three as before. A missed meeting earns zero. Set your estimate of the probability that your friend chooses the tower. The remaining probability belongs to the gate.",
+        "At a 40% chance of the tower, going there is worth 0.40 times four, or 1.6 expected points. The gate is worth 0.60 times three, or 1.8. At 50% the ranking reverses. The exact crossing is three sevenths, about 42.86%.",
+        "The slider represents your belief about a friend’s action. The actual meeting still ends with zero, three or four points. A probability-weighted score is a way to compare choices before you find out where your friend went."
+      ]
+    },
+    {
+      "id": "2.14.6",
+      "title": "When the incentives pull apart",
+      "related": "2.22",
+      "prompt": "What makes cooperation difficult even when both neighbours want a quiet street?",
+      "body": [
+        "Two neighbouring shops can keep music quiet or turn it up. With both quiet they earn three points each. With both loud they earn one each. A lone loud shop attracts attention and earns four while its quiet neighbour earns zero.",
+        "If the neighbour stays quiet, loud earns four instead of three. If the neighbour goes loud, loud earns one instead of zero. Loud wins either comparison. Economists call this a strictly dominant action. Both following it leads to a result each ranks below mutual quiet.",
+        "This has the incentive pattern of a prisoner’s dilemma. The festival problem had a different structure because each friend wanted to match the other. An agreement about where to meet can solve a coordination problem more readily than an agreement that leaves both parties tempted to break it."
+      ]
+    },
+    {
+      "id": "2.14.7",
+      "title": "What tomorrow adds",
+      "related": "1.21",
+      "prompt": "How might an occasional misunderstanding undermine a pattern of cooperation?",
+      "body": [
+        "The shops expect to face each other every afternoon. A burst of loud music today might draw in customers but make a quiet arrangement difficult tomorrow. If future business matters enough, preserving cooperation can become valuable.",
+        "Repeated interaction changes the set of available strategies. A shop can condition tomorrow’s behaviour on what happened today. That possibility alone does not guarantee cooperation. A short remaining lease, uncertain monitoring or a valuable one-day promotion may change the calculation.",
+        "Suppose a passing car plays loud music and one owner blames the other. A rule that treats every apparent breach as deliberate can turn an accident into a lasting dispute. Communication and a way to correct misunderstandings now affect the payoffs."
+      ]
+    },
+    {
+      "id": "2.14.8",
+      "title": "Changing the rules of a game",
+      "related": "5.7",
+      "prompt": "Which part of the festival game changes when the organisers add a meeting-point sign?",
+      "body": [
+        "A sign tells separated visitors to wait by the north gate. It changes what each expects the other to do without changing the walking distance. A shuttle service at the gate changes the benefit of meeting there. A working message board lets one person announce a destination before the other decides.",
+        "These interventions change expectations, payoffs and information respectively. Each could bring the same pair to the gate for a different reason. To distinguish them, ask what would happen if the intervention disappeared on the next visit.",
+        "A useful game model makes its omissions visible. The two friends may have different walking speeds, different priorities and incomplete knowledge of the grounds. List which simplification would matter most if you were designing a real meeting point."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.14.8",
+    "question": "Both friends earn three at the gate, four at the tower and zero when separated. Is meeting at the gate a Nash equilibrium?",
+    "answer": "Yes, neither benefits by leaving alone",
+    "other": "No, a joint move could earn both more",
+    "reason": "Leaving alone gives zero instead of three. A better joint outcome can exist alongside a Nash equilibrium because the test considers one person changing at a time."
+  }
+}

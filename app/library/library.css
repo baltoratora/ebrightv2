@@ -1669,3 +1669,93 @@ body:has(.library.is-reading) {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* Economics exercises */
+.economics-lab .lab-controls {
+  display: flex;
+  flex-wrap: wrap;
+}
+.economics-lab .lab-controls button {
+  flex: 1 1 8.7em;
+  min-width: 0;
+}
+.econ-control {
+  margin-top: 16px;
+}
+.econ-control label,
+.economics-lab dl > div {
+  display: flex;
+  align-items: baseline;
+  gap: 6px 12px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.econ-control strong,
+.economics-lab dd {
+  margin: 0 0 0 auto;
+  color: var(--red);
+  font-family: var(--font-mono), monospace;
+  font-weight: 700;
+}
+.econ-slider {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 44px;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+.econ-slider input {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  margin: 0;
+  accent-color: var(--red);
+  cursor: pointer;
+}
+.econ-slider button.paper-btn {
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+  padding: 0;
+  justify-content: center;
+  touch-action: manipulation;
+}
+.econ-slider button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.economics-lab dl {
+  margin: 14px 0 0;
+}
+.economics-lab dl > div {
+  border-bottom: 1px solid #8a60394f;
+  padding-block: 8px;
+}
+.econ-plot {
+  width: min(100%, 460px);
+  margin: 8px auto;
+}
+.econ-plot svg {
+  width: 100%;
+  font:
+    16px var(--font-jakarta),
+    sans-serif;
+  fill: var(--ink);
+}
+.plot-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  justify-content: center;
+}
+.plot-key span::before {
+  content: "";
+  display: inline-block;
+  width: 1.3em;
+  vertical-align: middle;
+  border-top: 3px solid var(--red);
+  margin-right: 0.4em;
+}
+.plot-key span + span::before {
+  border-top: 3px dashed #216258;
+}

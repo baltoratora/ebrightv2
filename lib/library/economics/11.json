@@ -1,0 +1,89 @@
+{
+  "id": "2.11",
+  "parts": [
+    {
+      "id": "2.11.2",
+      "title": "Who decides the last departure?",
+      "related": "5.21",
+      "prompt": "Which decision about a railway could be public even when a company runs the trains?",
+      "body": [
+        "A hospital shift ends at eleven. The final train leaves at ten forty-five. A later departure would help staff but ticket sales might cover only half the operating cost. Whether a train runs depends on who can change the timetable, who pays the gap and whose needs count.",
+        "An economic system consists of institutions that organise production, distribution and exchange. In practice a single service can combine public ownership, private contracts, regulated prices and choices made by individual passengers.",
+        "Separate ownership of the track, operation of the trains, decisions about fares and responsibility for losses. A label such as public railway cannot settle all four. The question about the last train becomes much easier to investigate once the responsibilities are visible."
+      ]
+    },
+    {
+      "id": "2.11.3",
+      "title": "Prices, plans and local knowledge",
+      "related": "2.2",
+      "prompt": "What information could ticket sales miss about demand for an absent service?",
+      "body": [
+        "Prices can communicate scarcity. A busy route with high fares may attract an additional operator where entry is possible. Individual decisions can adjust service without a central office collecting every traveller’s plans.",
+        "A coordinated timetable can also do things a single operator has little incentive to arrange. A feeder bus may be worth running because it connects passengers to several other services. The bus operator may receive little of the extra revenue generated elsewhere.",
+        "Both approaches face information problems. A timetable planner may miss a new shift pattern. Observed ticket sales cannot record passengers who never use a service because it ends too early. A short trial combined with interviews can reveal demand that neither record contains."
+      ]
+    },
+    {
+      "id": "2.11.4",
+      "title": "Ostrom and shared resources",
+      "related": "2.22",
+      "prompt": "What information do resource users have that a distant administrator may struggle to collect?",
+      "body": [
+        "Elinor Ostrom’s work on the governance of common resources was recognised by the 2009 economics prize. She examined cases in which users of resources such as water systems developed rules for allocating access, monitoring behaviour and resolving disputes.",
+        "Picture an irrigation channel serving several farms. An upstream farmer can draw water before it reaches neighbours. A shared schedule is useful only if people can observe departures from it and settle disagreements when the water level changes. Local knowledge may help them distinguish a leak from a deliberate diversion.",
+        "Successful arrangements depend on circumstances. A small group with repeated contact faces a different problem from thousands of anonymous users. The cases broaden the institutional options worth examining when individual choices affect a shared resource."
+      ]
+    },
+    {
+      "id": "2.11.5",
+      "title": "A late bus on the books",
+      "related": "2.6",
+      "prompt": "How full must the bus be for fares alone to cover its running cost?",
+      "body": [
+        "A route costs RM120 per evening to operate. A passenger pays RM3. The bus has 40 seats, and a public authority offers to cover any gap between ticket receipts and the operating cost for this trial.",
+        "Change the passenger count. At 20 riders fares bring in RM60, leaving RM60 for the authority. At 40 riders the gap closes. Compare the operating cost per rider as the seats fill. The driver and vehicle cost the same for this trip across the range shown.",
+        "The calculator tracks funding. It cannot capture the value of reaching a shift on time or the cost of alternative transport. A route can miss a revenue target and still meet a public access target. Those judgements require different evidence."
+      ]
+    },
+    {
+      "id": "2.11.6",
+      "title": "Writing a contract for the right result",
+      "related": "5.22",
+      "prompt": "What might a driver do if the only performance measure is punctual departure?",
+      "body": [
+        "A contractor is paid for every scheduled trip completed. This encourages delivery of kilometres and departures. Passengers also care about whether a bus waits for a delayed connecting train, serves quieter stops and accommodates people who need more time to board.",
+        "A contract that rewards punctuality alone may encourage a driver to leave connecting passengers behind. A contract based entirely on passenger numbers may concentrate effort on routes where demand is already high. These are examples of incentives created by what the buyer can measure.",
+        "Choose several outcomes with clear definitions, including missed connections and service at quieter stops. Make room for exceptional circumstances. Every additional requirement creates monitoring work, so focus on the outcomes that matter most."
+      ]
+    },
+    {
+      "id": "2.11.7",
+      "title": "Who carries an unexpected cost?",
+      "related": "2.8",
+      "prompt": "How would a fuel price increase affect a fixed-price contract and a cost-reimbursement contract?",
+      "body": [
+        "Suppose a company agrees to run the late bus for a fixed annual fee. If fuel costs jump, the company initially absorbs the increase unless the agreement allows an adjustment. It has a strong reason to conserve fuel but may demand a larger starting fee to bear the risk.",
+        "Under reimbursement the authority covers documented costs. The operator faces less exposure to fuel shocks. The authority now needs a way to assess whether fuel use is reasonable. A shared formula can divide unpredictable price changes while leaving incentives to operate efficiently.",
+        "Ownership has stayed constant in this example. A change in contract terms has shifted who needs information, who benefits from saving resources and who faces a surprise bill."
+      ]
+    },
+    {
+      "id": "2.11.8",
+      "title": "A fair comparison of two systems",
+      "related": "1.10",
+      "prompt": "Why might a simple comparison of costs per passenger favour the wrong operator?",
+      "body": [
+        "Operator A runs peak-hour buses through a dense city centre. Operator B covers evening routes to distant settlements. A lower average cost for A could reflect fuller vehicles and shorter distances even if both operators use their resources equally well.",
+        "Compare similar routes, hours, passenger needs and service standards. Include maintenance and the condition of the vehicles at the end of a contract. A temporarily low bill could result from postponing work the next operator will inherit.",
+        "Return to the hospital staff. Record the fraction who can reach home after a shift, the waiting time and the cost to passengers and taxpayers. Now a comparison can address the reason the service was proposed."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.11.8",
+    "question": "A council owns the buses, pays a business to run them and guarantees enough revenue to cover weak ticket sales. Who bears the immediate risk of lower fares collected under this guarantee?",
+    "answer": "The council",
+    "other": "The drivers",
+    "reason": "If fares fall, the promised top-up rises. The guarantee assigns the shortfall to the council even though another organisation operates the buses."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "2.1",
+  "parts": [
+    {
+      "id": "2.1.2",
+      "title": "The café and the campus",
+      "related": "2.2",
+      "prompt": "What would distinguish a problem at one café from a change across the campus?",
+      "body": [
+        "At a café in Bangi, the queue for lunch has almost disappeared. The owner walks two doors down and finds the new stall crowded. If the missing customers simply changed cafés, selling a cheaper set lunch might win some back. If students across town have less to spend, a price cut faces a different problem.",
+        "Microeconomics studies choices by households, businesses and other decision makers, and how those choices interact in markets. Macroeconomics studies outcomes across an economy, including employment, production and the general price level. The size of a business is a poor guide to which question you are asking.",
+        "A multinational deciding how much to charge for one product poses a microeconomic question. A small household survey designed to estimate national unemployment can inform a macroeconomic one. Start with the outcome you want to explain."
+      ]
+    },
+    {
+      "id": "2.1.3",
+      "title": "Following a ringgit twice",
+      "related": "2.7",
+      "prompt": "Why would adding spending to the income it creates give a misleading total?",
+      "body": [
+        "A customer pays RM12 for lunch. At the counter this is spending. In the café’s till it is revenue. The café may later use some of it to pay a vegetable supplier, a kitchen assistant and the landlord. One transaction enters several people’s plans.",
+        "A circular flow diagram traces money in one direction and goods, services or labour in the other. Drawing the arrows helps identify whose spending becomes whose receipts. It also shows why a receipt is different from profit. The café owes people money for what went into the meal.",
+        "Follow one worker’s pay home. Some buys groceries, some goes into savings, some pays taxes. A more complete diagram needs arrows for financial institutions, government and trade. Each added arrow should help explain a transaction you could actually identify."
+      ]
+    },
+    {
+      "id": "2.1.4",
+      "title": "The missing customers of the 1930s",
+      "related": "2.12",
+      "prompt": "How might a firm’s response to weak sales reduce another firm’s sales?",
+      "body": [
+        "During the Great Depression, economists faced widespread unemployment alongside factories capable of producing more. A theory that explained why one shop lost customers to a rival left a larger question. Where had demand gone when many shops were struggling together?",
+        "John Maynard Keynes’s 1936 General Theory gave expected spending a central role in explaining how much firms choose to produce and how many people they employ. If a manufacturer expects fewer orders, it may cancel a shift. Workers then lose income and may buy fewer goods from other firms.",
+        "This account links decisions through income. Its force depends on what else changes. Investment may rise, overseas customers may place orders or public spending may support incomes. A convincing explanation needs evidence about those responses."
+      ]
+    },
+    {
+      "id": "2.1.5",
+      "title": "Watch a spending cut travel",
+      "related": "2.6",
+      "prompt": "How large is the third round when half of each lost ringgit would have been spent locally?",
+      "body": [
+        "A campus event is cancelled. Local caterers lose RM1,000 in orders. Imagine every ringgit of lost receipts reduces someone’s local income by the same amount. In the next round, people cut local purchases by a fraction of that loss. The same fraction applies once more.",
+        "Change the fraction below. At 50%, the first RM1,000 is followed by RM500 and then RM250. The three rounds together amount to RM1,750 in forgone receipts. The third round is smaller because it starts from a smaller income loss.",
+        "The experiment stops after three rounds. It ignores replacement work, changes in prices and imported inputs. Its purpose is to trace a mechanism. A forecast of local income would need estimates of all those adjustments."
+      ]
+    },
+    {
+      "id": "2.1.6",
+      "title": "When saving changes income",
+      "related": "2.4",
+      "prompt": "What would have to change for everyone’s planned saving to be realised?",
+      "body": [
+        "One household decides to save an extra RM100 by eating at home. Its monthly pay may be unaffected by the decision. If every household does the same, someone supplying those restaurant meals could lose pay. The assumption of unchanged income has become harder to defend.",
+        "The paradox of thrift concerns circumstances in which widespread efforts to save reduce spending and income enough to frustrate the intended increase in total saving. The household arithmetic still works. It is the income entering that arithmetic that has changed.",
+        "Suppose businesses respond to greater availability of funds by purchasing equipment. The equipment orders replace some demand. Ask whether firms expect buyers for the additional output before assuming they will expand."
+      ]
+    },
+    {
+      "id": "2.1.7",
+      "title": "The average price of lunch",
+      "related": "2.3",
+      "prompt": "How could an average bill rise while every menu price stays fixed?",
+      "body": [
+        "A dining hall reports that the average bill rose from RM7 to RM9. A newspaper says lunch prices have jumped. Before accepting that interpretation, ask which dishes people bought in each period.",
+        "If several students switched from rice alone to a meal with fish, spending per customer could rise even with identical menu boards. A comparison of the same dishes in both periods gets closer to a price change. A comparison of receipts captures changes in quantities and choices as well.",
+        "Aggregation is the act of combining observations. It requires a decision about what to hold fixed and whose experience receives the most weight. A number can be calculated correctly and still answer the wrong question."
+      ]
+    },
+    {
+      "id": "2.1.8",
+      "title": "Return to the quiet café",
+      "related": "1.6",
+      "prompt": "Which new observation would make you abandon your preferred explanation?",
+      "body": [
+        "Start with a count of customers across the street, including the rival stall. Separate the number of customers from the amount each spends. Check whether opening hours, term dates and the number of students attending classes have changed.",
+        "A steady total alongside a sharp shift in market shares supports the competition story. Falling traffic everywhere suggests a broader cause, although it might be as local as a temporary change in the bus stop. Compare another campus before extending the conclusion further.",
+        "Keep the level of the claim aligned with the evidence. This small investigation can uncover a local pattern and suggest a mechanism. National employment and income figures would be needed to connect it to a wider slowdown."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.1.8",
+    "question": "All shops on one street report lower receipts after a bus route moves. Which observation would most strongly support a transfer of trade within town?",
+    "answer": "Receipts near the new stop rise by a similar amount",
+    "other": "The original shops all reduce opening hours",
+    "reason": "Rising sales near the new stop help account for the missing purchases. Shorter hours at the old location could follow either a transfer or an overall fall in demand."
+  }
+}

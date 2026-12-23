@@ -1,0 +1,89 @@
+{
+  "id": "2.15",
+  "parts": [
+    {
+      "id": "2.15.2",
+      "title": "One bridge, several alternatives",
+      "related": "2.5",
+      "prompt": "Which travellers would treat a longer route as a realistic substitute?",
+      "body": [
+        "A bridge is the only direct crossing between two districts. Drivers can also use a ferry or travel forty minutes upstream. A delivery business crossing six times a day and a weekend visitor may respond very differently to a toll increase.",
+        "Market power is the ability to influence trading terms, including sustaining a price above the cost of serving an additional customer. Its extent depends on alternatives available to buyers and the ability of rivals to expand. A single bridge can face pressure from another form of transport.",
+        "Start with a small price rise. Who would switch, how many trips would disappear and where would the remaining travellers go? The relevant market is a hypothesis about substitution that can be investigated."
+      ]
+    },
+    {
+      "id": "2.15.3",
+      "title": "The price of selling one more ticket",
+      "related": "2.2",
+      "prompt": "Why can revenue from an extra customer be smaller than the price they pay?",
+      "body": [
+        "A small ferry can sell five seats at RM10 each. To attract a sixth passenger it must lower the common price to RM9. Revenue rises from RM50 to RM54. The new traveller pays RM9, yet the operator gains only RM4 in total revenue.",
+        "The other five passengers each pay RM1 less. Marginal revenue is the change in total revenue from selling one more unit. A firm setting one price along a downward-sloping demand curve must account for the effect on existing sales.",
+        "If the extra passenger costs RM3 to serve, the change adds RM1 to profit. At RM5 in extra cost it reduces profit. This comparison explains why maximising passenger numbers or total receipts can lead to a different price from maximising profit."
+      ]
+    },
+    {
+      "id": "2.15.4",
+      "title": "Tirole’s question for a regulator",
+      "related": "5.16",
+      "prompt": "What information might a regulated business know better than the public authority?",
+      "body": [
+        "Jean Tirole’s research on market power and regulation was recognised by the 2014 economics prize. An important problem in this work is how to design rules for firms that know more about their costs, demand or technology than the regulator does.",
+        "A water network may be expensive to duplicate. Letting the operator recover every reported expense can weaken its reason to seek savings. Holding the allowable price fixed gives the operator a reason to cut costs, but it might also postpone maintenance that customers cannot easily observe.",
+        "Rules therefore depend on what can be measured and enforced. A regulator may need evidence about service interruptions, water quality and long-term investment alongside prices. A rule suited to a network with large fixed costs can perform very differently in a market with easy entry."
+      ]
+    },
+    {
+      "id": "2.15.5",
+      "title": "Try a single fare",
+      "related": "2.4",
+      "prompt": "Which fare gives the highest revenue, and which gives the highest profit?",
+      "body": [
+        "A fictional crossing has room for 100 travellers. At a common fare of RM1, 90 would travel. Each additional ringgit reduces demand by ten. A trip has RM80 of fixed operating costs and costs another RM2 per passenger.",
+        "Move the fare across the available choices. Compare sales revenue with profit after both types of cost. At RM5 the operator carries 50 travellers and receives RM250. Raising the fare to RM6 loses ten travellers, yet it also saves the cost of serving them.",
+        "The exercise gives the firm a known demand schedule and requires the trip to run. A real operator must estimate demand, consider service obligations and decide whether it is worth operating at all. The best fare for the firm may exclude passengers whose trips are worth more than the additional cost."
+      ]
+    },
+    {
+      "id": "2.15.6",
+      "title": "When two large sellers watch each other",
+      "related": "2.14",
+      "prompt": "Why might a fare cut work differently if a rival can match it within minutes?",
+      "body": [
+        "Two ferry operators serve the same route. If only one lowers fares it may attract passengers from its rival. If both lower fares, the additional demand for each may be small. Each firm’s decision depends on the response it expects.",
+        "An oligopoly contains a small number of significant sellers whose choices interact. Competition can focus on price, departure times, reliability or capacity. A rival with every seat already occupied cannot readily accept an influx of customers.",
+        "Parallel prices can arise from a common fuel price change or similar costs as well as strategic responses. Matching prices alone is insufficient evidence of coordination. Seek independent information about cost changes, timing and how the firms made their decisions."
+      ]
+    },
+    {
+      "id": "2.15.7",
+      "title": "A large network and a small entrant",
+      "related": "8.12",
+      "prompt": "What would make it easier to try another platform without losing existing contacts?",
+      "body": [
+        "A new ticket marketplace offers lower fees. Passengers hesitate because few routes are listed. Operators hesitate because few passengers use it. The value to each side depends on participation by the other side, a cross-group network effect.",
+        "An established platform benefits from that installed base. A rival may need to attract both groups together. If operators can list on several platforms and passengers can compare departures easily, the disadvantage may be smaller. Exclusive arrangements and difficult switching can make it larger.",
+        "Network benefits can be valuable to users. The same feature that makes a crowded platform convenient can make entry difficult. A useful evaluation asks whether users can retain those benefits while gaining practical alternatives."
+      ]
+    },
+    {
+      "id": "2.15.8",
+      "title": "Who gained from a lower toll?",
+      "related": "2.9",
+      "prompt": "What evidence would show that cheaper access improved the journey for passengers?",
+      "body": [
+        "A public authority lowers the toll. Traffic rises and queues lengthen. A regular driver saves RM2 but spends another fifteen minutes waiting. Someone previously priced out can now cross. A delivery business misses its collection window.",
+        "Compare the money price, waiting time, service quality and cost of maintaining the crossing. Observe who uses the bridge before and after the change. The average journey may change partly because new travellers choose different times and destinations.",
+        "A lower price is easy to report. Assessing a policy towards market power also requires asking how much is supplied, who gains access and whether the service remains reliable. Those outcomes can move in different directions."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.15.8",
+    "question": "A ferry sells five tickets at RM10 or six at RM9. The sixth passenger costs RM5 extra to serve. What happens to profit when the fare falls?",
+    "answer": "It falls by RM1",
+    "other": "It rises by RM4",
+    "reason": "Total receipts rise from RM50 to RM54 while cost rises by RM5. The difference is a RM1 fall in profit."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "2.5",
+  "parts": [
+    {
+      "id": "2.5.2",
+      "title": "How many competitors does a shop have?",
+      "related": "2.15",
+      "prompt": "When would a distant competitor constrain a shop more than the one next door?",
+      "body": [
+        "A tailor in Kuala Lumpur has four clothing shops on the same floor. None offers alterations by lunchtime. A tailor two train stops away advertises a one-hour service. A customer rushing to an interview may treat that distant tailor as the closest alternative.",
+        "Market structure describes how sellers and buyers are organised, how similar their products are, and what it takes for rivals to enter or expand. Counting storefronts is a start. What matters for pricing is which customers can switch and which suppliers can serve them.",
+        "Try defining the market twice, first for urgent repairs and then for ordinary alterations with a two-week deadline. The relevant geography and the number of plausible suppliers may both change."
+      ]
+    },
+    {
+      "id": "2.5.3",
+      "title": "Four useful comparisons",
+      "related": "2.2",
+      "prompt": "Which feature of a real market would make you hesitate to classify it?",
+      "body": [
+        "In perfect competition, many sellers offer an interchangeable product and each takes the market price as given. A seller who asks more loses buyers to equivalent suppliers. This benchmark helps explain the pressure a small producer can face.",
+        "Monopolistic competition allows many sellers to distinguish their products. A bakery may keep regular customers after a small price rise because they prefer its bread. In oligopoly a few sellers have enough influence that each takes likely rival reactions seriously. A monopoly has a single supplier within the relevant market.",
+        "Actual markets mix features. A market can have hundreds of sellers using one distribution platform. Ask separately who sets product prices, who controls access and what alternatives are available at each level."
+      ]
+    },
+    {
+      "id": "2.5.4",
+      "title": "Chamberlin’s crowded market",
+      "related": "6.12",
+      "prompt": "What part of a café’s appeal could survive a rival copying its menu?",
+      "body": [
+        "Edward Chamberlin’s 1933 book The Theory of Monopolistic Competition examined a puzzle. How could a seller exercise some control over price in a street full of competitors? Product differentiation lets each seller offer a variation while remaining exposed to substitutes.",
+        "A kopitiam might serve a distinctive roast, open before the first train or remember regulars’ orders. Each feature gives some customers a reason to stay. A rival can still attract them by improving its own service or charging less.",
+        "Successful variations invite imitation and entry. If new cafés divide the same stream of customers, each may sell fewer cups. Distinctiveness can coexist with thin earnings once rent, labour and the owner’s time are counted."
+      ]
+    },
+    {
+      "id": "2.5.5",
+      "title": "The first forty cups",
+      "related": "2.4",
+      "prompt": "How many cups must sell before the stall covers all of today’s costs?",
+      "body": [
+        "A drinks stall pays RM120 for a day’s space and equipment. Each cup uses RM3 in ingredients and packaging and sells for RM6. Assume all prepared cups sell and no additional helper is needed within the range shown.",
+        "Move daily sales from a quiet morning to a busy one. Each extra cup contributes RM3 towards fixed costs. At 40 cups those contributions exactly cover RM120. The average cost per cup keeps falling as more cups share the same fee.",
+        "A late entrant expecting 25 customers faces the same ingredient price but a much higher average cost than a stall selling 100. Before concluding that the established stall has a better recipe or a cheaper supplier, check how its fixed costs are spread."
+      ]
+    },
+    {
+      "id": "2.5.6",
+      "title": "Why entry takes time",
+      "related": "2.17",
+      "prompt": "What would stop a capable baker from responding immediately to a profitable opportunity?",
+      "body": [
+        "A popular bakery makes enough money to attract rivals. Opening another requires a suitable kitchen, skilled staff and customers willing to try it. Some of these costs can be recovered if the business closes. A custom sign or several months building a local reputation may have little resale value.",
+        "The distinction between fixed and sunk costs matters. An oven rental can be fixed for the month but avoidable next month. An installation charge paid yesterday may be unrecoverable. A potential entrant considers that risk before committing.",
+        "Watch what happens when prices rise. Existing shops may extend opening hours sooner than a new shop can open. Competitive pressure can come through expansion as well as entry."
+      ]
+    },
+    {
+      "id": "2.5.7",
+      "title": "The buyer can have power too",
+      "related": "2.10",
+      "prompt": "Why might a grower accept a lower price from a nearby buyer?",
+      "body": [
+        "Many growers deliver perishable fruit to one packing facility. Another buyer exists several hours away, but delays increase spoilage and small loads are costly to transport. The nearby buyer may have considerable bargaining power even if the fruit is later sold by hundreds of shops.",
+        "Economists use monopsony for a market with a single buyer. The broader idea of buyer power applies whenever suppliers have limited alternatives. A large buyer can sometimes obtain lower prices by reducing its purchases, with consequences for how much growers produce.",
+        "A cooperative refrigerated truck could make a distant buyer viable. The number of packing facilities has stayed the same, yet the growers’ alternatives have improved. Transport is part of the competitive environment."
+      ]
+    },
+    {
+      "id": "2.5.8",
+      "title": "Evidence from a new arrival",
+      "related": "1.10",
+      "prompt": "What would convince you that customers gained even if advertised prices stayed the same?",
+      "body": [
+        "A second repair shop opens at a station. Both shops continue to advertise RM30 for a simple repair. One starts guaranteeing collection within a day, while the other offers a longer warranty. The price board misses two changes that customers may value.",
+        "Record turnaround time, failure rates, opening hours and the range of repairs accepted. Compare the same services before and after the opening. A similar station without a new shop could reveal whether a common improvement in spare-part deliveries helped both locations.",
+        "A market label is most useful when it generates a prediction you can check. In this case the prediction concerns the quality of a service people can switch between."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.5.8",
+    "question": "Two stalls pay the same RM120 daily fee and RM3 per cup. One sells 30 cups and the other 60. Which has the lower cost per cup?",
+    "answer": "The stall selling 60 cups",
+    "other": "They have the same average cost",
+    "reason": "The fee adds RM2 per cup at 60 sales and RM4 at 30. Including ingredients gives RM5 and RM7 respectively."
+  }
+}

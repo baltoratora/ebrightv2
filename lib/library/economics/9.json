@@ -1,0 +1,89 @@
+{
+  "id": "2.9",
+  "parts": [
+    {
+      "id": "2.9.2",
+      "title": "Five envelopes on a table",
+      "related": "2.18",
+      "prompt": "Whose circumstances could change without moving the median?",
+      "body": [
+        "Imagine five households receive RM1,000, RM2,000, RM3,000, RM4,000 and RM10,000 over the same month. The total is RM20,000, and the mean is RM4,000. The middle household receives RM3,000. Already two reasonable descriptions of a typical income disagree.",
+        "The mean divides total income by the household count. The median locates the middle of an ordered distribution. If the highest income doubles, the mean rises by RM2,000 while the median stays put. A similar silence can occur when the lowest household loses income.",
+        "Income inequality concerns the distribution across the whole group. A useful first step is to retain the individual values long enough to see which households produced a change in the summary."
+      ]
+    },
+    {
+      "id": "2.9.3",
+      "title": "Whose income counts?",
+      "related": "2.16",
+      "prompt": "How could two households with the same monthly income have different living standards?",
+      "body": [
+        "A single adult renting a room and a family sharing a flat each report RM4,000 a month. The family has more people to support. It can also share some costs such as the fridge and internet connection. Dividing by household size recognises the first effect while overlooking some of the second.",
+        "An equivalence scale assigns a weight to the household based on its size and composition. Dividing income by that weight produces a measure intended to compare living standards. The choice of weights matters and should be stated.",
+        "Check whether a table measures earnings from work, total household income or disposable income after taxes and transfers. A change in employment can affect all three by different amounts. A survey month can also be unusually good or bad for a seasonal worker."
+      ]
+    },
+    {
+      "id": "2.9.4",
+      "title": "Drawing the Lorenz curve",
+      "related": "8.9",
+      "prompt": "What does the point at 40% of households tell you?",
+      "body": [
+        "In 1905 Max Lorenz published a method for examining the concentration of wealth. A version widely used for income orders households from lowest to highest, then plots their cumulative share of the population against their cumulative share of income.",
+        "In the five-household example the first two households account for 40% of households and receive RM3,000 of RM20,000, or 15% of income. Add the middle household and the shares become 60% and 30%. The final point must reach 100% on both axes.",
+        "With equal incomes the curve follows a diagonal. For nonnegative incomes the Gini coefficient compares the area between that line and the curve with the whole triangle under the diagonal. OpenDOSM publishes Malaysian income inequality measures. Check the units and household definitions before comparing them with a classroom example."
+      ]
+    },
+    {
+      "id": "2.9.5",
+      "title": "Move income without changing the total",
+      "related": "5.24",
+      "prompt": "Why does the mean stay still when the curve moves?",
+      "body": [
+        "Return to the five households. Move up to RM1,000 from the highest income to the lowest. Nobody else’s income changes and there is no administrative cost. Watch what happens to the share received by the lowest two households and the curve below.",
+        "At the full transfer the first two households each receive RM2,000. Together they now receive one fifth of total income. The middle household still has RM3,000. The curve moves closer to the equality line, even though the median and mean are unchanged.",
+        "The exercise is an accounting comparison. A policy that altered payments might also change work decisions, eligibility or participation. Those effects would require evidence beyond a rearrangement of five envelopes."
+      ]
+    },
+    {
+      "id": "2.9.6",
+      "title": "Poverty and inequality can diverge",
+      "related": "2.23",
+      "prompt": "Could everyone become better off in real terms while inequality rises?",
+      "body": [
+        "Suppose the lowest real income grows from RM1,000 to RM1,200 and the highest from RM10,000 to RM15,000. If the other three also gain a little, everyone has more purchasing power. The relative distance between the extremes has grown.",
+        "A poverty calculation asks how many people fall below a specified threshold or how far below it they are. A distribution measure asks how resources are shared across the population. If every income doubles while a real poverty line remains fixed, the Gini can stay unchanged even as households cross the line.",
+        "A threshold tied to the current median behaves differently. Always ask whether the line represents a fixed bundle, a relative position or another standard."
+      ]
+    },
+    {
+      "id": "2.9.7",
+      "title": "The households behind a trend",
+      "related": "2.8",
+      "prompt": "How might a student moving out change the income distribution without changing anyone’s earnings?",
+      "body": [
+        "Three adults live together and report their combined income as one household. One moves into a separate room and starts reporting independently. There are now two observations with different incomes, though the same people earn the same amounts as before.",
+        "Changes in household composition can affect measured inequality. So can missing high incomes, irregular earnings and the treatment of households reporting losses. Two estimates with a similar label may cover different populations.",
+        "A repeated survey tells you what the distribution looks like each year. A panel following the same households can also examine mobility. A stable fraction of households in the bottom group can hide considerable movement into and out of it."
+      ]
+    },
+    {
+      "id": "2.9.8",
+      "title": "Reading two crossing curves",
+      "related": "5.7",
+      "prompt": "What would make you prefer to report several shares alongside a single coefficient?",
+      "body": [
+        "Suppose the lowest fifth receives a larger share this year, while the lowest four fifths together receive a smaller share. The top fifth has gained too. The two Lorenz curves must change their relative position somewhere along the way.",
+        "A single Gini figure combines these changes into one area. It can conceal that different parts of the distribution moved in different directions. Reporting the bottom share, the middle and a top share makes the tension visible.",
+        "When reading a claim about a fairer economy, ask which part of the distribution matters for the specific goal. A programme intended to improve conditions at the bottom should also report actual living costs and resources there."
+      ]
+    }
+  ],
+  "check": {
+    "id": "2.9.8",
+    "question": "Every household’s income doubles. Prices stay fixed. What happens to the Lorenz curve?",
+    "answer": "It keeps the same shape and position",
+    "other": "It moves to the equality line",
+    "reason": "Each household’s income and the total both double. Every cumulative share stays unchanged even though purchasing power rises."
+  }
+}
