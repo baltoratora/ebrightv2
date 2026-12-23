@@ -17,6 +17,7 @@ import {
   shelfKey,
   toggle,
 } from "@/lib/library/journal";
+import { useReadingType } from "./ReadingTools";
 import { Reader } from "./Reader";
 import { Reference, referenceTabs } from "./Reference";
 import { Icon, Rows } from "./shared";
@@ -280,6 +281,7 @@ function Activity({
 }
 
 export function Library() {
+  const readingType = useReadingType();
   const [route, setRoute] = useState("shelf");
   const [journal, setJournal] = useState<Journal>(emptyJournal);
   const [temporary, setTemporary] = useState(false);
@@ -359,7 +361,10 @@ export function Library() {
   const flip = (key: "saved" | "read", id: string) =>
     setJournal((j) => ({ ...j, [key]: toggle(j[key], id) }));
   return (
-    <div className="library">
+    <div
+      className={page ? "library is-reading" : "library"}
+      style={readingType.style}
+    >
       <ReadingRoom />
       <nav className="library-nav" aria-label="Library navigation">
         {onShelf ? (
@@ -408,7 +413,13 @@ export function Library() {
         {onShelf ? (
           <Shelf journal={journal} />
         ) : volume && page ? (
-          <Reader volume={volume} topic={topic} journal={journal} flip={flip} />
+          <Reader
+            readingType={readingType}
+            volume={volume}
+            topic={topic}
+            journal={journal}
+            flip={flip}
+          />
         ) : isRef ? (
           <Reference key={route} route={route} />
         ) : (
