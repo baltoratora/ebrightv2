@@ -1,0 +1,108 @@
+{
+  "id": "5.8",
+  "parts": [
+    {
+      "id": "5.8.2",
+      "title": "Why a small charge lasts",
+      "related": "2.22",
+      "prompt": "Who has a reason to spend an afternoon studying a two-ringgit charge?",
+      "body": [
+        "A licence rule adds RM2 to an annual purchase for each of 100,000 households. Ten firms share the resulting RM200,000 equally. Each firm has RM20,000 at stake. A household could spend more than its annual saving on the journey to a hearing.",
+        "That difference helps explain whose representatives appear in the room. It tells us little about whether the licence protects consumers. Ask separately what problem the rule addresses and how the costs of organising affect the evidence officials hear."
+      ]
+    },
+    {
+      "id": "5.8.3",
+      "title": "Who carries the cost?",
+      "related": "2.5",
+      "prompt": "Could a producer subsidy help customers as well as producers?",
+      "body": [
+        "A government pays a wholesaler RM1 per unit sold. The wholesaler’s name appears in the accounts. The ultimate benefit depends on what happens to prices, wages, profits and production. Competition may lead firms to pass some of the payment on to buyers.",
+        "Economists call the distribution of the final burden or benefit incidence. Trace a payment through the market. A household without access to the subsidised service may gain little directly while still contributing taxes towards it."
+      ]
+    },
+    {
+      "id": "5.8.4",
+      "title": "Indonesia changes fuel subsidies",
+      "related": "2.3",
+      "prompt": "Why might a household without a car still feel a rise in fuel prices?",
+      "body": [
+        "In 2005 Indonesia raised administered fuel prices as it reduced subsidies. A cash transfer programme aimed to cushion the impact on poorer households. The reform connected a change at the pump to a separate administrative task of finding and paying eligible recipients.",
+        "Drivers could see the new price immediately. Households buying food carried by road might encounter higher costs later. Evaluating compensation requires information about both channels, the accuracy of recipient lists and the date money actually reached households."
+      ]
+    },
+    {
+      "id": "5.8.5",
+      "title": "Two uses for RM600",
+      "related": "5.24",
+      "prompt": "Which households benefit most from a payment linked to consumption?",
+      "body": [
+        "Consider ten fictional households. Two each buy 200 units of fuel a month. Eight each buy 25. Together they buy 600 units. The town can give a RM1 discount on each unit or divide RM600 equally among households.",
+        "Assume purchases stay fixed for the month and the discount reaches customers in full. Work out who would lose money if the rule changed. The figures reveal a distributional conflict. They do not tell us which households are poor or why they travel."
+      ]
+    },
+    {
+      "id": "5.8.6",
+      "title": "Credible promises",
+      "related": "5.18",
+      "prompt": "What evidence could make future compensation believable today?",
+      "body": [
+        "A price rise starts on Monday. Compensation is promised next month. Someone paid by the day may have no spare cash for the intervening weeks. Even a reliable future transfer has less immediate value to a person who cannot borrow.",
+        "Timing matters politically too. People may remember earlier promises that arrived late. A published timetable, a verified register and a way to correct missing entries make it easier to judge whether the promise will hold."
+      ]
+    },
+    {
+      "id": "5.8.7",
+      "title": "When a rule builds a constituency",
+      "related": "5.15",
+      "prompt": "How could today’s investment make tomorrow’s policy change harder?",
+      "body": [
+        "A city offers cheap parking for twenty years. Shops choose sites far from stations. Households buy cars and developers build fewer homes near public transport. Ending the discount now affects choices made under the earlier arrangement.",
+        "This is policy feedback. A rule changes resources, expectations or organisation in ways that influence later politics. The resulting opposition can reflect real adjustment costs. Measure how quickly people can change their arrangements before assuming a price signal will do all the work."
+      ]
+    },
+    {
+      "id": "5.8.8",
+      "title": "Read a budget from both ends",
+      "related": "5.9",
+      "prompt": "Which groups might be absent from the budget table itself?",
+      "body": [
+        "Start with the appropriation and list the organisations receiving payments. Then draw a second list of users, workers, suppliers and taxpayers. Include people who wanted the service but could never obtain it.",
+        "For each group identify a comparison price, an amount used and an alternative available if the rule changes. Mark any guesses. This small exercise separates what the accounts establish from what requires evidence about markets and behaviour."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.8.5",
+    "question": "Which payment rule should the town try?",
+    "choices": [
+      {
+        "label": "Discount each unit",
+        "result": "The two heavy users receive RM400 between them. The eight lighter users share RM200. Consumption determines the distribution."
+      },
+      {
+        "label": "Pay each household",
+        "result": "Each household receives RM60. Heavy users each lose RM140 compared with the discount and lighter users each gain RM35."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.8.8",
+    "question": "The treasury pays a fuel supplier. What else is needed to establish the benefit to households?",
+    "answer": "Evidence of prices and quantities with and without the payment",
+    "other": "The supplier’s account number alone",
+    "reason": "The recipient of a public payment may pass on part of its value through lower prices. The amount passed on needs evidence."
+  },
+  "terms": [
+    {
+      "id": "5.8.3",
+      "term": "Incidence",
+      "definition": "The way an economic burden or benefit ultimately falls across people after adjustments."
+    },
+    {
+      "id": "5.8.7",
+      "term": "Policy feedback",
+      "definition": "The influence of an existing policy on future political interests, resources and expectations."
+    }
+  ]
+}

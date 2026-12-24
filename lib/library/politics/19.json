@@ -1,0 +1,112 @@
+{
+  "id": "5.19",
+  "parts": [
+    {
+      "id": "5.19.2",
+      "title": "A breach with a public reason",
+      "related": "5.18",
+      "prompt": "Why might a person openly challenge a rule they accept is in force?",
+      "body": [
+        "A person refuses to comply with a rule and explains that it denies equal treatment. The refusal is meant to communicate a public claim about justice. This differs from secretly ignoring a rule simply to avoid an inconvenience.",
+        "A familiar account of civil disobedience emphasises a conscientious, public, nonviolent breach of law intended to change law or policy. Philosophers debate how essential publicity, nonviolence and willingness to accept punishment are to the definition. Identify the account being applied before judging a disputed case."
+      ]
+    },
+    {
+      "id": "5.19.3",
+      "title": "Three questions about a protest",
+      "related": "5.10",
+      "prompt": "Can an action be illegal, morally defensible and ineffective at once?",
+      "body": [
+        "A legal question asks which rule applies and whether it has been breached. A moral question asks whether a breach is justified. An empirical question asks what difference the action made. The answers can point in different directions.",
+        "Even a successful movement may include acts open to moral criticism. An unsuccessful protest may articulate an important injustice. Separate the evidence about outcomes from the arguments about what people owed one another at the time."
+      ]
+    },
+    {
+      "id": "5.19.4",
+      "title": "Montgomery’s buses and courts",
+      "related": "5.17",
+      "prompt": "Why do histories of a single event mention several different legal cases?",
+      "body": [
+        "On 1 December 1955 Rosa Parks was arrested in Montgomery, Alabama, after refusing to give up her bus seat under segregation. Black residents sustained a bus boycott for more than a year. Local organisers and earlier challenges were important to the movement.",
+        "A separate federal lawsuit, Browder v. Gayle, challenged bus segregation. Its plaintiffs included Aurelia Browder and Claudette Colvin. Parks was not a plaintiff in that suit. The ruling against segregation was affirmed in 1956. Keeping the cases distinct reveals how collective action and litigation unfolded together."
+      ]
+    },
+    {
+      "id": "5.19.5",
+      "title": "Classify a library protest",
+      "related": "5.2",
+      "prompt": "Which action deliberately breaks the rule being challenged?",
+      "body": [
+        "An invented town excludes a group of residents from a public reading room. For this exercise assume the restriction is legally in force, a public petition is permitted and a resident deliberately enters in peaceful protest.",
+        "Compare the actions below. The point is to identify which elements of the definition are present. Deciding whether the restriction is justified and whether each response is wise requires another argument. A lawful action can still be an important part of the same campaign."
+      ]
+    },
+    {
+      "id": "5.19.6",
+      "title": "The cost of being asked to wait",
+      "related": "3.11",
+      "prompt": "Whose experience of time matters in an argument for delaying reform?",
+      "body": [
+        "In his 1963 Letter from Birmingham Jail, Martin Luther King Jr. responded to clergy who criticised demonstrations in Birmingham. He challenged the idea that people facing injustice should simply wait and discussed the relationship between direct action and negotiation.",
+        "Read the disagreement as a dispute about the costs of delay. A person able to use public facilities freely may experience another year of debate very differently from a person excluded every day. The distribution of those costs belongs in the moral analysis."
+      ]
+    },
+    {
+      "id": "5.19.7",
+      "title": "Responsibility to other people",
+      "related": "1.4",
+      "prompt": "Whose interests should count when considering the burden of a protest?",
+      "body": [
+        "A peaceful action may disrupt a service. Some inconvenience may fall on people with little power to change the disputed policy. The seriousness, duration and distribution of burdens matter to an assessment of proportionality.",
+        "Consider the underlying harm, available channels for review and whether people already facing disadvantage bear additional risks. Distinguish an argument that any disruption is unacceptable from an argument about the specific costs of this action. They need different support."
+      ]
+    },
+    {
+      "id": "5.19.8",
+      "title": "Read beyond the familiar name",
+      "related": "5.11",
+      "prompt": "Which contributions become visible in a longer account of a movement?",
+      "body": [
+        "Take a short account built around one person. Add the people who organised transport, kept records, raised funds, brought legal claims and negotiated implementation. Then add people whose earlier challenges received less publicity.",
+        "Different sources preserve different roles. A court record identifies parties and findings. A participant’s account can describe daily burdens and motives. A newspaper records what its editors considered newsworthy. Reading them together helps explain how a symbolic moment became sustained change."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.19.5",
+    "question": "Which response are you examining?",
+    "choices": [
+      {
+        "label": "Sign a petition",
+        "result": "This is public opposition through a permitted channel. It lacks the deliberate breach in the definition used here."
+      },
+      {
+        "label": "Enter in peaceful protest",
+        "result": "The resident openly breaches the exclusion rule to challenge its injustice. This fits the account of direct civil disobedience."
+      },
+      {
+        "label": "Seek a court order",
+        "result": "The applicant contests the rule through a legal procedure. Litigation can accompany other kinds of protest."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.19.8",
+    "question": "What connects the Montgomery boycott and Browder v. Gayle?",
+    "answer": "They pursued related change through distinct forms of action",
+    "other": "Rosa Parks was the sole plaintiff in Browder v. Gayle",
+    "reason": "The boycott mobilised residents while a separate group of plaintiffs challenged segregation in federal court."
+  },
+  "terms": [
+    {
+      "id": "5.19.2",
+      "term": "Civil disobedience",
+      "definition": "A conscientious breach of law intended to communicate opposition to a law or policy."
+    },
+    {
+      "id": "5.19.5",
+      "term": "Direct disobedience",
+      "definition": "Deliberately breaching the very rule being challenged."
+    }
+  ]
+}

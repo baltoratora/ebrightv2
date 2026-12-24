@@ -1,0 +1,108 @@
+{
+  "id": "5.7",
+  "parts": [
+    {
+      "id": "5.7.2",
+      "title": "Which journey is missing?",
+      "related": "2.21",
+      "prompt": "How would the policy change if the last bus left before a shift ended?",
+      "body": [
+        "A town wants more people to reach evening classes. Students who already travel say fares are expensive. A survey at the station suggests cheaper tickets. Several people who dropped out tell a different story. Their class ends at nine and the last bus leaves at eight.",
+        "Define the problem in terms of the journey someone needs to complete. Ticket discounts address price. A later service addresses timing. An accessible stop addresses a third barrier. A single ridership figure can hide all three."
+      ]
+    },
+    {
+      "id": "5.7.3",
+      "title": "A chain of assumptions",
+      "related": "5.16",
+      "prompt": "Where could a cheaper ticket fail to improve attendance?",
+      "body": [
+        "Write down the steps between a budget decision and an outcome. The authority funds a discount, operators accept the pass, students hear about it, seats are available and students arrive in time. Each link offers a place to test the explanation.",
+        "Counting discounted tickets measures an output of the programme. Counting additional evenings attended gets closer to the purpose. Students already making the journey may save money without changing attendance. That saving matters if affordability is also an explicit goal."
+      ]
+    },
+    {
+      "id": "5.7.4",
+      "title": "England’s capped bus fares",
+      "related": "2.2",
+      "prompt": "Why might a route with a low starting fare show little change?",
+      "body": [
+        "In January 2023 a scheme in England capped eligible single bus fares at £2 on participating services outside London. The Department for Transport commissioned an evaluation of the first ten months. Its questions about travel behaviour and affordability invite different kinds of evidence.",
+        "A passenger previously paying £3.50 could save £1.50 on an eligible journey. Someone paying £1.80 would gain nothing from the ceiling alone. These illustrative fares explain why the share of journeys exposed to a price change matters when comparing areas."
+      ]
+    },
+    {
+      "id": "5.7.5",
+      "title": "Spend the evening budget",
+      "related": "5.8",
+      "prompt": "Which option reaches a student stranded after the last departure?",
+      "body": [
+        "In this town, RM100 buys either fifty RM2 discounts or one extra evening departure with twenty available seats. The ordinary fare is RM4. Twenty students finish after the last bus. A further fifty can catch the current service but struggle with the fare.",
+        "For this exercise, assume the operator can deliver either option tomorrow. Decide whether the immediate goal is to reduce existing passengers’ costs or make a return journey possible. Keep a separate tally of students who still face a barrier."
+      ]
+    },
+    {
+      "id": "5.7.6",
+      "title": "A comparison worth making",
+      "related": "2.18",
+      "prompt": "What else could explain a rise after the new bus starts?",
+      "body": [
+        "Attendance rises from 60 to 75 per hundred after the change. During the same period a comparable college without the change rises from 55 to 65. The difference between those increases is five percentage points.",
+        "That calculation becomes a plausible estimate of the policy effect if the two sites would otherwise have followed parallel trends. Look for earlier attendance patterns. A new timetable, exam week or a second scheme operating at just one college could undermine the comparison."
+      ]
+    },
+    {
+      "id": "5.7.7",
+      "title": "What delivery reveals",
+      "related": "5.22",
+      "prompt": "Which figures would show that people cannot use a promised benefit?",
+      "body": [
+        "The first report lists 500 passes issued. Ask for successful boardings, rejected scans, missed connections and the number of distinct students using the pass. A small group of frequent travellers could account for a large share of trips.",
+        "Interview a sample of people who stopped trying. Scanners may fail offline or drivers may receive inconsistent instructions. Observations like these tell officials which change to test next and help explain an unexpected result in the totals."
+      ]
+    },
+    {
+      "id": "5.7.8",
+      "title": "Set a review date",
+      "related": "5.21",
+      "prompt": "When would it make sense to revise a programme that met its target?",
+      "body": [
+        "Suppose the evening service carries fifteen students each night. The town meets its ridership goal, then learns that the operator shifted a vehicle away from a clinic route. A review confined to the new service misses that loss.",
+        "Set a date to compare attendance, passenger savings, displaced trips and actual costs. Agree beforehand what would trigger an adjustment. A trial can teach the town something useful even when the final decision is to change the timetable again."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.7.5",
+    "question": "How should the town spend RM100 tonight?",
+    "choices": [
+      {
+        "label": "Discount 50 fares",
+        "result": "Fifty existing riders each save RM2. The timetable stays the same, leaving the late class without a ride home."
+      },
+      {
+        "label": "Run a later bus",
+        "result": "Twenty seats become available after class. Students still need RM4 for a ticket, so check how many can afford it."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.7.8",
+    "question": "A town issues 500 passes. What would best test whether students reached more classes?",
+    "answer": "Compare changes in attendance with a credible comparison group",
+    "other": "Count how many passes were printed",
+    "reason": "Attendance measures the intended change and the comparison helps estimate what might have happened without the policy."
+  },
+  "terms": [
+    {
+      "id": "5.7.3",
+      "term": "Policy output",
+      "definition": "A service or product delivered by a public programme, such as a pass issued."
+    },
+    {
+      "id": "5.7.6",
+      "term": "Parallel trends",
+      "definition": "The assumption that groups would have experienced similar changes over time without the intervention."
+    }
+  ]
+}

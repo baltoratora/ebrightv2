@@ -1,0 +1,112 @@
+{
+  "id": "5.15",
+  "parts": [
+    {
+      "id": "5.15.2",
+      "title": "A chair at the table",
+      "related": "5.11",
+      "prompt": "What does a meeting register reveal about influence?",
+      "body": [
+        "A transport committee meets a bus company five times, a disability association twice and a student union once. The company has more recorded contact. One student submission might still supply the map that changes the final route.",
+        "Access is the opportunity to present a view. Influence involves a difference to a decision. A meeting count helps investigate access. To trace influence, compare the proposal before and after consultation, read the reasons for amendments and check which ideas officials already held."
+      ]
+    },
+    {
+      "id": "5.15.3",
+      "title": "Who can organise?",
+      "related": "5.8",
+      "prompt": "Why might people with a large shared interest struggle to attend?",
+      "body": [
+        "A delivery company employs a policy officer who follows every consultation. Parents affected by dangerous loading bays live on twelve streets, work different hours and share no contact list. Each might benefit if somebody else prepared evidence.",
+        "An interest group pools time, expertise or money to speak on a shared concern. Some groups have paid staff. Others rely on volunteers. Asking for a polished technical response in ten days gives very different opportunities to these two groups even if both receive the same notice."
+      ]
+    },
+    {
+      "id": "5.15.4",
+      "title": "The EU Transparency Register",
+      "related": "4.20",
+      "prompt": "What would you check before treating a register as a list of every contact?",
+      "body": [
+        "In 2021 the European Parliament, Council and Commission concluded an agreement on a mandatory transparency register. A key mechanism is conditionality. Registration is a condition for specified activities, including certain meetings, under measures adopted by the institutions.",
+        "To interpret an entry, examine who is represented, what interests are declared and which activities the rules cover. Absence from a particular list can reflect scope, exemptions or compliance problems. A listing documents representation. It says little by itself about whether the institution agreed."
+      ]
+    },
+    {
+      "id": "5.15.5",
+      "title": "Organise the transport hearing",
+      "related": "5.16",
+      "prompt": "Which format would reveal a journey the timetable leaves out?",
+      "body": [
+        "An imaginary city has one evening to study a change to its last bus. The operator can supply boarding records. Shift workers know which connections they miss. Residents who use wheelchairs report that a replacement stop is difficult to reach.",
+        "Choose an opening format and identify whose experience remains hardest to capture. Then design a follow-up that fits the same deadline. Think about accessible formats, translation and how someone still at work could contribute."
+      ]
+    },
+    {
+      "id": "5.15.6",
+      "title": "When expertise has a sponsor",
+      "related": "5.9",
+      "prompt": "What would make a company’s cost estimate easier to check?",
+      "body": [
+        "A supplier estimates that a low-floor bus would cost twice as much to run. Ask what vehicle it compared, how long the calculation runs and whether maintenance, fuel and boarding time are included. A different route length could explain much of the difference.",
+        "Knowing who paid for a study helps identify incentives. Reproducing its calculation tests the argument itself. A committee can publish assumptions, invite independent estimates and state which figures mattered to its choice."
+      ]
+    },
+    {
+      "id": "5.15.7",
+      "title": "When oversight drifts",
+      "related": "2.5",
+      "prompt": "What pattern would raise concern about regulatory capture?",
+      "body": [
+        "A regulator needs technical knowledge from the firms it oversees. Frequent contact is understandable. A concern arises when the regulator persistently serves the regulated industry’s interests at the expense of its public purpose.",
+        "Look across several decisions. Which alternatives were examined? Who supplied the data? Were errors corrected when outsiders challenged them? Compare decisions with the regulator’s legal duty. Agreement on one technical point is weak evidence for capture."
+      ]
+    },
+    {
+      "id": "5.15.8",
+      "title": "Follow one amendment",
+      "related": "5.22",
+      "prompt": "What would show that a consultation changed a specific decision?",
+      "body": [
+        "The first draft closes a stop. A group presents records of missed hospital visits. Minutes show officials requesting an access assessment and a revised draft retains the stop during clinic hours.",
+        "This trail supports a plausible contribution by the group. Another explanation might be that transport engineers had already recommended the change. Check dates and earlier drafts. An honest account can credit several contributors while making clear where the record runs out."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.15.5",
+    "question": "How should the hearing begin?",
+    "choices": [
+      {
+        "label": "Operator briefing",
+        "result": "Boarding records show actual users by hour. People who could never reach the stop are missing, so invite evidence about abandoned journeys."
+      },
+      {
+        "label": "Open microphone",
+        "result": "Residents can challenge one another’s assumptions. People working the late shift may miss the event whose outcome affects them most."
+      },
+      {
+        "label": "Travel diaries",
+        "result": "People can report missed journeys at convenient times. Check who received the invitation and offer an accessible alternative to written entries."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.15.8",
+    "question": "A group meets a committee five times. What does that establish most directly?",
+    "answer": "Repeated access to committee members",
+    "other": "Control over the final vote",
+    "reason": "Meetings document opportunities to speak. Establishing influence needs evidence about how decisions changed."
+  },
+  "terms": [
+    {
+      "id": "5.15.4",
+      "term": "Conditionality",
+      "definition": "Making access to an activity or benefit depend on meeting a specified requirement."
+    },
+    {
+      "id": "5.15.7",
+      "term": "Regulatory capture",
+      "definition": "A pattern in which a regulator serves interests it oversees at the expense of its public purpose."
+    }
+  ]
+}

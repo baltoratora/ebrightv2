@@ -1,0 +1,112 @@
+{
+  "id": "5.13",
+  "parts": [
+    {
+      "id": "5.13.2",
+      "title": "Two different boundaries",
+      "related": "1.9",
+      "prompt": "Who is being distinguished from whom when a speaker says “our people”?",
+      "body": [
+        "A speaker might be contrasting ordinary residents with a privileged circle. Another might be drawing a boundary around a national community. Both can use the same words. Listen for the group held responsible for a problem and the basis on which anyone counts as a member.",
+        "In one influential account, populism frames politics as a moral conflict between a virtuous people and a corrupt elite and asks government to express a common popular will. Scholars also study populism as a style or strategy. State which meaning you use."
+      ]
+    },
+    {
+      "id": "5.13.3",
+      "title": "Who belongs to a nation?",
+      "related": "4.2",
+      "prompt": "What does a definition of national membership imply for newcomers?",
+      "body": [
+        "Nationalism gives political significance to the nation and its collective self-government. Accounts of nationhood may appeal to citizenship, language, shared institutions, ancestry, memory or a combination of these. They can differ sharply about who may join.",
+        "A movement seeking self-rule can recognise several legitimate viewpoints within its national community. A movement attacking a privileged elite can include people from many national backgrounds. The ideas can also appear together. To recognise a combination, identify evidence for each claim separately."
+      ]
+    },
+    {
+      "id": "5.13.4",
+      "title": "Railways and the Omaha platform",
+      "related": "3.14",
+      "prompt": "Why would railway ownership matter to farmers selling distant crops?",
+      "body": [
+        "In 1892 the US People’s Party adopted a platform in Omaha. It called for public ownership of railroads and addressed money, land and concentrated economic power. Farmers who depended on a railway to reach buyers had reason to care about rates and access.",
+        "Read the platform at two levels. First identify the institutional proposal about who should own transport. Then examine its account of who holds power and whose interests are excluded. Similar ownership proposals can emerge from quite different views about the political community."
+      ]
+    },
+    {
+      "id": "5.13.5",
+      "title": "Read three claims",
+      "related": "5.1",
+      "prompt": "Which sentence makes a claim about who can legitimately speak?",
+      "body": [
+        "An imaginary island assembly is debating its ferry service. One speaker objects to a fare increase. Another says an honest public has been betrayed by a corrupt ruling circle. A third argues that an island nation should control its own transport.",
+        "Select each claim. Look for evidence of a moral division, a national boundary or a disagreement about cost. The descriptions are short deliberately. Try to identify what further evidence would be needed to classify an entire movement."
+      ]
+    },
+    {
+      "id": "5.13.6",
+      "title": "When a majority has many views",
+      "related": "5.11",
+      "prompt": "Can agreement about a problem conceal differences over the solution?",
+      "body": [
+        "Eighty residents want cheaper ferries. Thirty prefer a tax subsidy, thirty want a competing operator and twenty want fewer sailings in return for cheaper seats. A shared complaint establishes a meaningful point of agreement.",
+        "A claim that the people have chosen a specific remedy goes further. Ask how the alternatives were selected, which residents could participate and how disagreement was recorded. Even a decisive vote on one proposal leaves other choices open."
+      ]
+    },
+    {
+      "id": "5.13.7",
+      "title": "The danger of reading backwards",
+      "related": "3.10",
+      "prompt": "How might a familiar modern label obscure an older dispute?",
+      "body": [
+        "Historical actors rarely organise their claims around today’s textbook categories. A movement called populist by opponents may describe itself through a region, occupation or programme. A movement bearing the name may include competing factions.",
+        "Compare a party document with local petitions, opponents’ criticisms and records of implementation. A platform tells us what its authors wanted to present publicly. It cannot tell us everything members believed or what officials eventually did."
+      ]
+    },
+    {
+      "id": "5.13.8",
+      "title": "Build a careful comparison",
+      "related": "5.14",
+      "prompt": "Which piece of evidence would weaken your interpretation of a speech?",
+      "body": [
+        "For two speeches, record who belongs, who is criticised and how opponents are described. A demand to investigate a particular official can coexist with support for independent checks and legitimate opposition.",
+        "Now look for contrary passages. Does the speaker recognise several interests within the nation? Can an opponent remain a legitimate member of the community? These questions help distinguish factual criticism of a decision from a general claim about who alone represents the public."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.13.5",
+    "question": "Which part of the ferry debate will you examine?",
+    "choices": [
+      {
+        "label": "The fare is too high",
+        "result": "A complaint about price gives little evidence about membership or a conflict between the public and an elite."
+      },
+      {
+        "label": "The ruling circle betrayed us",
+        "result": "The contrast between an honest public and corrupt rulers fits a populist framing. Look for a claim about a single popular will."
+      },
+      {
+        "label": "Our nation should decide",
+        "result": "This invokes national self-government. The speaker could still recognise several legitimate parties within the island."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.13.8",
+    "question": "A movement calls for national self-rule. What would independently support a populist interpretation?",
+    "answer": "A moral contrast between a virtuous people and a corrupt elite",
+    "other": "A proposal to print timetables in two languages",
+    "reason": "Self-rule concerns the national community. The moral division adds evidence for the definition of populism used here."
+  },
+  "terms": [
+    {
+      "id": "5.13.2",
+      "term": "Populism",
+      "definition": "In an influential definition, an outlook opposing a virtuous people to a corrupt elite and privileging a common popular will."
+    },
+    {
+      "id": "5.13.4",
+      "term": "Party platform",
+      "definition": "A public statement of a political organisation’s positions and proposed actions."
+    }
+  ]
+}

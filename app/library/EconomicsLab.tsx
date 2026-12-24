@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { format, type Plot, type Model } from "@/lib/library/economics/models";
+import { RangeControl } from "./RangeControl";
 import { Switcher } from "./shared";
 
 function Chart({ plot }: { plot: Plot }) {
@@ -108,41 +109,13 @@ export function EconomicsLab({ model }: { model: Model }) {
         />
       )}
       {model.controls.map((c, i) => (
-        <div className="econ-control" key={c.label}>
-          <label htmlFor={"econ-control-" + i}>
-            {c.label}
-            <strong>{format(values[i], c.unit)}</strong>
-          </label>
-          <div className="econ-slider">
-            <button
-              className="paper-btn"
-              disabled={values[i] <= c.min}
-              aria-label={"Decrease " + c.label}
-              onClick={() => setValue(i, values[i] - c.step)}
-            >
-              −
-            </button>
-            <input
-              id={"econ-control-" + i}
-              aria-valuetext={format(values[i], c.unit)}
-              aria-label={c.label}
-              type="range"
-              min={c.min}
-              max={c.max}
-              step={c.step}
-              value={values[i]}
-              onChange={(e) => setValue(i, e.target.valueAsNumber)}
-            />
-            <button
-              className="paper-btn"
-              disabled={values[i] >= c.max}
-              aria-label={"Increase " + c.label}
-              onClick={() => setValue(i, values[i] + c.step)}
-            >
-              +
-            </button>
-          </div>
-        </div>
+        <RangeControl
+          key={c.label}
+          control={c}
+          id={"econ-control-" + i}
+          value={values[i]}
+          setValue={(v) => setValue(i, v)}
+        />
       ))}
       {plot && <Chart plot={plot} />}
       <div aria-live="polite" aria-atomic="true">

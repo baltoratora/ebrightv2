@@ -1,0 +1,108 @@
+{
+  "id": "5.23",
+  "parts": [
+    {
+      "id": "5.23.2",
+      "title": "The edge of a photograph",
+      "related": "1.20",
+      "prompt": "What would you want to see beyond the edge of a crowded photograph?",
+      "body": [
+        "A close photograph shows three packed rows at a public meeting. A wide angle shows seven empty rows behind them. Both images can record the same moment accurately. Their difference lies in the area each invites a viewer to treat as typical.",
+        "Start with the smallest claim supported by the image. People stood close together in one part of a hall. Estimating attendance requires the rest of the room and a time. Estimating support for a proposal requires evidence about views and who stayed away."
+      ]
+    },
+    {
+      "id": "5.23.3",
+      "title": "Purpose, framing and accuracy",
+      "related": "6.12",
+      "prompt": "Could an accurate statement contribute to a misleading impression?",
+      "body": [
+        "Propaganda is organised communication intended to shape perceptions or behaviour in service of a cause. It can use accurate facts, striking symbols, selective emphasis and falsehoods. Identifying the purpose of a message and testing a factual claim are separate tasks.",
+        "A notice says a project created fifty jobs. It omits the duration of those jobs and the number lost nearby. The count may be accurate. To judge the implied effect on employment, ask for the missing comparison and a clear time period."
+      ]
+    },
+    {
+      "id": "5.23.4",
+      "title": "Victory gardens on a poster",
+      "related": "3.14",
+      "prompt": "What did the artist want a household to do after seeing the poster?",
+      "body": [
+        "During the Second World War, US government posters encouraged civilians to grow food in victory gardens. The US National Archives preserves examples connecting an ordinary household activity to the wider war effort. The images present gardening as a contribution to a shared purpose.",
+        "Look at the people shown, the objects given prominence and the action a viewer is invited to take. A poster is strong evidence of an appeal. To estimate its effect, seek records of participation, other sources of encouragement and changes in access to land or seeds."
+      ]
+    },
+    {
+      "id": "5.23.5",
+      "title": "Pull back the camera",
+      "related": "8.9",
+      "prompt": "Can a full room tell us how the district would vote?",
+      "body": [
+        "A fictional meeting room has ten rows of ten seats. The first three rows are full and ten other people are scattered across the remaining seven. A photographer makes a tight crop and a wide view at the same instant.",
+        "Compare the frames below. Each dot represents a seat. Count the occupied seats and notice how much of the room is visible. Even the full view leaves out everyone outside the hall and gives no indication of each attendee’s position."
+      ]
+    },
+    {
+      "id": "5.23.6",
+      "title": "How a question changes an answer",
+      "related": "6.9",
+      "prompt": "Which two ideas are hidden inside a single question about the park?",
+      "body": [
+        "A survey asks whether residents support a safer park and higher parking charges. A person may support safer paths and oppose the proposed charge. A single yes or no makes that position difficult to express.",
+        "Separate the funding choice from the safety objective. Describe the cost, give balanced response options and record the order of questions. Survey researchers can randomly assign versions of a question to estimate how much wording contributes to a difference in answers."
+      ]
+    },
+    {
+      "id": "5.23.7",
+      "title": "Whose opinion was measured?",
+      "related": "5.14",
+      "prompt": "Why might a poll with thousands of replies still misrepresent a town?",
+      "body": [
+        "A newspaper invites readers to click a link about parking. Drivers who follow the issue respond immediately. Residents without internet access never see the invitation. A large number of clicks can describe an engaged audience in detail.",
+        "To draw conclusions about all residents, ask how people entered the sample, who was missed and how responses were weighted. Uncertainty from self-selection can remain even as the number of replies grows. A narrow margin around a biased estimate offers little comfort."
+      ]
+    },
+    {
+      "id": "5.23.8",
+      "title": "Keep the caption honest",
+      "related": "1.6",
+      "prompt": "What caption would remain accurate if a wider photograph appeared tomorrow?",
+      "body": [
+        "Try describing the image without guessing motive or popularity. A photograph taken at eight shows thirty occupied seats in the first three rows of a public meeting. Add the venue, source and date if known. Label anything supplied by the publisher separately.",
+        "Then write the broader claim someone might infer and list the evidence it needs. Checking the inference gives you a way to question an impression while preserving what the source genuinely shows."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.23.5",
+    "question": "Which frame should we inspect?",
+    "choices": [
+      {
+        "label": "Front three rows",
+        "result": "All 30 visible seats are occupied. The crop establishes that the front was full, while the other 70 seats are outside the frame."
+      },
+      {
+        "label": "Whole room",
+        "result": "Forty of 100 seats are occupied. This measures attendance at one moment. It cannot tell us how many people support the proposal."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.23.8",
+    "question": "What could best establish opinion across the district?",
+    "answer": "A survey with appropriate coverage and clear questions",
+    "other": "A higher resolution photograph of the same audience",
+    "reason": "Image detail can improve a headcount. A claim about opinion requires evidence of views from the population in question."
+  },
+  "terms": [
+    {
+      "id": "5.23.3",
+      "term": "Framing",
+      "definition": "Presenting an issue in a way that makes particular aspects or interpretations more prominent."
+    },
+    {
+      "id": "5.23.6",
+      "term": "Double-barrelled question",
+      "definition": "A single question asking for one response to two separate issues."
+    }
+  ]
+}

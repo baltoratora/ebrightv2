@@ -1,0 +1,112 @@
+{
+  "id": "5.17",
+  "parts": [
+    {
+      "id": "5.17.2",
+      "title": "Which question reaches a court?",
+      "related": "5.4",
+      "prompt": "How would you distinguish a badly applied rule from an unconstitutional one?",
+      "body": [
+        "A library refuses a meeting room to a local group. Perhaps a clerk misread the booking policy. Perhaps the policy exceeds powers granted by statute. Perhaps the statute itself conflicts with a constitutional guarantee. The same refusal can raise three different questions.",
+        "Identify the precise rule challenged and the higher rule said to control it. Constitutional review concerns compatibility with the constitution. The reviewing body, procedure and effects of its decision vary across legal systems."
+      ]
+    },
+    {
+      "id": "5.17.3",
+      "title": "Before and after",
+      "related": "5.10",
+      "prompt": "What evidence becomes available only after a law takes effect?",
+      "body": [
+        "Review before a measure enters into force can prevent a defective provision from operating. The reviewer must anticipate consequences from the text and the evidence available at that stage. Only specified officials or institutions may be entitled to refer it.",
+        "Review arising from an actual dispute can reveal an effect that nobody anticipated. It also asks someone to bear the cost and uncertainty of a challenge. Check whether the court hears individuals directly or receives a question from another court."
+      ]
+    },
+    {
+      "id": "5.17.4",
+      "title": "A commission and a missing remedy",
+      "related": "5.5",
+      "prompt": "How could William Marbury establish a right and still leave without the order?",
+      "body": [
+        "In Marbury v. Madison in 1803, William Marbury asked the US Supreme Court to direct Secretary of State James Madison to deliver his commission as a justice of the peace. The Court recognised his entitlement but concluded it could not grant the requested writ in this original proceeding.",
+        "The Court read the relevant statutory provision as extending its original jurisdiction beyond constitutional limits. Giving priority to the Constitution meant declining that power. The case illustrates judicial review through a decision limiting what the Court itself could do."
+      ]
+    },
+    {
+      "id": "5.17.5",
+      "title": "Follow a disputed library rule",
+      "related": "5.3",
+      "prompt": "At what point would an actual refusal become relevant to the review?",
+      "body": [
+        "In this imaginary system an assembly may refer a bill before it becomes law. Later a resident refused a room may raise a constitutional objection through an ordinary court. A constitutional panel decides any question properly referred to it.",
+        "Inspect the three stages. The challenged clause lets officials refuse a meeting without reasons. At each stage ask who can act, what evidence exists and what the decision maker can do next. These procedures are invented to compare the questions."
+      ]
+    },
+    {
+      "id": "5.17.6",
+      "title": "A French route for existing laws",
+      "related": "3.10",
+      "prompt": "Why would a tribunal examine a question before sending it onward?",
+      "body": [
+        "France introduced the priority preliminary ruling on constitutionality, known as the QPC, in 2010. A party to proceedings can argue that a legislative provision infringes rights or freedoms guaranteed by the Constitution.",
+        "Filtering takes place through the courts. The Conseil d’État or Cour de cassation may refer the question to the Constitutional Council when the conditions are met. A person raising a QPC therefore has a route to challenge a provision already in force alongside France’s earlier system of review before promulgation."
+      ]
+    },
+    {
+      "id": "5.17.7",
+      "title": "What happens the next morning?",
+      "related": "5.16",
+      "prompt": "Would removing a provision today settle all refusals made last year?",
+      "body": [
+        "Read the final order as closely as the court’s reasons. A decision might affect one applicant, remove a rule more generally or allow time for a replacement. Questions about past decisions can be governed by separate rules.",
+        "Imagine an office with forty pending applications and twelve completed refusals. Staff need to know the effective date, which files to revisit and what procedure applies during any transition. A sweeping headline rarely answers all three."
+      ]
+    },
+    {
+      "id": "5.17.8",
+      "title": "Reconstruct a decision",
+      "related": "5.18",
+      "prompt": "Which part of a judgment would you look up before saying who won?",
+      "body": [
+        "Try writing four sentences. Identify the person seeking review, the rule challenged, the power of this particular forum and the order actually made. Add a fifth sentence about what remains unresolved.",
+        "In Marbury’s case, recognising an entitlement and issuing the requested order were distinct steps. In the library example a resident could obtain a fresh hearing while the booking decision remains open. The result depends on the remedy as much as on the principle."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.17.5",
+    "question": "Where is the library rule in the process?",
+    "choices": [
+      {
+        "label": "Bill",
+        "result": "The assembly can refer the clause before adoption. The panel has the text and proposed justification but no actual refusal to examine."
+      },
+      {
+        "label": "Dispute",
+        "result": "A resident presents the refusal to an ordinary court. The court checks the conditions for referring the constitutional question."
+      },
+      {
+        "label": "Ruling",
+        "result": "The panel states whether the clause is compatible and when its order takes effect. The original court must still resolve the resident’s case."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.17.8",
+    "question": "Why did Marbury leave without the requested Supreme Court order?",
+    "answer": "The Court found it lacked original jurisdiction to issue it in that proceeding",
+    "other": "The Court found that he had no entitlement to the commission",
+    "reason": "The Court distinguished the right claimed from its own constitutional authority to grant that remedy."
+  },
+  "terms": [
+    {
+      "id": "5.17.4",
+      "term": "Original jurisdiction",
+      "definition": "The authority to hear a matter in the first instance rather than on appeal."
+    },
+    {
+      "id": "5.17.6",
+      "term": "Constitutional referral",
+      "definition": "Sending a constitutional question to the body empowered to decide it under a specified procedure."
+    }
+  ]
+}

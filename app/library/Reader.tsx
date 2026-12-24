@@ -20,6 +20,12 @@ import {
   scenarios,
   exerciseLabel,
 } from "@/lib/library/geopolitics";
+import {
+  closingQuestions as politicsQuestions,
+  scenarios as politicalScenarios,
+  exerciseLabel as politicalLabel,
+} from "@/lib/library/politics";
+import { PoliticsLab } from "./Politics";
 import { GeopoliticsLab } from "./Geopolitics";
 import { EventMap, CompareHistory } from "./History";
 import { EconomicsLab } from "./EconomicsLab";
@@ -71,7 +77,9 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
     closingQuestions.get(page.id) ??
     economicsQuestions.get(page.id) ??
     historyQuestions.get(page.id) ??
-    geopoliticsQuestions.get(page.id);
+    geopoliticsQuestions.get(page.id) ??
+    politicsQuestions.get(page.id);
+  const activity = politicalScenarios.get(page.id);
   const scenario = scenarios.get(page.id);
   const map = maps.get(page.id);
   const model = models[page.id];
@@ -251,7 +259,7 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
                     ? "Interactive exercise"
                     : maps.has(entry.id)
                       ? "Interactive map & timeline"
-                      : exerciseLabel(entry.id),
+                      : (exerciseLabel(entry.id) ?? politicalLabel(entry.id)),
                 }))}
               />
               {sequence[i + 1] && (
@@ -267,6 +275,7 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
                 <p key={p}>{highlight(p)}</p>
               ))}
               {scenario && <GeopoliticsLab key={page.id} item={scenario} />}
+              {activity && <PoliticsLab key={page.id} item={activity} />}
               {comparison && <Comparison lab={comparison} />}
               {model && <EconomicsLab model={model} />}
               {page.id === "1.20.3" && <AmbiguousSymbol />}
@@ -301,6 +310,13 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
                 Try <a href="#4.14.5">Malacca and Lombok</a>,{" "}
                 <a href="#4.5.5">a flood warning agreement</a> or{" "}
                 <a href="#4.3.5">a power comparison</a>.
+              </p>
+            )}
+            {page.id === "5.0" && (
+              <p className="connection">
+                Try <a href="#5.6.5">the election simulator</a>,{" "}
+                <a href="#5.5.5">three branches of government</a> or{" "}
+                <a href="#5.24.5">a monthly benefit budget</a>.
               </p>
             )}
             <h2>Where to begin</h2>

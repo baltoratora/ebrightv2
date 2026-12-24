@@ -1,0 +1,108 @@
+{
+  "id": "5.24",
+  "parts": [
+    {
+      "id": "5.24.2",
+      "title": "What risk is being shared?",
+      "related": "2.9",
+      "prompt": "Why might the same person contribute today and claim support years later?",
+      "body": [
+        "A worker contributes to an insurance scheme while employed, receives support during a period of illness and later draws a pension. A family uses a school before its children begin earning. A household with a sudden loss of income may need immediate assistance.",
+        "The welfare state brings together public arrangements for services, income security and protection against risks. Some redistribute resources between households. Others spread costs across a person’s life or pool uncertain losses among many contributors. One programme can do several at once."
+      ]
+    },
+    {
+      "id": "5.24.3",
+      "title": "Three routes to support",
+      "related": "5.8",
+      "prompt": "What happens to a worker whose job leaves no formal contribution record?",
+      "body": [
+        "Social insurance often links benefits to contributions or insured employment. Social assistance usually draws on public revenue and may use a test of resources. A universal service can offer access to everyone within a defined population, such as all children of school age.",
+        "Eligibility rules have consequences. Someone doing unpaid care may build little contribution history. A household just above a threshold may receive very little despite substantial costs. Examine how different programmes fit together before judging the protection available."
+      ]
+    },
+    {
+      "id": "5.24.4",
+      "title": "From Beveridge to the NHS",
+      "related": "3.10",
+      "prompt": "What changed between a report describing risks and a service opening its doors?",
+      "body": [
+        "The 1942 Beveridge Report set out proposals for social insurance and related services in Britain. It connected income security with broader concerns including illness and unemployment. A report could propose a system. Legislation, funding and administrative work were needed to create it.",
+        "The National Health Service began in 1948. Its provision of healthcare illustrates how collective finance can support a service people use when needed. Distinguish a proposal made during the war from the institutions and compromises that emerged in later years."
+      ]
+    },
+    {
+      "id": "5.24.5",
+      "title": "Divide a monthly child benefit",
+      "related": "5.7",
+      "prompt": "What does a larger payment per child cost in terms of coverage?",
+      "body": [
+        "A fictional town has 100 children. Forty meet its income test. The monthly budget starts at RM10,000. Compare a payment for every child with a payment restricted to those forty. Adjust the budget to see what changes and what stays fixed.",
+        "For this illustration, everyone eligible receives the payment, administration is free and family circumstances stay constant. The comparison shows reach and payment size. Judging which rule reduces hardship more requires evidence about needs and the costs of applying."
+      ]
+    },
+    {
+      "id": "5.24.6",
+      "title": "The missing applicants",
+      "related": "5.16",
+      "prompt": "Who could qualify for help and still receive nothing?",
+      "body": [
+        "Forty children qualify but only thirty appear on the payment list. Take-up among eligible children is 75 per cent. The gap could reflect missing documents, language barriers, stigma, outdated addresses or families unaware of the programme.",
+        "A register of successful applicants cannot reveal all eligible households on its own. Compare it with independent estimates, test the application journey and ask families where they stopped. Reducing a paperwork burden can change effective coverage without changing the formal threshold."
+      ]
+    },
+    {
+      "id": "5.24.7",
+      "title": "The step at the threshold",
+      "related": "2.17",
+      "prompt": "Could a rise in wages leave a household with less money for the month?",
+      "body": [
+        "A household receives RM200 a month while earnings stay below RM2,000. Its earnings increase from RM1,990 to RM2,010. In this invented scheme the payment disappears entirely. Before other deductions, available income falls from RM2,190 to RM2,010.",
+        "A gradual withdrawal can smooth that drop. It also changes how many households receive something and how much the programme costs. Compare disposable income across several earnings levels. A single example at the threshold cannot describe the whole distribution."
+      ]
+    },
+    {
+      "id": "5.24.8",
+      "title": "Coverage and adequacy",
+      "related": "4.20",
+      "prompt": "What would tell you whether an income guarantee meets everyday needs?",
+      "body": [
+        "The International Labour Organization’s 2012 recommendation on social protection floors describes basic guarantees, including access to essential healthcare and income security at different stages of life. Countries define arrangements in their own circumstances.",
+        "For a particular programme, ask who is legally covered, who actually receives help, what the benefit buys and whether payments arrive reliably. A programme can reach nearly everyone and still provide too little to meet its stated purpose. Record coverage and adequacy separately."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.24.5",
+    "question": "Which rule should divide the monthly budget?",
+    "choices": [
+      {
+        "label": "All children",
+        "result": "All 100 children receive the same amount. Every child meeting the income test is included, along with the other sixty."
+      },
+      {
+        "label": "Income test",
+        "result": "Forty children divide the budget. The payment is larger for recipients. Errors in the test could leave a family in need outside the scheme."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.24.8",
+    "question": "Thirty of forty eligible children receive support in a town of 100 children. What is take-up among eligible children?",
+    "answer": "75 per cent",
+    "other": "30 per cent",
+    "reason": "The eligible group is the denominator for take-up. Thirty out of 100 instead measures the share of all children receiving support."
+  },
+  "terms": [
+    {
+      "id": "5.24.3",
+      "term": "Social insurance",
+      "definition": "A system that pools specified risks through arrangements commonly linked to contributions or employment."
+    },
+    {
+      "id": "5.24.6",
+      "term": "Benefit take-up",
+      "definition": "The proportion of people entitled to a benefit who actually receive it."
+    }
+  ]
+}

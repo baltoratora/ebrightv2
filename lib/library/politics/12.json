@@ -1,0 +1,112 @@
+{
+  "id": "5.12",
+  "parts": [
+    {
+      "id": "5.12.2",
+      "title": "Where authority comes from",
+      "related": "5.4",
+      "prompt": "Who could withdraw the power to make a local decision?",
+      "body": [
+        "Two regions each run schools and hospitals. In one country the constitution divides legislative powers between a federation and its constituent states. In another a national statute gives regional assemblies broad responsibilities. Residents may encounter similar services at the counter.",
+        "The difference appears when someone proposes changing the arrangement. Which legal instrument assigns the power? Whose agreement does an amendment require? A unitary state can allow considerable local autonomy. A federation can still operate extensive national programmes."
+      ]
+    },
+    {
+      "id": "5.12.3",
+      "title": "Separate the jobs",
+      "related": "5.21",
+      "prompt": "Why might a local office be unable to change a national fee?",
+      "body": [
+        "Running a service bundles several tasks together. Someone sets standards, someone raises revenue, someone hires staff and someone hears complaints. Different levels of government can handle each task. A local sign above the door tells you where the service reaches residents.",
+        "Imagine a clinic built on state land, funded by a national grant and maintained under a municipal agreement. A request to repair a ramp and a request to extend eligibility might need to travel in quite different directions."
+      ]
+    },
+    {
+      "id": "5.12.4",
+      "title": "Malaysia and the United Kingdom",
+      "related": "4.2",
+      "prompt": "How does a constitutionally assigned power differ from a devolved one?",
+      "body": [
+        "Malaysia’s Federal Constitution distributes legislative subjects through lists in the Ninth Schedule. Education broadly falls within the Federal List and land generally within the State List. There are exceptions and special arrangements, including provisions concerning Sabah and Sarawak. A particular project needs a closer reading of those provisions.",
+        "In the United Kingdom, devolution statutes give institutions in Scotland, Wales and Northern Ireland different responsibilities. The UK Parliament retains legal authority to legislate in devolved areas, with political conventions shaping its exercise. Compare the legal source of authority before comparing actual freedom of action."
+      ]
+    },
+    {
+      "id": "5.12.5",
+      "title": "Find the office for a new school",
+      "related": "5.5",
+      "prompt": "Where would you take a question about a dangerous crossing outside school?",
+      "body": [
+        "This fictional federation assigns the school grant to the federal government, the site to a state authority and nearby street works to the town. Select each level to see its decision and the document you would need to inspect.",
+        "The three responsibilities meet at one building. They are listed together to show how a project depends on several approvals. The town in this example has powers granted under state law. Other federations may organise local government differently."
+      ]
+    },
+    {
+      "id": "5.12.6",
+      "title": "When powers overlap",
+      "related": "5.17",
+      "prompt": "What would you inspect before deciding which rule prevails?",
+      "body": [
+        "A national rule requires a minimum standard of insulation. A state code demands more. Builders may be able to comply with both by meeting the higher standard. Different wording could create a real conflict if national law prescribes an exclusive design.",
+        "Read the scope of each power and ask whether the provisions can operate together. Only then look for the applicable conflict rule and the institution empowered to interpret it. The name of the larger government alone cannot resolve every dispute."
+      ]
+    },
+    {
+      "id": "5.12.7",
+      "title": "Paying for the assignment",
+      "related": "2.9",
+      "prompt": "Why would equal tax rates produce unequal school budgets?",
+      "body": [
+        "Two states levy the same rate on very different tax bases. The richer state can finance more per pupil. A sparsely settled region may also face higher transport costs per pupil. Equal legal powers can coexist with unequal capacity.",
+        "Equalisation transfers aim to reduce differences in fiscal capacity or spending needs. The formula matters. A grant based on population alone handles enrolment differently from one that recognises remoteness, poverty or the cost of serving small schools."
+      ]
+    },
+    {
+      "id": "5.12.8",
+      "title": "Trace an unfunded promise",
+      "related": "5.22",
+      "prompt": "Who takes responsibility if a grant ends before the building opens?",
+      "body": [
+        "A minister announces a school. The state has yet to approve the site. The federal grant covers construction, while the town expects to maintain the approach road from existing revenue. Each official can point to another unfinished task.",
+        "Make a table with one row per decision. Record the legal authority, funding source, deadline and route for review. An empty cell often explains a delay more clearly than a general argument over whether government should be more centralised."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.12.5",
+    "question": "Which level holds the decision you need?",
+    "choices": [
+      {
+        "label": "Federal",
+        "result": "The grant letter sets the construction budget and funding conditions. It cannot settle the legal title to the land."
+      },
+      {
+        "label": "State",
+        "result": "The land decision identifies the parcel and authorised use. Check whether access to the site forms part of the approval."
+      },
+      {
+        "label": "Local",
+        "result": "The town controls the crossing and approach road. Inspect the street plan and maintenance budget when raising a safety concern."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.12.8",
+    "question": "A regional assembly runs hospitals. What best distinguishes federalism from delegation in a unitary state?",
+    "answer": "The legal source and protection of its powers",
+    "other": "The number of hospitals it runs",
+    "reason": "A service count measures scale. The constitutional division of power and the process for changing it identify the relationship."
+  },
+  "terms": [
+    {
+      "id": "5.12.3",
+      "term": "Concurrent responsibility",
+      "definition": "An area of public activity in which more than one level of government has a recognised role."
+    },
+    {
+      "id": "5.12.7",
+      "term": "Equalisation transfer",
+      "definition": "A payment designed to reduce differences in governments’ capacity to finance comparable public services."
+    }
+  ]
+}

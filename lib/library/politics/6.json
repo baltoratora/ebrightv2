@@ -1,0 +1,108 @@
+{
+  "id": "5.6",
+  "parts": [
+    {
+      "id": "5.6.2",
+      "title": "Counting first choices",
+      "related": "5.11",
+      "prompt": "What can a winner with 40 votes out of 100 claim about public support?",
+      "body": [
+        "An election fills one seat. A receives 40 first choices, B receives 35 and C receives 25. Under first past the post, or FPTP, A takes the seat. This tells us exactly who received the largest first-choice tally. We still know very little about how the other 60 voters compare A with the alternatives.",
+        "For example, every C voter might prefer A to B. Or all 25 might prefer B. Both electorates would produce the same three numbers on a ballot that asks voters to mark a single name."
+      ]
+    },
+    {
+      "id": "5.6.3",
+      "title": "Reading a ranking",
+      "related": "2.14",
+      "prompt": "Why can eliminating a candidate change who leads the count?",
+      "body": [
+        "Imagine a paper marked C first, B second and A third. Initially it counts for C. If C leaves the contest while A and B remain, the paper moves to B. At each stage the voter has one vote credited to the highest-ranked continuing candidate.",
+        "With 100 valid, fully ranked papers, a majority takes 51. A needs 11 of C’s papers to get there. B needs 16. Ten transfers to A and fifteen to B leave the returning officer with a tie and a reason to consult the tie-breaking rule."
+      ]
+    },
+    {
+      "id": "5.6.4",
+      "title": "Two ways to fill one seat",
+      "related": "5.12",
+      "prompt": "Which information do Australian House ballots collect that FPTP leaves unseen?",
+      "body": [
+        "Malaysia’s Dewan Rakyat uses single-member constituencies and first past the post. In each constituency, the candidate with the most votes wins. Summing votes for a party nationwide answers a different question from counting the constituencies it wins.",
+        "Australia’s House of Representatives also uses single-member divisions. Voters rank candidates. If nobody has an absolute majority of formal votes, the lowest candidate is excluded and preferences are distributed, repeating as needed. This comparison holds the number of seats in each district constant while changing the counting rule."
+      ]
+    },
+    {
+      "id": "5.6.5",
+      "title": "Run the same election twice",
+      "related": "5.20",
+      "prompt": "How many transfers would let A keep the lead after C leaves?",
+      "body": [
+        "Use the opening tally of 40, 35 and 25. For this fictional count, all voters supply complete rankings. A plurality count reads only their first preferences. The preferential count can also use the next choice of each C voter.",
+        "Start with five of C’s voters favouring A over B. The other twenty favour B. Try moving one paper at a time across the point where the lead changes. Then switch back to plurality. Which piece of information has stopped affecting the result?"
+      ]
+    },
+    {
+      "id": "5.6.6",
+      "title": "From votes to a chamber",
+      "related": "5.11",
+      "prompt": "How can a party win fewer votes overall and more seats?",
+      "body": [
+        "Picture three equal districts of 100 voters. River wins the first two by 51 to 49 and loses the third by 10 to 90. River has 112 votes and two seats. Hill has 188 votes and one seat. Check the arithmetic before drawing conclusions about voters.",
+        "The geographical distribution of support matters. Winning by a large margin in one district cannot supply extra seats elsewhere under this rule. A system allocating several seats in proportion to party votes could produce a different balance."
+      ]
+    },
+    {
+      "id": "5.6.7",
+      "title": "Size of a district",
+      "related": "4.1",
+      "prompt": "How much room is there for a small party in a three-seat district?",
+      "body": [
+        "District magnitude means the number of representatives a district elects. In a three-seat district each seat represents a third of the available places. In a twenty-seat district a seat accounts for five per cent. The second arrangement allows finer divisions of representation.",
+        "A small party’s chances still depend on the allocation formula, any legal threshold and how other parties perform. Beware of treating the size of a seat as a guaranteed qualifying share. Rounding votes into whole seats is itself a consequential choice."
+      ]
+    },
+    {
+      "id": "5.6.8",
+      "title": "Read an election headline",
+      "related": "5.18",
+      "prompt": "What extra information would you need before calling a result a landslide?",
+      "body": [
+        "A headline awards a coalition three quarters of the seats. Look up its vote share, turnout, the number of seats contested and the previous result under comparable boundaries. A dramatic change in seats can come from small shifts in several close contests.",
+        "Then read the claim again. A large parliamentary majority may give a government room to pass legislation. Demonstrating that most eligible citizens endorsed a particular policy calls for separate evidence about participation, preferences and the choices voters faced."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.6.5",
+    "question": "Which rule should decide this seat?",
+    "choices": [
+      {
+        "label": "First past the post",
+        "result": "A leads on first choices. Later rankings cannot change the result under this rule."
+      },
+      {
+        "label": "Preferential vote",
+        "result": "C is eliminated. Each of the 25 papers moves to its next continuing choice. Watch where the final tally crosses 50."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.6.8",
+    "question": "Twelve C voters prefer A and thirteen prefer B. What happens after transfer?",
+    "answer": "A wins 52 to 48",
+    "other": "B wins because more papers transfer to B",
+    "reason": "A starts five votes ahead. Adding twelve and thirteen to the respective first-choice totals leaves A four ahead."
+  },
+  "terms": [
+    {
+      "id": "5.6.3",
+      "term": "Preference transfer",
+      "definition": "Reassigning a ballot to its next continuing choice under a ranked counting rule."
+    },
+    {
+      "id": "5.6.7",
+      "term": "District magnitude",
+      "definition": "The number of seats filled by voters in one electoral district."
+    }
+  ]
+}

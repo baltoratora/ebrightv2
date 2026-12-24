@@ -1,0 +1,112 @@
+{
+  "id": "5.10",
+  "parts": [
+    {
+      "id": "5.10.2",
+      "title": "Who can exercise a freedom?",
+      "related": "5.2",
+      "prompt": "What could prevent someone from speaking at an officially open meeting?",
+      "body": [
+        "A council opens a hearing to every resident. The only entrance has stairs. The notice appears a few hours before the meeting and written submissions require a costly certificate. Formal permission tells us little about who can participate.",
+        "Civil liberties often describe freedoms protected against government interference. Human rights also encompass claims to protection and conditions such as education. They overlap. Freedom of expression may require restraint by officials and practical measures to let people participate safely."
+      ]
+    },
+    {
+      "id": "5.10.3",
+      "title": "Name the duty",
+      "related": "5.16",
+      "prompt": "Which institution could change the barrier in the meeting example?",
+      "body": [
+        "Start with a person, a claimed right and the body responsible for a decision. A venue manager may be able to open an accessible entrance. A statutory filing rule may require action by a legislature. Identifying the source of a barrier changes the questions worth asking.",
+        "Distinguish respecting a right, protecting people against interference by others and taking steps to make a right effective. The exact duties depend on the applicable legal framework. A broad statement of principle is the beginning of that inquiry."
+      ]
+    },
+    {
+      "id": "5.10.4",
+      "title": "Two international texts",
+      "related": "4.21",
+      "prompt": "What difference does it make whether a text is a declaration or a treaty?",
+      "body": [
+        "The UN General Assembly adopted the Universal Declaration of Human Rights in 1948. Articles 8 and 10 deal with an effective remedy and a fair, public hearing. Article 19 addresses opinion and expression. The declaration sets out a common standard.",
+        "The International Covenant on Civil and Political Rights is a treaty for its states parties. Article 19 distinguishes holding opinions from expressing them. Restrictions on expression must be provided by law and necessary for specified purposes, including protecting the rights or reputations of others. Domestic application requires a further check of the relevant legal system."
+      ]
+    },
+    {
+      "id": "5.10.5",
+      "title": "Design an open hearing",
+      "related": "5.11",
+      "prompt": "How can the council hear evidence while protecting a person’s privacy?",
+      "body": [
+        "An invented housing committee is hearing complaints about unsafe lifts. One submission includes a tenant’s private medical information. Residents want to understand the problem, and the tenant wants to give evidence without disclosing a diagnosis to the entire neighbourhood.",
+        "Explore three ways to handle the record. Consider the purpose of each disclosure, whether less intrusive information would suffice and how an affected person could challenge the decision. This is a comparison of designs, with no particular jurisdiction assumed."
+      ]
+    },
+    {
+      "id": "5.10.6",
+      "title": "A reason that can be tested",
+      "related": "5.17",
+      "prompt": "What would make a restriction broader than its stated purpose requires?",
+      "body": [
+        "Officials cite a risk of overcrowding and cancel every public meeting for six months. Ask for the hall capacity, expected attendance, available alternatives and reasons for the duration. A real safety concern can still leave open whether the response goes too far.",
+        "Proportionality analysis commonly examines the relationship to a legitimate objective, the availability of less restrictive measures and the burden imposed. Courts use different formulations. Keep the exact test and who must produce evidence visible when reading an actual decision."
+      ]
+    },
+    {
+      "id": "5.10.7",
+      "title": "Getting a remedy in time",
+      "related": "5.22",
+      "prompt": "When might a favourable decision come too late to help?",
+      "body": [
+        "A student challenges exclusion from a hearing scheduled for Friday. A review panel agrees the following month. Recognition of the mistake may matter, yet the opportunity to speak has passed.",
+        "Examine the powers of the reviewing body. Can it pause a decision, order a new hearing or require written reasons? Can the applicant understand and afford the process? A remedy’s practical value depends on timing, accessibility and whether someone can secure compliance."
+      ]
+    },
+    {
+      "id": "5.10.8",
+      "title": "Read a rights claim carefully",
+      "related": "5.4",
+      "prompt": "What would you need before applying an overseas court decision locally?",
+      "body": [
+        "A headline says a court protected a speaker. Locate the jurisdiction, the words of the guarantee, the facts the court accepted and the order it made. Check whether the dispute involved government action or a private organisation.",
+        "A decision about a public authority closing a hall may offer useful reasoning about access. Its binding force elsewhere depends on different questions. Keeping those distinctions visible lets you learn from a comparison without promising someone a particular legal outcome."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.10.5",
+    "question": "Which record should the committee share?",
+    "choices": [
+      {
+        "label": "Full submission",
+        "result": "The public sees the evidence and private diagnosis. Ask what the diagnosis contributes to assessing the lift and whether disclosure is justified."
+      },
+      {
+        "label": "Edited public copy",
+        "result": "Removing identifying details can preserve the evidence about access. Check whether other details would still identify the tenant."
+      },
+      {
+        "label": "Closed file",
+        "result": "Privacy is easier to protect. Residents lose the chance to assess the evidence unless the committee also provides a useful public account."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.10.8",
+    "question": "Why check the wording of a treaty and local law after reading a declaration?",
+    "answer": "Legal duties and available remedies depend on the applicable framework",
+    "other": "Every international text creates the same domestic procedure",
+    "reason": "Declarations, treaties and domestic law have different legal roles. Their practical effects depend on how they apply in the jurisdiction."
+  },
+  "terms": [
+    {
+      "id": "5.10.4",
+      "term": "State party",
+      "definition": "A state that has consented to be bound by a treaty and for which the treaty is in force."
+    },
+    {
+      "id": "5.10.6",
+      "term": "Proportionality",
+      "definition": "An assessment of whether a measure’s impact is justified in relation to the objective it pursues."
+    }
+  ]
+}

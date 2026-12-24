@@ -1,0 +1,112 @@
+{
+  "id": "5.3",
+  "parts": [
+    {
+      "id": "5.3.2",
+      "title": "When the referee works for a player",
+      "related": "5.22",
+      "prompt": "Would a separate office be enough to make an inspector independent?",
+      "body": [
+        "A department pays a builder, signs the completion certificate and decides complaints about cracks in the walls. Nobody needs to accept a bribe for this arrangement to be troublesome. Admitting a defect could expose earlier mistakes by the same officials.",
+        "An institution includes the rules, roles and routines that shape behaviour. Dividing tasks can make errors easier to discover. To see whether a safeguard works, find out who supplies the inspector’s evidence, approves the budget and decides what happens if the inspector objects."
+      ]
+    },
+    {
+      "id": "5.3.3",
+      "title": "Division and overlap",
+      "related": "5.5",
+      "prompt": "How can the same person help make laws and direct their implementation?",
+      "body": [
+        "Separation of powers allocates different public functions to different bodies. Checks and balances give some bodies a way to question, delay or reverse particular actions of others. The two arrangements can coexist with significant overlap among officeholders.",
+        "Malaysia combines parliamentary democracy with constitutional monarchy. A minister can sit in Parliament and direct an executive department. A parliamentary question to that minister makes the connection visible. The practical issue is whether other members can obtain information and pursue an unsatisfactory answer."
+      ]
+    },
+    {
+      "id": "5.3.4",
+      "title": "An American veto overturned",
+      "related": "5.4",
+      "prompt": "Which institution has the final say when a president objects to a bill?",
+      "body": [
+        "In March 1845 the United States Congress overrode a presidential veto for the first time. A presidential objection could send legislation back for reconsideration. A sufficiently large majority in both chambers could enact the measure despite that objection.",
+        "Notice how the second decision differs from the first. A coalition able to pass an ordinary bill may struggle to meet the two-thirds requirement for an override in each chamber. The possibility of a veto can therefore influence negotiations even when a president eventually signs the bill."
+      ]
+    },
+    {
+      "id": "5.3.5",
+      "title": "Trace a school repair budget",
+      "related": "5.9",
+      "prompt": "Which office would you contact about a paid invoice for an unfinished roof?",
+      "body": [
+        "Follow an invented repair programme from an appropriation through construction to inspection. Select each stage to see the document that moves the process forward. One office can authorise spending without knowing anything about roof tiles. Another can recognise bad workmanship without having power to stop a payment.",
+        "The diagram isolates three functions. In a real system, check the governing law and the contract to see whether an inspector can order work to stop, recommend action or merely report a concern."
+      ]
+    },
+    {
+      "id": "5.3.6",
+      "title": "Who checks the checker?",
+      "related": "5.18",
+      "prompt": "What protects both an inspector and someone accused in a report?",
+      "body": [
+        "A secure term of office can help an inspector publish unpopular findings. It also raises a question about how to respond to incompetence or misconduct. Independence needs procedures for reviewing the reviewer’s work.",
+        "Look for published methods, a right to correct factual errors and a clear process for investigating complaints. A person under investigation should be able to challenge weak evidence. Giving that person sole discretion to dismiss the investigator would create a very different incentive."
+      ]
+    },
+    {
+      "id": "5.3.7",
+      "title": "Delay has a cost",
+      "related": "2.4",
+      "prompt": "Where would you accept a faster decision followed by a later check?",
+      "body": [
+        "A storm tears off a school roof. The usual purchasing process takes six weeks. A limited emergency procedure could let officials arrange temporary protection today and publish the contract for review tomorrow.",
+        "The design choices are specific. Who declares the emergency? Which expenses qualify? When does exceptional authority expire? Requiring every routine approval during a crisis may compound damage. Allowing an exception to continue indefinitely can swallow the ordinary rule."
+      ]
+    },
+    {
+      "id": "5.3.8",
+      "title": "Look for a working check",
+      "related": "5.16",
+      "prompt": "What would you expect to find in the file if an objection mattered?",
+      "body": [
+        "On an organisation chart an arrow connects an inspector to a committee. Open the minutes. A published objection appears beside a contractor’s reply. Weeks later the department withholds the final payment until repairs are certified.",
+        "That sequence shows how information reached someone with authority to respond. Search for a second case in which officials ignored an objection. Differences in evidence, deadlines or enforcement powers may explain why the same formal structure produced a different result."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.3.5",
+    "question": "Which stage of the repair programme should we inspect?",
+    "choices": [
+      {
+        "label": "Authorise",
+        "result": "The assembly approves a spending limit and purpose. The appropriation shows what may be spent. It gives no assurance that a contractor finished the work."
+      },
+      {
+        "label": "Deliver",
+        "result": "The department awards a contract and records completion. Compare the promised materials, delivery record and invoice before recommending payment."
+      },
+      {
+        "label": "Review",
+        "result": "An inspector compares the roof with the specification and reports discrepancies to the committee. Someone with contractual authority must then pursue a remedy."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.3.8",
+    "question": "An inspector reports defects but the department can suppress every report. Which change most directly improves scrutiny?",
+    "answer": "Give an independent committee direct access to the findings",
+    "other": "Give the inspection unit a more prominent name",
+    "reason": "Direct access changes who receives evidence and can demand an answer. Renaming the unit leaves the information barrier intact."
+  },
+  "terms": [
+    {
+      "id": "5.3.4",
+      "term": "Veto override",
+      "definition": "A procedure allowing a legislature to enact a measure despite an executive objection when specified conditions are met."
+    },
+    {
+      "id": "5.3.5",
+      "term": "Appropriation",
+      "definition": "Formal authority to spend public funds for a specified purpose, often subject to a limit and time period."
+    }
+  ]
+}

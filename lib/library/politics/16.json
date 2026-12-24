@@ -1,0 +1,112 @@
+{
+  "id": "5.16",
+  "parts": [
+    {
+      "id": "5.16.2",
+      "title": "Why keep a file?",
+      "related": "5.22",
+      "prompt": "How would a new officer explain a decision made six months ago?",
+      "body": [
+        "A permit applicant returns after six months. The officer has moved away. A file contains a dated form, the evidence supplied, the version of the rule used and reasons for refusing the application. A successor can reconstruct the decision.",
+        "Bureaucracy organises large tasks through offices, rules, specialised roles and records. These features let strangers receive reasonably consistent treatment. They also carry costs. A form designed for an ordinary address can leave a person in temporary housing with no way to proceed."
+      ]
+    },
+    {
+      "id": "5.16.3",
+      "title": "Making room for judgement",
+      "related": "5.10",
+      "prompt": "When could treating two applications identically be unfair?",
+      "body": [
+        "An office accepts an electricity bill as proof of residence. A tenant whose rent includes utilities has no bill in their own name. The purpose of the requirement is to verify an address. A tenancy agreement might supply equivalent evidence if the rules allow it.",
+        "Frontline officials translate a general instruction into individual decisions. Publish permitted alternatives, record reasons for exceptions and give difficult cases a route to review. The aim is to make judgement explainable across shifts and offices."
+      ]
+    },
+    {
+      "id": "5.16.4",
+      "title": "The Pendleton Act",
+      "related": "5.9",
+      "prompt": "What problem could competitive recruitment solve and what would remain?",
+      "body": [
+        "In the nineteenth-century United States many federal appointments depended on political connections. The Pendleton Act of 1883 established a Civil Service Commission and competitive examinations for covered positions. Initially it reached only a fraction of federal jobs.",
+        "Recruitment rules can reduce an incoming administration’s ability to reward supporters with posts. They leave another question open. Does the examination measure the skills needed for the work? A test of formal writing might miss an applicant’s ability to explain rules to a distressed visitor."
+      ]
+    },
+    {
+      "id": "5.16.5",
+      "title": "An application at closing time",
+      "related": "5.7",
+      "prompt": "How could the office preserve a deadline while verifying a missing item?",
+      "body": [
+        "A fictional bursary office closes in ten minutes. A student has identification and a tenancy agreement, but no utility bill. The published rule allows an approved equivalent or a provisional receipt pending a supervisor’s review within three days.",
+        "Explore the available decisions. Think about what the next officer will see in the file and whether another applicant in the same position would have access to the same options. A receipt records the submission date. It does not guarantee an award."
+      ]
+    },
+    {
+      "id": "5.16.6",
+      "title": "The queue behind the screen",
+      "related": "8.12",
+      "prompt": "Whose difficulty disappears when success is measured only after login?",
+      "body": [
+        "A new portal cuts average completion time from twelve minutes to six among successful applicants. Some visitors lack a compatible device. Others cannot receive a verification code. Their time is missing from the statistic.",
+        "Assisted digital support can include telephone guidance or access to staff who help people use a service. Compare completion, abandonment, waiting times and errors across routes. Keep privacy in mind when evaluating assistance with personal records."
+      ]
+    },
+    {
+      "id": "5.16.7",
+      "title": "When a target changes behaviour",
+      "related": "2.13",
+      "prompt": "How could faster processing produce a longer wait for hard cases?",
+      "body": [
+        "An office rewards the number of files closed each day. Staff learn that ten straightforward renewals count more than resolving one complex address dispute. The daily total rises while difficult cases grow older.",
+        "Look at the age of the oldest cases, repeat visits, overturned refusals and time from first contact to resolution. A balanced set of measures makes it harder to improve one figure by moving work elsewhere. Each new measure also takes staff time to maintain."
+      ]
+    },
+    {
+      "id": "5.16.8",
+      "title": "Rewrite one confusing rule",
+      "related": "6.8",
+      "prompt": "How would you know whether a new form actually helps people?",
+      "body": [
+        "Replace a vague instruction to provide satisfactory evidence with a short list of acceptable examples, an option for unusual cases and a contact point. Ask someone unfamiliar with the process to talk through a realistic application.",
+        "Notice pauses and misunderstandings. Then check the revised wording against the actual authority and train staff on the same version. A clearer web page will do little good if the counter still uses an outdated checklist."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.16.5",
+    "question": "Which response should the officer record?",
+    "choices": [
+      {
+        "label": "Verify an equivalent",
+        "result": "Check the tenancy agreement against the published list. If it qualifies, record which evidence was accepted so another officer can reproduce the decision."
+      },
+      {
+        "label": "Give a provisional receipt",
+        "result": "Preserve the submission time and send the evidence for review. Tell the student when a decision is due and how to follow up."
+      },
+      {
+        "label": "Insist on the bill",
+        "result": "This overlooks the permitted alternatives. The student may lose a deadline for a reason the published rule already addresses."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.16.8",
+    "question": "Processing times fall among successful online applicants. What should be checked next?",
+    "answer": "Abandonment and outcomes for people needing help",
+    "other": "The colour of the staff dashboard",
+    "reason": "Looking only at completed applications can conceal people who never entered or finished the process."
+  },
+  "terms": [
+    {
+      "id": "5.16.4",
+      "term": "Merit recruitment",
+      "definition": "Selecting candidates for public jobs using criteria tied to their ability to perform the work."
+    },
+    {
+      "id": "5.16.6",
+      "term": "Assisted digital support",
+      "definition": "Help for people who need assistance to use a digital public service."
+    }
+  ]
+}

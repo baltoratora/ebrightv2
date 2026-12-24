@@ -1,0 +1,108 @@
+{
+  "id": "5.20",
+  "parts": [
+    {
+      "id": "5.20.2",
+      "title": "Where extra votes come from",
+      "related": "5.6",
+      "prompt": "What could raise a candidate’s total without anyone switching sides?",
+      "body": [
+        "A candidate receives 500 votes in one election and 600 in the next. An extra hundred supporters might have changed their minds. The electorate might also have grown, previous supporters might have returned to vote or the boundaries could have changed.",
+        "Separate eligible residents, people on the register, ballots cast, valid votes and votes for each candidate. These numbers form a sequence of decisions and administrative steps. A change early in the sequence can affect every later total."
+      ]
+    },
+    {
+      "id": "5.20.3",
+      "title": "The denominator behind turnout",
+      "related": "8.9",
+      "prompt": "How could the same election produce turnout figures of 60 and 75 per cent?",
+      "body": [
+        "A fictional district has 1,000 eligible adults, 800 registered voters and 600 ballots cast. Turnout is 75 per cent of registered voters and 60 per cent of eligible adults. Both calculations use the same ballots.",
+        "International comparisons depend on the denominator available. Voting-age population can include people legally ineligible to vote. Registration figures can include outdated entries or miss eligible residents. Look for the definition and date beside a turnout series before comparing countries."
+      ]
+    },
+    {
+      "id": "5.20.4",
+      "title": "Reading UK spending returns",
+      "related": "5.15",
+      "prompt": "Which expenses belong together when comparing election reports?",
+      "body": [
+        "The UK Electoral Commission’s account of spending at the 2024 parliamentary general election distinguishes political parties, candidates and non-party campaigners. Those categories help readers understand who reported the expenditure and what activity the figure covers.",
+        "A donation records support received. A spending return describes resources used within defined reporting rules. Money can arrive and be spent in different periods. Check the scope and reporting window before putting two numbers side by side. A published total alone cannot establish the electoral effect of spending."
+      ]
+    },
+    {
+      "id": "5.20.5",
+      "title": "Two towns at the polls",
+      "related": "5.14",
+      "prompt": "Can the combined result change while support stays fixed in both towns?",
+      "body": [
+        "Each imaginary town has 1,000 registered voters. In Bay, 60 per cent prefer A. In Hill, 40 per cent prefer A. Everyone else prefers B. Within each town the same fraction of both groups votes, and all ballots are valid.",
+        "Adjust turnout in either town. At equal turnout the two preferences balance. At unequal turnout the town casting more ballots contributes more to the combined count. This is a single combined contest. Separate seats for each town would raise a different question."
+      ]
+    },
+    {
+      "id": "5.20.6",
+      "title": "Why spending and results move together",
+      "related": "2.13",
+      "prompt": "Could the prospect of a close race influence spending before anyone votes?",
+      "body": [
+        "Researchers observe higher spending in competitive constituencies. One explanation is that spending affects vote shares. Another is that groups expect a close contest and therefore commit more resources. Both processes can operate at once.",
+        "Information collected before spending decisions can help establish the sequence. Compare previous margins, changes to boundaries and candidate visibility. Even a careful comparison may leave unobserved differences. A graph of spending against votes is a starting point for questions about cause."
+      ]
+    },
+    {
+      "id": "5.20.7",
+      "title": "Reading an opinion poll",
+      "related": "5.23",
+      "prompt": "What is lost when undecided respondents disappear from the headline?",
+      "body": [
+        "Of 100 respondents, 45 choose A, 35 choose B and twenty remain undecided. A has 45 per cent of all respondents and just over 56 per cent of those expressing a choice. The second calculation changes the denominator.",
+        "Check fieldwork dates, how people were selected, the wording and how likely participation was estimated. A sample has uncertainty. An election measures actual votes under a specific rule, often after further events. The two results can differ for several reasons."
+      ]
+    },
+    {
+      "id": "5.20.8",
+      "title": "Audit an election comparison",
+      "related": "5.11",
+      "prompt": "What evidence could distinguish persuasion from a change in participation?",
+      "body": [
+        "Make one row for each election with registered voters, ballots, valid votes and candidate totals. Check that the territory and choices are comparable. Calculate turnout and vote shares separately before interpreting the differences.",
+        "Aggregate results cannot identify how an individual voted previously. A survey following the same respondents may offer clues, with limitations from recall, privacy and people leaving the study. A responsible explanation states which mechanisms remain possible."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.20.5",
+    "question": "Which turnout pattern should we start with?",
+    "choices": [
+      {
+        "label": "Equal turnout",
+        "result": "At the starting point of 60 per cent in both towns, their opposite preferences balance."
+      },
+      {
+        "label": "Unequal turnout",
+        "result": "At the starting values of 80 per cent in Bay and 40 in Hill, Bay contributes twice as many votes."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.20.8",
+    "question": "Turnout changes from 60 to 70 per cent of the same register. How large is the change in percentage points?",
+    "answer": "Ten percentage points",
+    "other": "Seventy percentage points",
+    "reason": "Subtracting the earlier percentage from the later one gives the change in percentage points."
+  },
+  "terms": [
+    {
+      "id": "5.20.3",
+      "term": "Turnout denominator",
+      "definition": "The reference population used when calculating the share that cast ballots."
+    },
+    {
+      "id": "5.20.6",
+      "term": "Reverse causality",
+      "definition": "A possibility that an apparent outcome or its anticipation influences the factor proposed as its cause."
+    }
+  ]
+}

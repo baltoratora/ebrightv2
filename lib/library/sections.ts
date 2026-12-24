@@ -1,3 +1,4 @@
+import { chapters as politics } from "./politics";
 import { chapters as geopolitics } from "./geopolitics";
 import { chapters as history } from "./history";
 import { chapters as economics } from "./economics";
@@ -94,7 +95,11 @@ export const features = [
     prompt:
       "Explain the difference between awareness, attention and a practised response using one activity from your day.",
   },
-  ...[...chapters, ...economics, ...history, ...geopolitics].flatMap(
-    (c) => c.parts,
-  ),
+  ...[
+    ...chapters,
+    ...economics,
+    ...history,
+    ...geopolitics,
+    ...politics,
+  ].flatMap((c) => c.parts),
 ];

@@ -1,0 +1,108 @@
+{
+  "id": "5.14",
+  "parts": [
+    {
+      "id": "5.14.2",
+      "title": "Distance and dislike",
+      "related": "1.9",
+      "prompt": "Could two groups dislike each other while sharing a policy preference?",
+      "body": [
+        "Two clubs propose almost the same library hours. Each describes the other as selfish and refuses to share a meeting room. On this question their preferred policies are close. Their feelings about each other are far apart.",
+        "Issue polarisation concerns the distribution of positions on a question. Affective polarisation concerns feelings towards political groups, often measured as a difference in evaluations of one’s own group and another. The two can move independently. Choose a measure that matches the claim you want to investigate."
+      ]
+    },
+    {
+      "id": "5.14.3",
+      "title": "Read the whole distribution",
+      "related": "8.9",
+      "prompt": "What could disappear when we replace a distribution with its average?",
+      "body": [
+        "On a scale from zero to ten, ten residents all choose five. In a second room, five choose zero and five choose ten. Both rooms have an average of five. A compromise at the midpoint would mean very different things to the people inside.",
+        "Now label each response by group. Positions could be spread over the scale in both groups or sorted neatly by group membership. A widening difference between group averages can reflect a change in who identifies with each group."
+      ]
+    },
+    {
+      "id": "5.14.4",
+      "title": "How Pew measured hostility",
+      "related": "5.23",
+      "prompt": "What does a rating of the other party tell us about policy agreement?",
+      "body": [
+        "Pew Research Center’s 2022 US research asked how Republican and Democratic respondents viewed people in the other party. Questions about traits such as honesty and open-mindedness captured judgements about people. The report compares negative characterisations over time.",
+        "A respondent’s impression of the opposing group is evidence about perception. Establishing the actual behaviour of millions of people would require very different observations. To investigate policy distance, compare responses to the same concrete policy questions across those groups and dates."
+      ]
+    },
+    {
+      "id": "5.14.5",
+      "title": "Open the survey envelopes",
+      "related": "1.6",
+      "prompt": "How would your conclusion change if you saw only the first result?",
+      "body": [
+        "Two fictional neighbourhood associations each answer the same questions. There are 100 respondents in each. One question asks about a Sunday library service. Another asks whether respondents would feel comfortable working with the other association.",
+        "Open the envelopes separately. Before reading the second result, write down what you expect it to show. A surprise can reveal how readily we use one kind of disagreement as a shortcut for another. These are invented responses for one issue."
+      ]
+    },
+    {
+      "id": "5.14.6",
+      "title": "Perceptions of the other side",
+      "related": "1.7",
+      "prompt": "Whose comments are most visible in a heated meeting?",
+      "body": [
+        "A quiet resident supports a small change and goes home after voting. A furious resident speaks at every meeting and appears in several reports. Someone following only those reports may mistake repeated exposure to the same voice for broad agreement.",
+        "Ask each group to estimate the other’s position. Then compare the estimates with the other group’s own responses to identically worded questions. A gap suggests misperception. Check whether both samples cover similar kinds of members before assigning a cause."
+      ]
+    },
+    {
+      "id": "5.14.7",
+      "title": "Changes in membership",
+      "related": "5.13",
+      "prompt": "How could two parties move apart while every individual kept the same view?",
+      "body": [
+        "Imagine residents joining either of two associations for social reasons. Each initially includes supporters and critics of Sunday opening. Over time supporters join one association and critics join the other. The groups become more distinct with no change in individual preferences.",
+        "This sorting process can look like persuasion in two separate surveys. Following the same people over time helps distinguish changing views from changing membership. Researchers must also check which participants left the study and whether their absence skews the result."
+      ]
+    },
+    {
+      "id": "5.14.8",
+      "title": "Compare two headlines",
+      "related": "5.20",
+      "prompt": "What would justify saying that a whole community has grown more divided?",
+      "body": [
+        "One headline describes rising hostility among active party members. Another describes stable preferences in a sample of all residents. Both findings could be accurate. Write the population, question, date and comparison for each headline.",
+        "A change over time needs a comparable earlier measure. A claim about an entire community needs evidence that covers people outside organised groups. A claim about the cause of change requires still more evidence about other events during the period."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.14.5",
+    "question": "Which envelope should we open?",
+    "choices": [
+      {
+        "label": "Sunday opening",
+        "result": "In North, 72 out of 100 favour the service. In South, 69 do. The three-point gap describes these respondents on this question."
+      },
+      {
+        "label": "Working together",
+        "result": "Only 22 North respondents and 25 South respondents feel comfortable in a mixed team. Shared preferences coexist with considerable unease."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.14.8",
+    "question": "Both groups agree on opening hours but rate each other poorly. What does this suggest?",
+    "answer": "Similar issue preferences alongside negative feelings",
+    "other": "A large gap on opening hours",
+    "reason": "A policy response and an evaluation of another group measure different things. Either can change independently."
+  },
+  "terms": [
+    {
+      "id": "5.14.3",
+      "term": "Issue polarisation",
+      "definition": "Separation or clustering of political positions towards different ends of an issue scale."
+    },
+    {
+      "id": "5.14.7",
+      "term": "Partisan sorting",
+      "definition": "A process in which political identities become more closely aligned with other positions or characteristics."
+    }
+  ]
+}
