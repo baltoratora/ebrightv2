@@ -1,0 +1,113 @@
+{
+  "id": "7.6",
+  "parts": [
+    {
+      "id": "7.6.2",
+      "title": "Recognition and response",
+      "related": "7.3",
+      "prompt": "How can a system respond quickly to something it has never encountered before?",
+      "body": [
+        "A splinter breaks the barrier formed by skin. Cells in the surrounding tissue can respond to damage and familiar patterns associated with microbes. Chemical messages help recruit other cells to the area. These early processes are part of innate immunity.",
+        "Adaptive immunity adds a different kind of recognition. Particular groups of lymphocytes recognise particular targets. Those groups can expand during a response, and some cells persist afterwards. The two systems exchange signals throughout the response. The distinction helps us understand where speed and specificity come from."
+      ]
+    },
+    {
+      "id": "7.6.3",
+      "title": "Three different things to count",
+      "related": "7.4",
+      "prompt": "What does counting antibodies leave out of a description of immune memory?",
+      "body": [
+        "An antibody is a protein that can bind a particular molecular feature. A plasma cell is a cell that produces antibodies. A memory B cell can persist and contribute to a future response. These three are related, yet a measurement of one cannot give you a complete count of the others.",
+        "T cells have several roles of their own, including coordinating responses and recognising changes in cells. Some become memory T cells. A graph of antibodies therefore shows a particular part of a much wider process."
+      ]
+    },
+    {
+      "id": "7.6.4",
+      "title": "What lasts for decades?",
+      "related": "3.14",
+      "prompt": "How could two measures from the same people give different accounts of persistence?",
+      "body": [
+        "A 2003 study by Erika Hammarlund and colleagues examined immune responses in people vaccinated against smallpox many years earlier. The researchers could still detect immune memory in many participants decades later. Antibody levels and measures of T-cell responses showed different patterns over time.",
+        "The distinction matters when reading a claim about how long immunity lasts. Ask which response was measured and what outcome the study examined. A laboratory marker, a memory cell and protection against illness are different pieces of evidence. Results for one population and one vaccine have limits."
+      ]
+    },
+    {
+      "id": "7.6.5",
+      "title": "Read a response curve",
+      "related": "8.9",
+      "prompt": "What would you miss if you looked only at the last point on each curve?",
+      "body": [
+        "Compare two schematic antibody responses to the same target, one starting with a first encounter and the other illustrating a later encounter with the same target. Choose an early, middle or late observation. Each line starts its own clock at the encounter.",
+        "The shapes illustrate how a recall response can begin sooner and rise higher. The vertical scale is relative and the curves use invented values. They have no calendar dates, clinical cut-offs or personal predictions. The cells that support memory are outside this graph."
+      ]
+    },
+    {
+      "id": "7.6.6",
+      "title": "Memory without a constant peak",
+      "related": "1.5",
+      "prompt": "Why might a smaller signal long after an encounter coexist with lasting memory?",
+      "body": [
+        "During an adaptive response, the number of cells involved can grow dramatically. Once the stimulus has passed, many of those cells disappear. A smaller population can remain ready to participate in a later response.",
+        "Some long-lived plasma cells also continue producing antibodies. Think about two questions separately. What is already present at a given moment? What could the system produce after recognising the same target again? A falling line on a graph may help with the first question while leaving the second largely open."
+      ]
+    },
+    {
+      "id": "7.6.7",
+      "title": "What counts as familiar?",
+      "related": "7.1",
+      "prompt": "Why is recognising a particular feature different from remembering an entire object?",
+      "body": [
+        "Imagine two books carrying a similar embossed pattern on their covers. A reader who recognises the pattern has identified one feature. The books may still differ in almost every other respect. Antibodies likewise bind particular features of an antigen, called epitopes.",
+        "An immune response can involve many different binding sites and cells. Recognition of one feature provides evidence about that interaction. Understanding the result for the whole organism requires information about the other responses and the circumstances of the encounter."
+      ]
+    },
+    {
+      "id": "7.6.8",
+      "title": "Interpret a headline carefully",
+      "related": "6.12",
+      "prompt": "Which details would you want beside a graph labelled “immunity”?",
+      "body": [
+        "Start by finding the name of the measurement on the vertical axis. Check whether the line describes one person, a group average or an illustrative model. A smooth average may combine individuals with very different histories.",
+        "Then identify the comparison and the outcome. A study of an antibody measurement answers a different question from a study counting episodes of illness. A useful caption makes the measurement, population and time period explicit. The less precise the label, the more important those details become."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "7.6.5",
+    "kind": "Immune memory",
+    "question": "Which moment will you compare?",
+    "choices": [
+      {
+        "label": "Early",
+        "result": "The recall curve has already started rising. The first response is still close to its starting level."
+      },
+      {
+        "label": "Middle",
+        "result": "In this sketch the recall curve reaches a higher level. Its height describes the antibody signal alone."
+      },
+      {
+        "label": "Late",
+        "result": "Both lines have fallen from their peaks. Neither line records the number of memory cells that remain."
+      }
+    ]
+  },
+  "check": {
+    "id": "7.6.8",
+    "question": "An antibody curve falls after a peak. Which conclusion follows from that observation alone?",
+    "answer": "The measured antibody signal decreased",
+    "other": "All immune memory disappeared",
+    "reason": "The graph tracks antibodies. It contains no direct count of memory B cells or memory T cells."
+  },
+  "terms": [
+    {
+      "id": "7.6.3",
+      "term": "Plasma cell",
+      "definition": "An antibody-producing cell that develops from an activated B cell."
+    },
+    {
+      "id": "7.6.7",
+      "term": "Epitope",
+      "definition": "A particular molecular feature of an antigen recognised by an antibody or an immune receptor."
+    }
+  ]
+}

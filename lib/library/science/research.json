@@ -1,0 +1,213 @@
+[
+  {
+    "id": "7.1",
+    "sources": [
+      {
+        "label": "Mendel’s peas · National Human Genome Research Institute",
+        "url": "https://www.genome.gov/25520230/online-education-kit-1865-mendels-peas"
+      },
+      {
+        "label": "Characteristics and traits · OpenStax Biology 2e",
+        "url": "https://openstax.org/books/biology-2e/pages/12-2-characteristics-and-traits"
+      },
+      {
+        "label": "Gene–environment interaction · NHGRI",
+        "url": "https://www.genome.gov/genetics-glossary/Gene-Environment-Interaction"
+      }
+    ]
+  },
+  {
+    "id": "7.2",
+    "sources": [
+      {
+        "label": "Genetic drift · NHGRI",
+        "url": "https://www.genome.gov/genetics-glossary/Genetic-Drift"
+      },
+      {
+        "label": "Founder effect · NHGRI",
+        "url": "https://www.genome.gov/genetics-glossary/Founder-Effect"
+      },
+      {
+        "label": "Silvereyes and island colonisation · Sendell-Price and colleagues",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33826187/"
+      }
+    ]
+  },
+  {
+    "id": "7.3",
+    "sources": [
+      {
+        "label": "PIEZO2 and human mechanosensation · Chesler and colleagues",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27653382/"
+      },
+      {
+        "label": "Sensing the position of the body · NIH",
+        "url": "https://www.nccih.nih.gov/news/press-releases/sixth-sense-may-be-more-than-just-a-feeling"
+      },
+      {
+        "label": "Vision and reaching movements · PubMed",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/7714578/"
+      },
+      {
+        "label": "Visual feedback and movement · UNC Greensboro",
+        "url": "https://libres.uncg.edu/ir/uncg/f/C_Rhea_Using_2017.pdf"
+      }
+    ]
+  },
+  {
+    "id": "7.4",
+    "sources": [
+      {
+        "label": "Cardiac output · Physiology, NCBI Bookshelf",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK470455/"
+      },
+      {
+        "label": "Cardiac physiology · OpenStax",
+        "url": "https://openstax.org/books/anatomy-and-physiology/pages/19-4-cardiac-physiology"
+      },
+      {
+        "label": "William Harvey’s circulation argument · PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2680639/"
+      }
+    ]
+  },
+  {
+    "id": "7.5",
+    "sources": [
+      {
+        "label": "Biogeochemical cycles · OpenStax",
+        "url": "https://openstax.org/books/microbiology/pages/8-7-biogeochemical-cycles"
+      },
+      {
+        "label": "Long-term patterns of litter mass loss · Andrews Forest",
+        "url": "https://andrewsforest.oregonstate.edu/publications/4270"
+      },
+      {
+        "label": "Microbial residues in soil · US Department of Energy",
+        "url": "https://www.energy.gov/science/ber/articles/how-and-where-microbes-die-soil-influences-residues-organic-matter-and-soil"
+      }
+    ]
+  },
+  {
+    "id": "7.6",
+    "sources": [
+      {
+        "label": "Innate and adaptive immunity · NCBI Bookshelf",
+        "url": "https://www.ncbi.nlm.nih.gov/books/NBK279396/"
+      },
+      {
+        "label": "How vaccines work · World Health Organization",
+        "url": "https://www.who.int/europe/news-room/fact-sheets/item/how-vaccines-work"
+      },
+      {
+        "label": "Duration of antiviral immunity · Hammarlund and colleagues",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/12925846/"
+      }
+    ]
+  },
+  {
+    "id": "7.7",
+    "sources": [
+      {
+        "label": "Strong lines of hydrogen · NIST",
+        "url": "https://physics.nist.gov/PhysRefData/Handbook/Tables/hydrogentable2.htm"
+      },
+      {
+        "label": "Bohr’s model of hydrogen · OpenStax",
+        "url": "https://openstax.org/books/university-physics-volume-3/pages/6-4-bohrs-model-of-the-hydrogen-atom"
+      },
+      {
+        "label": "Absorption and emission spectra · NASA",
+        "url": "https://science.nasa.gov/mission/webb/science-overview/science-explainers/spectroscopy-101-how-absorption-and-emission-spectra-work/"
+      },
+      {
+        "label": "The Sun and helium · NASA",
+        "url": "https://science.nasa.gov/image-article/apod-2001-january-20-helios-helium/"
+      }
+    ]
+  },
+  {
+    "id": "7.8",
+    "sources": [
+      {
+        "label": "Newton’s law of cooling · CLP Calculus",
+        "url": "https://clp.math.uky.edu/clp1/sec_ExpGthDecay.html"
+      },
+      {
+        "label": "Heat transfer · OpenStax Physics",
+        "url": "https://openstax.org/books/physics/pages/11-2-heat-specific-heat-and-heat-transfer"
+      },
+      {
+        "label": "Joule’s mechanical equivalent of heat · UC Santa Barbara",
+        "url": "https://www.physics.ucsb.edu/~lecturedemonstrations/Composer/Pages/52.33.html"
+      },
+      {
+        "label": "Entropy on a microscopic scale · OpenStax",
+        "url": "https://openstax.org/books/university-physics-volume-2/pages/4-7-entropy-on-a-microscopic-scale"
+      }
+    ]
+  },
+  {
+    "id": "7.9",
+    "sources": [
+      {
+        "label": "The Doppler effect · OpenStax Astronomy 2e",
+        "url": "https://openstax.org/books/astronomy-2e/pages/5-6-the-doppler-effect"
+      },
+      {
+        "label": "51 Pegasi b · NASA",
+        "url": "https://science.nasa.gov/exoplanet-catalog/51-pegasi-b/"
+      },
+      {
+        "label": "Discovery by radial velocity · Michel Mayor’s Nobel lecture",
+        "url": "https://www.nobelprize.org/uploads/2019/10/mayor-lecture.pdf"
+      },
+      {
+        "label": "Know the Star, Know the Planet · NASA",
+        "url": "https://science.nasa.gov/universe/stars/know-the-star-know-the-planet/"
+      }
+    ]
+  },
+  {
+    "id": "7.10",
+    "sources": [
+      {
+        "label": "Climate normals · NOAA",
+        "url": "https://www.ncei.noaa.gov/products/wmo-climate-normals"
+      },
+      {
+        "label": "Radiative effects of Mount Pinatubo · NASA",
+        "url": "https://ntrs.nasa.gov/citations/19930048042"
+      },
+      {
+        "label": "The greenhouse effect · NASA",
+        "url": "https://science.nasa.gov/climate-change/faq/what-is-the-greenhouse-effect/"
+      },
+      {
+        "label": "Weather and climate extremes · IPCC, chapter 11",
+        "url": "https://www.ipcc.ch/report/ar6/wg1/downloads/report/IPCC_AR6_WGI_Chapter11.pdf"
+      }
+    ]
+  },
+  {
+    "id": "7.11",
+    "sources": [
+      {
+        "label": "Enzymes · OpenStax Biology 2e",
+        "url": "https://openstax.org/books/biology-2e/pages/6-5-enzymes"
+      },
+      {
+        "label": "The chemistry of washing · American Chemical Society",
+        "url": "https://inchemistry.acs.org/atomic-news/cold-water-washing-chemistry.html"
+      },
+      {
+        "label": "Lactase and milk digestion · NIH",
+        "url": "https://nigms.nih.gov/biobeat/2021/06/dairy-deconstructor-how-an-enzyme-enables-milk-digestion"
+      },
+      {
+        "label": "Lactose-free dairy products · PubMed Central",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6471712/"
+      }
+    ]
+  }
+]

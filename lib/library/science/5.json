@@ -1,0 +1,113 @@
+{
+  "id": "7.5",
+  "parts": [
+    {
+      "id": "7.5.2",
+      "title": "What vanishes from a leaf?",
+      "related": "7.10",
+      "prompt": "If a leaf becomes too small to see, where could its carbon have gone?",
+      "body": [
+        "Pick out a leaf in your imagination. First it is broad and green, then brown, then a delicate network of veins. Eventually it becomes difficult to distinguish from the material beneath it. A photograph records the loss of shape beautifully. Following the carbon takes a different kind of evidence.",
+        "Some material has broken into pieces. Some has dissolved and moved with water. Microorganisms have taken up some of the carbon, and some has returned to the atmosphere as carbon dioxide. Several journeys can begin on the same leaf."
+      ]
+    },
+    {
+      "id": "7.5.3",
+      "title": "A meal outside the body",
+      "related": "7.11",
+      "prompt": "How can a microscopic cell obtain material from a structure much larger than itself?",
+      "body": [
+        "A leaf’s cell walls contain large molecules that give it strength. Fungi and bacteria involved in decomposition can release enzymes that break down some of these materials outside their cells. Smaller products can then be taken up and used.",
+        "A fungus can extend fine threads through a patch of litter. Soil animals can tear fragments apart and move them between layers. A fragment passing from a leaf into the soil may cross several organisms’ paths. The visible change reflects a community of activities."
+      ]
+    },
+    {
+      "id": "7.5.4",
+      "title": "Following litter for a decade",
+      "related": "8.9",
+      "prompt": "What could a short study miss about the last material left on a forest floor?",
+      "body": [
+        "Mark Harmon and colleagues compared long-term records of leaf and fine-root litter across 27 sites. Their 2009 analysis drew on observations extending up to ten years. The records let them ask how well early losses represented the later course of decomposition.",
+        "Many combinations of site and litter showed a slower phase, though the pattern varied. A model based on a single early rate could miss material that remained much longer. The study also illustrates a measurement choice. Mass remaining is easier to track than the destination of each atom."
+      ]
+    },
+    {
+      "id": "7.5.5",
+      "title": "Account for every carbon atom",
+      "related": "7.8",
+      "prompt": "Does losing sixty units from a leaf mean sixty units have entered the air?",
+      "body": [
+        "Begin with 100 imaginary units of carbon in one fallen leaf. Step through three snapshots. Count what remains in recognisable litter, what is now in organisms or other soil material, and what has been released as carbon dioxide.",
+        "The numbers illustrate accounting in a simplified system. We assume no carbon escapes in running water and no released carbon returns during the comparison. Real forests exchange material across these boundaries. The diagram counts carbon alone, so oxygen in a carbon dioxide molecule adds nothing to its total."
+      ]
+    },
+    {
+      "id": "7.5.6",
+      "title": "Why some carbon stays",
+      "related": "9.3",
+      "prompt": "How might the remains of a tiny organism contribute to a much larger soil carbon store?",
+      "body": [
+        "A microbe can use carbon from a leaf to build part of a cell. After the cell dies, some of that material may become food for other organisms. Some may associate with mineral surfaces or become enclosed within small clusters of soil particles.",
+        "Researchers call the remains of dead organisms necromass. Microbial necromass can become part of soil organic matter. The persistence of a carbon compound depends partly on what surrounds it and how accessible it is. A small fragment can have a long history."
+      ]
+    },
+    {
+      "id": "7.5.7",
+      "title": "Two readings of a mass loss",
+      "related": "7.4",
+      "prompt": "How could two leaves lose the same mass while releasing different amounts of carbon dioxide?",
+      "body": [
+        "A leaf on a slope loses fragments in a downpour. A sheltered leaf loses a similar amount of dry mass as organisms use its material and release carbon dioxide through respiration. The same change on a scale is compatible with both stories.",
+        "An account of the first site needs a destination for the fragments. An account of the second needs information about exchanged gases. A comparison of initial and final weights gives a useful total while leaving the route of loss unresolved."
+      ]
+    },
+    {
+      "id": "7.5.8",
+      "title": "A forest has an income too",
+      "related": "9.7",
+      "prompt": "Could a forest release carbon dioxide from litter while its total carbon store grows?",
+      "body": [
+        "A tree takes carbon dioxide from the air during photosynthesis and uses carbon to build leaves, roots and wood. At the same time, respiration across the forest releases carbon dioxide. A strong flow in one direction can coexist with a stronger flow the other way.",
+        "Choose a boundary and a period before calculating the balance. A leaf, a patch of soil and an entire forest have different inputs. A description that works for the leaf cannot by itself establish the annual balance of the forest."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "7.5.5",
+    "kind": "Carbon balance",
+    "question": "Where are the original 100 carbon units?",
+    "choices": [
+      {
+        "label": "Fresh leaf",
+        "result": "All 100 units start in recognisable litter. The diagram follows only the carbon that began in this leaf."
+      },
+      {
+        "label": "Partly broken down",
+        "result": "The leaf has lost 60 units. Of those, 25 remain in organisms or soil and 35 have reached the air."
+      },
+      {
+        "label": "Later snapshot",
+        "result": "Ten units remain in litter and 30 in organisms or soil. Sixty have reached the air, so 40 remain outside the atmosphere."
+      }
+    ]
+  },
+  "check": {
+    "id": "7.5.8",
+    "question": "Only ten carbon units remain in the leaf. Thirty more are in soil or organisms. How many reached the air in this model?",
+    "answer": "60 units",
+    "other": "90 units",
+    "reason": "The leaf lost 90 units, but 30 are still accounted for in soil or organisms. Subtract both remaining pools from 100."
+  },
+  "terms": [
+    {
+      "id": "7.5.5",
+      "term": "Carbon pool",
+      "definition": "A store of carbon defined by a boundary, such as leaf litter, soil or the atmosphere."
+    },
+    {
+      "id": "7.5.6",
+      "term": "Necromass",
+      "definition": "Material left by dead organisms, including the microscopic remains of cells in soil."
+    }
+  ]
+}
