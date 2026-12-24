@@ -1,0 +1,111 @@
+{
+  "id": "6.3",
+  "parts": [
+    {
+      "id": "6.3.2",
+      "title": "A guess before the full stop",
+      "related": "1.3",
+      "prompt": "When did you decide what the first noun was doing?",
+      "body": [
+        "Read “The florist sent the flowers”. It feels complete. Now add “was delighted”. Suddenly you may need a florist who received flowers, where a moment ago you pictured one sending them. Insert “who was” before “sent” and the second reading becomes easier to see.",
+        "Parsing is the work of grouping words into a structure. Readers often begin it while a sentence is still arriving. A plausible early structure saves time when it works. When a later word conflicts with it, earlier words may need new jobs."
+      ]
+    },
+    {
+      "id": "6.3.3",
+      "title": "What makes one route attractive?",
+      "related": "6.8",
+      "prompt": "How would changing a single noun affect your first interpretation?",
+      "body": [
+        "Try “While the boy ate the sandwich” and “While the boy ate the clock”. Both fragments allow an object after “ate”. Everyday knowledge makes the sandwich a more likely meal. Now add “fell off the shelf” to each fragment.",
+        "The second sentence becomes about a falling clock. Your knowledge of what people usually eat may already have made you hesitate before the final words arrived. Word order, a verb’s usual companions and expectations about events can all contribute to that first guess."
+      ]
+    },
+    {
+      "id": "6.3.4",
+      "title": "When the first reading lingers",
+      "related": "1.5",
+      "prompt": "Does getting to the end guarantee that the first interpretation has disappeared?",
+      "body": [
+        "In a series of experiments, Kiel Christianson and colleagues asked questions after readers encountered misleading sentence openings. Some responses still reflected an early assignment of roles, even after the ending called for a different structure.",
+        "Imagine reading “While Sara washed the towels fell”. A reader might correctly recall that the towels fell and still picture Sara washing them. The sentence leaves what she washed unspecified. Testing both ideas can reveal a lingering interpretation that a single easy question would miss."
+      ]
+    },
+    {
+      "id": "6.3.5",
+      "title": "Catch a sentence turning",
+      "related": "6.13",
+      "prompt": "At which reveal did you have to revise the scene in your head?",
+      "body": [
+        "Start with the unpunctuated version. Reveal one phrase at a time. At the second step, pause and picture the scene. Who is doing something, and to what? Keep that picture in mind as you uncover the rest.",
+        "Replay with the punctuation visible. You already know the ending on this pass, which gives you a second advantage. If you wanted to measure the effect of the comma alone, you would need fresh sentences and a fair way of varying which version each reader saw first."
+      ]
+    },
+    {
+      "id": "6.3.6",
+      "title": "Where eyes return",
+      "related": "8.12",
+      "prompt": "What could send a reader back to a word they understood correctly?",
+      "body": [
+        "An eye tracker can record brief pauses called fixations and movements to earlier text called regressions. If returns increase just after a disambiguating verb, researchers have a clue about where processing became difficult. The eye movements still need interpretation.",
+        "Someone might look back to repair a structure, confirm a name or recover a word partly obscured by glare. Compare similar sentences with and without the ambiguity. Follow the reading measure with questions about who did what."
+      ]
+    },
+    {
+      "id": "6.3.7",
+      "title": "The cost of a helpful hint",
+      "related": "1.10",
+      "prompt": "How could warning a reader about a trick change the result?",
+      "body": [
+        "Tell a friend every sentence contains a trap. The friend may slow down, search for an unusual reading and reread ordinary words. Those strategies make sense for the task you have set. They complicate a claim about everyday reading.",
+        "Researchers often mix critical sentences with ordinary fillers. A second group might receive different instructions. If an effect shrinks when the task changes, that finding can help identify what part of the difficulty came from the reading goal."
+      ]
+    },
+    {
+      "id": "6.3.8",
+      "title": "Edit for the first pass",
+      "related": "6.12",
+      "prompt": "Which instruction in a form might make someone go back and start again?",
+      "body": [
+        "A sign says “As you enter the building work continues outside.” One reader initially groups “the building” with “enter”. Another may treat “building work” as a unit. Decide which job the word “building” should do before adding punctuation.",
+        "For an instruction, a short rewrite can help. “Work continues outside the entrance. Please come in through the side door.” For a story, the moment of revision can be the point. Decide what experience the sentence should create."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "6.3.5",
+    "kind": "Phrase by phrase",
+    "question": "What do you picture as each phrase arrives?",
+    "choices": [
+      {
+        "label": "No comma",
+        "sample": "While Mina filmed\nthe dancer\nslipped\non the wet stage.",
+        "result": "The dancer slipped. Mina may have been filming someone else. An early reading can make “the dancer” feel like the object of “filmed”."
+      },
+      {
+        "label": "With a comma",
+        "sample": "While Mina filmed,\nthe dancer\nslipped\non the wet stage.",
+        "result": "The comma marks the end of the first clause. The dancer can take the subject position as soon as those words appear."
+      }
+    ]
+  },
+  "check": {
+    "id": "6.3.8",
+    "question": "A reader remembers the dancer slipping. What would test whether the early reading also lingers?",
+    "answer": "Ask whether Mina definitely filmed the dancer",
+    "other": "Ask whether the floor was wet",
+    "reason": "The first question tests a role suggested by the opening but left open by the completed sentence."
+  },
+  "terms": [
+    {
+      "id": "6.3.2",
+      "term": "Parsing",
+      "definition": "Assigning structure to a sequence of words or signs as part of understanding it."
+    },
+    {
+      "id": "6.3.6",
+      "term": "Regression in reading",
+      "definition": "A movement of the eyes back towards material encountered earlier in a text."
+    }
+  ]
+}

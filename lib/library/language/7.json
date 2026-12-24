@@ -1,0 +1,116 @@
+{
+  "id": "6.7",
+  "parts": [
+    {
+      "id": "6.7.2",
+      "title": "What is actually on the page?",
+      "related": "6.8",
+      "prompt": "How would you separate a detail from a claim about what it means?",
+      "body": [
+        "“The kitchen door stands open.” Underline the words that establish the position of the door. Now try underlining the words that establish welcome. That second job is harder. An open door could also mean that somebody left in a hurry.",
+        "Close reading begins by noticing a feature precisely enough for somebody else to find it. Interpretation adds an argument about its effect. The distance between those two steps is where much of the interesting work happens."
+      ]
+    },
+    {
+      "id": "6.7.3",
+      "title": "Who sees and who tells?",
+      "related": "6.6",
+      "prompt": "How could a narrator let you share a character’s mistake?",
+      "body": [
+        "A narrator describes a stranger slipping something into a drawer. From the doorway, a child sees only a silver edge. You can share the child’s uncertainty even if the narrator refers to the child in the third person.",
+        "Focalisation concerns whose perception or knowledge filters the scene. The voice telling the story and the person through whose eyes we experience it can differ. Notice the first moment the reader learns something that the child could not possibly know."
+      ]
+    },
+    {
+      "id": "6.7.4",
+      "title": "Kate Chopin’s open window",
+      "related": "6.5",
+      "prompt": "How does the window change what the reader knows about the room?",
+      "body": [
+        "This section discusses the ending of Kate Chopin’s The Story of an Hour. After Louise Mallard hears that her husband has died, she withdraws to her room. Through an open window, signs of life beyond the house register in vivid detail. The prospect of a future of her own gradually takes shape.",
+        "When her husband returns alive and Louise dies, the doctors supply an explanation. The reader has had access to the private scene upstairs. Compare the limits of the doctors’ knowledge with the detail available to us before accepting their account."
+      ]
+    },
+    {
+      "id": "6.7.5",
+      "title": "Three readings of a doorway",
+      "related": "6.13",
+      "prompt": "Which detail would be hardest for your preferred interpretation to explain?",
+      "body": [
+        "An original miniature story appears below. Read it once. Then select an interpretation to see which words do most of the work for that reading. The passage stays fixed as the emphasis moves.",
+        "Try defending the strongest rival to your first choice. If two readings both fit the last sentence, look back at the first. A small physical action can matter more than an abstract association with the word “door”."
+      ]
+    },
+    {
+      "id": "6.7.6",
+      "title": "Patterns need differences",
+      "related": "1.6",
+      "prompt": "What would make a recurring object worth following through an entire story?",
+      "body": [
+        "An umbrella appears in the hallway every morning. On the last morning the hook is empty, although someone has carefully dried the floor. The repeated object has created an expectation. Its disappearance now directs attention to a possible departure.",
+        "Track an object by recording where it appears, who handles it and what changes. If nothing changes, look for another function. Regular detail may establish the rhythm of ordinary life so that an interruption elsewhere becomes more startling."
+      ]
+    },
+    {
+      "id": "6.7.7",
+      "title": "Bring in a second kind of evidence",
+      "related": "3.14",
+      "prompt": "What can a publication date tell you that a character’s dialogue cannot?",
+      "body": [
+        "An edition records when a story appeared and where it was published. Those details can help you investigate the readership or conventions a writer encountered. They are less helpful for deciding exactly what a character knows in the middle of a scene.",
+        "If you use historical evidence, connect it to a specific detail. A contemporary advertisement might illuminate the cost of an object a character gives away. The gift’s meaning still depends on how the scene describes it and who receives it."
+      ]
+    },
+    {
+      "id": "6.7.8",
+      "title": "Write a paragraph someone can test",
+      "related": "6.12",
+      "prompt": "What would a sceptical reader need in order to follow your reasoning?",
+      "body": [
+        "Try a claim small enough to defend in three sentences. The doorway scene leaves the visitor’s freedom uncertain. An offer of access appears beside a gesture of control. The last sound leaves the visitor’s next step uncertain.",
+        "Now replace the abstract phrases with the precise detail that supports each one. Add a fourth sentence identifying the strongest alternative. If that sentence overturns the claim, revise it. A more exact interpretation is often the best result of a disagreement."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "6.7.5",
+    "kind": "Close reading",
+    "question": "Which reading will you test?",
+    "choices": [
+      {
+        "label": "An invitation",
+        "sample": "Mira **opened the door** and kept the key in her fist. “**Come in**,” she said. Outside, the footsteps stopped.",
+        "result": "The gesture and the spoken invitation agree. The tight grip on the key complicates an entirely welcoming reading."
+      },
+      {
+        "label": "Control",
+        "sample": "Mira opened the door and **kept the key in her fist**. “Come in,” she said. Outside, the footsteps stopped.",
+        "result": "Keeping hold of the key gives Mira a means of controlling access. A clenched hand could also signal fear."
+      },
+      {
+        "label": "Hesitation",
+        "sample": "Mira opened the door and kept the key in her fist. “Come in,” she said. **Outside, the footsteps stopped.**",
+        "result": "The sound ceases outside. The ending withholds a crossing of the threshold, leaving the visitor’s decision unsettled."
+      }
+    ]
+  },
+  "check": {
+    "id": "6.7.8",
+    "question": "What gives a reader grounds to question the doctors’ explanation in Chopin’s story?",
+    "answer": "Access to Louise’s private thoughts before her husband returns",
+    "other": "A medical report written by Louise",
+    "reason": "The reader sees a part of Louise’s experience that the doctors’ public interpretation cannot fully capture."
+  },
+  "terms": [
+    {
+      "id": "6.7.2",
+      "term": "Close reading",
+      "definition": "Detailed attention to how specific features of a text produce effects and support an interpretation."
+    },
+    {
+      "id": "6.7.3",
+      "term": "Focalisation",
+      "definition": "The perspective that limits or selects the information available to a reader in a narrative."
+    }
+  ]
+}

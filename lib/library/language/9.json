@@ -1,0 +1,116 @@
+{
+  "id": "6.9",
+  "parts": [
+    {
+      "id": "6.9.2",
+      "title": "A sentence in a room",
+      "related": "6.8",
+      "prompt": "What would you need to know before replying to “It’s ready”?",
+      "body": [
+        "A cook points to a tray. A mechanic hands back a key. A friend sends a message after spending an evening editing your application. All three can use “It’s ready”. Identifying what is ready depends on the interaction.",
+        "Context includes the physical setting, earlier conversation and what the participants take each other to know. Shared information can save many words. It can also lead to confusion when two people believe they are discussing different tasks."
+      ]
+    },
+    {
+      "id": "6.9.3",
+      "title": "Doing something with words",
+      "related": "5.16",
+      "prompt": "When would saying “I promise” fail to reassure someone?",
+      "body": [
+        "A person can describe a commitment or make one in speaking. “I promise to bring your keys tomorrow” creates an expectation the listener can appeal to later. In a language class the same words might simply demonstrate a verb.",
+        "A speech act is an action performed through communication. Requests, warnings and invitations can take many grammatical shapes. The relationship between the participants and the activity in progress help determine what kind of response makes sense."
+      ]
+    },
+    {
+      "id": "6.9.4",
+      "title": "Grice and the strangely specific reference",
+      "related": "6.7",
+      "prompt": "Why can true praise make a reader suspect that stronger praise was withheld?",
+      "body": [
+        "In a well-known example associated with philosopher H. P. Grice, someone writing a reference for a philosophy applicant praises matters such as handwriting and attendance. The reader expects information about philosophical ability. The conspicuous choice of minor strengths invites a less flattering inference.",
+        "The inference depends on expectations about relevance and how much information the writer could supply. Suppose the writer supervised only a handwriting exercise. With that background, the same praise might be exactly what the recipient requested. The missing assessment becomes less revealing."
+      ]
+    },
+    {
+      "id": "6.9.5",
+      "title": "One reply, three conversations",
+      "related": "6.2",
+      "prompt": "How does the previous question change what a time announcement accomplishes?",
+      "body": [
+        "The answer is always “The last train leaves at ten.” Read the line after each opening below. Think about what the listener is likely to do next. Would you write down the time, suggest an earlier finish or look for a different way home?",
+        "The first speaker’s needs make some interpretations more likely. Try supplying a second plausible intention. If both would lead to the same next action, a listener may never discover which one the speaker had in mind."
+      ]
+    },
+    {
+      "id": "6.9.6",
+      "title": "A meaning you can take back",
+      "related": "6.8",
+      "prompt": "Why does “some, perhaps all” make sense in an ordinary conversation?",
+      "body": [
+        "A colleague says some invitations have been sent. You may infer that others remain unsent. Then the colleague adds that all might have gone out because another person was working through the list too. The added information can cancel the earlier inference.",
+        "Compare a claim that exactly three invitations were sent with an immediate claim that exactly five were sent in the same batch. Those counts conflict. A cancellation test helps separate what a listener reasonably inferred from what the speaker explicitly committed to."
+      ]
+    },
+    {
+      "id": "6.9.7",
+      "title": "How a conversation repairs itself",
+      "related": "6.10",
+      "prompt": "What does “Which Friday?” reveal about what the listener has already understood?",
+      "body": [
+        "An organiser writes “Let’s meet next Friday.” A reply asking which Friday accepts the idea of meeting and identifies a problem with the date. A precise clarification can preserve most of the earlier understanding.",
+        "Researchers use repair to describe how participants deal with trouble in speaking, hearing or understanding. Notice who spots the trouble and who resolves it. Sometimes a person adds a date before anybody else has had time to ask."
+      ]
+    },
+    {
+      "id": "6.9.8",
+      "title": "Read a message with two endings",
+      "related": "1.11",
+      "prompt": "How could you check an interpretation before attributing a motive?",
+      "body": [
+        "A teammate writes “That’s an ambitious deadline.” In one context the next line offers extra help. In another it proposes moving the date. The same observation can be admiration, concern or a little of both.",
+        "Try answering with a question about the specific uncertainty. “Which part looks tight?” opens a path to discussing the schedule without requiring the speaker to defend a tone you may have imagined. The next turn supplies evidence a screenshot of one sentence cannot."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "6.9.5",
+    "kind": "Conversation replay",
+    "question": "What is the speaker doing with the answer?",
+    "choices": [
+      {
+        "label": "Timetable",
+        "sample": "A — When is the final train?\nB — The last train leaves at ten.",
+        "result": "The reply supplies the requested departure time directly. The listener has a good reason to record it."
+      },
+      {
+        "label": "Invitation",
+        "sample": "A — Will you stay for the whole show? It ends at eleven.\nB — The last train leaves at ten.",
+        "result": "An indirect refusal is plausible if the speaker needs the train. An offer of a lift could change the answer."
+      },
+      {
+        "label": "Warning",
+        "sample": "A — It’s 9.55. Can we get dessert before heading to the station?\nB — The last train leaves at ten.",
+        "result": "The time now sounds like a warning to leave immediately. Distance from the platform and other transport options matter."
+      }
+    ]
+  },
+  "check": {
+    "id": "6.9.8",
+    "question": "A speaker says “Some are ready, possibly all.” What happens to the suggestion that others remain unfinished?",
+    "answer": "The final phrase cancels that inference",
+    "other": "The speaker gives two incompatible exact counts",
+    "reason": "On the inclusive reading, “some” allows the entire group. The extra phrase removes a possible conversational implication."
+  },
+  "terms": [
+    {
+      "id": "6.9.3",
+      "term": "Speech act",
+      "definition": "An action carried out through communication, such as a promise, request or warning."
+    },
+    {
+      "id": "6.9.7",
+      "term": "Conversational repair",
+      "definition": "The ways participants identify and resolve difficulties in speaking, hearing or understanding."
+    }
+  ]
+}

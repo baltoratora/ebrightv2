@@ -1,0 +1,116 @@
+{
+  "id": "6.12",
+  "parts": [
+    {
+      "id": "6.12.2",
+      "title": "The order of the bulletin",
+      "related": "1.5",
+      "prompt": "Which event would you expect readers to remember after seeing only the front page?",
+      "body": [
+        "A local newsroom has room for three stories above the first scroll. The editor chooses a water interruption, a rail extension and a football final. A change to school lunch prices appears several screens below. Each story may be accurate.",
+        "Selection and placement affect what people encounter and how often they encounter it. When researchers study an agenda, they ask which issues receive attention. A question about whether readers approve of the rail extension asks for a different measure."
+      ]
+    },
+    {
+      "id": "6.12.3",
+      "title": "A frame around the facts",
+      "related": "5.23",
+      "prompt": "How does the choice of a starting point suggest who should act?",
+      "body": [
+        "A report on a missed train begins with a passenger arriving late. Another begins with a broken station lift and a long detour. Each opening offers a path to understanding the same missed journey. Readers may reach for different remedies after the first paragraph.",
+        "Framing concerns how selected features of an event guide interpretation. Look for what the report treats as a problem, what it identifies as a cause and whose response seems relevant. A frame can be present even when every number checks out."
+      ]
+    },
+    {
+      "id": "6.12.4",
+      "title": "Chapel Hill and the news agenda",
+      "related": "5.20",
+      "prompt": "Why would researchers compare rankings of issues instead of asking voters who persuaded them?",
+      "body": [
+        "During the 1968 US presidential campaign, Maxwell McCombs and Donald Shaw studied undecided voters in Chapel Hill, North Carolina. They compared the issues voters regarded as important with the attention issues received in news coverage. Their paper appeared in 1972.",
+        "The researchers found a close correspondence between the agendas. Interpreting the direction of influence takes care. A major event can affect both voters and journalists, and newsrooms can take cues from public concerns. The comparison measures an association without resolving every possible route."
+      ]
+    },
+    {
+      "id": "6.12.5",
+      "title": "Take the editor’s chair",
+      "related": "2.4",
+      "prompt": "Which fact would you want a commuter to see before deciding to use the new train?",
+      "body": [
+        "A fictional rail extension costs RM60 million. Its forecast says 4,000 weekday passengers could save ten minutes each per trip. Building it will close two streets for six months. The passenger figure and time saving are estimates. The closure is part of the approved plan.",
+        "Choose a lead for a short article. Watch which number moves to the top. Each version describes the same project. Write a second sentence that restores the most important missing qualification before someone shares the headline alone."
+      ]
+    },
+    {
+      "id": "6.12.6",
+      "title": "Build a sample of coverage",
+      "related": "8.9",
+      "prompt": "Why might two people counting the same stories arrive at different totals?",
+      "body": [
+        "One reader counts a story every time it appears on a home page. Another counts each original article once. A report updated five times can make those measures diverge. Both can answer useful questions if the unit is stated.",
+        "For a small study, define the outlets, dates and what counts as a rail story. Decide how to handle reposts, video clips and articles about several issues. Keep a few awkward examples so a second reader can check your decisions."
+      ]
+    },
+    {
+      "id": "6.12.7",
+      "title": "Which audience did the numbers reach?",
+      "related": "8.4",
+      "prompt": "How could ten thousand views represent far fewer than ten thousand people?",
+      "body": [
+        "A passenger opens an article at breakfast, checks an update at lunch and shares the headline with a friend. Depending on the measurement system, one person can create several recorded events. A preview may display a headline without opening the article at all.",
+        "Compare impressions, distinct users, time spent and answers to a later question about recall. Each captures a different step. To claim that somebody changed their mind, you would need evidence about earlier views as well as what they encountered."
+      ]
+    },
+    {
+      "id": "6.12.8",
+      "title": "Write a better correction",
+      "related": "6.9",
+      "prompt": "What must change when an early forecast is repeated later as an observed result?",
+      "body": [
+        "A year after opening, a report says passengers save ten minutes. Follow the number back to its source. If it came from the proposal, the headline silently turned an expectation into an observation.",
+        "A useful correction identifies the earlier claim, labels the ten minutes as a forecast and says whether measured journey times are available. If a later survey exists, compare the route, passengers and dates. A new number is informative only when readers can tell what it measures."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "6.12.5",
+    "kind": "Headline editor",
+    "question": "Which fact leads the story?",
+    "choices": [
+      {
+        "label": "Budget",
+        "sample": "RM60 million rail extension approved",
+        "result": "Cost comes first. A useful next sentence would explain what the money buys, who might benefit and the uncertainty around usage."
+      },
+      {
+        "label": "Travel time",
+        "sample": "Rail plan could cut ten minutes from a journey",
+        "result": "The headline makes a possible benefit visible. It needs the forecast of weekday passengers and the routes on which the saving is expected."
+      },
+      {
+        "label": "Street closures",
+        "sample": "Two streets to close for six months during rail works",
+        "result": "This answers an immediate question for neighbours. Add the purpose of the work and where to find a diversion before publication."
+      }
+    ]
+  },
+  "check": {
+    "id": "6.12.8",
+    "question": "News outlets and readers rank issues in a similar order. What can we conclude from this comparison alone?",
+    "answer": "The two rankings are associated",
+    "other": "News coverage is the only possible cause of the readers’ priorities",
+    "reason": "A shared event or public interest influencing coverage could also bring the two rankings closer together."
+  },
+  "terms": [
+    {
+      "id": "6.12.3",
+      "term": "Media frame",
+      "definition": "An organising perspective that makes some aspects of a story especially prominent."
+    },
+    {
+      "id": "6.12.6",
+      "term": "Unit of analysis",
+      "definition": "The entity counted or compared in a study, such as an article, headline or individual exposure."
+    }
+  ]
+}

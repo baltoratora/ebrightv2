@@ -1,0 +1,116 @@
+{
+  "id": "6.11",
+  "parts": [
+    {
+      "id": "6.11.2",
+      "title": "What a family tree claims",
+      "related": "3.14",
+      "prompt": "How could two languages share hundreds of words without being close relatives?",
+      "body": [
+        "A trader takes a word for a spice to a port. Its buyers carry the word to the next market. After several centuries, languages far apart may share a recognisable name for the product. That distribution tells a story about contact.",
+        "Inheritance tells another kind of story. A speech community changes over generations. Some changes spread across the whole community while others remain local. Differences accumulate, and later varieties preserve traces of an earlier shared system. To distinguish the stories, compare many parts of the vocabulary and grammar."
+      ]
+    },
+    {
+      "id": "6.11.3",
+      "title": "Look for a recurring difference",
+      "related": "6.1",
+      "prompt": "Why might words that start with different sounds be strong candidates for a historical connection?",
+      "body": [
+        "Place English “fish” beside Latin “piscis”. The words begin differently. Now compare “father” with “pater” and “foot” with the stem in Latin “pedis”. The same difference keeps appearing in a similar position.",
+        "A sound correspondence is a repeated relationship between sounds in comparable words. Look for consistency in the environment. A proposal about the first sound of a word can be useful even if other positions require further work. A match in one pair is much less informative."
+      ]
+    },
+    {
+      "id": "6.11.4",
+      "title": "What Grimm’s law describes",
+      "related": "3.13",
+      "prompt": "Which part of the family history could explain the difference between p and f?",
+      "body": [
+        "Grimm’s law describes a set of changes affecting consonants on the way to Proto-Germanic. One part involves an earlier voiceless stop conventionally written *p becoming a fricative *f in relevant environments. Germanic languages such as English inherited results of that change.",
+        "Latin gives us a related branch for comparison. English did not develop from Latin. The asterisk here marks a reconstructed form. Researchers infer such forms by comparing evidence from several branches, including languages with much earlier written records than modern English."
+      ]
+    },
+    {
+      "id": "6.11.5",
+      "title": "Line up the evidence",
+      "related": "6.8",
+      "prompt": "What would you predict for another inherited pair in this position?",
+      "body": [
+        "Start with the Latin and English words for a parent. Then add two independent comparisons. The highlighted letters stand for the initial sounds under discussion. Ignore differences in the rest of the words for this first pass.",
+        "Finally add an English word learned from Latin vocabulary. Its spelling gives you a clue about why the earlier correspondence might fail. Separate the time a sound change affected inherited words from the time a later borrowing entered the language."
+      ]
+    },
+    {
+      "id": "6.11.6",
+      "title": "Reconstruction is a hypothesis",
+      "related": "7.2",
+      "prompt": "What would help decide which branch changed when two branches disagree?",
+      "body": [
+        "Imagine one related language with p and a second with f across a dozen likely cognates. Those pairs establish a correspondence. They leave several possible histories open. Perhaps one changed, perhaps the other changed or perhaps both developed from a third sound.",
+        "Evidence from additional relatives, older spellings and patterns elsewhere in the sound system can favour one explanation. Counting languages without considering their relationships can mislead. Several closely related varieties may preserve the result of a single shared innovation."
+      ]
+    },
+    {
+      "id": "6.11.7",
+      "title": "A tree and a network",
+      "related": "6.10",
+      "prompt": "Where would you draw a borrowing on a family tree?",
+      "body": [
+        "English has inherited vocabulary from its Germanic history and many words acquired through contact with French and Latin. A family tree gives a compact account of branching descent. A contact network adds paths across those branches.",
+        "Consider the everyday “father” and the learned adjective “paternal”. Their different beginnings make sense when we trace different routes into English. A dictionary entry that distinguishes an immediate source from a distant ancestor can prevent a great deal of confusion."
+      ]
+    },
+    {
+      "id": "6.11.8",
+      "title": "Test a proposed relationship",
+      "related": "8.9",
+      "prompt": "What would stop you from choosing only the pairs that support your idea?",
+      "body": [
+        "Create a list of meanings before searching for similar forms. For each proposed pair record the oldest form you can verify, the sound position and any evidence of borrowing. Reserve several items for a prediction.",
+        "Now look closely at mismatches. A neighbouring sound might condition a different outcome. A borrowed word might belong in another group. Repeated unexplained exceptions may mean the proposal needs revision. The strongest case explains forms you did not use to build it."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "6.11.5",
+    "kind": "Sound comparison",
+    "question": "How far does the pattern travel?",
+    "choices": [
+      {
+        "label": "First pair",
+        "sample": "**p**ater · **f**ather",
+        "result": "The left and right forms are relatives. Read the pair as a comparison of initial sounds across branches, rather than a claim that Latin gave English this word."
+      },
+      {
+        "label": "More evidence",
+        "sample": "**p**ater · **f**ather\n**p**iscis · **f**ish\n**p**edis · **f**oot",
+        "result": "The correspondence recurs in three inherited pairs. “Pedis” means “of the foot” and makes the stem easier to see."
+      },
+      {
+        "label": "A later arrival",
+        "sample": "**p**ater · **f**ather\n**p**aternalis · **p**aternal",
+        "result": "The adjective reached English through later contact with Latin vocabulary. It arrived long after the early Germanic sound change."
+      }
+    ]
+  },
+  "check": {
+    "id": "6.11.8",
+    "question": "Why can a later borrowing start with p alongside inherited English words beginning with f?",
+    "answer": "The word entered after the earlier sound change",
+    "other": "Every word in English went through the same prehistoric changes",
+    "reason": "A historical change affects forms present in a speech community at the time. Later arrivals can preserve a different sound."
+  },
+  "terms": [
+    {
+      "id": "6.11.3",
+      "term": "Sound correspondence",
+      "definition": "A recurring relationship between sounds in comparable positions across related words."
+    },
+    {
+      "id": "6.11.4",
+      "term": "Proto-language",
+      "definition": "An earlier language from which a set of related languages developed, often known through reconstruction."
+    }
+  ]
+}

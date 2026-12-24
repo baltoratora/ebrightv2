@@ -1,0 +1,116 @@
+{
+  "id": "6.4",
+  "parts": [
+    {
+      "id": "6.4.2",
+      "title": "Finding an edge in speech",
+      "related": "6.3",
+      "prompt": "Where would you put spaces in a stream of syllables from an unfamiliar language?",
+      "body": [
+        "On a printed page, spaces do much of the work of separating words. In a conversation, speakers can glide from one word into the next. A learner has to find recurring units while also learning what those units might refer to.",
+        "Try listening to a familiar phrase from a language you are learning. A single word you recognise may make the syllables around it easier to separate. Stress, rhythm, repeated sequences and familiar names can give a learner several clues at once."
+      ]
+    },
+    {
+      "id": "6.4.3",
+      "title": "What tends to come next?",
+      "related": "8.5",
+      "prompt": "Which pair is more predictable if one first syllable occurs much more often?",
+      "body": [
+        "Suppose “mu” occurs ten times and “pi” follows on eight occasions. Now suppose “sa” occurs a hundred times and “lo” follows on twenty occasions. The second pair appears more often, but the first beginning provides a stronger clue to its ending.",
+        "The transitional probability here asks how often a particular syllable follows, given the first one. Divide eight by ten and twenty by a hundred. A learner sensitive to those patterns could detect recurring groups without anyone pointing to a written boundary."
+      ]
+    },
+    {
+      "id": "6.4.4",
+      "title": "Saffran’s invented language",
+      "related": "1.1",
+      "prompt": "What can a listening preference tell us before a learner can explain a rule?",
+      "body": [
+        "In 1996 Jenny Saffran, Richard Aslin and Elissa Newport reported a study with eight-month-old infants. Infants heard a continuous stream of syllables in an artificial language. Some syllable transitions were more predictable than others.",
+        "At test, differences in listening behaviour indicated sensitivity to the patterns in the stream. Carefully controlling the input helped isolate a possible cue to word boundaries. Identifying familiar sequences is one step towards language learning. The experiment left open how a learner connects those sequences with objects, actions or intentions."
+      ]
+    },
+    {
+      "id": "6.4.5",
+      "title": "Find the hidden units",
+      "related": "8.9",
+      "prompt": "Which syllable always comes after “mi” in this small sample?",
+      "body": [
+        "Below is a written puzzle about the same idea. Read the stream without spaces between the proposed words. Look for a syllable followed by the same neighbour every time. Compare your boundaries with the two possible groupings.",
+        "In this little language, each intended word has two syllables. A small sample can create accidental patterns. The puzzle illustrates how to count transitions. Seeing a visual pattern as an adult is a different task from hearing an unfamiliar stream as an infant."
+      ]
+    },
+    {
+      "id": "6.4.6",
+      "title": "A label in a crowded scene",
+      "related": "6.8",
+      "prompt": "When someone points towards a red cup, how many things might a new word name?",
+      "body": [
+        "A caregiver points towards a cup and says an unfamiliar word. It could name the object, its colour, the drink inside or the act of pouring. Looking in the same direction reduces uncertainty while leaving several possibilities.",
+        "Later the child hears the word around an empty blue cup and then a tiny paper one. Repeated encounters in changing situations can narrow the possibilities. What stays constant across examples may be more informative than the detail that stood out the first time."
+      ]
+    },
+    {
+      "id": "6.4.7",
+      "title": "Why an error can appear late",
+      "related": "6.1",
+      "prompt": "Why might a child use “went” for months before ever saying “goed”?",
+      "body": [
+        "A familiar form can be available before a learner begins extending a productive pattern to many new verbs. An irregular form and a regular way of building the past can then compete. Accurate and unexpected forms can occur close together.",
+        "Gary Marcus and colleagues examined spontaneous speech data from 83 children. Overregularisations were relatively rare among the relevant opportunities. A memorable error attracts attention, so count the ordinary correct forms too. One unusual word offers little evidence for a sudden loss of knowledge."
+      ]
+    },
+    {
+      "id": "6.4.8",
+      "title": "Design a stronger comparison",
+      "related": "1.5",
+      "prompt": "How would you distinguish recognition of a sequence from knowledge of its meaning?",
+      "body": [
+        "Suppose you recognise “mipa” after several repetitions. To test recognition, someone could play familiar and unfamiliar sequences and ask which you heard earlier. A separate task could pair one sequence with a new object and ask you to locate it among alternatives.",
+        "For a harder test, change the speaker or the colour of the object. If the choice survives those changes, the evidence goes beyond memory for one particular recording or image. Each task supports a different claim about what has been learned."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "6.4.5",
+    "kind": "Word boundaries",
+    "question": "Where do the repeated pairs begin?",
+    "choices": [
+      {
+        "label": "Continuous stream",
+        "sample": "mipalonumipasekamipalonusekamipa",
+        "result": "Find each “mi”. All four lead into “pa”. After “pa” the stream can continue with different syllables or end."
+      },
+      {
+        "label": "Group from mi",
+        "sample": "mipa · lonu · mipa · seka · mipa · lonu · seka · mipa",
+        "result": "These are the three units used to build the puzzle. Inside each pair the first syllable always leads to the same second syllable."
+      },
+      {
+        "label": "Shift one syllable",
+        "sample": "mi · palo · numi · pase · kami · palo · nuse · kami · pa",
+        "result": "This cut separates every “mi” from “pa”. The same beginnings now have several possible endings, and two fragments remain at the edges."
+      }
+    ]
+  },
+  "check": {
+    "id": "6.4.8",
+    "question": "A syllable occurs ten times and leads into “pi” eight times. What is the observed probability of that transition?",
+    "answer": "Eight tenths",
+    "other": "Two tenths",
+    "reason": "Eight of the ten opportunities lead to “pi”. The other two belong to alternative continuations."
+  },
+  "terms": [
+    {
+      "id": "6.4.3",
+      "term": "Transitional probability",
+      "definition": "The probability of one element occurring next given a particular preceding element."
+    },
+    {
+      "id": "6.4.4",
+      "term": "Statistical learning",
+      "definition": "Learning regularities in the distribution or sequence of events through exposure."
+    }
+  ]
+}

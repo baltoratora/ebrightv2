@@ -1,5 +1,6 @@
 import { books } from "./books";
 import { features } from "./sections";
+import { activities as languageActivities, languageTerms } from "./language";
 import { politicsTerms } from "./politics";
 import { geographyTerms } from "./geopolitics";
 import { maps } from "./history";
@@ -208,6 +209,7 @@ export const glossary = [
   ...historyTerms,
   ...geographyTerms,
   ...politicsTerms,
+  ...languageTerms,
 ].sort((a, b) => a.term.localeCompare(b.term, "en"));
 
 export const shortForms = [
@@ -221,6 +223,7 @@ export const shortForms = [
   ["DOSM", "Department of Statistics Malaysia", "2.20.4"],
   ["DNA", "Deoxyribonucleic acid", "7.1"],
   ["EEZ", "Exclusive economic zone", "4.14.2"],
+  ["ESL", "English as a second language", "6.10.4"],
   ["FPTP", "First past the post", "5.6.2"],
   ["G77", "Group of 77", "4.19.4"],
   ["GDP", "Gross domestic product", "2.7"],
@@ -235,6 +238,7 @@ export const shortForms = [
   ["MRI", "Magnetic resonance imaging", "1.2.4"],
   ["kWh", "Kilowatt-hour", "1.15.5"],
   ["ML", "Machine learning", "8.5"],
+  ["IPA", "International Phonetic Alphabet", "6.1.3"],
   ["MMP", "Mixed-member proportional representation", "5.11.4"],
   ["NATO", "North Atlantic Treaty Organization", "4.8"],
   ["NBER", "National Bureau of Economic Research", "2.8.4"],
@@ -290,6 +294,11 @@ export const trails = [
     title: "Follow the school budget",
     ids: ["5.12.5", "5.3.5", "5.9.5", "5.22.5"],
   },
+  {
+    title: "What a listener fills in",
+    ids: ["6.8.5", "6.9.5", "6.10.5", "6.2.5"],
+  },
+  { title: "A second reading", ids: ["6.3.5", "6.5.5", "6.7.5", "6.13.5"] },
   { title: "Who gets heard?", ids: ["6.9", "6.12", "1.7", "5.11"] },
   { title: "Reading the climate record", ids: ["7.10", "9.6", "9.9", "8.9"] },
 ];
@@ -331,6 +340,8 @@ export function searchLibrary(query: string) {
     })),
     ...topics.map((t) => ({ id: t.id, title: t.title, detail: t.term })),
     ...sections.map((section) => {
+      const lab = languageActivities.get(section.id);
+      if (lab) return { ...section, detail: section.detail + " · " + lab.kind };
       const map = maps.get(section.id);
       return map
         ? {
@@ -366,6 +377,7 @@ export function searchLibrary(query: string) {
       ...historyTerms,
       ...geographyTerms,
       ...politicsTerms,
+      ...languageTerms,
     ].map((s) => ({
       id: s.id,
       title: s.term,

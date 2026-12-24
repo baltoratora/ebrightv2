@@ -1,0 +1,116 @@
+{
+  "id": "6.13",
+  "parts": [
+    {
+      "id": "6.13.2",
+      "title": "Why stop the line here?",
+      "related": "6.3",
+      "prompt": "What does the eye know at a line ending that the ear might miss?",
+      "body": [
+        "Write “She left the room still warm” on one line. Now break it after “still”. The word can briefly suggest a room so quiet that nothing moves. The arrival of “warm” invites a different grouping. An extra moment at the edge gives one word two chances to matter.",
+        "A poetic line offers a unit of attention alongside the sentence. Sometimes punctuation reinforces the edge. Sometimes the grammar carries you straight across it. Try reading once for the sentence and once for the line. Listen for what changes."
+      ]
+    },
+    {
+      "id": "6.13.3",
+      "title": "The rhythm of free verse",
+      "related": "6.5",
+      "prompt": "What could hold a poem together if it has no regular rhyme scheme?",
+      "body": [
+        "A speaker keeps beginning sentences with “I remember”. The phrase returns at different distances as details grow longer. After four returns the speaker begins “I forget”. The smallest departure can be audible because repetition has made a promise to the ear.",
+        "Free verse leaves poets room to build local patterns of stress, length, repetition and silence. Mark the words that carry the strongest beats. Look for a line that takes noticeably longer to say. Its extra time may let an image linger or make a list feel exhausting."
+      ]
+    },
+    {
+      "id": "6.13.4",
+      "title": "Ezra Pound on the Metro",
+      "related": "6.7",
+      "prompt": "What connection does Ezra Pound leave for the reader to make?",
+      "body": [
+        "Ezra Pound’s In a Station of the Metro appeared in Poetry in April 1913. Its title supplies a setting. Across two short lines, faces in an urban crowd are set beside an image of petals against a dark, wet branch. The reader has to supply the relationship between the images.",
+        "Try naming the resemblance. Is it a contrast between pale and dark surfaces, a way separate faces emerge from a mass or the short time an arrangement lasts? Each answer directs attention to different details. A compact image can sustain several precise readings."
+      ]
+    },
+    {
+      "id": "6.13.5",
+      "title": "Move the break",
+      "related": "6.8",
+      "prompt": "What do you expect to happen in the instant before the second line appears?",
+      "body": [
+        "This short poem was written for the exercise. It uses eight ordinary words and one line break. Move the break without changing any words. Read the first line on its own for a moment, then take in the second.",
+        "Try a break after “star” and another after “fall”. Which version gives you more time to picture a real night sky? Which version makes the cup arrive as a surprise? On a small screen an indented continuation belongs to the same poetic line."
+      ]
+    },
+    {
+      "id": "6.13.6",
+      "title": "A pause inside the line",
+      "related": "6.1",
+      "prompt": "What would happen if you read straight through every line ending?",
+      "body": [
+        "A caesura is a marked pause within a line. In “The kettle clicks. Nobody moves.” the full stop makes a silence between two short events. Say it again with a longer wait. An ordinary kitchen can start to feel uneasy.",
+        "Punctuation, syntax and breath all contribute to pace. The length of the pause is a performance choice. A poem can hurry over a line ending and come to a complete stop in the middle of the next line."
+      ]
+    },
+    {
+      "id": "6.13.7",
+      "title": "An image earns its place",
+      "related": "1.20",
+      "prompt": "How much of a childhood kitchen could you suggest with a single object?",
+      "body": [
+        "Compare “I missed the old kitchen” with “The table still rocked on a folded receipt.” The first names a feeling. The second supplies a surface, a movement and a small improvised repair. A reader may infer affection, irritation or poverty depending on what surrounds it.",
+        "Imagism was one influential movement in early twentieth-century poetry. Its emphasis on economy and precision offers a useful revision exercise. Choose one concrete detail and remove an explanation. Read again to see whether the detail carries enough weight."
+      ]
+    },
+    {
+      "id": "6.13.8",
+      "title": "Keep two drafts",
+      "related": "6.6",
+      "prompt": "Which word would you give the last position in your own two-line poem?",
+      "body": [
+        "Write a sentence about something reflected in a window after dark. In the first draft break the line where the grammar feels complete. In the second stop just before the word that identifies the reflection. Keep the words identical so the layout does the work.",
+        "Read each version to someone without showing the page. Then show both arrangements. If the listener’s preference changes, ask what became visible. A line can shape how the eye discovers a relationship even when the two readings sound almost identical."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "6.13.5",
+    "kind": "Line break workshop",
+    "question": "Where should the first line end?",
+    "choices": [
+      {
+        "label": "After star",
+        "sample": "I watched a star\nfall into my tea",
+        "result": "The first line gives you a complete act of watching. The second sets the star in motion and changes the scale."
+      },
+      {
+        "label": "After fall",
+        "sample": "I watched a star fall\ninto my tea",
+        "result": "A familiar sight seems complete at the end of the first line. The next three words bring the sky within reach."
+      },
+      {
+        "label": "After my",
+        "sample": "I watched a star fall into my\ntea",
+        "result": "The possessive leaves the line unfinished. A single ordinary word has to complete the sentence and reveal the vessel’s contents."
+      }
+    ]
+  },
+  "check": {
+    "id": "6.13.8",
+    "question": "Which revision isolates the effect of a line break?",
+    "answer": "Move the break while keeping words and punctuation fixed",
+    "other": "Change the final image and add a rhyme at the same time",
+    "reason": "Holding the words constant lets you compare the expectations created by two different line endings."
+  },
+  "terms": [
+    {
+      "id": "6.13.3",
+      "term": "Free verse",
+      "definition": "Verse that develops its rhythms without following a fixed metrical scheme throughout."
+    },
+    {
+      "id": "6.13.6",
+      "term": "Caesura",
+      "definition": "A distinct pause within a line of verse, often shaped by punctuation or syntax."
+    }
+  ]
+}
