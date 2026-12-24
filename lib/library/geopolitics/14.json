@@ -1,0 +1,108 @@
+{
+  "id": "4.14",
+  "parts": [
+    {
+      "id": "4.14.2",
+      "title": "One sea, several kinds of rights",
+      "related": "4.9",
+      "prompt": "What is missing when a map colours the sea and land the same shade?",
+      "body": [
+        "A coastal state can exercise different rights at different distances from shore. Under the UN Convention on the Law of the Sea, the territorial sea may extend up to twelve nautical miles from the relevant baselines. Sovereignty there is subject to international rules, including innocent passage for ships.",
+        "In an exclusive economic zone, which may extend up to 200 nautical miles from those baselines, the coastal state has specified rights over resources and certain other matters. Other states retain navigation freedoms. Where neighbouring entitlements overlap, the distances alone cannot draw a final boundary."
+      ]
+    },
+    {
+      "id": "4.14.3",
+      "title": "The line from which distance begins",
+      "related": "4.21",
+      "prompt": "How could two maps disagree even if both use twelve nautical miles?",
+      "body": [
+        "Measuring from a beach at high tide and measuring from a low-water line give different answers. The normal baseline under the convention follows the low-water line as marked on officially recognised charts. Special rules apply in circumstances such as certain deeply indented coasts and archipelagos.",
+        "A nautical mile equals 1,852 metres. Accurate arithmetic helps only after you know which line is legally relevant. A circular buffer drawn around a point on a tourist map is a poor substitute for the appropriate charts and agreements."
+      ]
+    },
+    {
+      "id": "4.14.4",
+      "title": "Through the Strait of Malacca",
+      "related": "3.14",
+      "prompt": "Which part of a voyage could be routine for a ship and economically vital to a port?",
+      "body": [
+        "Look west from Peninsular Malaysia across the Strait of Malacca towards Sumatra. For many ships travelling between the Indian Ocean and East Asia, this passage and the Singapore Strait provide a shorter connection than routes farther south.",
+        "A passing ship can contribute to regional traffic counts without buying anything at a local port. A vessel calling to transfer containers creates demand for cranes, storage and onward services. To understand a port economy, separate the number of vessels passing through a strait from the number that stop."
+      ]
+    },
+    {
+      "id": "4.14.5",
+      "title": "Malacca and Lombok on the map",
+      "related": "4.16",
+      "prompt": "What would you need to know before calling one passage a better choice?",
+      "body": [
+        "Switch between the Malacca–Singapore passage and the Lombok Strait. The highlighted segments show where each connects neighbouring seas. They cover different stretches of water, so their drawn lengths cannot tell you the distance of a complete voyage.",
+        "To compare two real services, use the same departure port and destination, then ask which vessels can carry the cargo and where they can transfer it. A line on the map omits waiting time, schedules and port calls."
+      ]
+    },
+    {
+      "id": "4.14.6",
+      "title": "Passage through a strait",
+      "related": "4.2",
+      "prompt": "Why might a foreign ship have passage rights close to a coast?",
+      "body": [
+        "Part III of the sea convention sets out a regime of transit passage for certain straits used for international navigation. The geographical connections matter, and the text provides exceptions. Different passages can be governed by different provisions.",
+        "The central problem is how to accommodate movement between seas while recognising the rights and responsibilities of bordering states. A coastal government may care about pollution and navigational safety. A trading partner may depend on continuous access. The legal framework addresses both interests through defined rights and duties."
+      ]
+    },
+    {
+      "id": "4.14.7",
+      "title": "A container changes ships",
+      "related": "4.6",
+      "prompt": "How could an extra stop get a shipment to its destination sooner?",
+      "body": [
+        "A container is ready on Tuesday. A direct weekly service departs next Monday and takes four days. A feeder vessel leaves Wednesday, reaches a transfer port Thursday and connects with a two-day sailing on Friday. Assume both schedules hold.",
+        "The transfer delivers on Sunday, several days before the direct service. Miss the Friday connection and the calculation changes. The relevant measure is the elapsed time from the cargo becoming ready to delivery, including the risk of delay at each transfer."
+      ]
+    },
+    {
+      "id": "4.14.8",
+      "title": "Read a port statistic",
+      "related": "8.9",
+      "prompt": "Why might container movements grow faster than local imports?",
+      "body": [
+        "A container arrives at a hub, is unloaded and later loaded onto another ship. The port may record both handling movements in its throughput. The cargo never enters a local shop. Increasing transfers can raise throughput without a comparable increase in local consumption.",
+        "Before comparing ports, check whether the unit counts vessels, containers, standardised container capacity or cargo weight. Ask how empty containers and transfers are treated. A number can be entirely accurate and still be the wrong measure for your question."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.14.5",
+    "question": "Which passage would you like to trace?",
+    "choices": [
+      {
+        "label": "Malacca and Singapore",
+        "result": "The highlighted stretch runs between Sumatra and the Malay Peninsula, past Singapore towards the South China Sea. A transfer at a nearby hub adds a timetable to the voyage."
+      },
+      {
+        "label": "Lombok Strait",
+        "result": "The highlighted stretch passes between Bali and Lombok towards the seas north of the islands. A deeper passage can suit some large vessels, with different onward distances and connections."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.14.8",
+    "question": "A coastal state has rights to resources in an exclusive economic zone. What follows for other states’ ships?",
+    "answer": "Navigation freedoms remain subject to the applicable rules",
+    "other": "All foreign navigation becomes equivalent to entering a domestic harbour",
+    "reason": "An exclusive economic zone distributes specific resource rights and jurisdiction while preserving navigation freedoms for other states."
+  },
+  "terms": [
+    {
+      "id": "4.14.2",
+      "term": "Exclusive economic zone",
+      "definition": "A maritime zone beyond the territorial sea where the coastal state has defined resource rights and jurisdiction."
+    },
+    {
+      "id": "4.14.6",
+      "term": "Transit passage",
+      "definition": "A regime under the law of the sea for continuous and expeditious transit through certain international straits."
+    }
+  ]
+}

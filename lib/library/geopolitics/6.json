@@ -1,0 +1,108 @@
+{
+  "id": "4.6",
+  "parts": [
+    {
+      "id": "4.6.2",
+      "title": "The cost of an hour",
+      "related": "2.4",
+      "prompt": "Which product costs less in terms of what a worker gives up?",
+      "body": [
+        "In one hour a workshop in Bay can make six cups or three bowls. A workshop in Hill can make four cups or one bowl. Bay produces more of either item in the same time. That tells us about absolute advantage.",
+        "Now price one bowl in cups. Bay gives up two cups to make it. Hill gives up four. Bay has the lower opportunity cost for bowls. For a cup, Hill gives up a quarter of a bowl and Bay gives up half. A second comparison reveals a different strength."
+      ]
+    },
+    {
+      "id": "4.6.3",
+      "title": "A price both sides might accept",
+      "related": "2.2",
+      "prompt": "At which exchange rate would Hill stop gaining from trade?",
+      "body": [
+        "Let Bay supply one bowl to Hill for three cups. Making the bowl cost Bay the opportunity to produce two cups, so receiving three improves its options. Hill receives a bowl in return for three cups when producing one locally would have cost four.",
+        "There is room to bargain at rates between two and four cups per bowl. Travel, breakage and administration can consume that margin. When those costs are high, a theoretically beneficial exchange may never appear in a customs record."
+      ]
+    },
+    {
+      "id": "4.6.4",
+      "title": "Bali and the cost of paperwork",
+      "related": "5.16",
+      "prompt": "How can customs reform benefit traders even when tariff rates stay fixed?",
+      "body": [
+        "At the 2013 Bali Ministerial Conference, WTO members concluded negotiations on the Trade Facilitation Agreement. It entered into force in 2017. Its provisions address the movement, release and clearance of goods, including the possibility of processing paperwork before goods arrive.",
+        "Consider a firm shipping fresh flowers. If its documents can be examined while a vessel is still sailing, less of the product’s useful life may be spent waiting at the port. That change can affect which destinations are commercially reachable."
+      ]
+    },
+    {
+      "id": "4.6.5",
+      "title": "A box of fragile bowls",
+      "related": "2.21",
+      "prompt": "How much could the parties spend on transport before the gains disappear?",
+      "body": [
+        "Return to Bay and Hill. Bay receives three cups for a bowl and pays all the costs of delivery. Both workshops value freight and packing in units of cups. Hill still gives up three cups in either scenario.",
+        "Try changing the delivery cost. Keep the original opportunity cost of two cups in view. The relevant comparison for Bay is the value left after delivery against what it could have produced with the same working time."
+      ]
+    },
+    {
+      "id": "4.6.6",
+      "title": "The people behind a national gain",
+      "related": "2.17",
+      "prompt": "Which workers could face a long transition after a change in import prices?",
+      "body": [
+        "A lower price for imported bowls leaves households more money for other goods. Hill’s local bowl producers may receive fewer orders. A worker with years of experience glazing pottery cannot necessarily move into cup production tomorrow, even if the regional economy eventually grows.",
+        "Training, relocation and access to credit affect who can take up new opportunities. A study of the impact should follow both prices paid by consumers and earnings in affected towns. National totals can hide long periods of adjustment for particular households."
+      ]
+    },
+    {
+      "id": "4.6.7",
+      "title": "What does an export contain?",
+      "related": "4.23",
+      "prompt": "How could a factory’s export sales rise while local production barely changes?",
+      "body": [
+        "A factory imports components worth RM80 and exports an assembled device for RM110. Assume the components are its only intermediate purchases. The factory contributes RM30 of value added, covering wages, capital costs and operating surplus.",
+        "The customs declaration records a shipment worth RM110. If several firms in different countries process the same product, gross trade figures count its value again at each border. A value-added account asks how much each production stage contributed. These measures answer different questions about the same device."
+      ]
+    },
+    {
+      "id": "4.6.8",
+      "title": "Read a claim about self-sufficiency",
+      "related": "4.10",
+      "prompt": "Which cost would you be willing to bear for a more reliable supply?",
+      "body": [
+        "A hospital buys an inexpensive imported item. A second supplier nearby charges more but can deliver on short notice. An administrator compares only unit prices. A clinician asks what happens if the normal shipment misses a week.",
+        "Extend the calculation to include the frequency of delays, the cost of holding stock and the consequences of an interruption. Keeping some local capacity may be valuable even when most routine orders go abroad. The practical question is how much reliability each extra ringgit buys."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.6.5",
+    "question": "What does Bay pay to deliver one bowl?",
+    "choices": [
+      {
+        "label": "Half a cup",
+        "result": "Bay keeps the equivalent of 2.5 cups after delivery. Against the two cups it could have made at home, it gains half a cup."
+      },
+      {
+        "label": "One and a half cups",
+        "result": "Bay keeps 1.5 cups after delivery, less than the two it could have made. Hill still benefits at the quoted price, but Bay has a reason to renegotiate."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.6.8",
+    "question": "A workshop gives up three lamps to make one table. Its neighbour gives up five. Which comparison supports specialisation in tables?",
+    "answer": "The first workshop sacrifices fewer lamps per table",
+    "other": "The first workshop employs more workers",
+    "reason": "Comparative advantage depends on the alternative production sacrificed per unit. A headcount cannot establish that trade-off."
+  },
+  "terms": [
+    {
+      "id": "4.6.2",
+      "term": "Absolute advantage",
+      "definition": "The ability to produce more output using the same quantity of inputs."
+    },
+    {
+      "id": "4.6.7",
+      "term": "Gross exports",
+      "definition": "The total value of goods and services exported, including the value of imported inputs incorporated in them."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "4.17",
+  "parts": [
+    {
+      "id": "4.17.2",
+      "title": "A decision that leaves no event",
+      "related": "1.16",
+      "prompt": "How could you recognise a decision someone chose against?",
+      "body": [
+        "A cabinet considers several responses to a crisis and chooses negotiation. One official recalls fear of catastrophic consequences. Another remembers that a workable compromise had just arrived. Both memories could describe the same meeting.",
+        "Deterrence is an attempt to discourage a contemplated action by influencing expectations about its consequences. In nuclear politics, the possibility of extraordinary human suffering gives those expectations particular weight. Explaining restraint requires investigating what people considered, what they expected and which alternatives they saw at the time."
+      ]
+    },
+    {
+      "id": "4.17.3",
+      "title": "Promises, perceptions and mistakes",
+      "related": "4.24",
+      "prompt": "Why might two leaders hear different meanings in the same public statement?",
+      "body": [
+        "A statement intended to reassure citizens at home may be read abroad as a warning. A listener who doubts the speaker’s control over events may fear an accident even while believing that neither government wants war.",
+        "Theories of deterrence often assume that decision-makers can recognise a message and weigh the consequences. In practice, information arrives unevenly through officials, translators and institutions. Fatigue and fear can affect judgement. An account that assumes perfect understanding on both sides needs evidence that such understanding existed."
+      ]
+    },
+    {
+      "id": "4.17.4",
+      "title": "The Cuban Missile Crisis of 1962",
+      "related": "4.5",
+      "prompt": "What did each side know when it made its decisions?",
+      "body": [
+        "The Cuban Missile Crisis brought the United States and Soviet Union into a dangerous confrontation over Soviet nuclear missiles in Cuba. Cuba’s own security concerns and experience of US hostility formed part of the context. A history told only through the two superpowers leaves out people living closest to the crisis.",
+        "The settlement included Soviet removal of the missiles and a US assurance against invasion of Cuba. A private understanding also concerned the later removal of US Jupiter missiles from Turkey. Public statements captured only part of the diplomacy. Reconstructing the sequence requires attention to private exchanges as well."
+      ]
+    },
+    {
+      "id": "4.17.5",
+      "title": "An archive of restraint",
+      "related": "3.10",
+      "prompt": "What question would each document be able to answer?",
+      "body": [
+        "Consider a fictional archive from a crisis that ended peacefully. A cabinet diary records fear of escalation. A mediator’s notes describe a compromise. A later speech credits firm leadership. The documents reflect different moments and audiences.",
+        "Open each record and evaluate its evidential value. Treat the exercise as a historian’s task. The issue is how to explain the decisions that were taken, including the parts of the record still missing."
+      ]
+    },
+    {
+      "id": "4.17.6",
+      "title": "The human scale of risk",
+      "related": "5.10",
+      "prompt": "Whose welfare disappears from a discussion restricted to government survival?",
+      "body": [
+        "Strategic language often describes cities, populations and economic activity in aggregate terms. A humanitarian assessment asks how families would receive medical care, what happens when infrastructure fails and whether institutions can protect displaced people over time.",
+        "A probability estimate and the gravity of an outcome answer different moral questions. Even people who agree about the likelihood of a crisis can disagree profoundly about acceptable risk. An honest comparison makes space for people who live with the consequences yet have little say in the decisions."
+      ]
+    },
+    {
+      "id": "4.17.7",
+      "title": "An agreement about the longer term",
+      "related": "4.21",
+      "prompt": "What commitments would you look for beyond preventing more states from acquiring weapons?",
+      "body": [
+        "The Treaty on the Non-Proliferation of Nuclear Weapons combines commitments concerning non-proliferation, peaceful uses of nuclear energy and disarmament. Its provisions distinguish between categories of states and set out different obligations.",
+        "Article VI commits parties to pursue negotiations in good faith on measures concerning the nuclear arms race and nuclear disarmament, as well as a treaty on general and complete disarmament under international control. Debate over progress illustrates the difference between agreement on an obligation and agreement about how to assess performance."
+      ]
+    },
+    {
+      "id": "4.17.8",
+      "title": "Learn from a crisis that ended",
+      "related": "1.6",
+      "prompt": "How could knowing the ending distort a judgement about an earlier decision?",
+      "body": [
+        "After a peaceful resolution, a participant may remember their confidence more clearly than their confusion. A historian who knows the ending may read each earlier message as a step towards the eventual deal.",
+        "Stop the chronology the day before agreement. List the outcomes still considered possible and the information unavailable to each participant. Then reopen the final documents. This exercise helps distinguish a decision that looked reasonable at the time from one that looks fortunate in retrospect."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.17.5",
+    "question": "Which fictional document will you read?",
+    "choices": [
+      {
+        "label": "Cabinet diary",
+        "result": "A private entry records anxiety before the decision. It supports a role for fear, while leaving open whether others agreed or changed their votes."
+      },
+      {
+        "label": "Mediator’s notes",
+        "result": "A new compromise arrived shortly before agreement. Check when decision-makers received it and whether they considered its terms acceptable."
+      },
+      {
+        "label": "Anniversary speech",
+        "result": "A leader publicly claims credit twenty years later. The speech reveals how the crisis was remembered, with weaker evidence about the order of private decisions."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.17.8",
+    "question": "A crisis ends without war. Which additional evidence would best support a deterrence explanation?",
+    "answer": "Records showing a contemplated action was abandoned because of anticipated consequences",
+    "other": "A newspaper printed after the crisis observing that fighting never began",
+    "reason": "Restraint has several possible explanations. Evidence about earlier intentions and the reasons they changed helps distinguish them."
+  },
+  "terms": [
+    {
+      "id": "4.17.3",
+      "term": "Misperception",
+      "definition": "A mistaken interpretation of another actor’s intentions, circumstances or signals."
+    },
+    {
+      "id": "4.17.7",
+      "term": "Non-proliferation",
+      "definition": "Efforts and commitments aimed at preventing the further spread of nuclear weapons."
+    }
+  ]
+}

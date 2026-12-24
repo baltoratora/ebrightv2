@@ -1,3 +1,5 @@
+import { bibliography as geopoliticsSources } from "@/lib/library/geopolitics";
+import { GeopoliticsIndex } from "./Geopolitics";
 import * as history from "@/lib/library/history";
 import * as economics from "@/lib/library/economics";
 import * as psychology from "@/lib/library/psychology";
@@ -18,9 +20,11 @@ const bibliography = new Map([
   ...psychology.bibliography,
   ...economics.bibliography,
   ...history.bibliography,
+  ...geopoliticsSources,
 ]);
 
 export function ResearchTimeline({ volume }: { volume: string }) {
+  if (volume === "4.0") return <GeopoliticsIndex />;
   const timeline = volumes.get(volume);
   if (!timeline) return null;
   return (

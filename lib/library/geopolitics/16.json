@@ -1,0 +1,108 @@
+{
+  "id": "4.16",
+  "parts": [
+    {
+      "id": "4.16.2",
+      "title": "When a narrow place matters widely",
+      "related": "4.14",
+      "prompt": "Which narrow passage would matter little if it closed for a week?",
+      "body": [
+        "A small ferry channel may be indispensable to an island while carrying almost none of the world’s trade. A much wider seaway might concentrate a large share of international shipments. The significance of a chokepoint depends on the journeys that rely on it.",
+        "Start with traffic, then investigate alternatives. How much of the traffic could move elsewhere, at what cost and with how much spare capacity? A heavily used passage with a close substitute may create less exposure than a quieter crossing serving an isolated community."
+      ]
+    },
+    {
+      "id": "4.16.3",
+      "title": "A longer journey needs more ships",
+      "related": "2.7",
+      "prompt": "How does time at sea change the capacity of an unchanged fleet?",
+      "body": [
+        "Imagine a service that dispatches a ship every seven days. Each vessel takes twenty-eight days to complete its full round trip. Four vessels can maintain the schedule if every arrival and turnaround happens on time.",
+        "Now the round trip takes forty-two days. Six vessels are required for the same weekly service. With only four, average departures stretch to once every ten and a half days. The fleet has lost no ships, yet the frequency it can offer has fallen. This is how a local delay can affect customers elsewhere."
+      ]
+    },
+    {
+      "id": "4.16.4",
+      "title": "The Red Sea diversions",
+      "related": "4.23",
+      "prompt": "Why would a change near Suez affect a booking between other ports?",
+      "body": [
+        "During disruptions to Red Sea shipping from late 2023, many operators redirected voyages around the Cape of Good Hope. UN Trade and Development documented the effects of longer voyages on shipping capacity and costs in its 2024 review.",
+        "Look beyond the ship making the detour. A container arriving late at a warehouse may be unavailable for its next load. A carrier may move a vessel from another service to restore a weekly departure. These adjustments help explain why a disruption can spread beyond the cargo that usually passes through the canal."
+      ]
+    },
+    {
+      "id": "4.16.5",
+      "title": "Suez or the Cape?",
+      "related": "9.13",
+      "prompt": "Which coasts and seas appear on one route but disappear on the other?",
+      "body": [
+        "Trace an illustrative link between the Arabian Sea and approaches to western Europe. The Suez route enters the Red Sea and crosses the Mediterranean. The alternative passes south of Africa before turning north through the Atlantic.",
+        "Use the map to see which parts of the journey change together. Its simplified curves illustrate geography. Actual voyage times depend on the ports, speed, weather, congestion and operating decisions. The fleet example uses invented times to isolate the effect of a longer journey."
+      ]
+    },
+    {
+      "id": "4.16.6",
+      "title": "Whose freight bill changes first?",
+      "related": "2.5",
+      "prompt": "How might a shipper with a long contract experience the same disruption differently?",
+      "body": [
+        "A retailer buys space on a vessel for a single shipment at the prevailing rate. A competitor negotiated an annual contract months earlier. When capacity tightens, the first retailer sees new quotes immediately. The second checks whether the contract allows surcharges and guarantees space.",
+        "Consumers may notice little until existing stocks sell out. A price rise next week, a delayed delivery next month and a higher annual contract can all reflect the same event at different points in the supply chain."
+      ]
+    },
+    {
+      "id": "4.16.7",
+      "title": "Look for a second queue",
+      "related": "4.1",
+      "prompt": "Where would you expect a queue after several late ships arrive together?",
+      "body": [
+        "A port normally handles two large arrivals a day. After a disruption, five reach the anchorage in one morning. Even if all the ships made up time at sea, the port still has a limited number of berths and crews.",
+        "Queues can move inland to rail yards and warehouses. Measuring only the time spent sailing may overstate the recovery. A complete assessment follows cargo until it is available for use and empty equipment is ready to move again."
+      ]
+    },
+    {
+      "id": "4.16.8",
+      "title": "Read a percentage of world trade",
+      "related": "8.9",
+      "prompt": "What denominator would you need to check a claim about an oil route?",
+      "body": [
+        "A headline says a passage carries a fifth of global traffic. Ask whether traffic means oil by volume, container capacity, the value of goods or the number of vessels. Each measure can put a different route at the top.",
+        "Then check whether the figure covers a typical year or a period of diversion. A fall in canal traffic could signal a switch to another route even if customers still receive much the same volume. Combine passage counts with arrivals at destination ports."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.16.5",
+    "question": "Which connection should the map show?",
+    "choices": [
+      {
+        "label": "Via Suez",
+        "result": "From the Arabian Sea the line enters the Gulf of Aden, the Red Sea and the Suez Canal, then crosses the Mediterranean and passes Gibraltar."
+      },
+      {
+        "label": "Via the Cape",
+        "result": "The line rounds southern Africa and follows the Atlantic side of the continent. It avoids both the southern entrance to the Red Sea and Suez, with a longer ocean journey."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.16.8",
+    "question": "A round trip takes 35 days and one ship must depart every week. How many ships are needed with perfect scheduling?",
+    "answer": "Five",
+    "other": "Seven",
+    "reason": "Each vessel returns after five weekly departure slots. Five vessels cover the cycle if there is no additional downtime."
+  },
+  "terms": [
+    {
+      "id": "4.16.6",
+      "term": "Spot freight rate",
+      "definition": "A price quoted for moving a particular shipment at or near the time of booking."
+    },
+    {
+      "id": "4.16.7",
+      "term": "Berth",
+      "definition": "A designated place alongside a quay or other port structure where a vessel can load or unload."
+    }
+  ]
+}

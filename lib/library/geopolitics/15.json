@@ -1,0 +1,108 @@
+{
+  "id": "4.15",
+  "parts": [
+    {
+      "id": "4.15.2",
+      "title": "Read the ancient argument first",
+      "related": "3.2",
+      "prompt": "Why would a historian distinguish a public complaint from a deeper cause?",
+      "body": [
+        "In the opening book of his history of the Peloponnesian War, Thucydides distinguishes the grievances voiced by the parties from a deeper explanation he finds more compelling. Athens had grown stronger. That growth alarmed Sparta. He gives the resulting fear a central place in his explanation of war.",
+        "This is a claim about how to understand particular decisions in the ancient Greek world. Turning it into a general expectation about rising powers requires another step. We have to identify the mechanism and decide where else its conditions apply."
+      ]
+    },
+    {
+      "id": "4.15.3",
+      "title": "From growth to fear",
+      "related": "4.24",
+      "prompt": "What evidence would show that a rival actually felt threatened?",
+      "body": [
+        "A state gains a larger share of regional trade. Its neighbour welcomes the new market. Later the neighbour learns that access may be restricted and starts seeking alternatives. The same growth figures now seem politically significant.",
+        "To trace a proposed trap, look for changes in expectations between the rise in capabilities and the confrontation. Diaries, cabinet minutes and diplomatic messages may reveal how leaders interpreted events. A chart of economic growth beside a date of war leaves that middle step unexplained."
+      ]
+    },
+    {
+      "id": "4.15.4",
+      "title": "Venezuela and British Guiana in 1895",
+      "related": "4.9",
+      "prompt": "Whose interests disappear if we describe a dispute as a contest between two great powers?",
+      "body": [
+        "During the 1890s Venezuela and Britain disputed the boundary between Venezuela and British Guiana. The United States pressed for arbitration. The dispute strained relations between Washington and London in 1895, yet the two powers avoided war and the boundary went to arbitration.",
+        "This episode is useful precisely because the questions differ by viewpoint. An analyst of Anglo-American relations asks why the governments accepted a diplomatic process. A Venezuelan account might concentrate on representation and the terms of settlement. A peaceful outcome between two powers says little by itself about fairness to a third."
+      ]
+    },
+    {
+      "id": "4.15.5",
+      "title": "Build a comparison set",
+      "related": "1.6",
+      "prompt": "What is the risk of choosing cases by the outcome you want to explain?",
+      "body": [
+        "The Harvard Belfer Center’s case file associated with Graham Allison classifies sixteen historical encounters between rising and ruling powers, twelve of which ended in war in its coding. The selection and classification of cases are part of the argument.",
+        "Try two ways to build a different, imaginary archive. Pay attention to which peaceful episodes could enter each set. A fraction from a selected historical collection cannot be read directly as the probability of war between two present-day governments."
+      ]
+    },
+    {
+      "id": "4.15.6",
+      "title": "What counts as a rise?",
+      "related": "4.12",
+      "prompt": "How could the starting year change which state appears to be gaining?",
+      "body": [
+        "One researcher uses total output, another industrial production and another the ability to shape regional agreements. They may identify different dates for a transition. A recovery from a deep recession might appear dramatic over five years and unremarkable over thirty.",
+        "Specify the measure, the time window and the threshold for inclusion before examining the outcomes. Then repeat with a plausible alternative. If the pattern depends on a single cut-off, readers should know how fragile the conclusion is."
+      ]
+    },
+    {
+      "id": "4.15.7",
+      "title": "An analogy can change behaviour",
+      "related": "1.10",
+      "prompt": "Could a warning about conflict help bring it about?",
+      "body": [
+        "Officials who expect rivalry to end in war may read an ambiguous decision as confirmation. Their own precautionary response can make the other government more suspicious. An account of the future has become one influence on decisions in the present.",
+        "A warning can also prompt leaders to seek communication and clarify commitments. When studying an analogy used in a speech, ask what action the speaker wanted others to support. Historical comparisons can be political interventions as well as attempts at explanation."
+      ]
+    },
+    {
+      "id": "4.15.8",
+      "title": "Find the point of choice",
+      "related": "4.5",
+      "prompt": "Which decision in a crisis might have been made differently?",
+      "body": [
+        "Draw three columns for circumstances, interpretations and decisions. In the first place the long-term change in capabilities. In the second write what officials believed that change meant. In the third list the options they considered at a particular meeting.",
+        "A strong account can explain why some choices looked dangerous without claiming that only one remained possible. Seek evidence of an option rejected at the time and the reasons given for rejecting it. That evidence often tells you where the analogy stops helping."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.15.5",
+    "question": "How will you select your imaginary cases?",
+    "choices": [
+      {
+        "label": "Start with famous wars",
+        "result": "The archive is rich in evidence about conflict. Peaceful transitions cannot enter, so it cannot tell you how often a rise ended peacefully."
+      },
+      {
+        "label": "Start with a defined change in power",
+        "result": "An agreed threshold allows both peaceful and violent outcomes. Results may still depend on your measure, the time window and which historical records survived."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.15.8",
+    "question": "Why is twelve out of sixteen in a historical case file insufficient to forecast a new rivalry?",
+    "answer": "Selection rules and context affect how comparable the cases are",
+    "other": "A historical sample always gives an exact probability if its arithmetic is correct",
+    "reason": "Counting outcomes accurately does not establish that the selected episodes represent every possible transition or match a new case."
+  },
+  "terms": [
+    {
+      "id": "4.15.2",
+      "term": "Historical mechanism",
+      "definition": "A proposed sequence of events and decisions connecting an earlier condition to a later outcome."
+    },
+    {
+      "id": "4.15.4",
+      "term": "Arbitration",
+      "definition": "Settlement of a dispute by an agreed third party or tribunal empowered to give a decision under defined rules."
+    }
+  ]
+}

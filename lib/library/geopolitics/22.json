@@ -1,0 +1,112 @@
+{
+  "id": "4.22",
+  "parts": [
+    {
+      "id": "4.22.2",
+      "title": "A border and a need for safety",
+      "related": "5.10",
+      "prompt": "Why might two families with similar needs encounter different institutions?",
+      "body": [
+        "One family flees violence and stays with relatives elsewhere in the same country. Another reaches a neighbouring state and seeks protection. Both need a safe place to sleep, news of family members and a way for children to continue school.",
+        "The first family may be described as internally displaced. The second has crossed an international border. If its request for international protection awaits a decision, the term asylum-seeker may apply. Understanding the available protections also requires attention to the reasons for flight and the risks of return."
+      ]
+    },
+    {
+      "id": "4.22.3",
+      "title": "What the Convention asks",
+      "related": "4.21",
+      "prompt": "Which part of a person’s experience could be missed by recording only their route?",
+      "body": [
+        "The 1951 Refugee Convention and its 1967 Protocol provide a central international framework. The Convention definition concerns people outside their country with a well-founded fear of persecution linked to race, religion, nationality, membership of a particular social group or political opinion, and who lack or cannot seek that country’s protection in the relevant circumstances.",
+        "There are provisions for stateless people, and some regional instruments use broader definitions. People may also need other forms of protection. A short account of a journey cannot determine an individual claim. The circumstances and applicable legal framework matter."
+      ]
+    },
+    {
+      "id": "4.22.4",
+      "title": "Rohingya displacement to Bangladesh",
+      "related": "4.19",
+      "prompt": "Which decisions become necessary when an emergency lasts through several school years?",
+      "body": [
+        "In 2017 violence in Myanmar forced hundreds of thousands of Rohingya to flee to Bangladesh. Many sought safety around Cox’s Bazar, where earlier arrivals had already established communities. UNHCR describes an emergency that developed into a prolonged need for protection and support.",
+        "Consider the changing time horizon. In the first days, safe shelter and clean water are urgent. Over years, access to education, livelihoods and participation in decisions becomes central. Host communities also need functioning public services. A map of arrivals rarely shows how much local life changes after the initial journey."
+      ]
+    },
+    {
+      "id": "4.22.5",
+      "title": "A classroom shared by two communities",
+      "related": "5.7",
+      "prompt": "Whose knowledge should shape a school’s first term?",
+      "body": [
+        "A fictional municipality receives funding for one additional education project. Families describe crowded classrooms, unfamiliar teaching languages and transport costs. School staff point out that some children have missed several years of lessons.",
+        "Consider each proposal as a practical choice about access. All children in this example are eligible for the project. No decision about schooling determines anybody’s legal status. Ask which families would still be excluded after the money is spent."
+      ]
+    },
+    {
+      "id": "4.22.6",
+      "title": "Why the risk of return matters",
+      "related": "4.2",
+      "prompt": "Why could refusing to hear someone’s account create a protection risk?",
+      "body": [
+        "Non-refoulement is a principle limiting the return of people to places where they face certain serious dangers. The Refugee Convention addresses threats to life or freedom on specified grounds. Other international protections, including those concerning torture, have their own scope.",
+        "A fair opportunity to explain a risk is essential to discovering it. People may lack documents, need interpretation or fear speaking in front of others. A general overview cannot resolve an individual case. Anyone seeking protection should have access to qualified, confidential assistance in the relevant jurisdiction."
+      ]
+    },
+    {
+      "id": "4.22.7",
+      "title": "Counting people and counting movements",
+      "related": "8.9",
+      "prompt": "How could the same family appear in more than one movement record?",
+      "body": [
+        "A family crosses a border, spends a week at a reception point and then travels to another district. Separate organisations may record an arrival at each place. A monthly count of movements and a count of people living in a district on one date will differ.",
+        "Read the definition attached to a figure. Does it count individuals, households, applications or journeys? Is it a total at a date or a flow over time? These distinctions help planners allocate supplies while avoiding assumptions about anyone’s identity."
+      ]
+    },
+    {
+      "id": "4.22.8",
+      "title": "Who gets to describe a solution?",
+      "related": "1.9",
+      "prompt": "Which decisions become invisible when a report describes people only as recipients of aid?",
+      "body": [
+        "A family considering its future may weigh physical safety, legal security, school continuity, language, relatives and the possibility of earning an income. Different members may hold different priorities. People living through displacement also organise services, teach, run businesses and represent neighbours.",
+        "Discussions of long-term solutions often include voluntary return in safety and dignity, local integration and resettlement to a third country. Availability varies. A useful assessment asks how people participate in decisions affecting their lives and what conditions make a choice genuinely voluntary."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.22.5",
+    "question": "Which school project should receive funding?",
+    "choices": [
+      {
+        "label": "Add an afternoon session",
+        "result": "More places become available without a new building. Check whether teachers have paid preparation time and whether children can travel home safely afterwards."
+      },
+      {
+        "label": "Provide language support",
+        "result": "Pupils who already have places can participate more fully. Children still waiting for a seat need a separate plan."
+      },
+      {
+        "label": "Cover transport costs",
+        "result": "Children living far from school may attend more regularly. Ask families which routes are safe and whether classes have room for additional pupils."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.22.8",
+    "question": "A report counts border crossings over a year. Can it establish how many displaced people live in a town today?",
+    "answer": "No, movements and the population at a particular date are different measures",
+    "other": "Yes, every recorded crossing represents one permanent resident",
+    "reason": "A person can move more than once, leave the town or settle elsewhere. A local population count needs a time, a place and a defined unit."
+  },
+  "terms": [
+    {
+      "id": "4.22.2",
+      "term": "Asylum-seeker",
+      "definition": "A person seeking international protection whose request has yet to receive a final decision."
+    },
+    {
+      "id": "4.22.6",
+      "term": "Non-refoulement",
+      "definition": "A principle prohibiting certain returns to danger, with its precise scope defined by the applicable protection rules."
+    }
+  ]
+}

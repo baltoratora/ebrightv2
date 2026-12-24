@@ -1,0 +1,112 @@
+{
+  "id": "4.24",
+  "parts": [
+    {
+      "id": "4.24.2",
+      "title": "Two worried neighbours",
+      "related": "1.12",
+      "prompt": "What can you see about your own intentions that a neighbour cannot see?",
+      "body": [
+        "Two governments want to avoid confrontation. One announces a precaution after a frightening incident. The other observes the change but cannot see the private discussion behind it. Its leaders take precautions of their own. The first government now feels less safe than before.",
+        "This is the puzzle at the heart of the security dilemma. Measures intended to increase one side’s security can reduce another’s and prompt a response that leaves both worse off. The mechanism can operate even when each would prefer mutual restraint."
+      ]
+    },
+    {
+      "id": "4.24.3",
+      "title": "Uncertainty about intentions",
+      "related": "4.13",
+      "prompt": "Why could an entirely sincere reassurance still leave a neighbour uneasy?",
+      "body": [
+        "A neighbouring minister explains that a new policy is temporary. The listener may believe the minister and still wonder whether a future government will renew it. An institution intended for one purpose can endure long after the circumstances that created it.",
+        "Robert Jervis examined how fear and uncertainty complicate cooperation under the security dilemma. One useful distinction concerns how easily observers can tell what a measure is for. Greater ambiguity gives each side more room to imagine the most worrying explanation."
+      ]
+    },
+    {
+      "id": "4.24.4",
+      "title": "The Vienna Document",
+      "related": "4.20",
+      "prompt": "Why would a regular exchange of information sometimes help more than a dramatic speech?",
+      "body": [
+        "Within the Organization for Security and Co-operation in Europe, the Vienna Document provides for confidence- and security-building measures. They include exchanges of information, advance notification and observation of certain activities under defined conditions. The 2011 document sets out the arrangements in detail.",
+        "A routine notice gives officials a reference against which to interpret what they observe. Repeated contact also creates ways to ask questions. The existence of a document alone cannot establish that commitments are honoured or that recipients trust the information. Those are separate matters for investigation."
+      ]
+    },
+    {
+      "id": "4.24.5",
+      "title": "A message arrives late",
+      "related": "4.5",
+      "prompt": "How would you check the cause of a missed notice without assuming the answer?",
+      "body": [
+        "Two fictional neighbouring administrations exchange routine notices before large emergency exercises. A notice expected on Friday has failed to reach one office by Monday morning. Local newspapers are asking whether the arrangement has collapsed.",
+        "Choose how the receiving office answers. Compare the information each response might produce and the expectations it sets for the other side. Separate what officials have observed from what they infer about the reason."
+      ]
+    },
+    {
+      "id": "4.24.6",
+      "title": "Where the explanation can fail",
+      "related": "1.6",
+      "prompt": "What would make mutual misunderstanding a less convincing account of a crisis?",
+      "body": [
+        "A security dilemma is one possible explanation for escalating tension. Some governments also seek changes that others have good reason to resist. Assuming that every confrontation stems from innocent fear can obscure deliberate coercion and the concerns of people affected by it.",
+        "Compare the timing of demands, official decisions, offers of clarification and responses to credible reassurance. Evidence that a government continued to pursue a declared territorial objective after its stated concern was addressed may support a different account. Several motives can coexist."
+      ]
+    },
+    {
+      "id": "4.24.7",
+      "title": "The human side of a feedback loop",
+      "related": "1.7",
+      "prompt": "Why might each group remember its own actions as reluctant responses?",
+      "body": [
+        "At a meeting, one official describes a neighbour’s conduct as proof of a hostile character. A colleague explains their own government’s conduct through a list of pressures and deadlines. The same kind of action receives a different explanation depending on who performed it.",
+        "Try swapping the descriptions while keeping the sequence of events intact. If your judgement changes, identify the evidence that justifies the difference. The exercise tests consistency. It does not require treating every claim as equally well supported."
+      ]
+    },
+    {
+      "id": "4.24.8",
+      "title": "Beyond a reassuring conversation",
+      "related": "5.22",
+      "prompt": "What evidence would persuade you that a communication arrangement really helped?",
+      "body": [
+        "Two governments establish regular calls. A year later officials report that the line was used twenty times. That is evidence of activity. To assess value, ask whether questions were answered, misunderstandings corrected and decisions changed before disputes escalated.",
+        "For a final comparison, revisit the first chapter’s river crossing. A bridge needs working hours and officials able to recognise the same paperwork. A communication agreement also needs people, procedures and a way to check that something reached the other side. Institutions often matter most in the details of an ordinary day."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.24.5",
+    "question": "How does the receiving office respond?",
+    "choices": [
+      {
+        "label": "Request a joint record check",
+        "result": "Both offices compare timestamps and contact lists. They can discover a delivery failure or identify an unanswered question without first agreeing on intent."
+      },
+      {
+        "label": "Announce a deliberate breach",
+        "result": "The public hears a clear allegation. If the cause was a clerical error, both administrations must now correct a more damaging story as well as the record."
+      },
+      {
+        "label": "Wait without responding",
+        "result": "The office avoids an immediate accusation. A faulty address could remain undiscovered, while residents receive no explanation of the delay."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.24.8",
+    "question": "Two governments each prefer mutual restraint. What additional observation most clearly suggests a security dilemma?",
+    "answer": "Each interprets the other’s precautions as threatening and responds in kind",
+    "other": "Both governments hold regular meetings to agree on school exchanges",
+    "reason": "The defining mechanism is a cycle in which efforts to feel safer generate reciprocal fear, even though neither side initially sought confrontation."
+  },
+  "terms": [
+    {
+      "id": "4.24.4",
+      "term": "Confidence-building measure",
+      "definition": "An agreed practice such as notification or observation intended to reduce uncertainty and misinterpretation."
+    },
+    {
+      "id": "4.24.7",
+      "term": "Feedback loop",
+      "definition": "A process in which the consequences of one action shape the next action and can amplify or dampen the original change."
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "4.19",
+  "parts": [
+    {
+      "id": "4.19.2",
+      "title": "Start with a puzzle about latitude",
+      "related": "4.1",
+      "prompt": "Why do India and Australia complicate a literal reading of the term?",
+      "body": [
+        "India lies north of the equator and is frequently included in discussions of the Global South. Australia lies south of it and is usually grouped with the Global North. The words sound like coordinates even when the speaker is discussing political and economic relationships.",
+        "The Global South is a contested shorthand used in discussions of colonial histories, development, inequality and representation. Its membership varies with the author and question. Whenever a chart uses the label, look for the list behind it and ask how the borderline cases were handled."
+      ]
+    },
+    {
+      "id": "4.19.3",
+      "title": "Shared history, different starting points",
+      "related": "2.18",
+      "prompt": "How could two former colonies enter world trade with different choices?",
+      "body": [
+        "Imagine two territories whose railways were built around moving commodities to ports. One inherited a network connecting several inland cities. The other inherited a single line connecting a mine to the coast. Both governments face expensive decisions about serving domestic travellers after independence.",
+        "A common description of their past helps frame the question of who the infrastructure was built to serve. It cannot settle how much the infrastructure costs to adapt, which industries can use it or how later governments chose to invest."
+      ]
+    },
+    {
+      "id": "4.19.4",
+      "title": "Why the Group of 77 kept its name",
+      "related": "4.20",
+      "prompt": "What does the original number tell us about the group’s political history?",
+      "body": [
+        "In June 1964, seventy-seven developing countries issued a joint declaration at the end of the first United Nations Conference on Trade and Development in Geneva. The coalition offered a way to coordinate positions on economic matters in international negotiations.",
+        "Membership subsequently expanded while the name remained. The number records a founding moment. It is a poor way to count participants at a later meeting. The G77 has a political history and membership of its own. A researcher using the broader term Global South may draw a different list."
+      ]
+    },
+    {
+      "id": "4.19.5",
+      "title": "Drafting a common position",
+      "related": "4.6",
+      "prompt": "How much detail can a group agree on without splitting?",
+      "body": [
+        "Three fictional members want a joint proposal on food trade. One exports grain. The second imports much of its food. The third grows crops but has limited refrigerated transport. A sharp increase in world prices has affected each differently.",
+        "Try speaking for each delegation. A general promise of food security may win immediate support. Turning that promise into a budget or an export policy requires much closer attention to who pays and who benefits."
+      ]
+    },
+    {
+      "id": "4.19.6",
+      "title": "An average with a powerful neighbour",
+      "related": "8.9",
+      "prompt": "How could growth accelerate for the group while slowing in most member countries?",
+      "body": [
+        "Consider three economies with populations of one million, one million and twenty million. Incomes rise quickly in the largest and fall slightly in the other two. An average giving each resident equal weight could rise, while the middle country in a ranking sees a decline.",
+        "A person-weighted average and a country-level median describe different experiences. When a report says the South is catching up, ask about the unit, the indicator and the spread within the group. An aggregate can conceal both international and domestic inequalities."
+      ]
+    },
+    {
+      "id": "4.19.7",
+      "title": "Cooperation between developing countries",
+      "related": "4.7",
+      "prompt": "Why might a technical exchange work in one town and fail in another?",
+      "body": [
+        "A coastal municipality shares its flood warning programme with another city. Engineers exchange lessons about sensors, but the most useful discussion concerns how messages reach residents without reliable internet. A successful system may depend on local radio stations and trusted community leaders.",
+        "South–South cooperation can move ideas and skills across countries facing related problems. Similar development labels do not guarantee compatible institutions. Ask who chose the project, who adapted the design and whether local staff can maintain it after visiting specialists leave."
+      ]
+    },
+    {
+      "id": "4.19.8",
+      "title": "Use a narrower name when it helps",
+      "related": "6.8",
+      "prompt": "Which group would you compare to understand the cost of ocean freight?",
+      "body": [
+        "A writer argues that the Global South faces high shipping costs. The problem could involve landlocked states paying for transit, distant islands with irregular sailings or ports without sufficient equipment. Each calls for a different comparison.",
+        "Rewrite the question around a mechanism. For instance, compare the delivery times of island economies with and without a direct sailing to a particular market. Keep the wider political label when the subject is collective bargaining over trade rules. Precision depends on the purpose of the study."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.19.5",
+    "question": "Whose brief will you read?",
+    "choices": [
+      {
+        "label": "Grain exporter",
+        "result": "High prices can lift producer earnings. The delegation wants dependable market access and worries that abrupt restrictions will upset long-term contracts."
+      },
+      {
+        "label": "Food importer",
+        "result": "The same prices strain household budgets and foreign currency reserves. The delegation wants emergency financing and predictable supplies."
+      },
+      {
+        "label": "Grower with limited storage",
+        "result": "More production helps little when crops spoil before reaching buyers. This delegation seeks shared investment in cold storage and transport."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.19.8",
+    "question": "Why can G77 membership and a researcher’s Global South category differ?",
+    "answer": "One is an organised coalition while the other depends on the definition used",
+    "other": "Both follow a universal rule based on latitude",
+    "reason": "An organisation has a membership history. A broad analytical category needs an explicit definition suited to the question."
+  },
+  "terms": [
+    {
+      "id": "4.19.4",
+      "term": "Group of 77",
+      "definition": "A coalition founded by developing countries in 1964 to coordinate economic interests and negotiating positions."
+    },
+    {
+      "id": "4.19.7",
+      "term": "South–South cooperation",
+      "definition": "Collaboration among developing countries involving knowledge, resources, technical skills or collective action."
+    }
+  ]
+}

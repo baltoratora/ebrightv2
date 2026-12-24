@@ -1,0 +1,108 @@
+{
+  "id": "4.8",
+  "parts": [
+    {
+      "id": "4.8.2",
+      "title": "Three kinds of promise",
+      "related": "4.21",
+      "prompt": "What does a promise to meet leave undecided?",
+      "body": [
+        "Two governments announce a security partnership. The press release mentions solidarity. Read the agreement itself and underline the verbs. A commitment to consult requires a conversation. A commitment to assist requires action under specified conditions. A promise to consider assistance leaves another decision open.",
+        "An alliance can influence behaviour before anyone invokes it. A potential aggressor may expect a wider response, while a smaller member may feel less isolated. Both judgements depend on what the parties believe the others would actually do."
+      ]
+    },
+    {
+      "id": "4.8.3",
+      "title": "Why partners worry in opposite directions",
+      "related": "4.24",
+      "prompt": "Which concern would make a government ask for more precise conditions?",
+      "body": [
+        "One partner worries that help will fail to arrive when needed. Scholars call this abandonment. Another worries that a partner’s choices will draw it into a conflict it would otherwise avoid. That risk is called entrapment.",
+        "A promise written to reassure the first government may intensify the second government’s concern. Requirements for consultation and agreed definitions can help manage the tension. The political challenge is keeping the promise credible while leaving room to assess circumstances that no negotiator could fully anticipate."
+      ]
+    },
+    {
+      "id": "4.8.4",
+      "title": "Reading the North Atlantic Treaty",
+      "related": "4.4",
+      "prompt": "What distinction would you make between an obligation to help and the form of help?",
+      "body": [
+        "Article 4 provides for consultation when a party considers its territorial integrity, political independence or security threatened. Article 5 concerns collective defence after a qualifying armed attack. Each ally takes the action it considers necessary, which may include armed force. The treaty also specifies geographic conditions.",
+        "NATO invoked Article 5 following the attacks against the United States on 11 September 2001. The episode illustrates why a useful account separates the event, the collective determination and the assistance subsequently provided. These are different decisions with different records."
+      ]
+    },
+    {
+      "id": "4.8.5",
+      "title": "A request after a crisis",
+      "related": "4.5",
+      "prompt": "What could a chair promise before hearing the other governments?",
+      "body": [
+        "A fictional regional pact contains a standing promise to consult whenever a member requests a meeting. A separate clause provides for assistance after members establish that a covered attack occurred. An early report is disputed.",
+        "Select a public statement for the chair. Watch how a seemingly small change in wording affects expectations. The difference matters to residents who need accurate information as well as to governments that must honour their commitments."
+      ]
+    },
+    {
+      "id": "4.8.6",
+      "title": "Whose contributions are visible?",
+      "related": "2.22",
+      "prompt": "How would you value a shared service that several members use?",
+      "body": [
+        "A table ranks partners by spending as a share of national income. It gives a useful indication of budgetary effort. It misses differences in local prices, costs inherited from earlier commitments and the services that one member supplies to others.",
+        "Imagine a shared emergency communications centre. One country pays for the building, another employs interpreters and a third makes satellite services available. A defensible comparison states whether it measures annual expenditure, resources supplied or the value of the resulting service."
+      ]
+    },
+    {
+      "id": "4.8.7",
+      "title": "Collective defence and collective security",
+      "related": "4.20",
+      "prompt": "How does the group deciding on a response differ in these two arrangements?",
+      "body": [
+        "An alliance specifies members that owe one another assistance. The United Nations Charter also creates a wider system in which the Security Council has responsibility for international peace and security. Article 51 recognises individual and collective self-defence in the event of an armed attack.",
+        "When reading a statement about a collective response, identify who requested help, which instrument the parties cited and which institution made a decision. A treaty among allies and a Council resolution can feature in one crisis while doing different legal work."
+      ]
+    },
+    {
+      "id": "4.8.8",
+      "title": "Credibility without a crisis",
+      "related": "4.17",
+      "prompt": "What could explain a long period without a challenge to an alliance?",
+      "body": [
+        "An alliance lasts for decades without a serious challenge. Members credit their common pledge. Another observer argues that neighbouring governments saw little advantage in conflict during those years.",
+        "Look for records showing how potential challengers evaluated the alliance when deciding between policies. A pattern of consultation in difficult moments may support the credibility of the pledge. To establish deterrence, you also need reason to think that the prospect of a response changed someone’s mind."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.8.5",
+    "question": "How should the chair describe the meeting?",
+    "choices": [
+      {
+        "label": "Announce immediate consultations",
+        "result": "The chair can keep the standing promise and offer a timetable for examining the evidence. The public still needs an explanation of which decisions remain open."
+      },
+      {
+        "label": "Announce that assistance is assured",
+        "result": "The statement offers early reassurance but assumes the disputed event meets the pact’s conditions. A later correction could undermine trust in the chair."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.8.8",
+    "question": "A pact obliges each party to assist by means it considers appropriate. What does the wording leave open?",
+    "answer": "The particular form of assistance each party provides",
+    "other": "Whether any duty exists once all the stated conditions are met",
+    "reason": "The obligation to assist and the discretion to choose how to assist appear in the same clause."
+  },
+  "terms": [
+    {
+      "id": "4.8.3",
+      "term": "Alliance abandonment",
+      "definition": "The risk that a partner will withhold expected support when a commitment is tested."
+    },
+    {
+      "id": "4.8.3",
+      "term": "Alliance entrapment",
+      "definition": "The risk of being drawn into an unwanted conflict through a partner’s actions and an alliance commitment."
+    }
+  ]
+}

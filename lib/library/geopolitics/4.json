@@ -1,0 +1,112 @@
+{
+  "id": "4.4",
+  "parts": [
+    {
+      "id": "4.4.2",
+      "title": "Three letters, three different jobs",
+      "related": "4.20",
+      "prompt": "What does a government actually want when it asks for international help?",
+      "body": [
+        "Imagine a storm closes a port. A government needs help coordinating emergency relief, businesses complain about a new import restriction abroad, and the central bank worries about paying overseas suppliers. The news headline calls all three problems a trade crisis.",
+        "Begin with the remedy. UN agencies can coordinate relief with governments and partners. World Trade Organization members negotiate rules and bring disputes over trade commitments. The International Monetary Fund can provide financing to member countries facing external payment problems. One event may lead to conversations in all three places."
+      ]
+    },
+    {
+      "id": "4.4.3",
+      "title": "Follow the decision rule",
+      "related": "5.11",
+      "prompt": "How would a small state’s voice vary across three different meetings?",
+      "body": [
+        "In the UN General Assembly each member has one vote. The Security Council has different rules, including the power of a permanent member to block substantive decisions with a negative vote. A reference to a UN vote needs the name of the organ.",
+        "At the WTO members generally seek consensus. At the IMF voting power reflects both basic votes and quotas linked to members’ positions in the world economy. Identical national delegations could enter three rooms and find three different ways of turning objections into influence."
+      ]
+    },
+    {
+      "id": "4.4.4",
+      "title": "Why the WTO and IMF signed an agreement",
+      "related": "2.19",
+      "prompt": "When could a question about imports also require expertise in currencies?",
+      "body": [
+        "A country short of foreign exchange restricts payments for certain imports. Trading partners want to know whether the restriction is consistent with trade commitments. Answering that question may require evidence about reserves, currency arrangements and the scale of the payments problem.",
+        "In 1996 the WTO and IMF signed a cooperation agreement. It established arrangements for consultation and information sharing. Each organisation could draw on the other’s expertise while retaining its own responsibilities. A practical starting point for studying cooperation is to find the question that neither institution could answer well alone."
+      ]
+    },
+    {
+      "id": "4.4.5",
+      "title": "Choose a first call",
+      "related": "4.5",
+      "prompt": "What information should be ready before a minister makes the call?",
+      "body": [
+        "A fictional island government has one delegation available this morning. Local officials can carry on emergency work while the delegation seeks outside help. Pick a brief and see which office has a relevant instrument.",
+        "A useful brief identifies the people affected, the decision requested and the information supporting it. Even a well-chosen institution may need time, evidence and formal approval. The first call opens a process."
+      ]
+    },
+    {
+      "id": "4.4.6",
+      "title": "When a profitable country runs short of currency",
+      "related": "2.16",
+      "prompt": "Why might a domestic bank balance fail to pay a foreign invoice?",
+      "body": [
+        "A company sells food locally and earns a profit in local currency. Its supplier overseas wants payment in dollars next week. If export earnings have fallen and foreign lenders will no longer roll over debts, many companies may try to obtain scarce dollars at once.",
+        "A balance of payments problem concerns the economy’s transactions and financing with the rest of the world. IMF financing can give a member time to adjust. A company seeking payment of one invoice still needs its bank and its customer."
+      ]
+    },
+    {
+      "id": "4.4.7",
+      "title": "What a resolution can do",
+      "related": "4.21",
+      "prompt": "Which words in a news story would make you look for the original document?",
+      "body": [
+        "A headline says the UN has ordered a change. Start with the document number and the body that adopted it. The General Assembly can recommend action on many questions. The Charter also obliges members to carry out decisions of the Security Council under its terms.",
+        "Read the operative paragraphs, which state what action is requested or decided. Look for the addressee and the legal basis. A request for a report, an appeal to donors and a binding obligation can all appear in formal diplomatic language."
+      ]
+    },
+    {
+      "id": "4.4.8",
+      "title": "Trace the applicant",
+      "related": "5.7",
+      "prompt": "What difference does it make whether a complaint comes from a firm or a government?",
+      "body": [
+        "A glove manufacturer believes an overseas duty breaches a negotiated tariff limit. It collects invoices and asks its trade ministry to investigate. The ministry checks the product classification and the importing member’s commitments.",
+        "A WTO dispute would be brought by a member. The firm can provide evidence and seek government support, yet it cannot itself file a state-to-state dispute. Drawing that chain of representation prevents the understandable mistake of sending a company straight to an international tribunal."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.4.5",
+    "question": "What does the delegation need?",
+    "choices": [
+      {
+        "label": "Relief coordination",
+        "result": "Approach the UN humanitarian coordination system with a needs assessment and a list of local responders. It can help organise assistance across agencies."
+      },
+      {
+        "label": "Review of a tariff",
+        "result": "Ask the trade ministry to compare the tariff with WTO commitments and consider consultations with the other member. Bring product codes and the applicable schedule."
+      },
+      {
+        "label": "External financing",
+        "result": "Discuss the payments gap with the IMF. The finance ministry and central bank need estimates of reserves, external obligations and the adjustment programme."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.4.8",
+    "question": "A government needs temporary financing because external payments exceed available currency inflows and reserves. Where should it explore support?",
+    "answer": "The IMF’s lending arrangements",
+    "other": "The WTO’s tariff dispute process",
+    "reason": "The immediate request concerns external financing. A trade dispute could address a separate breach of a trade commitment."
+  },
+  "terms": [
+    {
+      "id": "4.4.3",
+      "term": "Consensus decision-making",
+      "definition": "An adoption procedure that can allow a decision to proceed when no participating member formally objects under the applicable rules."
+    },
+    {
+      "id": "4.4.3",
+      "term": "IMF quota",
+      "definition": "A member’s financial stake in the IMF, which helps determine its contribution, voting power and access to financing."
+    }
+  ]
+}

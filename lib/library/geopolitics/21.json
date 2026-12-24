@@ -1,0 +1,108 @@
+{
+  "id": "4.21",
+  "parts": [
+    {
+      "id": "4.21.2",
+      "title": "Find the rule before arguing the case",
+      "related": "5.4",
+      "prompt": "What would you ask someone who says a government has broken international law?",
+      "body": [
+        "A headline reports a breach of international law. Begin with four questions. Which rule? Which parties? What conduct? What process could examine the allegation? A convincing answer to one question leaves the others open.",
+        "Treaties are one source of law. Customary international law also matters, arising from general practice accepted as law. An official statement about what governments ought to do may express an aspiration, a legal conviction or both. Look for evidence of how other states act and how they explain their actions."
+      ]
+    },
+    {
+      "id": "4.21.3",
+      "title": "Whose promise is it?",
+      "related": "4.2",
+      "prompt": "Why might a list of signatories differ from a list of parties?",
+      "body": [
+        "An agreement may specify that signature alone expresses consent to be bound. Others require ratification or another subsequent act. Entry into force may depend on a threshold number of parties. Read the final clauses alongside any signature page.",
+        "Article 26 of the 1969 Vienna Convention on the Law of Treaties expresses a basic principle. Parties must perform treaties in force in good faith. Article 34 sets out the general rule that a treaty creates no obligations or rights for a third state without its consent. Identify the relevant parties before interpreting a promise."
+      ]
+    },
+    {
+      "id": "4.21.4",
+      "title": "Getting a case before a court",
+      "related": "4.9",
+      "prompt": "Why does a persuasive argument about the facts leave a question about jurisdiction?",
+      "body": [
+        "In the Malaysia–Singapore case over Pedra Branca and neighbouring features, the states submitted specific questions to the International Court of Justice by special agreement. The request defined what the Court had been asked to decide.",
+        "The Court’s jurisdiction in contentious cases between states rests on consent. That can be given through a particular agreement, an applicable treaty clause or declarations accepting jurisdiction under relevant conditions. A state may contest jurisdiction even while defending its conduct on the merits. The two arguments address different questions."
+      ]
+    },
+    {
+      "id": "4.21.5",
+      "title": "Read a clause with a clock",
+      "related": "4.5",
+      "prompt": "Which part of a reporting obligation should an auditor be able to verify?",
+      "body": [
+        "Two fictional neighbours share air quality data. During a difficult week a report reaches its destination a day late. One government alleges a breach. The other points to a power outage and a telephone call.",
+        "Compare two possible versions of their agreement. Each directs your attention towards different evidence. Real legal interpretation would also require the surrounding provisions, facts and applicable rules. This exercise isolates the effect of a few drafting choices."
+      ]
+    },
+    {
+      "id": "4.21.6",
+      "title": "The meaning of an ordinary word",
+      "related": "6.9",
+      "prompt": "When might a familiar word have a specialised meaning in an agreement?",
+      "body": [
+        "An agreement requires notification of a significant change in river conditions. One office uses an annual average, another a sudden hourly rise. Both may be acting on familiar professional definitions.",
+        "The Vienna Convention’s general rule of interpretation directs attention to ordinary meaning in context and in light of the treaty’s object and purpose, applied in good faith. Read the definitions, annexes and surrounding clauses together. A technical schedule might resolve a dispute that a dictionary alone cannot."
+      ]
+    },
+    {
+      "id": "4.21.7",
+      "title": "Compliance away from a courtroom",
+      "related": "5.16",
+      "prompt": "Who would need to alter an everyday routine for a new treaty to work?",
+      "body": [
+        "A country accepts an obligation to exchange monthly statistics. The national office must allocate staff, agree on units with a neighbour and secure permission to release the data. One missing budget line can interrupt the entire process.",
+        "Different causes call for different remedies. A dispute about meaning might benefit from joint interpretation. A failure caused by obsolete equipment may respond to technical assistance. A deliberate refusal raises a different problem. A missed deadline alone cannot identify the cause."
+      ]
+    },
+    {
+      "id": "4.21.8",
+      "title": "Separate a ruling from a remedy",
+      "related": "5.22",
+      "prompt": "What evidence would establish that the situation changed after a judgment?",
+      "body": [
+        "Suppose a tribunal finds that officials failed to provide notice. The decision establishes a legal finding within the scope of the case. A newsroom now wants to know whether residents receive warnings more promptly.",
+        "Read what the decision actually requires, identify the responsible authority and check later records. A new procedure may exist on paper while local offices still use the former mailing list. Implementation is an empirical question worth investigating alongside the legal argument."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.21.5",
+    "question": "Which fictional clause governs the late report?",
+    "choices": [
+      {
+        "label": "Send readings by noon each day",
+        "result": "Check the time of transmission, time zone and any emergency provisions. Evidence of arrival alone may leave open when the sender actually sent the file."
+      },
+      {
+        "label": "Make reasonable efforts to share readings promptly",
+        "result": "Inspect the outage log, alternative methods attempted and the timing of the call. The effort required depends on circumstances the deadline alone cannot capture."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.21.8",
+    "question": "Two states disagree over a treaty. What should you establish before assuming the ICJ can decide their dispute?",
+    "answer": "A basis for the Court’s jurisdiction over the dispute",
+    "other": "That both countries appear on a world map as UN members",
+    "reason": "UN membership alone does not establish consent to judicial settlement of every dispute. A relevant agreement, clause or declaration may supply that consent."
+  },
+  "terms": [
+    {
+      "id": "4.21.2",
+      "term": "Customary international law",
+      "definition": "Rules grounded in a general practice accepted as legally required or permitted."
+    },
+    {
+      "id": "4.21.4",
+      "term": "Jurisdiction",
+      "definition": "The legal authority of a court or other body to decide a particular matter."
+    }
+  ]
+}

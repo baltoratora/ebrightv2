@@ -1,0 +1,108 @@
+{
+  "id": "4.5",
+  "parts": [
+    {
+      "id": "4.5.2",
+      "title": "A goal and a negotiating position",
+      "related": "1.16",
+      "prompt": "What might a demand for a fixed amount of water be trying to protect?",
+      "body": [
+        "An upstream government wants reliable electricity. A downstream government wants enough water to keep farms productive. Their opening positions concern the height of a reservoir on a particular day. Their underlying interests concern income, reliability and safety throughout a season.",
+        "Foreign policy sets priorities for relations with the outside world. Diplomacy is one way of pursuing them through representation, communication and bargaining. A diplomat who understands why a particular date matters may discover that a different release schedule would serve both sides."
+      ]
+    },
+    {
+      "id": "4.5.3",
+      "title": "The audience waiting at home",
+      "related": "5.15",
+      "prompt": "Who could prevent an agreement from working after the ministers sign?",
+      "body": [
+        "A minister offers to send river readings every morning. The other delegation welcomes the proposal. Back home, the agency operating the gauges has funding for a technician only twice a week. A promise that looked inexpensive in the conference room now needs a budget.",
+        "Negotiators bargain with foreign counterparts while also working with domestic constituencies. Asking local agencies what they can deliver may narrow an initial offer. It can also make the remaining commitments more credible to the other side."
+      ]
+    },
+    {
+      "id": "4.5.4",
+      "title": "The Mekong agreement of 1995",
+      "related": "9.14",
+      "prompt": "How does a shared measurement become a diplomatic resource?",
+      "body": [
+        "Cambodia, Laos, Thailand and Viet Nam signed the 1995 agreement on cooperation in the Mekong River Basin. The Mekong River Commission provides a setting for work on water use, development and shared information. The river also runs through China and Myanmar upstream of these four members.",
+        "Consider a flood forecast. Rainfall upstream means different things depending on where it fell, how full reservoirs are and when the water is likely to arrive. Shared observations and regular technical contacts can help officials act even when governments disagree over long-term projects."
+      ]
+    },
+    {
+      "id": "4.5.5",
+      "title": "Draft a warning agreement",
+      "related": "4.21",
+      "prompt": "How would you word a promise that remains useful when a sensor fails?",
+      "body": [
+        "Two fictional neighbours agree that a sudden rise should trigger a phone call. The downstream mayor wants the earliest possible warning. The upstream duty officer worries that repeated false alarms will cause people to ignore future messages.",
+        "Try the proposed clauses and ask which error each makes more likely. A negotiated compromise could distinguish an early advisory from a confirmed warning, with a time set for the next update."
+      ]
+    },
+    {
+      "id": "4.5.6",
+      "title": "What prior consultation buys",
+      "related": "4.20",
+      "prompt": "How can a discussion matter if the parties still disagree?",
+      "body": [
+        "Notification tells another party about a proposal. Consultation gives it an opportunity to examine the proposal, raise concerns and seek changes. An agreement may provide different procedures for different kinds of water use, locations or seasons.",
+        "In the Mekong framework, prior consultation aims at reaching agreement. It gives affected parties a structured opportunity to respond. Treating every consultation as permission to veto a project would overstate the procedure. Treating the first notice as the end of discussion would miss its purpose."
+      ]
+    },
+    {
+      "id": "4.5.7",
+      "title": "When an intermediary helps",
+      "related": "1.14",
+      "prompt": "Which part of a negotiation could use a trusted third party?",
+      "body": [
+        "Officials publicly reject each other’s suggested dates. In private, each indicates that a short delay could be acceptable if announced as a technical review. A mediator can explore the overlap without asking either party to make a public concession first.",
+        "The mediator still needs permission to share information. Passing on a confidential comment as a firm offer can destroy trust. A practical first question is which statements can be quoted, which can be paraphrased and which are for background only."
+      ]
+    },
+    {
+      "id": "4.5.8",
+      "title": "Test a promise on a rainy night",
+      "related": "5.22",
+      "prompt": "What would your agreement require at two in the morning on a public holiday?",
+      "body": [
+        "Read a draft as if you were the duty officer. Identify who reads the gauge, who sends a message, which language and units they use, and who acknowledges receipt. Then imagine the telephone line is down.",
+        "A short exercise can reveal ambiguities that survive months of formal drafting. Two offices may agree on midnight yet mean different time zones. A record of the test, including failures and corrective steps, gives the next round of diplomacy a concrete starting point."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.5.5",
+    "question": "When should the first call happen?",
+    "choices": [
+      {
+        "label": "On the first unusual reading",
+        "result": "The mayor gains preparation time. A faulty sensor could trigger an unnecessary mobilisation, so label the call preliminary and schedule a check."
+      },
+      {
+        "label": "After a second station confirms",
+        "result": "The mayor gets stronger evidence but may lose time or hear nothing if the second gauge fails. Agree on a fallback when confirmation is overdue."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.5.8",
+    "question": "A neighbour asks for consultation before construction. What would show a meaningful opportunity to participate?",
+    "answer": "Sharing the proposal early enough to evaluate and discuss changes",
+    "other": "Delivering the final announcement on opening day",
+    "reason": "A consultation needs time and information for the other party to respond while choices remain open."
+  },
+  "terms": [
+    {
+      "id": "4.5.2",
+      "term": "Negotiating position",
+      "definition": "A specific demand or offer presented during bargaining, which may serve several underlying interests."
+    },
+    {
+      "id": "4.5.7",
+      "term": "Mediation",
+      "definition": "A process in which an accepted third party helps others seek an agreement while they retain control of the decision."
+    }
+  ]
+}
