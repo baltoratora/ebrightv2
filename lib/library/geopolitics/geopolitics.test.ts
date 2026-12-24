@@ -1,5 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { volumes, sectionsFor, searchLibrary, findPage } from "../catalogue";
+import {
+  trails,
+  volumes,
+  sectionsFor,
+  searchLibrary,
+  findPage,
+} from "../catalogue";
 import {
   chapters,
   cases,
@@ -12,6 +18,13 @@ import {
 } from "./index";
 describe("Geopolitics reading paths", () => {
   const topics = volumes[3].topics;
+  it("links the route maps and diplomacy exercises through the appendix", () => {
+    const paths = trails.filter((t) => t.ids[0].startsWith("4."));
+    expect(paths.map((t) => t.ids.filter((id) => scenarios.has(id)))).toEqual([
+      ["4.14.5", "4.16.5", "4.23.5"],
+      ["4.5.5", "4.21.5"],
+    ]);
+  });
   it("preserves the opening examples and connects every case, scenario and quiz", () => {
     expect(chapters.map((c) => c.id)).toEqual(topics.map((t) => t.id));
     expect(cases).toHaveLength(24);
