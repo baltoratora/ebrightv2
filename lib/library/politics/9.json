@@ -1,0 +1,112 @@
+{
+  "id": "5.9",
+  "parts": [
+    {
+      "id": "5.9.2",
+      "title": "A warning before an award",
+      "related": "5.3",
+      "prompt": "When should a committee ask a member to step aside?",
+      "body": [
+        "A school buys air conditioners. One evaluator has a financial stake in a bidding firm. The firm offers the lowest price and may supply excellent equipment. The problem arises before anyone knows the result. The evaluator has a private interest in a public decision.",
+        "Disclosure tells others about the connection. Recusal removes the evaluator from the decision. A replacement still needs suitable expertise and access to the same scoring instructions. Record who took part at each stage, including the drafting of specifications."
+      ]
+    },
+    {
+      "id": "5.9.3",
+      "title": "How a tender narrows",
+      "related": "2.15",
+      "prompt": "What would distinguish a safety requirement from an unnecessary barrier?",
+      "body": [
+        "A specification requires an exact casing width and a particular remote control. Only one manufacturer meets both conditions. Perhaps the units must fit existing wall openings. The remote control requirement deserves a separate explanation.",
+        "A useful test is to describe the function the school needs and ask whether equivalent products could meet it. Compare the notice period and conditions with similar purchases. A single bidder is a reason to inspect the process. It cannot establish by itself that someone engineered the result."
+      ]
+    },
+    {
+      "id": "5.9.4",
+      "title": "Ukraine’s Prozorro records",
+      "related": "8.9",
+      "prompt": "Why would a researcher want the original award and later changes together?",
+      "body": [
+        "Ukraine’s electronic procurement system Prozorro makes structured records available for analysis. The Open Contracting Partnership’s registry describes the coverage of its published data and how researchers can obtain it. A common format makes it possible to compare tenders across buying organisations.",
+        "Begin with a narrow question. How often does a particular type of purchase attract only one bid? Inspect coverage, exemptions and missing fields before comparing years. A change in disclosure rules can alter the visible rate even when competition stays the same."
+      ]
+    },
+    {
+      "id": "5.9.5",
+      "title": "Investigate a repair bill",
+      "related": "5.22",
+      "prompt": "Which record could explain why the final payment exceeded the winning bid?",
+      "body": [
+        "In a fictional town a firm wins a roof repair contract for RM80,000. The accounts show RM104,000 paid. A newspaper calls the extra RM24,000 suspicious. Your committee can request documents before reaching a conclusion.",
+        "Start with one of the files below. Each supplies a different piece of evidence. Look for a dated explanation, authority to change the price and proof of delivery. Even a valid change can deserve scrutiny if it transformed the job that competitors originally priced."
+      ]
+    },
+    {
+      "id": "5.9.6",
+      "title": "The cost of a cheap quote",
+      "related": "2.4",
+      "prompt": "Which expenses belong in a comparison of two public purchases?",
+      "body": [
+        "Two cooling systems last five years. One costs RM6,000 and uses RM1,200 of electricity each year. The other costs RM8,000 and uses RM600 a year. Ignoring maintenance and discounting, their five-year totals are RM12,000 and RM11,000.",
+        "A published scoring method can make these trade-offs visible before bids arrive. Use comparable operating assumptions and disclose how uncertain estimates affect the result. Changing the weights after reading prices gives decision makers room to favour a particular bidder."
+      ]
+    },
+    {
+      "id": "5.9.7",
+      "title": "A safe route to raise concerns",
+      "related": "5.10",
+      "prompt": "Why might a person with useful evidence hesitate to come forward?",
+      "body": [
+        "A technician notices identical photographs attached to two completion forms. Their line manager approved both. Sending every concern back through that manager puts evidence and employment relationships at risk.",
+        "An independent reporting route, clear confidentiality limits and protection against retaliation can help. Investigators should preserve records, check mundane explanations such as a filing error and give affected people a fair opportunity to respond. A good process protects the reliability of the conclusion as well as the reporter."
+      ]
+    },
+    {
+      "id": "5.9.8",
+      "title": "From a red flag to a finding",
+      "related": "1.6",
+      "prompt": "What evidence could change your first interpretation of a suspicious price?",
+      "body": [
+        "An island clinic pays twice the mainland price for identical equipment. Compare shipping, installation, taxes, delivery deadlines and the number of units. Match the closest available contracts and keep the unmatched differences visible.",
+        "Write the result in three lines. Record what was observed, a plausible explanation and a piece of evidence that would distinguish it from an alternative. The discipline makes it harder to slide from an unusual number to an unsupported accusation."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.9.5",
+    "question": "Which file will you open first?",
+    "choices": [
+      {
+        "label": "Change order",
+        "result": "A dated approval adds replacement beams after hidden damage was found. Check who authorised it and how the additional work was priced."
+      },
+      {
+        "label": "Site inspection",
+        "result": "The inspector counts six new beams. The record supports delivery, but the authority to increase the price sits in another file."
+      },
+      {
+        "label": "Payment ledger",
+        "result": "Two payments total RM104,000. This confirms the amount paid while leaving the reason and the quality of work open."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.9.8",
+    "question": "A tender attracts one bid. What is the strongest conclusion on that evidence alone?",
+    "answer": "Competition appears limited and the conditions deserve review",
+    "other": "The purchasing officer accepted a bribe",
+    "reason": "The count is observable. Establishing misconduct requires further evidence about behaviour and circumstances."
+  },
+  "terms": [
+    {
+      "id": "5.9.2",
+      "term": "Recusal",
+      "definition": "Withdrawing from a decision because an interest or relationship could impair impartiality."
+    },
+    {
+      "id": "5.9.5",
+      "term": "Change order",
+      "definition": "An authorised modification to the scope, timing or price of contracted work."
+    }
+  ]
+}

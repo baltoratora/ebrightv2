@@ -1,0 +1,112 @@
+{
+  "id": "5.2",
+  "parts": [
+    {
+      "id": "5.2.2",
+      "title": "What can a voter change?",
+      "related": "5.11",
+      "prompt": "If every ballot were counted perfectly, what else would you need to know?",
+      "body": [
+        "Two towns publish the same landslide result. In the first, several parties campaigned openly and voters rewarded a popular council. In the second, challengers were prevented from registering. You cannot tell these stories apart by inspecting the winning percentage.",
+        "Democracy involves meaningful opportunities to influence and replace rulers, alongside freedoms that make competing choices possible. Authoritarian systems concentrate power and restrict the ways people can challenge it. Some organise regular elections. Study the conditions under which a government could actually lose office."
+      ]
+    },
+    {
+      "id": "5.2.3",
+      "title": "The quiet months between elections",
+      "related": "5.10",
+      "prompt": "How would you learn about a problem the government prefers to ignore?",
+      "body": [
+        "A journalist investigates unsafe flats. Residents want to meet and invite the housing minister. An opposition member asks for inspection reports. Each step relies on a different institution or freedom. A published report means little if nobody can organise around its findings.",
+        "Consider how constraints accumulate. A newspaper might remain legally independent while struggling to obtain public records. A public meeting might be allowed yet repeatedly denied a venue. Looking at several steps together can reveal patterns that no single rule captures."
+      ]
+    },
+    {
+      "id": "5.2.4",
+      "title": "South Africa’s 1994 election",
+      "related": "5.18",
+      "prompt": "Which comparison would show the scale of the change in who could participate?",
+      "body": [
+        "For decades, apartheid excluded the Black majority from national electoral power and enforced racial separation across public life. In April 1994 South Africa held its first national democratic elections with universal adult suffrage. South Africa commemorates the transition on 27 April, Freedom Day.",
+        "A comparison of party totals across the transition would miss the fundamental change in membership of the electorate. Start with who could register, stand for office and organise. Then ask how institutions built during the transition dealt with the inequalities inherited from the former system."
+      ]
+    },
+    {
+      "id": "5.2.5",
+      "title": "Read an observer’s notebook",
+      "related": "5.6",
+      "prompt": "Which missing detail would most change your confidence in an election report?",
+      "body": [
+        "You have three short reports from a fictional election. One describes candidate registration. Another follows ballot counting. A third covers appeals. Read each before attempting an overall judgement.",
+        "An observation can be both accurate and incomplete. A peaceful polling station tells you something important about that location on that day. It can say very little about which names were allowed onto the ballot six months earlier."
+      ]
+    },
+    {
+      "id": "5.2.6",
+      "title": "Accountability without waiting five years",
+      "related": "5.3",
+      "prompt": "Who can call for an explanation while a leader is still popular?",
+      "body": [
+        "A government wins an election on a promise to build homes. Later it awards a contract to a company owned by a minister’s relatives. Voters can consider the decision at the next election. An investigation may be needed much sooner, while payment decisions are still open.",
+        "Legislative committees, courts and independent oversight bodies can scrutinise officials between elections. Their ability to obtain evidence and act without retaliation matters as much as the titles on their doors. An elected majority still faces limits on what it may do."
+      ]
+    },
+    {
+      "id": "5.2.7",
+      "title": "Can a country move in two directions?",
+      "related": "8.9",
+      "prompt": "What would be hidden if a country received one overall score?",
+      "body": [
+        "Imagine a country makes voting easier for citizens living far from home. During the same year it tightens restrictions on independent associations. More people can cast ballots, while fewer groups can organise openly around a common cause.",
+        "Research projects such as International IDEA’s Global State of Democracy Indices examine several dimensions. Before comparing two countries, check what each measure captures and the period assessed. A small change in an overall ranking can conceal a substantial change in a particular freedom."
+      ]
+    },
+    {
+      "id": "5.2.8",
+      "title": "Follow a challenge to the result",
+      "related": "5.17",
+      "prompt": "How quickly would a remedy have to arrive to make a difference?",
+      "body": [
+        "A candidate appeals against an incorrect exclusion. An independent panel agrees two weeks after the election. The candidate now has a favourable decision, but voters never had the option of choosing them.",
+        "Trace the remedy. Could the panel act before polling day, correct the register or order another vote where appropriate? A complaints system should be assessed against what it can repair. Timing can turn an apparently powerful safeguard into a record of something that went wrong."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.2.5",
+    "question": "Which entry will you inspect?",
+    "choices": [
+      {
+        "label": "Registration",
+        "result": "Officials rejected two challengers without giving reasons. Ask which rule they applied and whether the candidates could secure a timely review."
+      },
+      {
+        "label": "Counting",
+        "result": "Observers matched every ballot in their sample with the published totals. That supports the count at the sampled stations. Candidate access remains a separate issue."
+      },
+      {
+        "label": "Appeals",
+        "result": "A panel reversed three decisions before polling day. Find out whether the corrected ballots actually reached the affected voters."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.2.8",
+    "question": "Why could the same winning share appear under very different political conditions?",
+    "answer": "The total leaves out how alternatives reached the ballot",
+    "other": "A high winning share always proves rivals were excluded",
+    "reason": "Strong public support and restrictions on competition can produce similar totals. Registration, campaigning and review records help distinguish them."
+  },
+  "terms": [
+    {
+      "id": "5.2.4",
+      "term": "Universal adult suffrage",
+      "definition": "The principle that adult citizens should have the vote without exclusion on grounds such as race, wealth or sex."
+    },
+    {
+      "id": "5.2.6",
+      "term": "Horizontal accountability",
+      "definition": "The ability of public institutions to question, investigate or restrain other holders of state power."
+    }
+  ]
+}

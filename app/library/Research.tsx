@@ -1,5 +1,6 @@
-import { bibliography as geopoliticsSources } from "@/lib/library/geopolitics";
-import { GeopoliticsIndex } from "./Geopolitics";
+import { useState } from "react";
+import * as geopolitics from "@/lib/library/geopolitics";
+import * as politics from "@/lib/library/politics";
 import * as history from "@/lib/library/history";
 import * as economics from "@/lib/library/economics";
 import * as psychology from "@/lib/library/psychology";
@@ -20,11 +21,80 @@ const bibliography = new Map([
   ...psychology.bibliography,
   ...economics.bibliography,
   ...history.bibliography,
-  ...geopoliticsSources,
+  ...geopolitics.bibliography,
+  ...politics.bibliography,
 ]);
 
+function ActivityIndex({
+  cases,
+  exerciseLabel,
+}: {
+  cases: typeof geopolitics.cases;
+  exerciseLabel: (id: string) => string | undefined;
+}) {
+  const [view, setView] = useState<"study" | "exercise">("study");
+  return (
+    <details className="research-timeline geo-index">
+      <summary>Explore {cases.length} cases and scenarios</summary>
+      <div
+        className="lab-controls"
+        role="group"
+        aria-label="Explore by activity"
+      >
+        <button
+          type="button"
+          className="paper-btn"
+          aria-pressed={view === "study"}
+          onClick={() => setView("study")}
+        >
+          Case studies
+        </button>
+        <button
+          type="button"
+          className="paper-btn"
+          aria-pressed={view === "exercise"}
+          onClick={() => setView("exercise")}
+        >
+          Interactive scenarios
+        </button>
+      </div>
+      <ol>
+        {cases.map((item) => {
+          const entry = item[view];
+          return (
+            <li key={entry.id}>
+              <a href={"#" + entry.id}>
+                <span className="folio">{entry.id}</span>
+                <span>
+                  {entry.title}
+                  {view === "exercise" && (
+                    <small>{exerciseLabel(entry.id)}</small>
+                  )}
+                </span>
+              </a>
+            </li>
+          );
+        })}
+      </ol>
+    </details>
+  );
+}
+
 export function ResearchTimeline({ volume }: { volume: string }) {
-  if (volume === "4.0") return <GeopoliticsIndex />;
+  if (volume === "4.0")
+    return (
+      <ActivityIndex
+        cases={geopolitics.cases}
+        exerciseLabel={geopolitics.exerciseLabel}
+      />
+    );
+  if (volume === "5.0")
+    return (
+      <ActivityIndex
+        cases={politics.cases}
+        exerciseLabel={politics.exerciseLabel}
+      />
+    );
   const timeline = volumes.get(volume);
   if (!timeline) return null;
   return (

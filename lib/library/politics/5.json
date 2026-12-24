@@ -1,0 +1,112 @@
+{
+  "id": "5.5",
+  "parts": [
+    {
+      "id": "5.5.2",
+      "title": "A week in the life of a law",
+      "related": "5.3",
+      "prompt": "Which question would you put to the people writing a law before it passes?",
+      "body": [
+        "A city wants cheaper transport for students. Legislators debate who counts as a student and how much public money to commit. An executive agency has to recognise thousands of applicants before term begins. A court may later hear a dispute about someone excluded by the rules.",
+        "Legislating, administering and judging are distinct tasks. Each calls for different evidence. A speech can explain a proposal, a departmental circular can guide staff, and a judgment can resolve a legal dispute. Before relying on a document, identify who produced it and in which role."
+      ]
+    },
+    {
+      "id": "5.5.3",
+      "title": "Malaysia’s parliamentary structure",
+      "related": "5.12",
+      "prompt": "How can a government be part of parliamentary debate and also answer to Parliament?",
+      "body": [
+        "Malaysia’s Parliament comprises the Yang di-Pertuan Agong, the Dewan Negara and the Dewan Rakyat. The last two are the Senate and House of Representatives. These are components of Parliament. The three branches of government describe a different division of functions.",
+        "A parliamentary system connects the executive to the legislature through ministers and the support required to govern. Ministers can introduce proposals and answer questions in Parliament. The judiciary decides cases within its jurisdiction. Counting buildings or listing officeholders is a poor way to distinguish the functions they exercise."
+      ]
+    },
+    {
+      "id": "5.5.4",
+      "title": "A bill at Westminster",
+      "related": "6.8",
+      "prompt": "Why might someone following a bill keep several versions of the same document?",
+      "body": [
+        "In the UK Parliament an ordinary public bill goes through stages that include introduction, debate on its principles, detailed examination and opportunities to amend it. A version released after committee scrutiny may differ from the draft that attracted public attention at second reading.",
+        "The two Houses normally need to agree on the text before Royal Assent. A separate commencement provision can determine when a measure becomes operative. An announcement that a bill passed a vote therefore leaves at least two questions. Which stage did it pass, and when does the new rule apply?"
+      ]
+    },
+    {
+      "id": "5.5.5",
+      "title": "Who handles your travel pass?",
+      "related": "5.16",
+      "prompt": "What would change if the problem affected every applicant rather than one file?",
+      "body": [
+        "In a fictional transit system the law covers students enrolled in recognised colleges. The department’s application form accepts only full-time enrolment. A part-time student receives a refusal despite attending a recognised institution.",
+        "Follow the diagram from the statute to the disputed decision. The diagram shows functions in the story. Actual appeal routes depend on local rules. A complaint about a data entry error, a challenge to the agency’s authority and a request to change the statute call for different responses."
+      ]
+    },
+    {
+      "id": "5.5.6",
+      "title": "Who wrote the small print?",
+      "related": "5.22",
+      "prompt": "How would you check whether an agency had permission to set a particular fee?",
+      "body": [
+        "A statute establishes a scheme but leaves detailed application dates to a minister. That delegation can make routine updates easier. It also means that reading only the original statute may leave you with an incomplete account of the rules.",
+        "Find the enabling provision authorising further rules. What subjects may the minister address? Must anyone be consulted? Can a legislative body object? UK statutory instruments illustrate how detailed legal rules can be made under authority granted by Parliament, with varying forms of scrutiny."
+      ]
+    },
+    {
+      "id": "5.5.7",
+      "title": "What a court can decide",
+      "related": "5.17",
+      "prompt": "Could a successful challenge still leave the final application result uncertain?",
+      "body": [
+        "A court finds that a fictional department relied on an irrelevant factor when it refused an application. One possible remedy is to set the decision aside and require the department to consider the application again under the correct rule.",
+        "The applicant has won an important point. The department may still need to establish facts about enrolment and residence. Read the operative part of the judgment to see what it requires. A finding about procedure can have a different effect from a direct order granting a benefit."
+      ]
+    },
+    {
+      "id": "5.5.8",
+      "title": "Track a rule back to its author",
+      "related": "5.7",
+      "prompt": "What if a computer rejects the application before anyone reads it?",
+      "body": [
+        "The online form has a compulsory field for an expiry date. A permanent student identification card has none. A programmer assumed every card expires because the sample used in testing did. Thousands of people may encounter an extra condition that no public authority deliberately adopted.",
+        "Trace the requirement through the software, staff instructions, regulations and statute. Where does it first appear? Finding that point tells you which team can correct the problem and whether earlier refusals need another look."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.5.5",
+    "question": "Which function should we examine?",
+    "choices": [
+      {
+        "label": "Legislature",
+        "result": "The statute identifies eligible students and authorises funding. Look for any wording that permits the agency to distinguish part-time from full-time enrolment."
+      },
+      {
+        "label": "Executive",
+        "result": "The agency built a form that excludes part-time students. Compare its instructions with the powers granted by the statute and examine the reason for refusal."
+      },
+      {
+        "label": "Judiciary",
+        "result": "If a proper challenge reaches the court, it can examine whether the agency acted within its authority and what remedy is available under the law."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.5.8",
+    "question": "A minister issues a detailed rule under power granted in a statute. What should a reader locate first?",
+    "answer": "The provision authorising that kind of rule",
+    "other": "The date of the minister’s earliest campaign speech",
+    "reason": "The enabling provision identifies the scope of delegated authority and may specify procedures that must be followed."
+  },
+  "terms": [
+    {
+      "id": "5.5.4",
+      "term": "Commencement",
+      "definition": "The point when a legal provision takes effect, which may be later than the date it was enacted."
+    },
+    {
+      "id": "5.5.6",
+      "term": "Delegated legislation",
+      "definition": "Detailed legal rules made under authority granted by a legislature to a minister or another body."
+    }
+  ]
+}

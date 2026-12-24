@@ -1,0 +1,112 @@
+{
+  "id": "5.18",
+  "parts": [
+    {
+      "id": "5.18.2",
+      "title": "A rule people obey",
+      "related": "1.8",
+      "prompt": "How would you distinguish trust in an authority from fear of a fine?",
+      "body": [
+        "Three drivers stop at a temporary road closure. One sees a police officer, another recognises a flood risk and the third believes the council has a right to make the decision. From a distance all three behave identically.",
+        "Political legitimacy can refer to a belief that authority is rightful. It can also refer to the reasons that would justify authority. A survey can investigate the first question. The second asks us to evaluate a claim using standards such as consent, fairness or rights."
+      ]
+    },
+    {
+      "id": "5.18.3",
+      "title": "Where authority rests",
+      "related": "5.2",
+      "prompt": "What happens to personal authority when a leader leaves office?",
+      "body": [
+        "Max Weber distinguished traditional, charismatic and legal-rational grounds of legitimate authority. People might accept an office through custom, personal devotion to an exceptional leader or confidence in a system of rules. Real institutions can draw on several sources at once.",
+        "Succession is an informative moment. A popular chair retires. Members accept a stranger selected by a published procedure. Their behaviour suggests that at least some authority attaches to the office. Ask whether the same procedure would hold if their least favoured candidate won."
+      ]
+    },
+    {
+      "id": "5.18.4",
+      "title": "Britain’s transfer of power in 1945",
+      "related": "3.13",
+      "prompt": "What could a transfer of office show beyond the popularity of the winner?",
+      "body": [
+        "The British general election of July 1945 produced a Labour majority. Most votes were cast on 5 July, with results declared on 26 July after time for service votes to arrive. Winston Churchill left office and Clement Attlee became prime minister.",
+        "Admiration for a wartime leader, votes for constituency candidates and entitlement to form a government were distinct matters. The transfer provides evidence about how institutions handled defeat. It cannot establish that every voter approved of the incoming government or agreed with the constitutional arrangements."
+      ]
+    },
+    {
+      "id": "5.18.5",
+      "title": "A hall booking lottery",
+      "related": "5.22",
+      "prompt": "Could a group accept the process while strongly disliking its result?",
+      "body": [
+        "Four societies apply for one Saturday evening in a public hall. The committee announces equal chances and draws a name. Your society loses. You still need to decide whether the committee was entitled to allocate the room in this way.",
+        "Open the evidence in stages. Consider whether each discovery changes your confidence in this result, your willingness to accept future draws or your opinion of the rule itself. These judgements need not move together."
+      ]
+    },
+    {
+      "id": "5.18.6",
+      "title": "Procedure and performance",
+      "related": "5.7",
+      "prompt": "Can a successful outcome leave a serious question about authority?",
+      "body": [
+        "A town restores clean water quickly after a flood. Residents appreciate the result. Later they discover that emergency decisions continued in private long after the immediate danger ended. People may evaluate the repair work and the continuing use of emergency powers differently.",
+        "Assess what the institution achieved, whose interests counted and how officials justified their decisions. Good performance may strengthen confidence. Whether it justifies a particular exercise of power requires examining the power itself and its limits."
+      ]
+    },
+    {
+      "id": "5.18.7",
+      "title": "Which institution lost trust?",
+      "related": "5.14",
+      "prompt": "Could a voter distrust a minister and still trust the election process?",
+      "body": [
+        "An unpopular budget lowers approval of the cabinet. The same respondents may retain confidence in vote counting, courts and the peaceful replacement of officeholders. A survey asking about government in general blurs these distinctions.",
+        "Specify the object of each question. Ask separately about current leaders, decision procedures and the broader political order. Compare answers over time and check whether respondents understand the institutions in similar ways. Approval and a belief in rightful authority can diverge."
+      ]
+    },
+    {
+      "id": "5.18.8",
+      "title": "Read a peaceful outcome cautiously",
+      "related": "5.19",
+      "prompt": "What evidence could distinguish acceptance from a lack of safe alternatives?",
+      "body": [
+        "An announcement attracts no public protest. Perhaps residents agree. Perhaps dissent is costly, the announcement went unnoticed or a formal appeal is already underway. The absence of protest leaves several explanations open.",
+        "Compare confidential surveys, records of objections, reasons given by losing participants and behaviour when officials change. Each source has limitations. Evidence that people accept a procedure even when it repeatedly disadvantages their preferred side is particularly informative."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.18.5",
+    "question": "Which evidence becomes available about the draw?",
+    "choices": [
+      {
+        "label": "Published rules",
+        "result": "All four societies received the same written rule before entering. That helps establish notice and leaves the actual conduct of the draw to verify."
+      },
+      {
+        "label": "Witness record",
+        "result": "Two witnesses report four identical folded slips and a blind draw. That supports procedural fairness even though your group lost."
+      },
+      {
+        "label": "Missing entry",
+        "result": "An eligible fifth society was omitted. A fair draw among four cannot settle whether the right participants were included."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.18.8",
+    "question": "A survey finds widespread belief that an authority is rightful. Which question remains open?",
+    "answer": "Whether the authority is justified under a chosen ethical standard",
+    "other": "Whether respondents reported a belief in its rightfulness",
+    "reason": "Evidence of public belief answers a descriptive question. Evaluating the justification requires a further argument."
+  },
+  "terms": [
+    {
+      "id": "5.18.2",
+      "term": "Empirical legitimacy",
+      "definition": "Acceptance of an authority as rightful by people subject to it."
+    },
+    {
+      "id": "5.18.3",
+      "term": "Legal-rational authority",
+      "definition": "Authority accepted on the basis of rules and the powers attached to an office."
+    }
+  ]
+}

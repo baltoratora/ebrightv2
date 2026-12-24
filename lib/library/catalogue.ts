@@ -1,5 +1,6 @@
 import { books } from "./books";
 import { features } from "./sections";
+import { politicsTerms } from "./politics";
 import { geographyTerms } from "./geopolitics";
 import { maps } from "./history";
 import { historyTerms } from "./history/terms";
@@ -206,6 +207,7 @@ export const glossary = [
   ...economicsTerms,
   ...historyTerms,
   ...geographyTerms,
+  ...politicsTerms,
 ].sort((a, b) => a.term.localeCompare(b.term, "en"));
 
 export const shortForms = [
@@ -219,10 +221,12 @@ export const shortForms = [
   ["DOSM", "Department of Statistics Malaysia", "2.20.4"],
   ["DNA", "Deoxyribonucleic acid", "7.1"],
   ["EEZ", "Exclusive economic zone", "4.14.2"],
+  ["FPTP", "First past the post", "5.6.2"],
   ["G77", "Group of 77", "4.19.4"],
   ["GDP", "Gross domestic product", "2.7"],
   ["HDI", "Human Development Index", "2.18.4"],
   ["HCI", "Human–computer interaction", "8.12"],
+  ["ICCPR", "International Covenant on Civil and Political Rights", "5.10.4"],
   ["ICJ", "International Court of Justice", "4.21.4"],
   ["IEA", "International Energy Agency", "4.10.4"],
   ["ILO", "International Labour Organization", "2.20.4"],
@@ -231,6 +235,7 @@ export const shortForms = [
   ["MRI", "Magnetic resonance imaging", "1.2.4"],
   ["kWh", "Kilowatt-hour", "1.15.5"],
   ["ML", "Machine learning", "8.5"],
+  ["MMP", "Mixed-member proportional representation", "5.11.4"],
   ["NATO", "North Atlantic Treaty Organization", "4.8"],
   ["NBER", "National Bureau of Economic Research", "2.8.4"],
   ["NPT", "Treaty on the Non-Proliferation of Nuclear Weapons", "4.17.7"],
@@ -239,6 +244,9 @@ export const shortForms = [
   ["PPP", "Purchasing power parity", "2.16.4"],
   ["OPEC", "Organization of the Petroleum Exporting Countries", "4.10"],
   ["RM", "Malaysian ringgit", "2.16"],
+  ["PAC", "Public Accounts Committee", "5.22.4"],
+  ["QPC", "Question prioritaire de constitutionnalité", "5.17.6"],
+  ["UDHR", "Universal Declaration of Human Rights", "5.10.4"],
   ["UN", "United Nations", "4.4"],
   [
     "UNESCO",
@@ -273,6 +281,14 @@ export const trails = [
   {
     title: "Negotiating a flood warning",
     ids: ["4.5.4", "4.5.5", "4.21.5", "4.5.8"],
+  },
+  {
+    title: "How votes become seats",
+    ids: ["5.20.5", "5.6.5", "5.6.6", "5.11.4"],
+  },
+  {
+    title: "Follow the school budget",
+    ids: ["5.12.5", "5.3.5", "5.9.5", "5.22.5"],
   },
   { title: "Who gets heard?", ids: ["6.9", "6.12", "1.7", "5.11"] },
   { title: "Reading the climate record", ids: ["7.10", "9.6", "9.9", "8.9"] },
@@ -349,6 +365,7 @@ export function searchLibrary(query: string) {
       ...economicsTerms,
       ...historyTerms,
       ...geographyTerms,
+      ...politicsTerms,
     ].map((s) => ({
       id: s.id,
       title: s.term,

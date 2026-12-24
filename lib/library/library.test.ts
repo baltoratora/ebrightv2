@@ -5,6 +5,7 @@ import {
   bibliography,
   timeline,
 } from "./psychology";
+import { politicsTerms } from "./politics";
 import { geographyTerms } from "./geopolitics";
 import { historyTerms } from "./history/terms";
 import { economicsTerms } from "./economics/terms";
@@ -46,7 +47,8 @@ describe("library catalogue", () => {
         psychologyTerms.length +
         economicsTerms.length +
         historyTerms.length +
-        geographyTerms.length,
+        geographyTerms.length +
+        politicsTerms.length,
     );
     for (const entry of [...glossary, ...shortForms])
       expect(findPage(entry.id)).toBeDefined();
@@ -103,7 +105,7 @@ describe("reading journal", () => {
 describe("Study pages and books", () => {
   it("gives each topic a separate example, choices and a related page", () => {
     expect([...exercises.keys()]).toEqual(topics.map((t) => t.id));
-    expect(sections).toHaveLength(732);
+    expect(sections).toHaveLength(900);
     for (const { id, related, answer, other, reason } of exercises.values()) {
       expect(findPage(id + ".1")).toBeDefined();
       expect(findPage(related)).toBeDefined();
@@ -149,7 +151,7 @@ describe("Psychology chapters", () => {
     }
     expect(searchLibrary("1.21.8")[0].title).toBe("A small study of your own");
     expect(searchLibrary("McGurk effect")[0].id).toBe("1.20.4");
-    expect(searchLibrary("5.1").map((t) => t.id)).toEqual(["5.1", "5.1.1"]);
+    expect(searchLibrary("6.1").map((t) => t.id)).toEqual(["6.1", "6.1.1"]);
   });
   it("keeps comparison values inside the labelled scales", () => {
     expect(comparisons.size).toBe(20);

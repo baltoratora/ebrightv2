@@ -1,0 +1,112 @@
+{
+  "id": "5.11",
+  "parts": [
+    {
+      "id": "5.11.2",
+      "title": "Whose voice counts?",
+      "related": "5.15",
+      "prompt": "Who might miss a weekday meeting about changing market hours?",
+      "body": [
+        "A representative receives 120 messages opposing shorter market hours and twelve in favour. Traders organised a letter campaign. Some customers take the last bus home before the meeting begins. People who live above the stalls have a strong interest in a quieter night.",
+        "The messages establish what these writers want. To estimate the balance across the whole district, check the population, the method of collecting opinions and who had a chance to answer. Intensity and prevalence are different features of support."
+      ]
+    },
+    {
+      "id": "5.11.3",
+      "title": "Three promises to voters",
+      "related": "5.18",
+      "prompt": "When would a party promise conflict with a constituency preference?",
+      "body": [
+        "A delegate tries to follow constituents’ expressed wishes. A trustee exercises judgement on their behalf. A party representative may also feel bound by the programme on which the party sought office. The same person can feel all three obligations.",
+        "Suppose a party promised longer trading hours but a fire inspection reveals serious risks. A representative might seek temporary closure while repairs proceed. The explanation matters. It tells voters which obligation took priority and gives them a basis for evaluating the decision later."
+      ]
+    },
+    {
+      "id": "5.11.4",
+      "title": "Two votes in New Zealand",
+      "related": "5.6",
+      "prompt": "What happens if someone prefers a local candidate from a different party?",
+      "body": [
+        "New Zealand voters chose mixed-member proportional representation in a 1993 referendum. The first general election using MMP took place in 1996. A voter can use one vote for a local electorate candidate and another for a party.",
+        "The party vote largely determines each qualifying party’s overall share of seats. Electorate winners take their places and list members help fill party entitlements. Eligibility rules and exceptional seat outcomes complicate exact proportionality. The two votes let someone support a local advocate and a different national programme on the same day."
+      ]
+    },
+    {
+      "id": "5.11.5",
+      "title": "A market closes early",
+      "related": "5.7",
+      "prompt": "How should a councillor explain a vote to residents who disagree?",
+      "body": [
+        "A fictional council must choose trading hours for the next six months. A district survey favours closing at eight. The councillor’s party promised ten. An independent transport review recommends nine so that staff can catch the last bus.",
+        "Try each representative role. Then write one sentence explaining the decision to a trader and another to a resident living above the market. The reasons should survive a change of audience, even when different consequences matter to each listener."
+      ]
+    },
+    {
+      "id": "5.11.6",
+      "title": "Who is present and what changes",
+      "related": "1.9",
+      "prompt": "Can an assembly become more diverse without changing its priorities?",
+      "body": [
+        "Descriptive representation concerns how closely representatives resemble the people they represent in relevant characteristics or experience. Substantive representation asks whose interests they advance through decisions. A former market worker might recognise a shift problem colleagues missed.",
+        "Shared experience can improve recognition, yet people with similar backgrounds can disagree. Compare who sits on the committee with the questions asked, amendments offered and changes in the final timetable. Each record answers a different part of the representation question."
+      ]
+    },
+    {
+      "id": "5.11.7",
+      "title": "Work outside the chamber",
+      "related": "5.16",
+      "prompt": "Why would several individual complaints matter to a lawmaker?",
+      "body": [
+        "A constituency office helps a trader appeal a licence refusal. A second trader brings the same issue. By the tenth case a pattern appears. The application system rejects addresses with a slash in the unit number.",
+        "Helping an individual navigate administration is often called casework. Looking across cases can reveal a general defect. The office can ask the agency to review its form while protecting personal details. Case files still miss people who never sought help."
+      ]
+    },
+    {
+      "id": "5.11.8",
+      "title": "Test a claim to speak for everyone",
+      "related": "5.23",
+      "prompt": "How could a representative demonstrate whose views were considered?",
+      "body": [
+        "A report says residents were consulted. Look for dates, languages, accessible formats, recruitment methods and the distribution of responses. Find one objection that led to a change and another that received a reasoned refusal.",
+        "A representative can disagree with a majority and still explain the evidence used. Residents can then judge the decision, the care taken to hear them and whether the person lived up to a particular promise. Treat those as separate judgements."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.11.5",
+    "question": "Which role guides the councillor’s vote?",
+    "choices": [
+      {
+        "label": "Delegate",
+        "result": "Choose eight, following the district survey. Check who responded and whether the survey gave late-shift workers a fair chance to answer."
+      },
+      {
+        "label": "Trustee",
+        "result": "Choose nine on the transport evidence. Explain why staff safety and access justify departing from the survey and the party promise."
+      },
+      {
+        "label": "Party commitment",
+        "result": "Choose ten, honouring the election programme. The councillor still owes workers an answer about the journey home."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.11.8",
+    "question": "Which record gives the strongest evidence of substantive representation of market workers?",
+    "answer": "Amendments that secured a safe journey after shifts",
+    "other": "A count of representatives who once held market jobs",
+    "reason": "The amendments show action on workers’ interests. The biographical count describes who sits in the chamber."
+  },
+  "terms": [
+    {
+      "id": "5.11.2",
+      "term": "Delegate model",
+      "definition": "A view that a representative should act according to constituents’ expressed preferences."
+    },
+    {
+      "id": "5.11.7",
+      "term": "Casework",
+      "definition": "Assistance a representative’s office gives individuals dealing with public authorities."
+    }
+  ]
+}

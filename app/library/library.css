@@ -1935,3 +1935,109 @@ body:has(.library.is-reading) {
 .route-diagram small a {
   text-decoration: underline;
 }
+
+/* Politics exercises */
+.civic-lab {
+  container-type: inline-size;
+}
+.civic-lab .econ-slider button.paper-btn {
+  padding: 0;
+}
+.civic-summary,
+.civic-title {
+  display: block;
+  margin-top: 1em;
+  color: var(--red);
+}
+.civic-lab .bar-row:nth-child(3) .bar-track span {
+  background: #92621d;
+}
+.civic-title {
+  text-align: center;
+  font-weight: 750;
+}
+.civic-diagram.lab-controls {
+  grid-template-columns: 1fr;
+  gap: 26px;
+}
+.civic-diagram button.paper-btn {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  gap: 3px;
+  min-width: 0;
+}
+.civic-diagram small {
+  font-weight: 500;
+  font-size: 0.9em;
+}
+.civic-diagram.sequence button + button::before {
+  content: "↓";
+  position: absolute;
+  top: -27px;
+  height: 26px;
+  line-height: 26px;
+  color: var(--red);
+  font-size: 19px;
+}
+.civic-diagram.branches {
+  border-left: 2px solid #a38764;
+  padding-left: 18px;
+  gap: 10px;
+}
+.civic-diagram.branches button::before {
+  content: "";
+  position: absolute;
+  left: -20px;
+  width: 18px;
+  top: 50%;
+  height: 2px;
+  background: #a38764;
+}
+@container (min-width: 28em) {
+  .civic-diagram.lab-controls {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .civic-diagram.sequence button + button::before {
+    content: "→";
+    left: -27px;
+    width: 26px;
+    top: calc(50% - 13px);
+  }
+  .civic-diagram.branches {
+    border: 0;
+    padding: 18px 0 0;
+    position: relative;
+  }
+  .civic-diagram.branches::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: calc((100% - 20px) / 6);
+    right: calc((100% - 20px) / 6);
+    height: 2px;
+    background: #a38764;
+  }
+  .civic-diagram.branches button::before {
+    left: calc(50% - 1px);
+    top: -19px;
+    width: 2px;
+    height: 18px;
+  }
+}
+.hall-frame {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: clamp(4px, 2cqi, 10px);
+  max-width: 290px;
+  margin: 18px auto;
+}
+.hall-frame span {
+  aspect-ratio: 1;
+  border: 1px solid #907353;
+  border-radius: 50%;
+}
+.hall-frame .occupied {
+  background: #34685c;
+  border-color: #34685c;
+}

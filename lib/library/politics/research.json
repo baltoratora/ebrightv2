@@ -1,0 +1,450 @@
+[
+  {
+    "id": "5.1",
+    "sources": [
+      {
+        "label": "Political ideologies · OpenStax",
+        "url": "https://openstax.org/books/introduction-political-science/pages/3-key-terms"
+      },
+      {
+        "label": "Liberalism, conservatism and socialism · OpenStax",
+        "url": "https://openstax.org/books/introduction-political-science/pages/3-summary"
+      },
+      {
+        "label": "The 1870 Education Act · UK Parliament",
+        "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/school/overview/1870educationact/"
+      }
+    ]
+  },
+  {
+    "id": "5.2",
+    "sources": [
+      {
+        "label": "Classifying political regimes · OpenStax",
+        "url": "https://openstax.org/books/introduction-political-science/pages/13-2-categorizing-contemporary-regimes"
+      },
+      {
+        "label": "Measuring democracy · International IDEA",
+        "url": "https://www.idea.int/gsod-indices/sites/default/files/gsod-methodology-november-2020.pdf"
+      },
+      {
+        "label": "South Africa in 1994 · South African Government",
+        "url": "https://www.gov.za/issues/20years/milestones-20-years-freedom"
+      }
+    ]
+  },
+  {
+    "id": "5.3",
+    "sources": [
+      {
+        "label": "Federal government · Malaysia’s official portal",
+        "url": "https://www.malaysia.gov.my/en/government/malaysiarulingsystem/federal-government"
+      },
+      {
+        "label": "Malaysia’s parliamentary democracy · MyGovernment",
+        "url": "https://www.malaysia.gov.my/en/government/malaysiarulingsystem/komponen-utama-dalam-sistem-kerajaan-malaysia"
+      },
+      {
+        "label": "Parliamentary and presidential systems · OpenStax",
+        "url": "https://openstax.org/books/introduction-political-science/pages/9-2-what-is-the-difference-between-parliamentary-and-presidential-systems"
+      },
+      {
+        "label": "The first presidential veto override · US House of Representatives",
+        "url": "https://history.house.gov/Historical-Highlights/1800-1850/The-first-congressional-override-of-a-presidential-veto/"
+      }
+    ]
+  },
+  {
+    "id": "5.4",
+    "sources": [
+      {
+        "label": "Article V · US National Archives",
+        "url": "https://www.archives.gov/federal-register/constitution/article-v.html"
+      },
+      {
+        "label": "Changing the Australian Constitution · Parliamentary Education Office",
+        "url": "https://peo.gov.au/understand-our-parliament/how-parliament-works/the-australian-constitution/change-the-constitution"
+      },
+      {
+        "label": "Referendum results · Australian Electoral Commission",
+        "url": "https://www.aec.gov.au/elections/referendums/referendum_dates_and_results.htm"
+      }
+    ]
+  },
+  {
+    "id": "5.5",
+    "sources": [
+      {
+        "label": "Federal government · Malaysia’s official portal",
+        "url": "https://www.malaysia.gov.my/en/government/malaysiarulingsystem/federal-government"
+      },
+      {
+        "label": "The three branches · MyGovernment",
+        "url": "https://www.malaysia.gov.my/en/government/malaysiarulingsystem/komponen-utama-dalam-sistem-kerajaan-malaysia"
+      },
+      {
+        "label": "The stages of a bill · UK Parliament",
+        "url": "https://guidetoprocedure.parliament.uk/collections/6jKbMbJM/bill-stages"
+      },
+      {
+        "label": "Statutory instruments · UK Parliament",
+        "url": "https://www.parliament.uk/about/how/laws/secondary-legislation/statutory-instruments-commons/"
+      }
+    ]
+  },
+  {
+    "id": "5.6",
+    "sources": [
+      {
+        "label": "Electoral System Design handbook · International IDEA",
+        "url": "https://www.idea.int/sites/default/files/publications/electoral-system-design-the-new-international-idea-handbook.pdf#page=49"
+      },
+      {
+        "label": "Malaysia’s electoral system · International IDEA",
+        "url": "https://www.idea.int/answer/ans9380468609047"
+      },
+      {
+        "label": "Preferential voting · Australian Electoral Commission",
+        "url": "https://www.aec.gov.au/learn/preferential-voting.htm"
+      }
+    ]
+  },
+  {
+    "id": "5.7",
+    "sources": [
+      {
+        "label": "The Magenta Book on evaluation · UK Government",
+        "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html"
+      },
+      {
+        "label": "The first ten months of the £2 bus fare cap · UK Department for Transport",
+        "url": "https://assets.publishing.service.gov.uk/media/67a5f58af425d97ff6c49893/evaluation-of-the-first-10-months-of-the-2-bus-fare-cap.pdf"
+      },
+      {
+        "label": "Monitoring congestion charging · Transport for London",
+        "url": "https://content.tfl.gov.uk/impacts-monitoring-report-2.pdf"
+      }
+    ]
+  },
+  {
+    "id": "5.8",
+    "sources": [
+      {
+        "label": "Indonesia’s fuel subsidy reform · World Bank",
+        "url": "https://documents1.worldbank.org/curated/en/589171468266179965/pdf/725060WP00PUBL0luation0Report0FINAL.pdf"
+      },
+      {
+        "label": "Indonesia in 2005 · International Monetary Fund",
+        "url": "https://www.elibrary.imf.org/view/journals/002/2006/085/article-A001-en.xml"
+      },
+      {
+        "label": "How to evaluate a policy · UK Government",
+        "url": "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html"
+      }
+    ]
+  },
+  {
+    "id": "5.9",
+    "sources": [
+      {
+        "label": "Integrity in procurement · OECD",
+        "url": "https://www.oecd.org/en/topics/integrity-in-public-procurement.html"
+      },
+      {
+        "label": "Ukraine’s Prozorro data · Open Contracting Partnership",
+        "url": "https://data.open-contracting.org/en/publication/154"
+      },
+      {
+        "label": "Analysing public contracts · Open Contracting Partnership",
+        "url": "https://www.open-contracting.org/resources/how-to-make-better-public-procurement-decisions-with-business-intelligence/"
+      }
+    ]
+  },
+  {
+    "id": "5.10",
+    "sources": [
+      {
+        "label": "Universal Declaration of Human Rights · United Nations",
+        "url": "https://www.un.org/about-us/universal-declaration-of-human-rights"
+      },
+      {
+        "label": "International Covenant on Civil and Political Rights · UN Human Rights",
+        "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights"
+      },
+      {
+        "label": "Civil rights and constitutionalism · OpenStax",
+        "url": "https://openstax.org/books/introduction-political-science/pages/7-1-civil-rights-and-constitutionalism"
+      }
+    ]
+  },
+  {
+    "id": "5.11",
+    "sources": [
+      {
+        "label": "The work of legislatures · OpenStax",
+        "url": "https://openstax.org/books/introduction-political-science/pages/9-1-what-do-legislatures-do"
+      },
+      {
+        "label": "How MMP works · Electoral Commission New Zealand",
+        "url": "https://elections.nz/democracy-in-nz/what-is-new-zealands-system-of-government/what-is-mmp"
+      },
+      {
+        "label": "The first MMP election · NZHistory",
+        "url": "https://nzhistory.govt.nz/page/new-zealanders-go-polls-first-mmp-election"
+      },
+      {
+        "label": "A single-member election · Australian Electoral Commission",
+        "url": "https://www.aec.gov.au/learn/preferential-voting.htm"
+      }
+    ]
+  },
+  {
+    "id": "5.12",
+    "sources": [
+      {
+        "label": "Federalism · International IDEA",
+        "url": "https://www.idea.int/publications/catalogue/federalism"
+      },
+      {
+        "label": "Land administration · Malaysian Ministry of Natural Resources and Environmental Sustainability",
+        "url": "https://www.nres.gov.my/en-my/Core/Land/Pages/default.aspx"
+      },
+      {
+        "label": "State government · Malaysia’s official portal",
+        "url": "https://www.malaysia.gov.my/en/government/malaysiarulingsystem/state-government"
+      },
+      {
+        "label": "Federal government · Malaysia’s official portal",
+        "url": "https://www.malaysia.gov.my/en/government/malaysiarulingsystem/federal-government"
+      },
+      {
+        "label": "Devolution · UK Parliament",
+        "url": "https://commonslibrary.parliament.uk/what-is-devolution/"
+      }
+    ]
+  },
+  {
+    "id": "5.13",
+    "sources": [
+      {
+        "label": "The Populist Zeitgeist · Cas Mudde",
+        "url": "https://www.cambridge.org/core/journals/government-and-opposition/article/populistzeitgeist/2CD34F8B25C4FFF4F322316833DB94B7"
+      },
+      {
+        "label": "The Omaha platform of 1892 · Teaching American History",
+        "url": "https://teachingamericanhistory.org/document/populist-party-platform-1892/"
+      },
+      {
+        "label": "Farmers in the Populist Era · OpenStax",
+        "url": "https://openstax.org/books/us-history/pages/20-3-farmers-revolt-in-the-populist-era"
+      },
+      {
+        "label": "Nationalism · OpenStax",
+        "url": "https://openstax.org/books/introduction-political-science/pages/3-4-nationalism-communism-fascism-and-authoritarianism"
+      }
+    ]
+  },
+  {
+    "id": "5.14",
+    "sources": [
+      {
+        "label": "Research on affective polarisation · Cambridge University Press",
+        "url": "https://www.cambridge.org/core/journals/european-political-science/article/what-drives-affective-polarization-a-systematic-literature-review/308FDCFC0FA0788B79AECC3153745FF0"
+      },
+      {
+        "label": "Perceptions of opposing parties · Pew Research Center",
+        "url": "https://www.pewresearch.org/politics/2022/08/09/republicans-and-democrats-increasingly-critical-of-people-in-the-opposing-party/"
+      },
+      {
+        "label": "Partisan hostility in the United States · Pew Research Center",
+        "url": "https://www.pewresearch.org/politics/2022/08/09/as-partisan-hostility-grows-signs-of-frustration-with-the-two-party-system/"
+      },
+      {
+        "label": "Writing survey questions · Pew Research Center",
+        "url": "https://www.pewresearch.org/writing-survey-questions/"
+      }
+    ]
+  },
+  {
+    "id": "5.15",
+    "sources": [
+      {
+        "label": "EU Transparency Register · European Commission",
+        "url": "https://commission.europa.eu/about/service-standards-and-principles/transparency/transparency-register_en"
+      },
+      {
+        "label": "The 2021 agreement · EUR-Lex",
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A32021Q0611%2801%29"
+      },
+      {
+        "label": "Lobbying transparency · OECD",
+        "url": "https://www.oecd.org/en/publications/government-at-a-glance-2021_1c258f55-en/full-report/component-74.html"
+      }
+    ]
+  },
+  {
+    "id": "5.16",
+    "sources": [
+      {
+        "label": "The Pendleton Act of 1883 · US National Archives",
+        "url": "https://www.archives.gov/milestone-documents/pendleton-act"
+      },
+      {
+        "label": "Assisted digital support · GOV.UK",
+        "url": "https://www.gov.uk/service-manual/helping-people-to-use-your-service/assisted-digital-support-introduction"
+      },
+      {
+        "label": "Civil service oversight · OECD",
+        "url": "https://www.oecd.org/en/publications/2025/06/government-at-a-glance-2025_70e14c6c/full-report/civil-service-oversight-institutions_4deadf5c.html"
+      }
+    ]
+  },
+  {
+    "id": "5.17",
+    "sources": [
+      {
+        "label": "Marbury v. Madison · US National Archives",
+        "url": "https://www.archives.gov/milestone-documents/marbury-v-madison"
+      },
+      {
+        "label": "The QPC procedure · French Constitutional Council",
+        "url": "https://qpc360.conseil-constitutionnel.fr/question-prioritaire-constitutionnalite-qpc"
+      },
+      {
+        "label": "Early QPC decisions · French Constitutional Council",
+        "url": "https://qpc360.conseil-constitutionnel.fr/qpc-textes-applicables-et-premieres-decisions"
+      }
+    ]
+  },
+  {
+    "id": "5.18",
+    "sources": [
+      {
+        "label": "Political legitimacy · Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/legitimacy/"
+      },
+      {
+        "label": "Power, legitimacy and authority · OpenStax",
+        "url": "https://openstax.org/books/introduction-political-science/pages/13-1-contemporary-government-regimes-power-legitimacy-and-authority"
+      },
+      {
+        "label": "Clement Attlee and the 1945 election · UK Parliament",
+        "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/yourcountry/collections/collections-second-world-war/parliamentarians-and-people/clement-attlee/"
+      }
+    ]
+  },
+  {
+    "id": "5.19",
+    "sources": [
+      {
+        "label": "Civil disobedience · Stanford Encyclopedia of Philosophy",
+        "url": "https://plato.stanford.edu/entries/civil-disobedience/"
+      },
+      {
+        "label": "Rosa Parks · National Park Service",
+        "url": "https://www.nps.gov/people/rosa-parks.htm"
+      },
+      {
+        "label": "Browder v. Gayle · Stanford King Institute",
+        "url": "https://kinginstitute.stanford.edu/browder-v-gayle-352-us-903"
+      },
+      {
+        "label": "Letter from Birmingham Jail · Stanford King Institute",
+        "url": "https://kinginstitute.stanford.edu/letter-birmingham-jail"
+      }
+    ]
+  },
+  {
+    "id": "5.20",
+    "sources": [
+      {
+        "label": "Voter turnout database · International IDEA",
+        "url": "https://www.idea.int/data-tools/data/voter-turnout-database"
+      },
+      {
+        "label": "Spending at the 2024 UK general election · Electoral Commission",
+        "url": "https://www.electoralcommission.org.uk/research-reports-and-data/our-reports-and-data-past-elections-and-referendums/report-campaign-spending-2024-uk-parliamentary-general-election"
+      },
+      {
+        "label": "Financial reporting · Electoral Commission",
+        "url": "https://www.electoralcommission.org.uk/who-we-are-and-what-we-do/financial-reporting"
+      }
+    ]
+  },
+  {
+    "id": "5.21",
+    "sources": [
+      {
+        "label": "Dimensions of decentralisation · OECD",
+        "url": "https://www.oecd.org/en/topics/decentralisation.html"
+      },
+      {
+        "label": "Participatory budgeting in Porto Alegre · World Bank",
+        "url": "https://documents1.worldbank.org/curated/en/827431468765280211/pdf/multi0page.pdf"
+      },
+      {
+        "label": "Devolved institutions · UK Parliament",
+        "url": "https://www.parliament.uk/about/how/role/relations-with-other-institutions/devolved/"
+      }
+    ]
+  },
+  {
+    "id": "5.22",
+    "sources": [
+      {
+        "label": "Assessing public accounts committees · World Bank",
+        "url": "https://openknowledge.worldbank.org/entities/publication/7ec7fd75-61f6-53a1-a363-eb71de39a172"
+      },
+      {
+        "label": "Examining Parliament’s Public Accounts Committee · IPN Journal",
+        "url": "https://jurnal.ipn.gov.my/wp-content/uploads/2025/09/5.-The-Success-Factors-of-the-Public-Accounts-Committee-PAC-in-Malaysia-The-Public-Perspective.pdf#page=3"
+      },
+      {
+        "label": "Evaluating public programmes · UK Committee of Public Accounts",
+        "url": "https://publications.parliament.uk/pa/cm5803/cmselect/cmpubacc/254/report.html"
+      },
+      {
+        "label": "A hearing in practice · Ministry of Finance Malaysia",
+        "url": "https://www.mof.gov.my/portal/en/news/press-citations/mysejahtera-zafrul-and-khairy-give-statements-to-pac"
+      }
+    ]
+  },
+  {
+    "id": "5.23",
+    "sources": [
+      {
+        "label": "Wartime posters · US National Archives",
+        "url": "https://www.archives.gov/education/lessons/wwii-posters"
+      },
+      {
+        "label": "Gardening to Victory · US National Archives",
+        "url": "https://education.blogs.archives.gov/2016/02/16/gardening-to-victory/"
+      },
+      {
+        "label": "Question wording and order · Pew Research Center",
+        "url": "https://www.pewresearch.org/writing-survey-questions/"
+      }
+    ]
+  },
+  {
+    "id": "5.24",
+    "sources": [
+      {
+        "label": "Social Protection Floors Recommendation, 2012 · ILO",
+        "url": "https://www.ilo.org/dyn/normlex/en/f?p=NORMLEXPUB%3A12100%3A0%3A%3ANO%3A%3AP12100_ILO_CODE%3AR202"
+      },
+      {
+        "label": "Social protection systems · ILO",
+        "url": "https://www.ilo.org/global/topics/social-security/lang--en/index.htm"
+      },
+      {
+        "label": "The 1942 Beveridge Report · UK Parliament",
+        "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/livinglearning/coll-9-health1/coll-9-health/"
+      },
+      {
+        "label": "Milestones of the NHS · NHS England",
+        "url": "https://www.england.nhs.uk/about/nhs-history/"
+      }
+    ]
+  }
+]

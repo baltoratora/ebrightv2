@@ -1,0 +1,108 @@
+{
+  "id": "5.4",
+  "parts": [
+    {
+      "id": "5.4.2",
+      "title": "A rule about making rules",
+      "related": "5.17",
+      "prompt": "Who gets to decide whether a rule was made in the right way?",
+      "body": [
+        "Your council approves a new library fee. A resident objects that the council lacks the power to charge for entry. Another resident accepts that it has the power but argues the amount is excessive. The first objection asks where public authority comes from. The second challenges how officials used it.",
+        "Constitutional law concerns the foundations of public authority, relations among institutions and limits on their decisions. A constitution can also establish rights that people may invoke against government. Which forum can enforce a limit depends on the constitutional system."
+      ]
+    },
+    {
+      "id": "5.4.3",
+      "title": "Why make change difficult?",
+      "related": "5.18",
+      "prompt": "Which rules would you want a temporary majority to be unable to change easily?",
+      "body": [
+        "An outgoing majority has enough votes to extend its own term. A constitutional rule requiring broader approval can protect the next election from those who would benefit from cancelling it. The same difficulty can also preserve an arrangement that many people experience as unfair.",
+        "Entrenchment changes the cost of reform. Evaluate it by asking what protection a rule provides, who can block a change and how future generations could correct a mistake. A strong barrier is valuable to different groups at different times."
+      ]
+    },
+    {
+      "id": "5.4.4",
+      "title": "Australia’s referendum of 1967",
+      "related": "5.11",
+      "prompt": "How could a successful amendment still leave major decisions for future governments?",
+      "body": [
+        "In May 1967 Australians approved a constitutional amendment concerning Aboriginal people. It removed a constitutional exclusion from certain population counts and changed the Commonwealth Parliament’s legislative power concerning Aboriginal people. The Australian Electoral Commission records a national Yes vote of about 91 per cent.",
+        "Read the change as a shift in constitutional authority. The text created room for later legislation. Whether that legislation improved people’s lives requires a separate history of the policies governments actually adopted and the experiences of the communities affected."
+      ]
+    },
+    {
+      "id": "5.4.5",
+      "title": "Count two majorities",
+      "related": "5.6",
+      "prompt": "Could a national majority fail to carry enough states?",
+      "body": [
+        "For an ordinary Australian constitutional referendum proposal, look for a national majority of votes and majorities in at least four of the six states. Votes from the mainland territories contribute to the national count. Special provisions can apply to changes affecting a particular state.",
+        "The exercise uses invented results for a general amendment. Change the national share and the number of states carried. Treat these as summary figures from electorates of unequal size. A tied vote falls short of a majority."
+      ]
+    },
+    {
+      "id": "5.4.6",
+      "title": "A different route in the United States",
+      "related": "4.2",
+      "prompt": "Why might ratification by states yield a different result from a national poll?",
+      "body": [
+        "Under Article V of the US Constitution, one proposal route requires two-thirds support in each chamber of Congress. Ratification requires approval in three-quarters of the states through the prescribed method. The article also provides a convention route for proposing amendments.",
+        "A national opinion survey might reveal strong support for a change without showing whether enough state legislatures or conventions would agree. Compare the stages carefully. Who can put the question forward? Which bodies can approve the proposal? Where could it stop?"
+      ]
+    },
+    {
+      "id": "5.4.7",
+      "title": "Interpretation can move a boundary",
+      "related": "6.9",
+      "prompt": "When would a dispute about new technology turn into a constitutional question?",
+      "body": [
+        "A guarantee written before smartphones protects private communications. Officials argue about whether it covers a new form of digital messaging. A court might examine the words used, their historical setting, the interests protected and earlier decisions.",
+        "An interpretation can change how a guarantee applies while leaving its text intact. A formal amendment changes the text through a specified procedure. To describe a constitutional development accurately, identify which process took place and who had authority to make the decision."
+      ]
+    },
+    {
+      "id": "5.4.8",
+      "title": "Read the amendment as an editor",
+      "related": "6.8",
+      "prompt": "Which word would change the effect of a proposal if it were deleted?",
+      "body": [
+        "Imagine a draft replacing a duty to publish spending records every year with permission to publish them periodically. The announcement promises greater flexibility. Reading the old and new versions side by side reveals changes to both the obligation and the timetable.",
+        "Mark the person responsible, the required action, any exceptions and the date the change begins. Then write a sentence about what a resident could ask for the following year. This technique works equally well for a short rule or a complex constitutional amendment."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.4.5",
+    "question": "Would this general amendment pass?",
+    "choices": [
+      {
+        "label": "Narrow national win",
+        "result": "A national majority can accompany a failure to carry four states. Check both results before declaring the outcome."
+      },
+      {
+        "label": "Broad support across states",
+        "result": "Four or more state majorities meet the state test. An evenly split national vote still leaves a proposal short."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.4.8",
+    "question": "A proposal wins 56 per cent nationally and wins three of six states under the ordinary Australian double-majority rule. What happens?",
+    "answer": "It fails the state requirement",
+    "other": "It passes on the national percentage alone",
+    "reason": "A majority of six states requires at least four. Both tests must be satisfied."
+  },
+  "terms": [
+    {
+      "id": "5.4.5",
+      "term": "Double majority",
+      "definition": "A decision rule requiring two separate majorities, such as support nationwide and in a majority of states."
+    },
+    {
+      "id": "5.4.6",
+      "term": "Ratification",
+      "definition": "Formal approval of a proposed legal instrument through the procedure required for it to take effect."
+    }
+  ]
+}

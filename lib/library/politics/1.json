@@ -1,0 +1,112 @@
+{
+  "id": "5.1",
+  "parts": [
+    {
+      "id": "5.1.2",
+      "title": "What counts as a fair start?",
+      "related": "5.24",
+      "prompt": "Which difference between families would you ask a school budget to correct?",
+      "body": [
+        "Three parents agree that every child deserves a fair start. One wants equal spending per pupil. Another wants extra teachers in schools where children are learning the classroom language. A third wants families to take their share of the budget to a school they choose.",
+        "The disagreement begins inside the word fair. An ideology connects beliefs about people and society with ideas about what public institutions ought to do. A useful way into an argument is to ask which differences people regard as acceptable and which they want institutions to change."
+      ]
+    },
+    {
+      "id": "5.1.3",
+      "title": "Three traditions in conversation",
+      "related": "2.11",
+      "prompt": "Can two traditions support the same school for different reasons?",
+      "body": [
+        "A liberal argument might begin with each child’s freedom to develop their abilities and each family’s right to choose. Liberals differ over how much public provision makes those freedoms meaningful. A conservative argument might value the knowledge held in established local schools and ask what a sudden change could destroy.",
+        "A socialist argument might begin with how family wealth shapes opportunity and ask who controls educational resources. Within each tradition people disagree about institutions. Treat these as starting questions. You cannot infer someone’s entire politics from a single preference."
+      ]
+    },
+    {
+      "id": "5.1.4",
+      "title": "School boards in 1870",
+      "related": "3.13",
+      "prompt": "Why would an existing school affect where a new one was built?",
+      "body": [
+        "In England and Wales, the Elementary Education Act of 1870 allowed elected school boards to provide schools where existing places were insufficient. Voluntary schools, many associated with churches, continued to operate. A public system developed alongside institutions already rooted in local communities.",
+        "Separate three questions. Who should provide schools? Who should pay? Should attendance be compulsory? The later move towards compulsory attendance in 1880 helps explain why one date for the arrival of public education can conceal several different political decisions."
+      ]
+    },
+    {
+      "id": "5.1.5",
+      "title": "One empty building, three proposals",
+      "related": "5.7",
+      "prompt": "What could persuade you to change your preferred proposal?",
+      "body": [
+        "An imaginary town has one empty building and enough money to support sixty new school places. Some families cannot afford transport. A long-established school needs repairs. Several neighbourhood associations want a voice in the new school.",
+        "Read each proposal as its supporters might present it. Name the freedom or relationship it protects. Then look for a family whose circumstances make the proposal less attractive. Each tradition permits other designs, including combinations of the options here."
+      ]
+    },
+    {
+      "id": "5.1.6",
+      "title": "Why a single line loses information",
+      "related": "1.9",
+      "prompt": "Where would someone who favours public funding and strong local control belong?",
+      "body": [
+        "Ask ten people whether the state should fund school meals. Then ask who should set the curriculum. Support for central funding could sit beside a desire for parents and teachers to shape lessons locally.",
+        "Try placing the answers on two axes, one for who pays and one for who decides. People who looked close on the first question may be far apart on the second. Labels such as left and right also acquire different meanings through a country’s history of parties and disputes."
+      ]
+    },
+    {
+      "id": "5.1.7",
+      "title": "Separate values from expectations",
+      "related": "1.16",
+      "prompt": "Which part of a political argument could a pilot programme test?",
+      "body": [
+        "A councillor argues that families ought to choose schools and that choice will improve teaching. The first claim expresses a judgement about authority. The second predicts what schools will do when enrolment becomes less certain.",
+        "You could investigate the prediction by following schools and children over time, including those who never move. Even strong evidence of an improvement would leave questions about the value of choice, unequal access and the losses of families whose local school closes."
+      ]
+    },
+    {
+      "id": "5.1.8",
+      "title": "Try a harder version of your view",
+      "related": "1.6",
+      "prompt": "What is the strongest objection a thoughtful supporter of your own position might make?",
+      "body": [
+        "Choose a principle you favour and imagine it applied by a government you distrust. If you give local boards wide power, what happens when they exclude a minority? If you prescribe a national programme, what happens when officials ignore local language needs?",
+        "A defensible proposal should explain where its principle stops and what happens when it conflicts with another commitment. Revise one rule while keeping the main value intact. That small revision often reveals more about a political position than its label."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.1.5",
+    "question": "Which starting point should the town explore?",
+    "choices": [
+      {
+        "label": "Liberal emphasis",
+        "result": "Offer families a choice among approved schools and fund travel. Ask whether families with less information can use the choice equally well."
+      },
+      {
+        "label": "Conservative emphasis",
+        "result": "Expand the established school into the building and retain its staff and traditions. Ask how newcomers will gain a voice in changing those traditions."
+      },
+      {
+        "label": "Socialist emphasis",
+        "result": "Run the building as a publicly funded school with shared staff and parent governance. Direct support towards unmet need and examine who has time to participate."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.1.8",
+    "question": "Which statement can be tested most directly with evidence about journeys?",
+    "answer": "Free transport will reduce missed school days",
+    "other": "Families ought to have the final say in education",
+    "reason": "Attendance can be measured before and after a transport change with a suitable comparison. Who ought to decide requires a value judgement."
+  },
+  "terms": [
+    {
+      "id": "5.1.3",
+      "term": "Political tradition",
+      "definition": "A family of related political arguments that develops over time and contains internal disagreements."
+    },
+    {
+      "id": "5.1.7",
+      "term": "Normative claim",
+      "definition": "A judgement about what ought to happen or which values should guide a decision."
+    }
+  ]
+}

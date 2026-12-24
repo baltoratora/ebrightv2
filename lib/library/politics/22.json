@@ -1,0 +1,112 @@
+{
+  "id": "5.22",
+  "parts": [
+    {
+      "id": "5.22.2",
+      "title": "A report lands on a desk",
+      "related": "5.3",
+      "prompt": "What does an auditor need from the people who receive a report?",
+      "body": [
+        "An auditor reports that a department paid for 500 desks. Schools confirm delivery of 460. Publishing the discrepancy lets people see a problem. The next question is who can demand the missing records, assess the reply and require action.",
+        "Accountability involves a relationship. An official has to explain conduct to a forum capable of questioning and judging that explanation. The available consequences vary. A committee might recommend changes while a purchasing officer can invoke a contract and recover money."
+      ]
+    },
+    {
+      "id": "5.22.3",
+      "title": "Different routes to an answer",
+      "related": "5.2",
+      "prompt": "What can an oversight body do between elections?",
+      "body": [
+        "At an election, voters can replace officeholders. This is one form of vertical accountability. Between elections, auditors, courts, legislatures and other public bodies can scrutinise particular decisions. Residents and journalists may supply evidence or request information that starts an inquiry.",
+        "These channels have different strengths. A voter can assess a whole term of government but has one ballot for many issues. An auditor can examine one invoice closely while lacking authority to order a refund. Follow the route from discovery to the body able to act."
+      ]
+    },
+    {
+      "id": "5.22.4",
+      "title": "Malaysia’s Public Accounts Committee",
+      "related": "5.5",
+      "prompt": "What does a parliamentary committee add after an audit?",
+      "body": [
+        "Standing Order 77 of Malaysia’s Dewan Rakyat describes the work of its Public Accounts Committee, or PAC. Its remit includes examining federal accounts, appropriations and reports of the Auditor General laid before the House under Article 107 of the Federal Constitution.",
+        "An audit provides findings. Parliamentary examination can press officials for explanations and put recommendations on record. Reading the committee’s remit separately from the powers of the department, courts and enforcement bodies helps identify who can implement a particular response."
+      ]
+    },
+    {
+      "id": "5.22.5",
+      "title": "Track the forty missing desks",
+      "related": "5.9",
+      "prompt": "Which record would justify closing the case after a supplier replies?",
+      "body": [
+        "In this fictional education programme a supplier says forty desks were in transit at the audit date. A dispatch note carries the right date. The schools have yet to confirm arrival. Follow the case through the audit, hearing and follow-up.",
+        "Pay attention to the difference between a plausible explanation and a verified correction. The committee can request evidence and recommend action. Under this imaginary contract the department is responsible for pursuing delivery or repayment."
+      ]
+    },
+    {
+      "id": "5.22.6",
+      "title": "A recommendation with an owner",
+      "related": "5.16",
+      "prompt": "Why is an instruction to improve record keeping difficult to verify?",
+      "body": [
+        "A committee asks officials to strengthen controls. Six months later the department reports that staff attended training. The committee still has no evidence that schools receive the furniture before invoices are paid.",
+        "A more precise recommendation names a responsible office, a deadline and a test. For the next quarter, match each invoice to a receipt signed by a named school officer. Report unmatched payments and the steps taken. A reviewer can now test implementation directly."
+      ]
+    },
+    {
+      "id": "5.22.7",
+      "title": "Explaining without assigning blame too early",
+      "related": "1.11",
+      "prompt": "How could an honest counting error resemble a missing delivery?",
+      "body": [
+        "The warehouse counts boxes and a school counts individual desks. Some receipts are entered after the reporting cut-off. A delivery to a replacement building appears under a new school code. Each could create a gap without a loss.",
+        "Reconcile units, dates and identifiers before attributing intent. If a discrepancy remains, preserve the records and give responsible officers a chance to respond. Distinguishing weak controls, error and misconduct helps choose a proportionate remedy."
+      ]
+    },
+    {
+      "id": "5.22.8",
+      "title": "Read the follow-up column",
+      "related": "5.18",
+      "prompt": "When is it reasonable to mark a recommendation complete?",
+      "body": [
+        "An office publishes a tracker with four stages. It received the recommendation, agreed to act, introduced a new control and tested that control on later payments. Only the last step supplies direct evidence about whether the change works.",
+        "Look for the sampling method, who conducted the test and what happened to exceptions. A green label can mean paperwork was filed or that an independent reviewer verified the outcome. Its definition belongs beside the result."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.22.5",
+    "question": "Which stage will you inspect?",
+    "choices": [
+      {
+        "label": "Audit",
+        "result": "Five hundred desks were paid for and 460 have signed receipts. The audit identifies a gap of forty at the reporting date."
+      },
+      {
+        "label": "Hearing",
+        "result": "The supplier presents a dispatch note for forty desks. The committee requests school confirmations and a date for the department to report back."
+      },
+      {
+        "label": "Follow-up",
+        "result": "Schools confirm thirty more desks. Ten remain unresolved. The department must trace them or pursue the contractual remedy before closing the case."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.22.8",
+    "question": "A department agrees with every recommendation. What would show effective follow-up?",
+    "answer": "A later check of whether the promised controls work",
+    "other": "The number of officials who signed the reply",
+    "reason": "Agreement is a commitment. A later test provides evidence about what changed in practice."
+  },
+  "terms": [
+    {
+      "id": "5.22.3",
+      "term": "Vertical accountability",
+      "definition": "The ability of citizens to hold those in authority to account, especially through elections."
+    },
+    {
+      "id": "5.22.7",
+      "term": "Reconciliation",
+      "definition": "Comparing records and resolving differences in amounts, units, timing or identifiers."
+    }
+  ]
+}

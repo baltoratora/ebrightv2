@@ -1,61 +1,10 @@
 import { useState } from "react";
 import {
-  cases,
   charts,
-  exerciseLabel,
   routeMaps,
   type Scenario,
   type RouteMap,
 } from "@/lib/library/geopolitics";
-
-export function GeopoliticsIndex() {
-  const [view, setView] = useState<"study" | "exercise">("study");
-  return (
-    <details className="research-timeline geo-index">
-      <summary>Explore 24 cases and scenarios</summary>
-      <div
-        className="lab-controls"
-        role="group"
-        aria-label="Explore by activity"
-      >
-        <button
-          type="button"
-          className="paper-btn"
-          aria-pressed={view === "study"}
-          onClick={() => setView("study")}
-        >
-          Case studies
-        </button>
-        <button
-          type="button"
-          className="paper-btn"
-          aria-pressed={view === "exercise"}
-          onClick={() => setView("exercise")}
-        >
-          Interactive scenarios
-        </button>
-      </div>
-      <ol>
-        {cases.map((item) => {
-          const entry = item[view];
-          return (
-            <li key={entry.id}>
-              <a href={"#" + entry.id}>
-                <span className="folio">{entry.id}</span>
-                <span>
-                  {entry.title}
-                  {view === "exercise" && (
-                    <small>{exerciseLabel(entry.id)}</small>
-                  )}
-                </span>
-              </a>
-            </li>
-          );
-        })}
-      </ol>
-    </details>
-  );
-}
 
 function RouteDiagram({
   map,

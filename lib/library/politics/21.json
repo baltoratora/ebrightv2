@@ -1,0 +1,112 @@
+{
+  "id": "5.21",
+  "parts": [
+    {
+      "id": "5.21.2",
+      "title": "Moving a desk or moving a decision",
+      "related": "5.12",
+      "prompt": "What can a nearby office change without permission from the capital?",
+      "body": [
+        "A national department opens a district office. Residents travel ten minutes instead of two hours to submit a parks request. The district officer still sends every proposal to headquarters, where the same committee decides. Access has improved while decision authority stays central.",
+        "Moving tasks to regional branches within an existing hierarchy is often called deconcentration. Transferring discretionary powers to a locally accountable body changes the relationship further. Ask who can refuse a request, change priorities or move funds across projects."
+      ]
+    },
+    {
+      "id": "5.21.3",
+      "title": "Three dimensions",
+      "related": "5.22",
+      "prompt": "How much freedom does an elected council have with a tightly earmarked grant?",
+      "body": [
+        "Political decentralisation concerns who chooses local decision makers and how they answer to residents. Administrative decentralisation concerns who performs tasks and manages staff. Fiscal decentralisation concerns the power to raise and spend money.",
+        "A town might elect its council and employ gardeners while a national ministry fixes the exact amount spent on each park. Another might receive broad discretion over a grant while relying on central staff. Describe the dimensions separately to see where discretion lies."
+      ]
+    },
+    {
+      "id": "5.21.4",
+      "title": "Porto Alegre’s budget meetings",
+      "related": "5.11",
+      "prompt": "What distinguished a budget discussion from an ordinary public meeting?",
+      "body": [
+        "Beginning in 1989, Porto Alegre in Brazil experimented with participatory budgeting. Residents discussed priorities for municipal investment through local meetings and a process involving delegates and municipal officials. Infrastructure needs such as roads and sanitation became matters for public deliberation.",
+        "Follow a proposal beyond the meeting. How did neighbourhood priorities enter a citywide list? Which technical and financial limits applied? What happened during implementation? The significance of participation depends partly on how those conversations connect to actual spending."
+      ]
+    },
+    {
+      "id": "5.21.5",
+      "title": "Divide a parks grant",
+      "related": "2.22",
+      "prompt": "Should every neighbourhood receive the same amount for park improvements?",
+      "body": [
+        "A fictional council has RM120,000 for three neighbourhoods. East has 1,000 residents, Central has 2,000 and West has 3,000. East has no accessible play area. Central and West already have one each. An accessible installation costs RM60,000.",
+        "Compare equal shares, a population formula and a minimum-service rule. Assume the grant is divisible and no area can borrow against next year. Each rule captures a different meaning of fairness. Select one and find the need it leaves unanswered."
+      ]
+    },
+    {
+      "id": "5.21.6",
+      "title": "Knowledge close to the ground",
+      "related": "5.15",
+      "prompt": "Whose experience might be missing from a neighbourhood vote?",
+      "body": [
+        "Parents point out that the proposed playground floods after rain. A maintenance worker knows which surface survives the wet season. Such details can improve a project when decisions are taken close to users.",
+        "Attendance can favour residents with spare evenings and established contacts. Children, shift workers and tenants moving frequently may have fewer opportunities to speak. Site visits, accessible feedback and publication of rejected proposals can expose gaps in the meeting record."
+      ]
+    },
+    {
+      "id": "5.21.7",
+      "title": "When benefits cross a boundary",
+      "related": "2.10",
+      "prompt": "Why might two councils each spend too little on a shared river path?",
+      "body": [
+        "A riverside path costs one council RM50,000. Its own residents value the improvement at RM35,000 and neighbours across the bridge gain another RM30,000. The combined benefit exceeds cost, yet the council paying the bill sees only part of it.",
+        "A joint agreement could share costs. The councils would need to agree who maintains the route, how to assess use and what happens if one withdraws. Some problems call for coordination at a wider scale while preserving local knowledge."
+      ]
+    },
+    {
+      "id": "5.21.8",
+      "title": "Check the promise after a year",
+      "related": "5.7",
+      "prompt": "Which record shows whether local priorities actually shaped investment?",
+      "body": [
+        "Find a project proposed by residents and locate its position in the published priorities. Match it to the approved budget, contract and completed work. Record any changes in price, location or specification and who authorised them.",
+        "A project might disappear because a site failed inspection, the budget was cut or a department changed priorities. Each explanation implies a different response. Public follow-up gives participants a way to learn what became of their time and ideas."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "5.21.5",
+    "question": "Which grant rule should the council try?",
+    "choices": [
+      {
+        "label": "Equal shares",
+        "result": "Each area gets RM40,000. No single allocation meets the RM60,000 cost of the accessible installation."
+      },
+      {
+        "label": "By population",
+        "result": "East receives RM20,000, Central RM40,000 and West RM60,000. Spending per resident is equal, but East cannot fund the installation."
+      },
+      {
+        "label": "Guarantee access first",
+        "result": "East receives RM60,000 for the installation. Split the remaining RM60,000 equally between Central and West. Other improvements there may wait."
+      }
+    ]
+  },
+  "check": {
+    "id": "5.21.8",
+    "question": "A regional office receives forms while headquarters makes every decision. Which description fits best?",
+    "answer": "Deconcentration within an administrative hierarchy",
+    "other": "Full local control over spending",
+    "reason": "Locating staff closer to residents changes access. Headquarters still controls the decisions."
+  },
+  "terms": [
+    {
+      "id": "5.21.2",
+      "term": "Deconcentration",
+      "definition": "Redistributing administrative work among offices within the same governmental hierarchy."
+    },
+    {
+      "id": "5.21.4",
+      "term": "Participatory budgeting",
+      "definition": "A process giving residents a role in deciding how part of a public budget is used."
+    }
+  ]
+}
