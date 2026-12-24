@@ -266,6 +266,14 @@ export const trails = [
     title: "A shipment crosses the ocean",
     ids: ["3.14", "4.14", "4.16", "2.10"],
   },
+  {
+    title: "How a shipping delay reaches a factory",
+    ids: ["4.14.5", "4.16.5", "4.16.7", "4.23.5"],
+  },
+  {
+    title: "Negotiating a flood warning",
+    ids: ["4.5.4", "4.5.5", "4.21.5", "4.5.8"],
+  },
   { title: "Who gets heard?", ids: ["6.9", "6.12", "1.7", "5.11"] },
   { title: "Reading the climate record", ids: ["7.10", "9.6", "9.9", "8.9"] },
 ];
