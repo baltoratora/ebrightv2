@@ -1,0 +1,120 @@
+{
+  "id": "3.14",
+  "parts": [
+    {
+      "id": "3.14.2",
+      "title": "Waiting in Melaka",
+      "related": "4.16",
+      "prompt": "What services could a port sell while ships were waiting for the wind?",
+      "body": [
+        "Imagine reaching Melaka in the fifteenth century with a hold full of cloth. The merchant who wants to buy it has yet to arrive. The wind that carried you here will be little help on the return journey. Where will the cloth stay dry, and who can introduce you to a buyer?",
+        "Seasonal changes in monsoon winds helped sailors plan crossings of the Indian Ocean and the South China Sea. Crews operating on different schedules could meet through a port where goods changed hands between voyages. This type of trading centre is often called an entrepôt.",
+        "A strategic position helped Melaka attract ships. Warehouses, brokers, food, credit and a way to settle arguments gave people reasons to stay and return."
+      ]
+    },
+    {
+      "id": "3.14.3",
+      "title": "Who vouched for a stranger?",
+      "related": "2.14",
+      "prompt": "What could persuade a merchant to accept payment several months after delivery?",
+      "body": [
+        "Suppose a buyer offers a good price but promises to pay only when a second ship arrives. A broker knows the buyer’s relatives in another port. A harbour official can hear disputes. A merchant community has a reputation to protect. Each offers a different reason to trust the arrangement.",
+        "In the Melaka sultanate, harbour officials known as shahbandars managed dealings with groups of visiting merchants. Traders also relied on relationships built through migration, marriage, language and religion. Malay served as a common language across much of maritime Southeast Asia.",
+        "Portuguese forces took Melaka in 1511. Capturing a fortified port could redirect revenue and trade. The merchants, pilots and suppliers who made the network useful could also move to rival ports."
+      ]
+    },
+    {
+      "id": "3.14.4",
+      "title": "Read the underside of a bowl",
+      "related": "9.1",
+      "prompt": "Which parts of a ceramic bowl’s journey might leave no trace on the object?",
+      "body": [
+        "Turn over a broken porcelain bowl from a coastal excavation. The clay body, glaze and firing marks might connect it to a group of kilns in China. The layer where it was recovered might contain coins or charcoal that help date its use far away.",
+        "Between kiln and excavation lie several possible stories. A merchant could have brought a crate directly. A broker might have divided a cargo in Melaka. A family could have carried one cherished bowl when moving home. A place of manufacture and a place of discovery leave the middle of a journey open.",
+        "Compare a shipwreck containing hundreds of matching bowls with a single repaired vessel in a household. Quantity, wear and context can narrow the range of plausible histories."
+      ]
+    },
+    {
+      "id": "3.14.5",
+      "title": "Four ports, overlapping routes",
+      "related": "4.14",
+      "prompt": "Which trading networks were operating before a Portuguese fleet reached India?",
+      "body": [
+        "Begin in Quanzhou and follow the coast towards Melaka. Long before the sixteenth century, merchants linked Chinese ports to Southeast Asia and the Indian Ocean. In Kozhikode on India’s Malabar Coast, Vasco da Gama encountered an established commercial world in 1498.",
+        "Choose Manila to see a later connection. From the late sixteenth century ships connected the Philippines with Acapulco across the Pacific. American silver could pay for Asian goods that had already travelled through several hands. The map stops at the western end of that crossing. Imagine extending it east across an ocean wider than the view here."
+      ]
+    },
+    {
+      "id": "3.14.6",
+      "title": "The weight of silver",
+      "related": "2.16",
+      "prompt": "How could a change in demand in China affect work in the Americas?",
+      "body": [
+        "Silver travelled from mines in the Americas through Spanish colonial channels and across both the Atlantic and Pacific. Demand for silver in Chinese markets and tax payments helped make Asian sales attractive to merchants carrying bullion. Across the Pacific in the opposite direction went goods including silk and porcelain.",
+        "Trace one payment further back. Mining required labour, capital, transport and supplies. At Potosí in the Andes, colonial authorities compelled many Indigenous men to work through a rotating labour draft. Other workers earned wages. The price a merchant received in Manila records little of those conditions.",
+        "The Manila galleon trade ended in 1815. Commercial ties survived as the legal arrangements and ships that supported them changed."
+      ]
+    },
+    {
+      "id": "3.14.7",
+      "title": "A caravan and a convoy",
+      "related": "3.7",
+      "prompt": "What would count as a bottleneck on land and what would count at sea?",
+      "body": [
+        "A caravan moving through Central Asia needed water, fodder and a safe passage between stops. A ship crossing from India towards Southeast Asia carried large quantities of freight but faced seasonal winds, reefs and long intervals between safe harbours.",
+        "In both settings intermediaries mattered. A person who recognised a trustworthy partner or knew how to settle an argument about a measure of weight could reduce uncertainty for everyone trading through that place.",
+        "Try drawing these connections as a network of markets. The same bolt of cloth might pass over land, down a river and onto a seagoing vessel. Treating the Silk Roads and maritime trade as completely separate systems would lose the transfers between them."
+      ]
+    },
+    {
+      "id": "3.14.8",
+      "title": "A port loses its lead",
+      "related": "2.5",
+      "prompt": "How would you tell whether trade moved down the coast or disappeared altogether?",
+      "body": [
+        "Suppose the customs revenue of one port falls by half. A chronicler blames the decline of world trade. First check the tariff. A smaller charge per cargo could reduce revenue while traffic held steady. Then ask whether collectors changed what they recorded or merchants began evading fees.",
+        "Look next at neighbouring ports. More warehouse leases, ship arrivals and imported ceramics there would support a story of diversion. If many ports recorded falling arrivals at the same time, you would have a stronger reason to investigate a regional shock.",
+        "Return to Melaka. Its location beside a narrow strait endured through changes of government. Its share of commerce depended on the alternatives available to people deciding where to call."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.14.8",
+    "question": "Melaka’s customs revenue falls while a nearby port gains ships. What should you check before concluding regional trade collapsed?",
+    "answer": "Combined traffic across ports and changes in tariff rates",
+    "other": "Only the size of the largest ship that visited Melaka",
+    "reason": "Receipts depend on rates and where ships call. Comparing several ports helps distinguish a shift in routes from a decline in total exchange."
+  },
+  "region": "From India to the Philippines",
+  "events": [
+    {
+      "date": "10th–14th centuries",
+      "place": "Quanzhou",
+      "title": "A maritime hub",
+      "detail": "Under the Song and Yuan, workshops, docks and religious communities connected this Chinese port with overseas markets."
+    },
+    {
+      "date": "15th century",
+      "place": "Melaka",
+      "title": "A meeting of monsoons",
+      "detail": "The sultanate developed a major exchange point linking merchants on different sailing schedules."
+    },
+    {
+      "date": "1498",
+      "place": "Kozhikode",
+      "title": "A fleet from Portugal",
+      "detail": "Vasco da Gama reached the port also known as Calicut by sailing around southern Africa."
+    },
+    {
+      "date": "1571",
+      "place": "Manila",
+      "title": "A Pacific connection",
+      "detail": "Spain established its colonial capital here. A return route across the Pacific had been demonstrated in 1565."
+    }
+  ],
+  "comparison": {
+    "scope": "Global networks, with a focus on Asian ports from the tenth to nineteenth centuries",
+    "power": "Seasonal winds, credit, intermediaries and imperial controls shaped where goods changed hands.",
+    "evidence": "A ceramic fragment can help identify an origin. Port records and shipwrecks help reconstruct the intervening journey."
+  }
+}

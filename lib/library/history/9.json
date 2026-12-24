@@ -1,0 +1,120 @@
+{
+  "id": "3.9",
+  "parts": [
+    {
+      "id": "3.9.2",
+      "title": "Water in a limestone landscape",
+      "related": "9.16",
+      "prompt": "Where would you build a reservoir if most rain ran off a paved plaza?",
+      "body": [
+        "At Tikal in the lowlands of present-day Guatemala, water arriving during the rainy season had to last through the dry months. Limestone lets water seep underground. Paved surfaces, channels and reservoirs helped direct runoff to places where residents could store it.",
+        "Now move to a settlement beside a perennial river, or to northern Yucatán where some communities had access to natural sinkholes called cenotes. The practical problem of securing water took different forms across the Maya region.",
+        "That variety matters throughout this chapter. Maya peoples shared many cultural traditions and spoke related languages. Across the centuries they lived in many political communities, from small settlements to cities ruled by competing royal houses."
+      ]
+    },
+    {
+      "id": "3.9.3",
+      "title": "A king on the throne at twelve",
+      "related": "5.18",
+      "prompt": "Why might a dynasty stress a royal mother’s role in a succession?",
+      "body": [
+        "K’inich Janaab’ Pakal became ruler of Palenque in 615 CE as a boy of about twelve. His kingdom had suffered attacks and a succession crisis. Decades of building and writing under Pakal and his descendants gave later viewers a carefully organised account of royal continuity.",
+        "On the Oval Palace Tablet, Pakal’s mother, Lady Sak K’uk’, presents him with a royal headdress. Her appearance makes a political argument. A viewer can see authority moving through a recognised member of the ruling family to the young king.",
+        "Treat the carving as a retrospective account. Its makers already knew how Pakal’s reign had developed. To understand uncertainty at the moment of accession, seek evidence from the years immediately around it."
+      ]
+    },
+    {
+      "id": "3.9.4",
+      "title": "Look up at Lady Xook",
+      "related": "6.1",
+      "prompt": "How does the position of a carved scene change who can study it?",
+      "body": [
+        "Lintel 24 from Yaxchilán once spanned a doorway. It shows Lady Xook kneeling as she draws a cord through her tongue in a royal bloodletting ritual. The ruler holds a torch. Carved textile patterns, jewellery and writing reward a close look.",
+        "An inscription dates the depicted event to 709 CE. The carving belongs to a later programme of commemoration. Distinguishing those moments lets us ask why a particular event was worth recalling years later.",
+        "Maya writing combines signs for words with signs for sounds, including syllables. Names and dates narrow the possibilities for identifying a scene. The image adds information about gesture and objects that a short text might leave out. Imagine standing beneath the doorway to read the two together."
+      ]
+    },
+    {
+      "id": "3.9.5",
+      "title": "Dates across separate kingdoms",
+      "related": "4.5",
+      "prompt": "Which points on the map record events and which mark a building project?",
+      "body": [
+        "Visit Palenque, Tikal, Yaxchilán and Copán. These centres belonged to a wider world of courts that sent envoys, arranged marriages, fought wars and cultivated allies. Each dynasty had its own reason to place a date in stone.",
+        "At Tikal, a victory over Calakmul in 695 helped reassert royal power. At Copán a stairway carried a long dynastic account up the face of a structure. Compare the physical effort of climbing those steps with looking up at the lintel in Yaxchilán. Architecture shaped how people encountered the past."
+      ]
+    },
+    {
+      "id": "3.9.6",
+      "title": "What ended when the dates stopped?",
+      "related": "9.6",
+      "prompt": "How could archaeologists distinguish a departing court from a departing population?",
+      "body": [
+        "At many southern lowland sites the production of dated royal monuments diminished during the eighth to tenth centuries. Some cities lost much of their population. Other centres flourished elsewhere. Changes happened at different times, making a single date for a Maya collapse misleading.",
+        "Lake sediments and cave deposits preserve evidence of dry periods. Archaeologists compare those records with fortifications, farming intensity and changes in settlement. A drought could be especially damaging where reservoirs were already stretched or warfare restricted access to fields.",
+        "A final inscription tells us about the last surviving act of a court tradition. Household pottery and building repairs help trace residents after that date. Millions of Maya people live today, speaking a range of Maya languages alongside other languages."
+      ]
+    },
+    {
+      "id": "3.9.7",
+      "title": "Two ways to count a year",
+      "related": "3.1",
+      "prompt": "What do a grain receipt and a royal anniversary each require people to agree on?",
+      "body": [
+        "A Mesopotamian administrator dated a delivery so that an obligation could be checked. A Maya court might record a ruler’s accession with a Long Count date, locating it within a cumulative count of days. In both settings people used shared conventions to coordinate memory.",
+        "Maya scribes could also combine a 260-day ritual cycle and a 365-day year. The same pairing recurs after 52 of those 365-day years. A longer count helps distinguish distant events bearing the same combination.",
+        "The practical uses of dating varied. A clerk might care most about when a debt fell due. A ruler could choose an anniversary that placed a present ceremony in a long line of ancestral events."
+      ]
+    },
+    {
+      "id": "3.9.8",
+      "title": "A stairway out of order",
+      "related": "6.8",
+      "prompt": "How would you decide where a loose carved block belonged?",
+      "body": [
+        "Picture a staircase after centuries of collapse. Some carved blocks remain where builders placed them. Others have tumbled down the slope. A restorer sets them back in neat rows. The result can look much more certain than the evidence permits.",
+        "At Copán, the displacement and reconstruction of blocks complicate reading parts of the Hieroglyphic Stairway. A researcher can compare photographs taken before restoration, dimensions of the stones, grammar, recurring royal names and the order of dates. Any one clue may allow several arrangements.",
+        "Try writing a museum label with two separate claims. Explain what the text establishes about a dynasty, then identify a passage whose precise position is uncertain. Visitors can learn from both."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.9.8",
+    "question": "A site has no later royal dates, but many kitchens show continued use. Which interpretation fits both observations?",
+    "answer": "Royal commemoration changed while at least some households remained",
+    "other": "Everyone left immediately after the last dated ceremony",
+    "reason": "A court monument and a kitchen represent different activities. One can cease while the other continues."
+  },
+  "region": "The Maya region",
+  "events": [
+    {
+      "date": "615 CE",
+      "place": "Palenque",
+      "title": "Pakal becomes king",
+      "detail": "A young ruler took the throne after years of political disruption. Later monuments celebrated his lineage."
+    },
+    {
+      "date": "695",
+      "place": "Tikal",
+      "title": "A rival defeated",
+      "detail": "Jasaw Chan K’awiil I defeated Calakmul, a decisive episode in competition between Maya courts."
+    },
+    {
+      "date": "709",
+      "place": "Yaxchilán",
+      "title": "A ritual remembered",
+      "detail": "A later doorway carving records Lady Xook participating in a ceremony dated to this year."
+    },
+    {
+      "date": "8th century",
+      "place": "Copán",
+      "title": "A history on the stairs",
+      "detail": "The Hieroglyphic Stairway arranged a long account of dynastic history across carved steps."
+    }
+  ],
+  "comparison": {
+    "scope": "Mesoamerica, with a focus on the Classic period, c. 250–900 CE",
+    "power": "Independent dynasties used alliances, ritual and warfare to compete within a connected cultural region.",
+    "evidence": "Dated carvings reveal court priorities. Household remains test whether political disruption also meant abandonment."
+  }
+}

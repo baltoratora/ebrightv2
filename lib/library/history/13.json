@@ -1,0 +1,120 @@
+{
+  "id": "3.13",
+  "parts": [
+    {
+      "id": "3.13.2",
+      "title": "Which Germany?",
+      "related": "4.2",
+      "prompt": "What happens to a language-based border when a town has several languages?",
+      "body": [
+        "A traveller in the early nineteenth century could speak German across many political boundaries. A merchant might use the same language in two towns and still encounter different rulers, currencies and tolls. A shared language offered one possible basis for political unity. It left the border unsettled.",
+        "After the Napoleonic wars the German Confederation brought together states including Austria and Prussia. The Habsburg monarchy also ruled extensive territories beyond the confederation, home to people speaking many languages. Including Austria in a new national state raised questions about which of those lands would follow.",
+        "Prussia’s growing economic and military weight made another outcome possible. A smaller Germany could exclude Austria and place a Prussian king at its head."
+      ]
+    },
+    {
+      "id": "3.13.3",
+      "title": "A crown offered and refused",
+      "related": "5.11",
+      "prompt": "How much authority can an assembly exercise without control of an army?",
+      "body": [
+        "In 1848 elected representatives gathered in Frankfurt’s St Paul’s Church. Revolution had opened opportunities to debate rights, constitutional government and national unity. Delegates spent months arguing about borders and the powers of a future head of state.",
+        "In 1849 the assembly offered an imperial crown to Frederick William IV of Prussia. He refused. His understanding of legitimate monarchy gave decisive weight to agreement among rulers. The assembly struggled to enforce a constitution against governments that commanded troops.",
+        "Some participants carried constitutional experience into later politics. To assess the assembly’s influence, distinguish its immediate failure to create a state from the careers, institutions and political vocabulary that survived it."
+      ]
+    },
+    {
+      "id": "3.13.4",
+      "title": "Read the constitution through a bill",
+      "related": "5.5",
+      "prompt": "If voters replaced most deputies, which officeholders could still remain in place?",
+      "body": [
+        "Imagine a proposal for a common commercial law under the imperial constitution of 1871. Follow it through two institutions. The Reichstag contained deputies elected by men under a broad male franchise. The Bundesrat contained representatives instructed by the governments of member states. Legislation required agreement in both.",
+        "Now follow the executive. The Prussian king held the imperial presidency with the title German Emperor. The emperor appointed the chancellor, who presided over the Bundesrat. A change of majority in the Reichstag did not automatically replace the chancellor.",
+        "This makes two apparently competing observations compatible. Elections mattered to lawmaking, and executive power remained closely tied to the monarchy. A single label such as democracy misses how the powers were divided."
+      ]
+    },
+    {
+      "id": "3.13.5",
+      "title": "From an assembly to a palace",
+      "related": "4.8",
+      "prompt": "Why is one of the most famous scenes of German unification set in France?",
+      "body": [
+        "Select Frankfurt, then move to Königgrätz. Otto von Bismarck, Prussia’s minister-president from 1862, pursued a settlement under Prussian leadership. War against Denmark in 1864 was followed by conflict with Austria in 1866. Prussia’s victory cleared the way for a North German Confederation.",
+        "The war with France in 1870 brought southern German states into a closer union with the north. Select Versailles and Berlin in turn. A proclamation made during war and a constitutional text issued months later served different purposes. One staged agreement among rulers. The other spelled out the machinery of government."
+      ]
+    },
+    {
+      "id": "3.13.6",
+      "title": "What a customs union could and could not do",
+      "related": "2.10",
+      "prompt": "Would membership of a common market persuade you to share a government?",
+      "body": [
+        "The Zollverein, a customs union led by Prussia from the 1830s, removed many barriers between participating states. A manufacturer could sell across a larger area with fewer internal customs checks. Governments acquired experience negotiating common tariffs and dividing revenue.",
+        "Economic integration made some forms of cooperation familiar. The decision to share an army or accept a particular dynasty raised issues that a tariff agreement could leave untouched. War and negotiations still shaped which states entered the empire and on what terms.",
+        "The settlement also had consequences beyond the new borders. German annexation of Alsace and part of Lorraine after the war with France generated disputes over allegiance and remained a source of tension between the states."
+      ]
+    },
+    {
+      "id": "3.13.7",
+      "title": "What survived the union?",
+      "related": "3.12",
+      "prompt": "Why would a former ruler bargain for a seat in a federal council?",
+      "body": [
+        "German unification preserved several kingdoms, including Bavaria, within a federal empire. A state government could administer important local matters and participate in imperial legislation through the Bundesrat. Prussia’s size and the position of its king gave it exceptional influence.",
+        "In Japan, the Meiji government abolished the domains in favour of prefectures whose governors were appointed centrally. Former elites could retain status or enter national institutions while losing a territorial base of government.",
+        "Ask the same question of both reforms. If a capital wanted to introduce a new rule, could a regional government vote on the proposal as a member of the national legislature? The answer reveals a structural difference that portraits of two emperors conceal."
+      ]
+    },
+    {
+      "id": "3.13.8",
+      "title": "Where did the nation begin?",
+      "related": "1.10",
+      "prompt": "Which earlier events look less inevitable if you stop the story in 1849?",
+      "body": [
+        "Work backwards from the proclamation at Versailles and it is tempting to choose only events that helped Prussia. Try starting in 1849 instead. A constitutional assembly has just lost its chance to place a king at the head of a united state. Austrian power remains considerable. Different futures still appear possible.",
+        "Choose one explanation of unification and state a prediction. If a common customs area automatically produced political union, countries sharing tariffs should have joined the same state without further bargaining. Compare that prediction with the treaties and military crises of the 1860s.",
+        "A good explanation identifies what made an outcome possible and which later decisions made it happen when it did."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.13.8",
+    "question": "Why did a Reichstag majority alone have limited power to choose the imperial government in 1871?",
+    "answer": "The emperor appointed the chancellor under the constitution",
+    "other": "The Reichstag had no role in passing legislation",
+    "reason": "Deputies had a real legislative role alongside the Bundesrat. The power of executive appointment rested elsewhere."
+  },
+  "region": "The making of Germany",
+  "events": [
+    {
+      "date": "1848",
+      "place": "Frankfurt",
+      "title": "A national assembly meets",
+      "detail": "Representatives debated fundamental rights and a constitution in St Paul’s Church."
+    },
+    {
+      "date": "1866",
+      "place": "Königgrätz",
+      "title": "A decisive Prussian victory",
+      "detail": "Prussia defeated Austria and its allies near present-day Hradec Králové, shifting the balance of power."
+    },
+    {
+      "date": "January 1871",
+      "place": "Versailles",
+      "title": "An empire proclaimed",
+      "detail": "German princes and military leaders gathered in the Hall of Mirrors during the war with France."
+    },
+    {
+      "date": "April 1871",
+      "place": "Berlin",
+      "title": "A federal constitution",
+      "detail": "The imperial constitution defined relations between the emperor, the member states and the elected chamber."
+    }
+  ],
+  "comparison": {
+    "scope": "Central Europe, especially 1848–1871",
+    "power": "Prussian diplomacy and military victories combined with negotiated federal arrangements to unite many German states.",
+    "evidence": "Parliamentary debates preserve alternatives. The constitution describes the powers distributed by the settlement."
+  }
+}

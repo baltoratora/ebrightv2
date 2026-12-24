@@ -1,0 +1,348 @@
+[
+  {
+    "id": "3.1",
+    "sources": [
+      {
+        "label": "Ancient Mesopotamia · OpenStax",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/3-2-ancient-mesopotamia"
+      },
+      {
+        "label": "Uruk · The Met",
+        "url": "https://www.metmuseum.org/essays/uruk-the-first-city"
+      },
+      {
+        "label": "The ziggurat of Ur · The Met",
+        "url": "https://www.metmuseum.org/essays/ur-the-ziggurat"
+      },
+      {
+        "label": "Hammurabi’s monument · Louvre",
+        "url": "https://www.louvre.fr/en/the-code-of-hammurabi"
+      },
+      {
+        "label": "Ashurbanipal’s library · British Museum",
+        "url": "https://www.britishmuseum.org/research/projects/what-was-ashurbanipals-library"
+      }
+    ]
+  },
+  {
+    "id": "3.2",
+    "sources": [
+      {
+        "label": "Byzantium, 330–1453 · The Met",
+        "url": "https://www.metmuseum.org/essays/byzantium-ca-330-1453"
+      },
+      {
+        "label": "The mosaics of San Vitale · Smarthistory",
+        "url": "https://smarthistory.org/san-vitale"
+      },
+      {
+        "label": "Periods of Byzantine history · Smarthistory",
+        "url": "https://smarthistory.org/periods-of-the-byzantine-empire/"
+      },
+      {
+        "label": "The Byzantine Empire and Persia · OpenStax",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/10-2-the-byzantine-empire-and-persia"
+      }
+    ]
+  },
+  {
+    "id": "3.3",
+    "sources": [
+      {
+        "label": "The Ottoman Empire · OpenStax",
+        "url": "https://openstax.org/books/world-history-volume-2/pages/4-2-the-ottoman-empire"
+      },
+      {
+        "label": "Bursa’s urban foundations · UNESCO",
+        "url": "https://whc.unesco.org/en/list/1452/"
+      },
+      {
+        "label": "Sinan’s Süleymaniye · Smarthistory",
+        "url": "https://smarthistory.org/mimar-sinan-suleymaniye-mosque-istanbul/"
+      },
+      {
+        "label": "Edirne and the Selimiye · UNESCO",
+        "url": "https://whc.unesco.org/en/list/1366/"
+      }
+    ]
+  },
+  {
+    "id": "3.4",
+    "sources": [
+      {
+        "label": "The legacy of Genghis Khan · The Met",
+        "url": "https://www.metmuseum.org/essays/the-legacy-of-genghis-khan"
+      },
+      {
+        "label": "Ögödei and expansion · Columbia University",
+        "url": "https://afe.easia.columbia.edu/mongols/figures/figu_ogo.htm"
+      },
+      {
+        "label": "A Mongol travel pass · The Met",
+        "url": "https://www.metmuseum.org/art/collection/search/39624"
+      },
+      {
+        "label": "Art of the Ilkhanids · The Met",
+        "url": "https://www.metmuseum.org/essays/the-art-of-the-ilkhanid-period-1256-1353"
+      },
+      {
+        "label": "Chinggis Khan and the early empire · OpenStax",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/14-2-chinggis-khan-and-the-early-mongol-empire"
+      }
+    ]
+  },
+  {
+    "id": "3.5",
+    "sources": [
+      {
+        "label": "Achaemenid Persia · The Met",
+        "url": "https://www.metmuseum.org/essays/the-achaemenid-persian-empire-550-330-b-c"
+      },
+      {
+        "label": "The Cyrus Cylinder · Encyclopaedia Iranica",
+        "url": "https://www.iranicaonline.org/articles/cyrus-iv/"
+      },
+      {
+        "label": "The inscriptions at Bisotun · UNESCO",
+        "url": "https://whc.unesco.org/en/list/1222/"
+      },
+      {
+        "label": "The Persian Empire · OpenStax",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/4-3-the-persian-empire"
+      },
+      {
+        "label": "Persepolis Fortification Tablets · University of Chicago",
+        "url": "https://isac.uchicago.edu/publications/persepolis-fortification-tablets"
+      }
+    ]
+  },
+  {
+    "id": "3.6",
+    "sources": [
+      {
+        "label": "The Gupta Empire · INFLIBNET",
+        "url": "https://ebooks.inflibnet.ac.in/icp01/chapter/the-gupta-empire/"
+      },
+      {
+        "label": "Gupta art and patronage · Smarthistory",
+        "url": "https://smarthistory.org/gupta-period"
+      },
+      {
+        "label": "A Buddha from Mathura · The Met",
+        "url": "https://www.metmuseum.org/art/collection/search/38198"
+      }
+    ]
+  },
+  {
+    "id": "3.7",
+    "sources": [
+      {
+        "label": "The Han dynasty · The Met",
+        "url": "https://www.metmuseum.org/essays/han-dynasty-206-b-c-220-a-d"
+      },
+      {
+        "label": "Ancient China · OpenStax",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/5-1-ancient-china"
+      },
+      {
+        "label": "Lady Dai’s banner · Smarthistory",
+        "url": "https://smarthistory.org/funeral-banner-of-lady-dai-xin-zhui/"
+      },
+      {
+        "label": "Silk Roads and envoys · UNESCO",
+        "url": "https://www.unesco.org/en/silk-roads/about-silk-roads"
+      },
+      {
+        "label": "The debate on salt and iron · Columbia University",
+        "url": "https://afe.easia.columbia.edu/main_pop/ps/ps_china-debate-salt-iron.htm"
+      }
+    ]
+  },
+  {
+    "id": "3.8",
+    "sources": [
+      {
+        "label": "Mexica history · Smarthistory",
+        "url": "https://smarthistory.org/introduction-mexica"
+      },
+      {
+        "label": "The Codex Mendoza · Smarthistory",
+        "url": "https://smarthistory.org/frontispiece-of-the-codex-mendoza"
+      },
+      {
+        "label": "The Spanish invasion · OpenStax",
+        "url": "https://openstax.org/books/world-history-volume-2/pages/5-2-crossing-the-atlantic"
+      },
+      {
+        "label": "Templo Mayor · Smarthistory",
+        "url": "https://smarthistory.org/templo-mayor-at-tenochtitlan-the-coyolxauhqui-stone-and-an-olmec-mask/"
+      }
+    ]
+  },
+  {
+    "id": "3.9",
+    "sources": [
+      {
+        "label": "Maya history · Smarthistory",
+        "url": "https://smarthistory.org/maya-intro/"
+      },
+      {
+        "label": "Palenque · Smarthistory",
+        "url": "https://smarthistory.org/palenque/"
+      },
+      {
+        "label": "The lintels of Yaxchilán · Smarthistory",
+        "url": "https://smarthistory.org/yaxchilan-lintels/"
+      },
+      {
+        "label": "Tikal · Smarthistory",
+        "url": "https://smarthistory.org/tikal/"
+      },
+      {
+        "label": "Reading glyphs · Smarthistory",
+        "url": "https://smarthistory.org/maya-glyphs-introduction/"
+      },
+      {
+        "label": "Mesoamerican societies · OpenStax",
+        "url": "https://openstax.org/books/world-history-volume-1/pages/8-2-early-cultures-and-civilizations-in-the-americas"
+      },
+      {
+        "label": "Copán · UNESCO",
+        "url": "https://whc.unesco.org/en/list/129/"
+      },
+      {
+        "label": "Reservoirs at Tikal · Scientific Reports",
+        "url": "https://www.nature.com/articles/s41598-021-91620-6"
+      }
+    ]
+  },
+  {
+    "id": "3.10",
+    "sources": [
+      {
+        "label": "The Protestant Reformation · OpenStax",
+        "url": "https://openstax.org/books/world-history-volume-2/pages/5-1-the-protestant-reformation"
+      },
+      {
+        "label": "Reformation art · The Met",
+        "url": "https://www.metmuseum.org/essays/the-reformation"
+      },
+      {
+        "label": "Zürich’s Reformation · Central Library Zürich",
+        "url": "https://www.zb.uzh.ch/en/fokus/beitrag/reformation"
+      },
+      {
+        "label": "Christ and Antichrist in print · The Met",
+        "url": "https://www.metmuseum.org/art/collection/search/338765"
+      }
+    ]
+  },
+  {
+    "id": "3.11",
+    "sources": [
+      {
+        "label": "SlaveVoyages · Methodology and estimates",
+        "url": "https://legacy.slavevoyages.org/blog/methodology-trans-atlantic"
+      },
+      {
+        "label": "Atlantic slave trading · OpenStax",
+        "url": "https://openstax.org/books/world-history-volume-2/pages/5-4-the-atlantic-slave-trade"
+      },
+      {
+        "label": "The Haitian Revolution · Library of Congress",
+        "url": "https://www.loc.gov/exhibits/jefferson/jeffworld.html"
+      },
+      {
+        "label": "Atlantic crossings and abolition · SlaveVoyages",
+        "url": "https://legacy.slavevoyages.org/common/getflatpage/essays/interpretation/overview-trans-atlantic-slave-trade/the-ending-of-the-slave-trade/7/en/"
+      },
+      {
+        "label": "Equiano, chapter II · Hanover College",
+        "url": "https://history.hanover.edu/texts/equiano/equiano_ch2_a.html"
+      },
+      {
+        "label": "Luanda · Menz and Lenk",
+        "url": "https://www.teseopress.com/portuguesecolonialcities/chapter/maximiliano-m-menz-wolfgang-lenk/"
+      }
+    ]
+  },
+  {
+    "id": "3.12",
+    "sources": [
+      {
+        "label": "The Charter Oath · Columbia University",
+        "url": "https://afe.easia.columbia.edu/main_pop/ps/ps_japan-charter-oath-1868.htm"
+      },
+      {
+        "label": "The Meiji Restoration · Columbia University",
+        "url": "https://afe.easia.columbia.edu/special/japan_1750_meiji.htm"
+      },
+      {
+        "label": "Satsuma Rebellion · National Diet Library",
+        "url": "https://www.ndl.go.jp/modern/e/cha1/description11.html"
+      },
+      {
+        "label": "The making of the constitution · National Diet Library",
+        "url": "https://www.ndl.go.jp/modern/e/cha2/description07.html"
+      },
+      {
+        "label": "Tomioka Silk Mill · UNESCO (PDF)",
+        "url": "https://whc.unesco.org/archive/advisory_body_evaluation/1449.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "3.13",
+    "sources": [
+      {
+        "label": "The Frankfurt assembly · Bundestag",
+        "url": "https://www.bundestag.de/en/parliament/history/parliamentarism/1848"
+      },
+      {
+        "label": "The battle of Königgrätz · German Historical Museum",
+        "url": "https://www.dhm.de/en/exhibitions/archive/2016/focus-koeniggraetz/"
+      },
+      {
+        "label": "Proclaiming the empire · German History in Documents and Images",
+        "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/creation-of-the-german-empire-1866-1871"
+      },
+      {
+        "label": "The constitution of 1871 · German History in Documents and Images",
+        "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/constitution-of-the-german-empire-april-16-1871"
+      },
+      {
+        "label": "Nationalism and politics · OpenStax",
+        "url": "https://openstax.org/books/world-history-volume-2/pages/7-4-nationalism-liberalism-conservatism-and-the-political-order"
+      }
+    ]
+  },
+  {
+    "id": "3.14",
+    "sources": [
+      {
+        "label": "Quanzhou · UNESCO",
+        "url": "https://whc.unesco.org/en/list/1561"
+      },
+      {
+        "label": "Melaka and George Town · UNESCO",
+        "url": "https://whc.unesco.org/en/list/1223/"
+      },
+      {
+        "label": "Vasco da Gama · World History Encyclopedia",
+        "url": "https://www.worldhistory.org/Vasco_da_Gama/"
+      },
+      {
+        "label": "The Manila galleon · The Met",
+        "url": "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815"
+      },
+      {
+        "label": "Silk Roads · UNESCO",
+        "url": "https://www.unesco.org/en/silk-roads/about-silk-roads"
+      },
+      {
+        "label": "Potosí · UNESCO",
+        "url": "https://whc.unesco.org/en/list/420"
+      }
+    ]
+  }
+]

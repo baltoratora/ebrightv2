@@ -1,0 +1,120 @@
+{
+  "id": "3.12",
+  "parts": [
+    {
+      "id": "3.12.2",
+      "title": "What was restored in 1868?",
+      "related": "4.2",
+      "prompt": "Why might reformers describe a sweeping change as a return to the past?",
+      "body": [
+        "For centuries Japan had an emperor. Under the Tokugawa order the shogun and the lords of regional domains exercised much of the political power. In the 1850s foreign pressure to open ports and accept unequal treaties intensified arguments about who could speak for the country.",
+        "Samurai leaders from domains including Satsuma and Chōshū helped overturn the shogunate. In 1868 they claimed to restore governing authority to the emperor. Fighting continued into 1869 as supporters of the old order resisted.",
+        "The language of restoration gave a coalition of reformers an established source of legitimacy. In the young Emperor Meiji’s name they would create institutions without close equivalents in the government they had displaced."
+      ]
+    },
+    {
+      "id": "3.12.3",
+      "title": "The last order from a lord",
+      "related": "5.21",
+      "prompt": "What would a tax collector need to change after the abolition of the domains?",
+      "body": [
+        "Imagine a village official preparing the annual tax return. In 1871 the government abolished the domains and reorganised the country into prefectures. Who now received the return, appointed the governor and decided what counted as taxable land?",
+        "A land tax reform introduced in 1873 assessed a monetary obligation on the value of land. Cash revenue gave central authorities a more predictable basis for budgeting. A cultivator who had to sell a crop to obtain cash faced the risk that prices would fall before payment came due.",
+        "National conscription and a new school system also brought state institutions into everyday life. A family could encounter the same political transformation through a land certificate, a son’s military service and a school bill."
+      ]
+    },
+    {
+      "id": "3.12.4",
+      "title": "An oath and a constitution",
+      "related": "5.4",
+      "prompt": "Does a promise of public discussion tell you who gets a vote?",
+      "body": [
+        "The Charter Oath of 1868 endorsed deliberation and seeking knowledge from around the world. Its broad language could attract people who disagreed over the institutions that should follow. Imagine translating a call for discussion into rules about membership, elections and budgets.",
+        "The constitution promulgated in 1889 placed sovereignty in the emperor and provided for an Imperial Diet with two chambers. The elected House of Representatives initially rested on a narrow franchise limited by sex, age and direct tax payments. The first parliamentary elections followed in 1890.",
+        "Read the documents as answers to different problems. The oath helped build agreement around a new government. The constitution specified offices and procedures that distributed influence unequally within it."
+      ]
+    },
+    {
+      "id": "3.12.5",
+      "title": "From court to factory",
+      "related": "2.18",
+      "prompt": "What could a silk worker teach a government delegation about industrial change?",
+      "body": [
+        "Begin in Kyoto with a statement of political intention. Then choose Tomioka. The government’s model silk mill combined imported machinery and technical expertise with the work of women recruited from across Japan. Some workers took their skills to mills elsewhere.",
+        "The next stop, Kagoshima, shows how reforms threatened the livelihoods and status of former samurai. End in Tokyo with the constitution. These four places suggest different questions about a single generation of change. Who announced a goal, who learned a skill, who resisted a loss and who gained a say in government?"
+      ]
+    },
+    {
+      "id": "3.12.6",
+      "title": "Whose strength counted?",
+      "related": "4.3",
+      "prompt": "How could a policy intended to protect independence affect a neighbouring country?",
+      "body": [
+        "Reformers wanted enough fiscal, industrial and military strength to negotiate with powers that had imposed unequal terms on Japan. Overseas missions studied schools, factories and legal institutions. Officials selected elements from several countries and adapted them amid domestic arguments.",
+        "Industrial growth created opportunities and demanding working conditions. Military reforms ended the warrior class’s exclusive claim to armed service. In 1877 Saigō Takamori, once a prominent supporter of the Restoration, led a rebellion of former samurai that government forces defeated.",
+        "Japan also became an imperial power. Victory against Qing China brought Taiwan under Japanese rule in 1895. Japan annexed Korea in 1910. A history of state-building looks very different when read from a society subjected to that expansion."
+      ]
+    },
+    {
+      "id": "3.12.7",
+      "title": "Two constitutions under monarchs",
+      "related": "3.13",
+      "prompt": "Where would you look to see whether an elected chamber could remove a government?",
+      "body": [
+        "Itō Hirobumi studied European constitutional arrangements, including those in German-speaking states. Both the Japanese constitution of 1889 and the German constitution of 1871 combined a monarch with representative institutions. The similarities become more interesting when you follow an actual decision.",
+        "In Germany the emperor appointed the chancellor, while states exercised influence through the Bundesrat. Japan’s cabinet ministers were responsible to the emperor. Japan had replaced its domains with prefectures and did not reproduce Germany’s federal structure.",
+        "An elected chamber could still influence taxation and legislation. Try tracing a disputed budget before concluding how much power followed from a written description of sovereignty."
+      ]
+    },
+    {
+      "id": "3.12.8",
+      "title": "What did a model mill produce?",
+      "related": "2.17",
+      "prompt": "What would count as success if a public factory was also a training school?",
+      "body": [
+        "Suppose the Tomioka mill spends more per bale of silk than an established competitor. An accountant questions the project. A manager replies that several experienced workers left to train others and that buyers have become more confident in the quality of exported thread.",
+        "Test the manager’s case. Trace former workers into new mills, compare defects before and after their arrival and check for other changes such as new machines. A rise in exports alone cannot identify what caused the improvement.",
+        "Then ask the workers which outcomes mattered. Wages, hours, health, skills and the chance to return home may lead to a different verdict. A public project can spread useful knowledge while distributing its rewards unevenly."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.12.8",
+    "question": "Which finding best supports the claim that a model mill spread technical skills?",
+    "answer": "Former workers taught a documented technique at other mills",
+    "other": "National exports rose in the same decade",
+    "reason": "Following workers and their teaching identifies a route for knowledge to travel. Exports could rise through many other changes."
+  },
+  "region": "Meiji Japan",
+  "events": [
+    {
+      "date": "1868",
+      "place": "Kyoto",
+      "title": "The Charter Oath",
+      "detail": "The new government announced principles for reform in a ceremony associated with the imperial court."
+    },
+    {
+      "date": "1872",
+      "place": "Tomioka",
+      "title": "A model silk mill opens",
+      "detail": "Women trained on mechanised silk-reeling equipment at a government-backed factory."
+    },
+    {
+      "date": "1877",
+      "place": "Kagoshima",
+      "title": "The Satsuma Rebellion ends",
+      "detail": "Saigō Takamori’s forces made their final stand at Shiroyama after months of fighting."
+    },
+    {
+      "date": "1889",
+      "place": "Tokyo",
+      "title": "A constitution promulgated",
+      "detail": "The Meiji Constitution set out imperial powers and established a framework for a bicameral legislature."
+    }
+  ],
+  "comparison": {
+    "scope": "Japan during the Meiji era, 1868–1912",
+    "power": "Central taxation, conscription, education and industrial projects transformed an order once organised around domains.",
+    "evidence": "An oath sets out aspirations. A constitution, factory records and workers’ accounts reveal different aspects of implementation."
+  }
+}

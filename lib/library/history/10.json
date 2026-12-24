@@ -1,0 +1,120 @@
+{
+  "id": "3.10",
+  "parts": [
+    {
+      "id": "3.10.2",
+      "title": "What could an indulgence do?",
+      "related": "6.8",
+      "prompt": "Why might two people giving the same donation understand it differently?",
+      "body": [
+        "A preacher visits a town to promote indulgences. A parishioner grieving a parent wants to know whether a contribution can help that parent’s soul. A theologian wants to know what authority the Church can exercise over the dead. A collector wants to know how much the campaign will raise.",
+        "In Catholic teaching an indulgence concerned the remission of temporal punishment associated with sins whose guilt had already been forgiven. The distinction between forgiveness and remaining punishment could be difficult to hear in a forceful appeal for money.",
+        "In 1517 Martin Luther, a friar and professor in Wittenberg, proposed a debate about indulgences. His questions touched a much larger issue. Who could give a believer reliable assurance about salvation?"
+      ]
+    },
+    {
+      "id": "3.10.3",
+      "title": "An argument finds protection",
+      "related": "5.18",
+      "prompt": "Why did the survival of a religious movement depend on a prince’s decision?",
+      "body": [
+        "Luther increasingly argued that justification, being accounted righteous before God, came through faith by divine grace. He challenged papal authority and appealed to Scripture. The controversy spread beyond the university through sermons, letters and printed works in languages accessible to wider audiences.",
+        "In 1521 the Diet of Worms, an imperial assembly, heard Luther in the presence of Emperor Charles V. Luther refused to withdraw his writings wholesale. An imperial edict placed him outside the protection of the law.",
+        "Frederick the Wise, elector of Saxony, arranged shelter for him at the Wartburg. There Luther worked on his German translation of the New Testament. An imperial decision had met a limit in the political arrangements of the empire itself."
+      ]
+    },
+    {
+      "id": "3.10.4",
+      "title": "How a pair of pictures argues",
+      "related": "6.12",
+      "prompt": "What does the reader supply when two opposing pictures appear side by side?",
+      "body": [
+        "A small illustrated work published in Wittenberg in 1521 set episodes from the life of Christ opposite hostile depictions of the papacy. The paired woodcuts made a theological argument easy to repeat. A reader could point from one page to the other while explaining it aloud.",
+        "Imagine the effect of placing a scene of humble service next to a scene of elaborate ceremony. The contrast invites a moral judgement before a reader has examined the captions. The artist controls which gestures, clothing and spectators enter each frame.",
+        "As evidence, the booklet gives unusually good access to a reformer’s accusation. To investigate how a ceremony actually worked, seek accounts by participants, instructions for the occasion and independent observers."
+      ]
+    },
+    {
+      "id": "3.10.5",
+      "title": "Four places to hear a debate",
+      "related": "5.7",
+      "prompt": "Who had the power to make a decision in each of these places?",
+      "body": [
+        "Follow the argument from Wittenberg to Worms. A proposal for academic discussion had become a matter of imperial law. Then move to Zürich. There Huldrych Zwingli argued before a city council that could change local religious practice.",
+        "End at Trent, where Catholic bishops assembled for a council that met in several periods over almost two decades. Its decrees addressed doctrine and the training and conduct of clergy. The map traces different forums for decision-making. A university, an imperial assembly, a city council and a church council each gave different people a voice."
+      ]
+    },
+    {
+      "id": "3.10.6",
+      "title": "What changed inside a parish?",
+      "related": "1.9",
+      "prompt": "How could an inventory of church furnishings reveal a change in worship?",
+      "body": [
+        "Picture a parish clerk comparing two inventories. One includes several side altars, painted saints and vessels for different services. A later list records their removal and the purchase of vernacular Bibles. With dates and local orders, a historian can reconstruct decisions about worship.",
+        "Reformers disagreed among themselves. Some tolerated religious images in churches. Others saw danger in their use and removed them. Disagreements over baptism and the Lord’s Supper also divided Protestant communities. Catholic reform included new religious orders and efforts to improve education.",
+        "The choices mattered at births, marriages and funerals. A household might comply with a new public service while keeping older devotional objects at home. Public conformity leaves different evidence from personal conviction."
+      ]
+    },
+    {
+      "id": "3.10.7",
+      "title": "A prince’s territory and a nation",
+      "related": "3.13",
+      "prompt": "Why is a map of sixteenth-century confessions a poor map of later national borders?",
+      "body": [
+        "The Peace of Augsburg in 1555 recognised Catholicism and Lutheranism within an imperial settlement that gave territorial rulers substantial power over religion. Many other believers fell outside its provisions. A person’s options could depend on which lord ruled a neighbouring town.",
+        "More than three centuries later, a German empire united many territories under Prussian leadership. It included millions of Catholics as well as Protestants. Language, dynasty, confession and citizenship overlapped in different ways.",
+        "Compare the two moments by asking what a border regulated. Crossing one frontier might change the authorised form of worship. Crossing another might change which parliament claimed the right to make law for you."
+      ]
+    },
+    {
+      "id": "3.10.8",
+      "title": "Counting copies and counting converts",
+      "related": "1.7",
+      "prompt": "What would a printer need to know that a parish minister might never ask?",
+      "body": [
+        "Two towns each buy five hundred pamphlets. In one, a small group resells them to travellers. In the other, neighbours gather in workshops to hear the text read aloud. The recorded sales are identical and the potential local audiences very different.",
+        "Now add disagreement. A critic might buy a pamphlet to prepare a reply. A curious reader might enjoy the illustrations and reject the theology. Reprinting can establish that someone expected demand without identifying what every buyer believed.",
+        "To investigate lasting change, follow several kinds of evidence over time. Compare parish orders, wills, disputes about worship and letters. Each gives a partial view of how a public argument entered private life."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.10.8",
+    "question": "A hostile pamphlet went through ten editions. Which claim needs further evidence?",
+    "answer": "Most local households accepted its religious position",
+    "other": "Printers repeatedly decided to issue the work",
+    "reason": "Printing records establish repeated production. Purchasers could be supporters, opponents or resellers, and a single copy could reach many listeners."
+  },
+  "region": "Reform in central Europe",
+  "events": [
+    {
+      "date": "1517",
+      "place": "Wittenberg",
+      "title": "A dispute over indulgences",
+      "detail": "Luther circulated his theses. The spread of the text is better documented than the famous story of nailing it to a door."
+    },
+    {
+      "date": "1521",
+      "place": "Worms",
+      "title": "An imperial hearing",
+      "detail": "Luther appeared before Charles V and the assembled estates of the Holy Roman Empire."
+    },
+    {
+      "date": "1523",
+      "place": "Zürich",
+      "title": "Reform before a city council",
+      "detail": "Public disputations gave Zwingli a forum for proposing changes to local religious practice."
+    },
+    {
+      "date": "1545",
+      "place": "Trent",
+      "title": "A Catholic council opens",
+      "detail": "The council met in stages until 1563, defining doctrine and ordering reforms."
+    }
+  ],
+  "comparison": {
+    "scope": "Europe, especially the sixteenth century",
+    "power": "Print networks carried disputes across jurisdictions. Princes and town councils helped decide how reforms reached parishes.",
+    "evidence": "Woodcuts and editions reveal persuasive strategies and circulation. Belief requires other evidence."
+  }
+}

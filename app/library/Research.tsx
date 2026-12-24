@@ -1,13 +1,23 @@
+import * as history from "@/lib/library/history";
 import * as economics from "@/lib/library/economics";
 import * as psychology from "@/lib/library/psychology";
 
-const volumes = new Map([
+type Milestone = {
+  id: string;
+  section: string;
+  event: string;
+  year: number | string;
+  kind: string;
+};
+const volumes = new Map<string, Milestone[]>([
   ["1.0", psychology.timeline],
   ["2.0", economics.timeline],
+  ["3.0", history.timeline],
 ]);
 const bibliography = new Map([
   ...psychology.bibliography,
   ...economics.bibliography,
+  ...history.bibliography,
 ]);
 
 export function ResearchTimeline({ volume }: { volume: string }) {
@@ -16,10 +26,14 @@ export function ResearchTimeline({ volume }: { volume: string }) {
   return (
     <details className="research-timeline">
       <summary>
-        {volume === "2.0" ? "Economics timeline" : "Research timeline"} ·{" "}
-        {timeline.length} {volume === "2.0" ? "milestones" : "publications"}
+        {volume === "3.0"
+          ? "History timeline"
+          : volume === "2.0"
+            ? "Economics timeline"
+            : "Research timeline"}{" "}
+        · {timeline.length} {volume === "1.0" ? "publications" : "milestones"}
       </summary>
-      <ol>
+      <ol className={volume === "3.0" ? "history-list" : undefined}>
         {timeline.map((item) => (
           <li key={item.id}>
             <a href={"#" + item.section}>

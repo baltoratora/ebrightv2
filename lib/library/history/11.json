@@ -1,0 +1,120 @@
+{
+  "id": "3.11",
+  "parts": [
+    {
+      "id": "3.11.2",
+      "title": "Begin before the ship",
+      "related": "5.10",
+      "prompt": "Whose experiences might be missing if a history begins at the port?",
+      "body": [
+        "A ship’s register begins counting people as they board. By then a captive might already have survived an attack, separation from family, a forced march and confinement at a trading post. Others died before reaching the coast. A history built only from maritime records begins late.",
+        "Over several centuries European and American traders organised the forced transportation of millions of Africans across the Atlantic. Plantation demand for labour, especially in Brazil and the Caribbean, sustained a vast market in people. Enslavers profited from crops such as sugar, tobacco and later cotton.",
+        "African rulers, merchants and intermediaries took different roles in kidnapping, warfare, sale, negotiation and resistance. Describing the continent as a single participant obscures the gulf between people who wielded power and those whose freedom they took."
+      ]
+    },
+    {
+      "id": "3.11.3",
+      "title": "What a voyage estimate measures",
+      "related": "2.17",
+      "prompt": "Which people would be missing from both embarkation and arrival figures?",
+      "body": [
+        "The SlaveVoyages project combines surviving shipping records with estimates for missing voyages and incomplete entries. Its reconstruction suggests that roughly 12.5 million captive Africans embarked and roughly 10.7 million disembarked alive. The gap represents an immense loss of life during the crossing known as the Middle Passage.",
+        "These are rounded estimates. A researcher might know a vessel’s destination from a customs entry but have only a partial count of the people aboard. Several documents can describe a single voyage, while some voyages left few records.",
+        "The numbers describe one stage of forced migration. They exclude much of the mortality during capture and movement inland, and they cannot count the years of coerced labour and family separation that followed arrival."
+      ]
+    },
+    {
+      "id": "3.11.4",
+      "title": "Read Equiano beside a register",
+      "related": "6.7",
+      "prompt": "What can a first-person account reveal that a port ledger was never designed to preserve?",
+      "body": [
+        "In his autobiography published in London in 1789, Olaudah Equiano recounts being kidnapped with his sister, their separation, a brief reunion and another separation. Follow the relationship across these episodes. A record of transfers between owners could miss the central event in a child’s experience.",
+        "Equiano wrote as a free man campaigning against the slave trade. He chose how to present memories to readers whom he hoped to persuade. Historians have debated evidence about his birthplace and early years. That debate calls for care when treating individual passages as eyewitness testimony.",
+        "Read the narrative alongside records of his later life and accounts by other formerly enslaved people. A person’s analysis of the system that claimed ownership of him is itself historical evidence."
+      ]
+    },
+    {
+      "id": "3.11.5",
+      "title": "Four places in a much larger history",
+      "related": "4.14",
+      "prompt": "How does the story change when the map includes a place of revolt?",
+      "body": [
+        "Begin at Luanda, an important port of forced departure in West Central Africa. The next three points mark a book published in Britain, an uprising in a French colony and a law in Brazil. Each documents a different way people challenged, transformed or regulated the system.",
+        "The points span centuries and many individual journeys. Avoid joining them into a single ship’s route. Many voyages linked Brazil directly with Africa. The familiar classroom triangle leaves out these crossings as well as the overland journeys beyond each port."
+      ]
+    },
+    {
+      "id": "3.11.6",
+      "title": "Freedom claimed and contested",
+      "related": "5.19",
+      "prompt": "Why might laws against slave trading leave people on a plantation still enslaved?",
+      "body": [
+        "Resistance took many forms, including escape, revolt aboard ships, the creation of independent communities and efforts to keep relatives together. In 1791 a major uprising of enslaved people began in northern Saint-Domingue. The struggle drew in rival armies and governments across the Atlantic.",
+        "Toussaint Louverture became a central leader during the revolution. After renewed war against French forces, Jean-Jacques Dessalines proclaimed Haitian independence in 1804. People whom a colonial system had treated as property had helped destroy slavery in the colony and create a state.",
+        "Elsewhere abolition came through different struggles. Brazil moved decisively against the Atlantic traffic in 1850. Slavery remained legal there until 1888. The interval mattered for everyone still held in bondage."
+      ]
+    },
+    {
+      "id": "3.11.7",
+      "title": "A merchant’s accounts and a family’s history",
+      "related": "3.14",
+      "prompt": "What work disappears when an account begins with a price for sugar at a dock?",
+      "body": [
+        "A merchant’s accounts may list freight, insurance, sale proceeds and losses. Such records help explain how credit and commercial networks connected distant ports. Their categories reflect the interests of those keeping the books.",
+        "A family tracing ancestors may need the same records for another purpose. A departure region could narrow the search, yet a port of embarkation might lie hundreds of kilometres from a person’s birthplace. Names could be changed repeatedly by people claiming ownership.",
+        "Compare this with tracking a shipment of porcelain. A maker’s mark can sometimes identify a workshop. Reconstructing human lives requires asking who imposed a label and what relationships survived beyond the labels."
+      ]
+    },
+    {
+      "id": "3.11.8",
+      "title": "Two dates for abolition",
+      "related": "5.4",
+      "prompt": "Which evidence could establish that a law was being enforced in a specific port?",
+      "body": [
+        "A museum caption reads “The trade ended in the year the law passed.” Test that claim by choosing a territory and separating three questions. What conduct did the text prohibit? When did officials begin enforcing it? What happened to people already held in slavery?",
+        "A rise in recorded seizures after a ban might indicate increased enforcement. It could also reflect persistent illegal traffic. Compare patrol activity with arrivals, court records and testimony from people whose freedom was disputed.",
+        "A careful caption can name a legal turning point while making room for the longer history of resistance and the continuing struggle over land, wages and family rights after emancipation."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.11.8",
+    "question": "Why can a port of embarkation rarely establish a captive’s birthplace on its own?",
+    "answer": "People could be forced across great distances before boarding",
+    "other": "Every individual boarded at the nearest port to their home",
+    "reason": "The shipping record starts at a coastal point. Capture, confinement and forced movement inland often preceded that entry."
+  },
+  "region": "Around the Atlantic",
+  "events": [
+    {
+      "date": "Late 1500s",
+      "place": "Luanda",
+      "title": "A colonial port develops",
+      "detail": "Portuguese colonial settlement in the 1570s established a base that became a major centre of forced departures."
+    },
+    {
+      "date": "1789",
+      "place": "London",
+      "title": "Equiano publishes his life",
+      "detail": "An account by a formerly enslaved author reached readers during the campaign against the trade."
+    },
+    {
+      "date": "1791",
+      "place": "Northern Saint-Domingue",
+      "title": "A revolution begins",
+      "detail": "Enslaved people rose against the plantation regime in the north of what is now Haiti."
+    },
+    {
+      "date": "1850",
+      "place": "Rio de Janeiro",
+      "title": "Brazil acts against the traffic",
+      "detail": "A new law and enforcement campaign sharply curtailed the Atlantic trade to Brazil. Slavery continued for decades."
+    }
+  ],
+  "comparison": {
+    "scope": "Atlantic Africa, Europe and the Americas, fifteenth to nineteenth centuries",
+    "power": "Plantation owners, merchants and states sustained forced migration. Enslaved people resisted at every stage.",
+    "evidence": "Shipping estimates measure crossings. Personal narratives and family histories reveal experiences beyond a port ledger."
+  }
+}

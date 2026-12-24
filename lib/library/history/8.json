@@ -1,0 +1,120 @@
+{
+  "id": "3.8",
+  "parts": [
+    {
+      "id": "3.8.2",
+      "title": "A city made of crossings",
+      "related": "9.15",
+      "prompt": "What would a canoe carry more easily than a person on a causeway?",
+      "body": [
+        "Stand in the Valley of Mexico before the Spanish invasion. The floor of the basin holds a system of lakes. Tenochtitlan occupies islands linked to the shore by causeways. Canoes bring people and goods to markets. Water surrounds the city, yet getting fresh water to residents requires careful engineering.",
+        "The Mexica, the people associated with Tenochtitlan, were one of several Nahuatl-speaking groups in the region. Aztec is a broader term often applied to them and to the empire they helped build.",
+        "In the shallow southern lakes, farmers maintained raised planting beds called chinampas between canals. Soil, water levels and access by boat all mattered. The popular description of floating gardens misses how firmly these plots were built into their surroundings."
+      ]
+    },
+    {
+      "id": "3.8.3",
+      "title": "Three cities and a tribute list",
+      "related": "4.18",
+      "prompt": "When might a local ruler find it useful to cooperate with a stronger city?",
+      "body": [
+        "In 1428 Tenochtitlan, Texcoco and Tlacopan formed the Triple Alliance after a struggle against the power of Azcapotzalco. Over time Tenochtitlan became the dominant partner. Conquered communities might retain local leaders while owing goods or service to the victors.",
+        "A list of cotton cloth delivered to a capital raises a practical question. Did the people who owed it grow cotton? A community might acquire a required product through exchange. Tribute obligations could shape production and markets far beyond the destination.",
+        "The alliance had powerful neighbours it never absorbed. Tlaxcala maintained its independence through years of conflict. Those rivalries matter when we come to the Spanish expedition of 1519."
+      ]
+    },
+    {
+      "id": "3.8.4",
+      "title": "The eagle and the channels",
+      "related": "6.8",
+      "prompt": "What does the layout of a foundation story ask you to remember?",
+      "body": [
+        "Open the Codex Mendoza at its image of the founding of Tenochtitlan. An eagle perches on a cactus growing from a stone. Blue channels divide the settlement into four parts. Named figures sit around the central sign, while a sequence of year signs runs around the edge.",
+        "Try reading the image twice. First follow the water and see a city organised around a centre. Then follow the dates and see a community arranging its past in time. The same page holds a place, an origin story and a chronology.",
+        "Indigenous painters made the manuscript under Spanish colonial rule, around 1541. Spanish glosses addressed another audience. Ask where a written explanation narrows the meanings a knowledgeable viewer might find in the image."
+      ]
+    },
+    {
+      "id": "3.8.5",
+      "title": "From the coast to the basin",
+      "related": "4.8",
+      "prompt": "Which decision on this map depended on an older regional rivalry?",
+      "body": [
+        "Start at the two lakeside cities. Their alliance preceded the arrival of Hernán Cortés by nearly a century. Move east to the Gulf coast and then inland to Tlaxcala. The expedition encountered organised states with diplomatic strategies of their own.",
+        "Tlaxcalan forces fought the newcomers before negotiating cooperation. Malintzin, an Indigenous woman also known as Doña Marina, interpreted and helped negotiate across languages in circumstances shaped by enslavement. The ability to understand a proposal, assess a threat or coordinate movement depended on people whose choices often receive less space than those of commanders."
+      ]
+    },
+    {
+      "id": "3.8.6",
+      "title": "The siege and its aftermath",
+      "related": "4.9",
+      "prompt": "How could the infrastructure that supplied a city make it vulnerable during a siege?",
+      "body": [
+        "By 1520 relations within Tenochtitlan had broken into open violence. The Spaniards and their allies suffered heavy losses as they withdrew. A smallpox epidemic struck the population, killing many, including the ruler Cuitláhuac. Disease compounded an already severe political and military crisis.",
+        "In 1521 forces led by Cortés together with large numbers of Indigenous allies besieged the city. Control of lake traffic, causeways and fresh water mattered. After prolonged resistance under Cuauhtémoc, the city fell in August.",
+        "Spanish authorities built their capital on the same site. Nahua communities continued to write histories, pursue claims to land and govern local affairs under changing colonial constraints. An imperial defeat and the history of a people have different endpoints."
+      ]
+    },
+    {
+      "id": "3.8.7",
+      "title": "What makes a capital?",
+      "related": "3.9",
+      "prompt": "How could two cities share religious practices while remaining political rivals?",
+      "body": [
+        "Tenochtitlan and the Classic Maya city of Tikal both raised monumental temples. Rulers linked political authority with ritual obligations. At Tenochtitlan the paired shrines of the Templo Mayor honoured Huitzilopochtli and Tlaloc. Offerings and public ceremonies, including human sacrifice, formed part of state religion.",
+        "To compare their political reach, move away from the architecture. For the Triple Alliance, ask which communities supplied tribute and how often. For a Maya dynasty, trace alliances, warfare and royal marriages recorded in different cities.",
+        "Neither shared artistic conventions nor impressive temple height gives a reliable boundary. The political relationship between two settlements needs evidence of what their leaders actually did together."
+      ]
+    },
+    {
+      "id": "3.8.8",
+      "title": "A document with a purpose",
+      "related": "5.17",
+      "prompt": "Why might descendants emphasise an ancestor’s wartime service in a petition?",
+      "body": [
+        "Imagine reading a colonial petition in which a community lists hundreds of fighters it supplied against Tenochtitlan. Its representatives seek exemption from a levy. A reader dismisses the whole document because the writers had something to gain.",
+        "Try a more precise judgement. The petition provides direct evidence that the authors believed past assistance could justify a present claim. Their figures for troop numbers require a separate check. Compare names and places with accounts prepared by other communities and with records of supplies.",
+        "A source can be excellent evidence for one question and uncertain evidence for another. That distinction lets us take the petitioners seriously while still testing their claims."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.8.8",
+    "question": "Why is a Tlaxcalan alliance with Cortés hard to explain as a united Indigenous response?",
+    "answer": "Independent communities pursued different interests shaped by earlier conflicts",
+    "other": "Every city in the region already obeyed Tenochtitlan",
+    "reason": "Tlaxcala retained its own leadership and had fought the alliance. Its decision followed conflict and negotiation with the newcomers."
+  },
+  "region": "Central Mexico",
+  "events": [
+    {
+      "date": "1325, traditional date",
+      "place": "Tenochtitlan",
+      "title": "Founding on the lake",
+      "detail": "Mexica traditions place the founding of their city on islands in Lake Texcoco."
+    },
+    {
+      "date": "1428",
+      "place": "Texcoco",
+      "title": "Three powers join",
+      "detail": "Texcoco joined Tenochtitlan and Tlacopan in a coalition that expanded across central Mexico."
+    },
+    {
+      "date": "1519",
+      "place": "Veracruz coast",
+      "title": "An expedition lands",
+      "detail": "Cortés established a foothold on the Gulf coast and sought local partners."
+    },
+    {
+      "date": "1519",
+      "place": "Tlaxcala",
+      "title": "Enemies become allies",
+      "detail": "After fighting the expedition, Tlaxcalan leaders negotiated an alliance that changed the balance of forces."
+    }
+  ],
+  "comparison": {
+    "scope": "Central Mexico, especially 1428–1521",
+    "power": "The Triple Alliance extracted tribute through local authorities while facing powerful independent rivals.",
+    "evidence": "The Codex Mendoza preserves Indigenous ways of recording history through a manuscript made for colonial readers."
+  }
+}

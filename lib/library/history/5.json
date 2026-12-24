@@ -1,0 +1,120 @@
+{
+  "id": "3.5",
+  "parts": [
+    {
+      "id": "3.5.2",
+      "title": "Several capitals for one empire",
+      "related": "4.1",
+      "prompt": "Why would a king keep using a city conquered from a rival?",
+      "body": [
+        "The name Persian Empire can refer to several states. Here we follow the Achaemenid dynasty, which ruled from the sixth to the fourth century BCE. Begin in Persis, the region of southwestern Iran that gave the dynasty’s homeland its name. Look west across the mountains to the irrigated plains of Mesopotamia.",
+        "When Cyrus II took Babylon, he gained access to a city with temples, scribes and elaborate records of land and debt. Replacing all that expertise would have been expensive. Existing institutions could help a new ruler govern.",
+        "The court used several centres, including Susa, Babylon and Persepolis. A journey between them moved officials, animals and supplies. Each stop also brought the king within reach of a different set of petitioners."
+      ]
+    },
+    {
+      "id": "3.5.3",
+      "title": "How a king explained a rebellion",
+      "related": "6.2",
+      "prompt": "Why would a ruler record one version of events in several languages?",
+      "body": [
+        "Darius I faced a problem when he took power in 522 BCE. Others claimed the right to rule. On a rock face at Bisotun, a relief shows the victorious king facing bound opponents. Inscriptions describe how he defeated rivals whom he accused of lying about their identities.",
+        "Versions in Old Persian, Elamite and Babylonian addressed a multilingual imperial world. The height of the inscription complicates the picture of an audience standing below reading it. Copies of the account also circulated elsewhere.",
+        "Royal governors, often called satraps, oversaw provinces. The court needed their expertise and resources while guarding against challenges from powerful subordinates. A public account of what happened to challengers did political work well beyond the battlefield."
+      ]
+    },
+    {
+      "id": "3.5.4",
+      "title": "Turn the Cyrus Cylinder around",
+      "related": "5.12",
+      "prompt": "What would a Babylonian priest recognise in Cyrus’s account?",
+      "body": [
+        "A clay cylinder found at Babylon records an account of the conquest in Akkadian written in cuneiform. Its story begins with the failings of the previous ruler. Marduk, the god of Babylon, finds a suitable king in Cyrus. An outsider becomes a divinely chosen restorer.",
+        "The text describes returning divine images and displaced people to their places. Such claims belong to an older tradition of royal inscriptions deposited in buildings. A king credited himself with restoring proper relations between the city and its gods.",
+        "Modern commemorations have read the cylinder as a declaration of human rights. Test that interpretation against the wording. Who receives a specific benefit? Who has a right they could enforce against the king? Those are different kinds of promise."
+      ]
+    },
+    {
+      "id": "3.5.5",
+      "title": "From the Nile to the royal terrace",
+      "related": "4.14",
+      "prompt": "Which two places on the map convey a claim about rightful rule?",
+      "body": [
+        "Visit Babylon and Memphis first. The early conquests under Cyrus and his son Cambyses added two great river valleys to the realm. Think about how much local knowledge a newcomer needed to collect grain after a flood.",
+        "Then choose Bisotun and Persepolis. One monument depicts rivals brought to submission. At the other, delegations in distinctive clothing approach in careful order carrying valuable objects. These are two ways to picture an empire, one through victory and the other through an image of cooperation. The dates mark selected events and building phases. Work at Persepolis continued under several kings."
+      ]
+    },
+    {
+      "id": "3.5.6",
+      "title": "People behind the procession",
+      "related": "2.17",
+      "prompt": "What kinds of workers would be missing from a palace relief?",
+      "body": [
+        "On the stairs of the Apadana audience hall at Persepolis, repeated figures give a procession a measured rhythm. Some lead animals. Others carry vessels or textiles. Clothing and gifts distinguish groups while the arrangement brings them into a single royal setting.",
+        "Clay tablets from the fortification area provide another view. Many record allocations of food and drink to travellers and workers, including women. They make it possible to study groups of labourers, differences in rations and the movement of supplies across a region.",
+        "Alexander of Macedon took Persepolis in 330 BCE. Parts of the palace burned. The survival of administrative records alongside the ruins lets historians ask practical questions that the royal images barely address."
+      ]
+    },
+    {
+      "id": "3.5.7",
+      "title": "Feeding an official on the move",
+      "related": "3.7",
+      "prompt": "How would a mountain pass and a desert corridor change the cost of supplying a route?",
+      "body": [
+        "A traveller with authorisation in Achaemenid territory might receive provisions documented on a tablet. Centuries later, officials on the Han frontier recorded supplies and messages on narrow wooden slips. In both cases an empire becomes visible through the mundane labour of keeping people moving.",
+        "Compare the records by asking what unit each clerk counted. A ration for one person for three days could look like a ration for three people for one day if you preserved only the total.",
+        "The archives also owe something to climate and chance. A dry frontier outpost might preserve wood that would decay in a river valley. A map of surviving records can exaggerate the importance of the places where writing lasted."
+      ]
+    },
+    {
+      "id": "3.5.8",
+      "title": "How much freedom did a province have?",
+      "related": "5.21",
+      "prompt": "Which local decision would best reveal the limits of a governor’s power?",
+      "body": [
+        "Suppose a city keeps its language on contracts after conquest. A student concludes that the king left it entirely independent. A second student sees royal names on those same contracts and concludes that every decision came from court.",
+        "Split government into tasks. Who chose the language of a sale? Who assessed tribute? Who settled a dispute involving a royal estate? A single city might use inherited customs in private contracts and obey a governor in revenue matters.",
+        "A useful next document would record a disagreement and its outcome. Instructions reveal how authority was supposed to work. A contested decision can show which official actually prevailed and whether the parties could appeal."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.5.8",
+    "question": "A city continues using its own script after conquest. Which conclusion is best supported?",
+    "answer": "At least one local writing practice survived the political change",
+    "other": "The city controlled all of its foreign relations",
+    "reason": "The script gives evidence about scribal practice. Diplomatic autonomy would require evidence about treaties, envoys or authority over war."
+  },
+  "region": "Egypt to the Iranian plateau",
+  "events": [
+    {
+      "date": "539 BCE",
+      "place": "Babylon",
+      "title": "Cyrus enters Babylon",
+      "detail": "The conquest brought a major Mesopotamian centre into the empire. A clay cylinder presents Cyrus as a restorer."
+    },
+    {
+      "date": "525 BCE",
+      "place": "Memphis, Egypt",
+      "title": "Cambyses takes Egypt",
+      "detail": "The Persian conquest reached a centre of royal authority in the Nile valley."
+    },
+    {
+      "date": "c. 520 BCE",
+      "place": "Bisotun",
+      "title": "A victory carved in stone",
+      "detail": "Darius presented his account of accession and rebellion above a route through the Zagros Mountains."
+    },
+    {
+      "date": "c. 518 BCE",
+      "place": "Persepolis",
+      "title": "A royal building project",
+      "detail": "Darius began work on a monumental centre that later kings expanded over generations."
+    }
+  ],
+  "comparison": {
+    "scope": "Western Asia to Egypt and the Indus, c. 550–330 BCE",
+    "power": "Provincial governors, several court centres and local institutions helped collect resources across a multilingual realm.",
+    "evidence": "Royal proclamations advertise legitimacy. Ration tablets preserve the administrative work behind palace life."
+  }
+}
