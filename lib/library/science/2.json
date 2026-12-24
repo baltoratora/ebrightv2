@@ -1,0 +1,113 @@
+{
+  "id": "7.2",
+  "parts": [
+    {
+      "id": "7.2.2",
+      "title": "What changed on the island?",
+      "related": "7.1",
+      "prompt": "Could a population change even if every type had the same chance of survival?",
+      "body": [
+        "A storm carries four seeds across a channel. Three have striped coats and one has a plain coat. On the mainland the two forms occur equally often. The island now begins with a different mix, before any seed has had a chance to sprout.",
+        "Evolution concerns change in inherited characteristics of populations across generations. The first arrivals illustrate a way to start with a different distribution. Even if each seed has the same prospects, the new population can carry a lasting trace of who arrived."
+      ]
+    },
+    {
+      "id": "7.2.3",
+      "title": "A sample that becomes a population",
+      "related": "8.9",
+      "prompt": "Why does the identity of the first arrivals matter long after they die?",
+      "body": [
+        "Imagine sampling a jar of beads and returning them after each count. An odd sample has no effect on the next draw. Now imagine filling a new jar using only copies of the beads you drew. The next sample begins from that new mix.",
+        "This second version captures something important about genetic drift. A chance difference becomes part of the starting conditions for another generation. A founder effect occurs when a small group starts a population carrying only a sample of the original genetic variation."
+      ]
+    },
+    {
+      "id": "7.2.4",
+      "title": "Silvereyes across islands",
+      "related": "4.1",
+      "prompt": "What can a known sequence of island arrivals add to a comparison of living birds?",
+      "body": [
+        "Silvereyes are small birds with a conspicuous pale ring around the eye. Ashley Sendell-Price and colleagues examined genetic patterns in populations whose history included a documented series of island colonisations. That history let them compare populations separated by successive founding events.",
+        "The researchers found that rare alleles were lost along the sequence, reducing diversity. They also considered the roles of selection and drift in differences among islands. Knowing the order of arrival gives researchers a way to ask whether a pattern accumulates along the route or tracks particular local conditions."
+      ]
+    },
+    {
+      "id": "7.2.5",
+      "title": "How often does one type disappear?",
+      "related": "8.3",
+      "prompt": "How does doubling the number of arrivals change the chance of seeing only one type?",
+      "body": [
+        "Imagine a very large mainland population with equal numbers of striped and plain seeds. Each seed reaching the island is an independent draw. Choose the size of the founding group and compare all the possible counts of striped seeds.",
+        "The two outer bars show arrivals of just one type. With two seeds, two of the four equally likely arrangements are mixed. With four seeds, only two of sixteen arrangements contain just one type. This model stops at arrival. It makes no predictions about later survival or inheritance of the coat pattern."
+      ]
+    },
+    {
+      "id": "7.2.6",
+      "title": "When selection enters the story",
+      "related": "7.10",
+      "prompt": "Which observations would help distinguish an advantage from a lucky start?",
+      "body": [
+        "Suppose several islands have dark soil. Seeds of one inherited type are harder for birds to spot there. If plants of that type consistently leave more descendants, natural selection can change the composition of the population.",
+        "Look for a connection between a heritable difference and reproductive success in that setting. A count made only after many seasons mixes the initial arrival, later chance events and any advantage. Earlier records and comparable islands help distinguish the possibilities."
+      ]
+    },
+    {
+      "id": "7.2.7",
+      "title": "A second boat arrives",
+      "related": "6.11",
+      "prompt": "What happens to a missing variant if later arrivals carry it back?",
+      "body": [
+        "A seed that never reached the island in the first storm might arrive years later. When individuals move between populations and contribute inherited variants to later generations, biologists call the resulting transfer gene flow.",
+        "Movement alone may leave little trace. A bird can visit a second island and go home without leaving descendants. Conversely, pollen carried on the wind can transfer inherited information even though the parent plants remain rooted in place. Track what reaches the next generation."
+      ]
+    },
+    {
+      "id": "7.2.8",
+      "title": "An explanation worth challenging",
+      "related": "1.11",
+      "prompt": "What would make an appealing island adaptation story less convincing?",
+      "body": [
+        "A naturalist notices that birds on one island have longer bills and finds a fruit that seems easier to reach with a long bill. The fit is intriguing. Start a second list of things that could produce the same observation.",
+        "Perhaps the first arrivals already had longer bills. Perhaps diet during development affects growth. A stronger account would compare relatives, food, early records and reproductive success. The value of the fruit story lies partly in the new observations it suggests."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "7.2.5",
+    "kind": "Founder probabilities",
+    "question": "How many seeds reach the island?",
+    "choices": [
+      {
+        "label": "2 seeds",
+        "result": "Mixed arrivals and single-type arrivals are equally likely. Each outer bar accounts for one quarter of all outcomes."
+      },
+      {
+        "label": "4 seeds",
+        "result": "Six of the sixteen arrangements contain exactly two striped seeds. The two outer bars together account for one eighth."
+      },
+      {
+        "label": "8 seeds",
+        "result": "Only two of 256 arrangements contain one type alone. The middle counts can occur in many different orders."
+      }
+    ]
+  },
+  "check": {
+    "id": "7.2.8",
+    "question": "Four seeds arrive, all striped. What can that observation establish on its own?",
+    "answer": "The arriving group contains only one coat type",
+    "other": "Striped seeds survive better on the island",
+    "reason": "The count describes arrival. Differences in later survival or reproduction require additional evidence."
+  },
+  "terms": [
+    {
+      "id": "7.2.3",
+      "term": "Founder effect",
+      "definition": "A change in the mix of inherited variants when a new population begins from a small sample of another."
+    },
+    {
+      "id": "7.2.7",
+      "term": "Gene flow",
+      "definition": "Transfer of inherited variants between populations through reproduction."
+    }
+  ]
+}

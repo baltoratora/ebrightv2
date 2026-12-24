@@ -1,0 +1,113 @@
+{
+  "id": "7.10",
+  "parts": [
+    {
+      "id": "7.10.2",
+      "title": "A day and a distribution",
+      "related": "1.5",
+      "prompt": "What can a single very hot afternoon tell you about a decade?",
+      "body": [
+        "Two towns each record a high of 36 °C on the same afternoon. In one town that temperature occurs several times each year. In the other it is the highest reading in a long record. Identical thermometers can tell very different stories once the background is supplied.",
+        "Weather describes conditions at particular times and places. Climate includes the distribution of those conditions over longer periods. A useful description includes typical values, the range, the frequency of extremes and how they change through the seasons."
+      ]
+    },
+    {
+      "id": "7.10.3",
+      "title": "Choose a reference period",
+      "related": "8.9",
+      "prompt": "Can an afternoon become less unusual without becoming any cooler?",
+      "body": [
+        "An afternoon reaches 34 °C. Against a reference average of 30 °C for that time and place, its anomaly is +4 °C. Against a warmer reference average of 31 °C, its anomaly is +3 °C. The thermometer reading is unchanged.",
+        "Standard climate normals commonly use 30-year periods, such as 1991–2020. Updating the normal helps describe conditions people have experienced more recently. A consistent baseline makes changes across time easier to compare. Always check the dates before combining two anomaly charts."
+      ]
+    },
+    {
+      "id": "7.10.4",
+      "title": "The temporary shadow of Pinatubo",
+      "related": "9.11",
+      "prompt": "Why might a long-term warming record include a short period of cooling?",
+      "body": [
+        "Mount Pinatubo erupted in the Philippines in June 1991. Tiny particles formed high in the atmosphere and increased the fraction of sunlight reflected back to space. Satellite measurements from the Earth Radiation Budget Experiment recorded a change in the balance of incoming and outgoing energy.",
+        "The eruption supplied a distinct event against which scientists could examine a temporary cooling influence. Different influences on temperature can operate at the same time. Understanding a short dip in a graph requires asking what changed during those years and how long the influence lasted."
+      ]
+    },
+    {
+      "id": "7.10.5",
+      "title": "Count days over a threshold",
+      "related": "5.7",
+      "prompt": "Can a one-degree change double the number of days at or above 35 °C?",
+      "body": [
+        "Twenty invented daily highs form a small distribution. Each square represents one day. Select a temperature shift to add the same amount to every reading. Move the threshold and count the days that meet or exceed it.",
+        "With the threshold at 35 °C, three days qualify initially. Look at the stack immediately below the threshold. A one-degree increase carries that whole stack across. The exercise isolates a shift in the average while keeping the shape fixed. Twenty invented days cannot establish a climate trend for any place."
+      ]
+    },
+    {
+      "id": "7.10.6",
+      "title": "The same average, different tails",
+      "related": "2.9",
+      "prompt": "How could the number of hot days grow while the average stays still?",
+      "body": [
+        "Consider three days at 29, 30 and 31 °C. Replace the first and last with 25 and 35 °C. Each set averages 30 °C. Only the second contains a day reaching 35 °C. Its coldest day has also become cooler.",
+        "A shift in the centre and a change in the spread are different ways to change the frequency of extremes. The distribution can also become more uneven on one side. An average alone cannot distinguish those possibilities."
+      ]
+    },
+    {
+      "id": "7.10.7",
+      "title": "Why greenhouse gases matter",
+      "related": "7.8",
+      "prompt": "How does changing the path of outgoing energy affect the temperature needed for balance?",
+      "body": [
+        "Earth absorbs energy from sunlight and emits infrared radiation to space. Greenhouse gases absorb and emit radiation in particular wavelength bands. Adding more carbon dioxide initially reduces outgoing energy to space for a given temperature structure, leaving an energy imbalance.",
+        "As the surface and lower atmosphere warm, the system emits more energy. Water vapour, clouds, ice and ocean heat uptake influence the response. The threshold diagram illustrates a consequence of a temperature change. Explaining the change itself calls for this separate account of Earth’s energy balance."
+      ]
+    },
+    {
+      "id": "7.10.8",
+      "title": "Read an extreme-weather claim",
+      "related": "9.5",
+      "prompt": "Which two situations must be compared to estimate a change in risk?",
+      "body": [
+        "A headline says an unusually hot week has become more likely. First identify the region, the length of the event and the threshold used. A national monthly average and a city’s hottest afternoon describe different events.",
+        "Attribution studies can compare how often a defined event occurs under different climate conditions, including a world modelled without a particular human influence. The result may describe a change in probability or intensity. Look for an uncertainty range and how well the methods represent that region and event."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "7.10.5",
+    "kind": "Temperature distribution",
+    "question": "How much should every daily high shift?",
+    "choices": [
+      {
+        "label": "Original",
+        "result": "The baseline has three days at or above 35 °C. The three days at 34 °C sit just below that threshold."
+      },
+      {
+        "label": "+1 °C",
+        "result": "At a 35 °C threshold, six days now qualify. The initial three days and the next three have joined the same group."
+      },
+      {
+        "label": "+2 °C",
+        "result": "At a 35 °C threshold, ten days now qualify. The spread of the twenty readings is unchanged."
+      }
+    ]
+  },
+  "check": {
+    "id": "7.10.8",
+    "question": "Why does the count at or above 35 °C double after the first shift?",
+    "answer": "Three additional days started at 34 °C",
+    "other": "The average temperature doubled",
+    "reason": "Three days were already at or above the threshold. Moving the three at 34 °C up by one degree raises the count to six."
+  },
+  "terms": [
+    {
+      "id": "7.10.3",
+      "term": "Temperature anomaly",
+      "definition": "The difference between a temperature and a chosen reference value for comparable conditions."
+    },
+    {
+      "id": "7.10.4",
+      "term": "Albedo",
+      "definition": "The fraction of incoming radiation reflected by a surface or system."
+    }
+  ]
+}

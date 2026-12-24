@@ -1,0 +1,109 @@
+{
+  "id": "7.9",
+  "parts": [
+    {
+      "id": "7.9.2",
+      "title": "An address for a missing colour",
+      "related": "7.7",
+      "prompt": "How can a narrow dark line give information about a star too distant to visit?",
+      "body": [
+        "A telescope collects starlight and a spectrograph separates it by wavelength. Against a bright band of colours, a pattern of narrow dips appears. Atoms in the star’s atmosphere absorb light at particular wavelengths. The positions of the dips offer clues about which atoms are present.",
+        "Compare the whole pattern with reference spectra. First identify a plausible set of lines. Then check whether the set is displaced together. The relative displacement carries information about motion along the line between the star and the observer."
+      ]
+    },
+    {
+      "id": "7.9.3",
+      "title": "Waves from a moving source",
+      "related": "8.2",
+      "prompt": "Which part of a star’s motion changes a wavelength at first order?",
+      "body": [
+        "Successive wave crests from an approaching source travel a little less distance to reach us. Their arrival intervals shrink. A receding source produces a shift towards longer wavelengths. Astronomers describe these effects as blueshift and redshift.",
+        "For speeds much smaller than the speed of light, the fractional shift in wavelength is approximately the radial velocity divided by the speed of light. The usual sign convention assigns positive velocity to recession. A star crossing our view sideways can move rapidly while showing little radial motion."
+      ]
+    },
+    {
+      "id": "7.9.4",
+      "title": "The wobble of 51 Pegasi",
+      "related": "3.14",
+      "prompt": "How can a planet reveal itself through light coming from its star?",
+      "body": [
+        "In 1995 Michel Mayor and Didier Queloz announced evidence for a planet orbiting the Sun-like star 51 Pegasi. The star’s measured radial velocity varied repeatedly. The planet, 51 Pegasi b, completes an orbit in about 4.2 days.",
+        "A star and planet both move around their common centre of mass. The star traces a much smaller orbit. Part of that motion can bring the star towards us, then away. Repetition over many cycles helped turn small changes in starlight into evidence for an unseen companion."
+      ]
+    },
+    {
+      "id": "7.9.5",
+      "title": "Slide a stellar line",
+      "related": "7.7",
+      "prompt": "Could a line be blueshifted while it still looks red?",
+      "body": [
+        "Take the red hydrogen line at a rounded reference wavelength of 656.3 nanometres. Choose a direction and change the radial speed. Compare the stationary and observed marks on the same enlarged scale. Shorter wavelengths are on the left.",
+        "The model uses the low-speed Doppler approximation. Its speeds are deliberately much larger than the small periodic stellar motion used to find 51 Pegasi b. The strip is a close-up of the red region. A shift towards blue can still leave the line well inside the red."
+      ]
+    },
+    {
+      "id": "7.9.6",
+      "title": "Read the fraction",
+      "related": "8.9",
+      "prompt": "Why does a longer wavelength move farther on a scale marked in nanometres?",
+      "body": [
+        "Imagine a speed of 300 kilometres per second away from us. Using 300,000 kilometres per second for the speed of light gives a fraction of about one thousandth. A 600 nm line shifts by about 0.6 nm. A 400 nm line shifts by about 0.4 nm.",
+        "The absolute changes differ. Dividing each change by its starting wavelength gives the same fraction. Comparing fractions across several lines is a useful check on a proposed motion and on the identification of the spectral features."
+      ]
+    },
+    {
+      "id": "7.9.7",
+      "title": "The hidden tilt",
+      "related": "1.20",
+      "prompt": "What would we see if we looked straight down on the orbit?",
+      "body": [
+        "Picture a circular orbit like a coin on a table. Viewed from above, the star moves across the page throughout its orbit. The orbital motion contributes almost nothing to its velocity towards or away from us. Viewed edge-on, the same orbit produces a much larger radial signal.",
+        "This dependence on inclination limits what a velocity curve alone can tell us about a companion’s mass. A second observation that constrains the inclination, such as a transit, can make the estimate more informative."
+      ]
+    },
+    {
+      "id": "7.9.8",
+      "title": "Check a candidate signal",
+      "related": "1.6",
+      "prompt": "What else could produce an apparently regular change in a stellar spectrum?",
+      "body": [
+        "A rotating star can carry dark active regions across its visible surface. Different parts of the surface move towards and away from us as the star spins. Blocking more light from one side can change the shape and apparent centre of a line.",
+        "Researchers can look for changes in line shape, brightness and indicators of stellar activity alongside the velocity pattern. A useful investigation compares competing explanations against several kinds of evidence. A single displaced line is a beginning."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "7.9.5",
+    "kind": "Doppler viewer",
+    "question": "Which way is the star moving along our line of sight?",
+    "choices": [
+      {
+        "label": "Approaching",
+        "result": "An approach shifts the observed line to shorter wavelengths. At zero speed the two marks coincide."
+      },
+      {
+        "label": "Receding",
+        "result": "Recession shifts the line to longer wavelengths. Compare the displacement at the same speed in the opposite direction."
+      }
+    ]
+  },
+  "check": {
+    "id": "7.9.8",
+    "question": "A line moves from 500.0 to 500.5 nm. Which motion fits this simple model?",
+    "answer": "Recession at about 300 km/s",
+    "other": "Approach at about 300 km/s",
+    "reason": "The increase is one thousandth of the starting wavelength. A positive shift means recession in this model."
+  },
+  "terms": [
+    {
+      "id": "7.9.2",
+      "term": "Spectrograph",
+      "definition": "An instrument that separates light by wavelength and records the resulting spectrum."
+    },
+    {
+      "id": "7.9.3",
+      "term": "Radial velocity",
+      "definition": "The component of velocity along the line of sight between an object and an observer."
+    }
+  ]
+}

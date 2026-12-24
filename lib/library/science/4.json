@@ -1,0 +1,113 @@
+{
+  "id": "7.4",
+  "parts": [
+    {
+      "id": "7.4.2",
+      "title": "Follow a parcel of blood",
+      "related": "7.3",
+      "prompt": "Why does a trip around the body involve two passages through the heart?",
+      "body": [
+        "Trace a parcel of blood returning from a calf muscle. It enters the right side of the heart, travels through the lungs and returns to the left side. From there it can be pumped towards tissues throughout the body.",
+        "These two circuits are connected in series. In a steady state the right and left sides move the same average volume each minute. Adding both outputs would count the same circulating flow twice. The pressures needed to drive it through the two circuits are different."
+      ]
+    },
+    {
+      "id": "7.4.3",
+      "title": "Count beats and measure volume",
+      "related": "8.9",
+      "prompt": "What crucial information is missing from a pulse count?",
+      "body": [
+        "A pump moves some volume with each stroke. In the heart, the amount ejected by one ventricle in a beat is its stroke volume. Multiply that volume by the number of beats per minute to estimate cardiac output, the volume pumped by that ventricle in a minute.",
+        "For an arithmetic example, 70 beats per minute times 70 millilitres per beat gives 4,900 millilitres per minute. Dividing by a thousand gives 4.9 litres per minute. Watch how the word “beat” cancels when you multiply the units."
+      ]
+    },
+    {
+      "id": "7.4.4",
+      "title": "William Harvey counts the flow",
+      "related": "3.14",
+      "prompt": "How can a rough estimate rule out an explanation even when the estimate is uncertain?",
+      "body": [
+        "In his 1628 work on the heart and blood, William Harvey considered how much blood the heart could move over many beats. Even modest estimates of the amount expelled each time produced a striking total when multiplied across a long interval.",
+        "Where could all that blood come from if the tissues continually used it up? Circulation allowed the same blood to pass through the heart repeatedly. Harvey combined quantitative reasoning with observations about the direction of flow. The argument did not require a precise modern measurement of output."
+      ]
+    },
+    {
+      "id": "7.4.5",
+      "title": "Two ways to move six litres",
+      "related": "7.8",
+      "prompt": "Can two hearts with different rates produce the same flow in this model?",
+      "body": [
+        "Use the model to choose a number of beats per minute. Adjust the volume per beat until the display reads six litres per minute. Change the rate and try to recover the same total by changing the volume.",
+        "These are invented pump settings for comparing products. The model lets you vary the inputs independently. In a living person, filling time, the amount returning through the veins, muscular contraction and the pressure opposing ejection all interact. The controls cannot assess anyone’s fitness or health."
+      ]
+    },
+    {
+      "id": "7.4.6",
+      "title": "Where does the extra flow go?",
+      "related": "7.10",
+      "prompt": "Why might the skin and working muscles both need more blood flow during a warm walk?",
+      "body": [
+        "Working muscle uses more oxygen and releases heat. Blood helps deliver oxygen and carry heat away. Changes in the resistance of vessels in different parts of the body influence where the output of the heart goes.",
+        "Blood reaching the skin can transfer heat towards the surface. Evaporation of sweat can carry energy into the surroundings. On a humid afternoon, drops may collect and run off. The presence of sweat alone tells you very little about how much has evaporated."
+      ]
+    },
+    {
+      "id": "7.4.7",
+      "title": "Feedback has several moving parts",
+      "related": "1.3",
+      "prompt": "What could change between a temperature signal and the response at the skin?",
+      "body": [
+        "A temperature control system needs information about current conditions, integration of several signals and a route to effectors such as sweat glands. If the response reduces the disturbance that triggered it, the loop provides negative feedback.",
+        "A response can be active while the measured temperature is still rising. Think about walking uphill while heat loss is increasing. If heat production is increasing even faster, energy continues to accumulate. A single reading cannot tell us what would have happened without the response."
+      ]
+    },
+    {
+      "id": "7.4.8",
+      "title": "A flow and a quantity",
+      "related": "2.7",
+      "prompt": "How can a pump move more fluid in ten minutes than the whole circuit contains?",
+      "body": [
+        "Picture a closed fountain containing twelve litres of water. The pump moves six litres per minute. After ten minutes, sixty litres have passed the outlet, although the fountain still holds twelve. Water can pass the same point repeatedly.",
+        "When you read a physiological figure, ask whether it describes an amount present, a rate of transfer or an accumulated total. Keeping those three measures separate makes Harvey’s question easier to appreciate and helps prevent mistakes in interpreting a diagram of circulation."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "7.4.5",
+    "kind": "Cardiac output",
+    "question": "How many beats will the model count in one minute?",
+    "choices": [
+      {
+        "label": "60 beats",
+        "result": "With 60 beats, a volume of 100 mL per beat gives 6 L in a minute."
+      },
+      {
+        "label": "80 beats",
+        "result": "At 80 beats, the same total takes 75 mL per beat. Compare the size of each stroke with the slower setting."
+      },
+      {
+        "label": "120 beats",
+        "result": "With 120 beats, 50 mL per beat is enough for the same total. The number of beats has doubled from the first setting."
+      }
+    ]
+  },
+  "check": {
+    "id": "7.4.8",
+    "question": "One ventricle pumps 75 mL per beat at 80 beats per minute. What is its output?",
+    "answer": "6 litres per minute",
+    "other": "60 litres per minute",
+    "reason": "The product is 6,000 millilitres per minute. There are a thousand millilitres in one litre."
+  },
+  "terms": [
+    {
+      "id": "7.4.3",
+      "term": "Stroke volume",
+      "definition": "The volume of blood ejected by one ventricle during a heartbeat."
+    },
+    {
+      "id": "7.4.3",
+      "term": "Cardiac output",
+      "definition": "The volume of blood pumped by one ventricle per unit of time, commonly given in litres per minute."
+    }
+  ]
+}

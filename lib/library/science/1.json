@@ -1,0 +1,113 @@
+{
+  "id": "7.1",
+  "parts": [
+    {
+      "id": "7.1.2",
+      "title": "Where a trait begins",
+      "related": "7.11",
+      "prompt": "How could two plants have the same flower colour but different inherited information?",
+      "body": [
+        "A tray of pea plants is in bloom. You can separate violet flowers from white ones by sight. Imagine trying to sort the violet plants again according to whether their offspring could have white flowers. A photograph alone would leave that second tray unsorted.",
+        "A genotype describes the genetic variants an individual carries at one or more positions. A phenotype is a characteristic we can observe or measure. Several genotypes can lead to the same visible result. Conversely, the same inherited information can produce different outcomes in different surroundings."
+      ]
+    },
+    {
+      "id": "7.1.3",
+      "title": "Two copies, one contribution",
+      "related": "8.2",
+      "prompt": "Why do we need two rows even when both rows have the same label?",
+      "body": [
+        "In a simple model for a diploid plant, a body cell carries two copies of the gene we are following. The copies may carry different versions, called alleles. A reproductive cell receives one of the pair. When two reproductive cells unite, the offspring has a pair again.",
+        "Write V for the version associated with violet and v for the alternative. A Vv parent can contribute either one. A vv parent contributes v whichever copy enters the cell. Keeping both possibilities visible helps us count combinations fairly."
+      ]
+    },
+    {
+      "id": "7.1.4",
+      "title": "Mendel’s disappearing flower colour",
+      "related": "7.2",
+      "prompt": "What did the return of white flowers reveal about the preceding generation?",
+      "body": [
+        "Gregor Mendel reported his pea studies in 1865. In the classic flower-colour comparison, the first generation from true-breeding violet and white lines had violet flowers. White flowers appeared again among the descendants of those first-generation plants.",
+        "A simple explanation preserves both contributions through a generation in which only one is visible. With complete dominance, Vv looks violet just as VV does. Two Vv parents can each pass on v, producing a white-flowered vv offspring. This account also makes a numerical prediction we can check."
+      ]
+    },
+    {
+      "id": "7.1.5",
+      "title": "Read a Punnett square",
+      "related": "2.14",
+      "prompt": "How many routes to a violet flower leave the offspring carrying v?",
+      "body": [
+        "The first parent in this model is always Vv. Change the second parent and follow the letters down the columns and across the rows. Each cell combines one contribution from each side. The two copies in a pair have equal chances of being passed on, and the contributions are independent.",
+        "Count the four cells, including repeats. For two Vv parents, there are two ways to receive one of each letter. Look at the two violet cells marked Vv and compare them with the violet cell marked VV. The colour hides a difference the letters reveal."
+      ]
+    },
+    {
+      "id": "7.1.6",
+      "title": "Four cells are four possibilities",
+      "related": "8.9",
+      "prompt": "Would four violet offspring disprove a model that allows white flowers?",
+      "body": [
+        "With two Vv parents, a violet flower has probability three quarters in each independent draw. The chance of four violet flowers in a row is three quarters multiplied by itself four times, a little under 32 per cent. That is hardly a remarkable run.",
+        "A square showing three violet cells and one white cell describes expected proportions across many draws. Small groups often look uneven. A repeated, substantial departure in large groups would give us more reason to revisit the assumptions."
+      ]
+    },
+    {
+      "id": "7.1.7",
+      "title": "Bring back the sunlight",
+      "related": "7.10",
+      "prompt": "What pattern would suggest that two varieties respond differently to light?",
+      "body": [
+        "Return to the plant heights in the opening example. Imagine one variety averages 12 cm in shade and 20 cm in bright light. Another averages 16 cm in shade and 18 cm in bright light. The taller variety depends on where you look.",
+        "These invented averages illustrate a gene–environment interaction. The difference associated with light varies between the two varieties. To judge the evidence, you would also want the spread of heights within each group, the number measured and a record of other differences between the sites."
+      ]
+    },
+    {
+      "id": "7.1.8",
+      "title": "Read a claim about a gene",
+      "related": "1.6",
+      "prompt": "What would you ask before applying the pea model to a complicated human trait?",
+      "body": [
+        "A headline announces a gene for an ability. Ask how researchers defined the ability, how much variation the finding explains and which people and environments the comparison included. A statistical association may be informative even when it leaves much of the variation unexplained.",
+        "The pea example earned its simplicity by focusing on a particular contrast. Height and many other traits involve numerous genetic influences alongside environmental ones. Carry forward the habit of making testable predictions and checking assumptions each time the trait changes."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "7.1.5",
+    "kind": "Punnett square",
+    "question": "Which second parent will you pair with Vv?",
+    "choices": [
+      {
+        "label": "Vv",
+        "result": "Both parents can contribute v. Only the cell receiving two v copies gives a white flower."
+      },
+      {
+        "label": "vv",
+        "result": "The second parent always contributes v. The first parent’s contribution now determines the colour."
+      },
+      {
+        "label": "VV",
+        "result": "Every offspring receives V from the second parent. Half the combinations still carry v."
+      }
+    ]
+  },
+  "check": {
+    "id": "7.1.8",
+    "question": "A violet offspring receives v from one parent. Which pair fits this model?",
+    "answer": "Vv",
+    "other": "VV",
+    "reason": "A violet flower needs at least one V here. The known v contribution accounts for the other copy."
+  },
+  "terms": [
+    {
+      "id": "7.1.2",
+      "term": "Genotype",
+      "definition": "The genetic makeup of an organism, often described for a particular position or set of positions."
+    },
+    {
+      "id": "7.1.2",
+      "term": "Phenotype",
+      "definition": "An observable characteristic shaped by genetic and environmental influences."
+    }
+  ]
+}

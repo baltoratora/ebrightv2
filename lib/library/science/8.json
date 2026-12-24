@@ -1,0 +1,113 @@
+{
+  "id": "7.8",
+  "parts": [
+    {
+      "id": "7.8.2",
+      "title": "A mug, a table and a room",
+      "related": "7.4",
+      "prompt": "Where should you put the boundary if you want to account for the warmth of the table?",
+      "body": [
+        "A mug of tea rests on a cool table. A few minutes later, the tea is cooler and the patch beneath the mug feels warm. Draw a boundary around the tea alone and the mug belongs to its surroundings. Widen the boundary and the mug becomes part of the system.",
+        "Heat is energy transferred because of a temperature difference. Internal energy is a property of the system. Moving the boundary changes which transfers cross it. It also changes what you must include when adding up the energy stored inside."
+      ]
+    },
+    {
+      "id": "7.8.3",
+      "title": "Three routes out of the cup",
+      "related": "7.10",
+      "prompt": "How can heat get from the tea to a hand that never touches the mug?",
+      "body": [
+        "Conduction transfers energy through contact, as when a metal spoon warms. Convection carries energy with moving fluid, including the air that rises above a hot drink. Thermal radiation can transfer energy across a gap through electromagnetic waves.",
+        "An uncovered drink also loses water through evaporation. The escaping molecules carry energy with them. A lid changes the exchange of air and vapour at the surface. Several routes can operate together, which makes a single temperature record difficult to assign to one cause."
+      ]
+    },
+    {
+      "id": "7.8.4",
+      "title": "Joule’s paddle wheel",
+      "related": "3.14",
+      "prompt": "Why would falling weights tell anyone something about the temperature of water?",
+      "body": [
+        "James Prescott Joule used descending weights to turn paddles in water. As the weights fell, they did mechanical work. Stirring produced a small temperature increase. Comparing the work with the warming helped establish a quantitative connection between mechanical work and thermal energy.",
+        "The apparatus made an important distinction visible. A system can gain internal energy through work even when it receives little energy as heat from its surroundings. Accounting for energy requires a record of both routes across the boundary."
+      ]
+    },
+    {
+      "id": "7.8.5",
+      "title": "How long until the tea cools?",
+      "related": "8.2",
+      "prompt": "If the gap halves in ten minutes, how much of it remains after thirty?",
+      "body": [
+        "Our imaginary tea starts at 85 °C in a room held at 25 °C. Choose how long it takes the temperature difference to halve and move the clock. Compare the current point with the dashed line for the room.",
+        "With a ten-minute half-time, the initial 60-degree gap falls to 30 degrees after ten minutes. That puts the tea at 55 °C. The next ten minutes remove only 15 degrees. The model halves the remaining gap each time, so the tea approaches room temperature gradually."
+      ]
+    },
+    {
+      "id": "7.8.6",
+      "title": "Why a curve bends",
+      "related": "8.3",
+      "prompt": "Which part of the graph shows the fastest change in temperature?",
+      "body": [
+        "Newton’s law of cooling models the rate of temperature change as proportional to the difference from the surroundings, with a direction that reduces the difference. A large gap produces a steep slope. As the gap shrinks, the slope becomes gentler.",
+        "A convenient expression for this example is T = 25 + 60 × (½)^(t/h), where t is the elapsed time and h the chosen half-time in the same units. When t equals h, the multiplier is one half. At twice h it is one quarter."
+      ]
+    },
+    {
+      "id": "7.8.7",
+      "title": "Why the tea stays cool",
+      "related": "7.7",
+      "prompt": "If energy is conserved, what makes the reverse journey so unlikely?",
+      "body": [
+        "Imagine warm tea cooling as the room gains energy. A reverse transfer that warmed the tea and cooled the room by the corresponding amount could balance the energy account on paper. Conservation alone leaves the direction of change unexplained.",
+        "Entropy helps explain the direction. There are overwhelmingly more microscopic arrangements compatible with energy spread through the room and drink than with energy spontaneously concentrating back into the hot tea. For an isolated whole, the second law describes the tendency towards greater total entropy."
+      ]
+    },
+    {
+      "id": "7.8.8",
+      "title": "When the model misses",
+      "related": "7.5",
+      "prompt": "What might you learn if the measured tea cools much faster than the line predicts?",
+      "body": [
+        "Imagine the first ten minutes fit the curve well. A window opens, air moves across the surface and subsequent readings fall below the prediction. The original equation assumed a stable surrounding temperature and an unchanging rate coefficient.",
+        "A mismatch gives you a reason to examine airflow, evaporation, mixing and where the temperature was measured. Another comparison might change the model or identify an error in the reading. The most informative point on a graph can be the one that refuses to fit."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "7.8.5",
+    "kind": "Cooling curve",
+    "question": "How long does it take the temperature gap to halve?",
+    "choices": [
+      {
+        "label": "10 minutes",
+        "result": "A large fraction of the gap disappears early. At twenty minutes the tea is 15 degrees warmer than the room."
+      },
+      {
+        "label": "20 minutes",
+        "result": "At twenty minutes half the original gap remains. Compare the point with the faster curve at the same time."
+      },
+      {
+        "label": "30 minutes",
+        "result": "After an hour the gap has halved twice, leaving the tea at 40 °C in this model."
+      }
+    ]
+  },
+  "check": {
+    "id": "7.8.8",
+    "question": "The tea starts at 85 °C and the room is at 25 °C. After one half-time, what is the tea temperature?",
+    "answer": "55 °C",
+    "other": "42.5 °C",
+    "reason": "Half of the initial 60-degree gap is 30 degrees. Add those 30 degrees to the room temperature of 25 °C."
+  },
+  "terms": [
+    {
+      "id": "7.8.3",
+      "term": "Convection",
+      "definition": "Energy transfer associated with the movement of a fluid, such as water or air."
+    },
+    {
+      "id": "7.8.7",
+      "term": "Entropy",
+      "definition": "A thermodynamic quantity related to the number of microscopic arrangements compatible with a system’s macroscopic state."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "7.3",
+  "parts": [
+    {
+      "id": "7.3.2",
+      "title": "Where is your hand?",
+      "related": "1.20",
+      "prompt": "How do you know where to aim a hand that is out of sight?",
+      "body": [
+        "A ball rolls towards the edge of a desk. You can see the ball while your hand is underneath the desk. To catch it, you need two locations in a form your nervous system can compare. The image on your retina supplies only part of that information.",
+        "Sensory receptors in muscles, tendons and other tissues provide clues about body position, movement and force. Information about the position of your head and eyes also matters. A change in the image could mean the ball moved, you moved or both."
+      ]
+    },
+    {
+      "id": "7.3.3",
+      "title": "How pressure becomes a signal",
+      "related": "7.4",
+      "prompt": "What does a nerve cell need to do before the brain can use information about stretch?",
+      "body": [
+        "An electrical signal travelling along a nerve has a very different form from a stretch in a muscle. The conversion of a physical event into a signal a sensory cell can use is called sensory transduction.",
+        "Some proteins in a cell membrane act as tiny gates for charged particles. A mechanical force can change how readily a gate opens. A change in the flow of ions can alter the cell’s electrical state. The nervous system draws information from patterns of activity across many such cells."
+      ]
+    },
+    {
+      "id": "7.3.4",
+      "title": "What PIEZO2 revealed about movement",
+      "related": "7.1",
+      "prompt": "Why does comparing performance with and without vision reveal something a single test might miss?",
+      "body": [
+        "In 2016 Alexander Chesler and colleagues described two people with rare variants affecting PIEZO2, a mechanically sensitive ion channel. The participants had considerable difficulty sensing aspects of touch and body position. Movement became particularly difficult when visual cues were unavailable.",
+        "The difference between conditions offered evidence that vision helped compensate for missing information. The participants could also perform many everyday activities. A detailed study of two people can illuminate a mechanism while leaving substantial uncertainty about how experiences differ across a wider population."
+      ]
+    },
+    {
+      "id": "7.3.5",
+      "title": "A ball outruns an old picture",
+      "related": "8.12",
+      "prompt": "How far can the ball travel while a signal is being used?",
+      "body": [
+        "Imagine a ball moving along a straight track at a constant speed. One marker shows the position in an earlier image. A second marks the position after a chosen interval. Change the speed and the age of the image to see how the gap develops.",
+        "The timing values are illustrative. This model measures the distance travelled during a delay. It leaves out the time to move a hand, changes in speed and the brain’s ability to predict. Treat the gap as a question the nervous system has to solve."
+      ]
+    },
+    {
+      "id": "7.3.6",
+      "title": "Prediction buys time",
+      "related": "1.10",
+      "prompt": "When would a very good prediction still produce a missed catch?",
+      "body": [
+        "A smooth roll makes the ball’s next position fairly predictable. The nervous system can combine recent motion with an estimate of where the hand will be. An internal prediction about the consequences of a movement can help guide action before new sensory information arrives.",
+        "Now the ball strikes a seam and changes direction. A prediction built from the old path is suddenly unhelpful. Fresh sensory evidence allows a correction. Movement depends on a continuing exchange between expectations and feedback, each useful at a different moment."
+      ]
+    },
+    {
+      "id": "7.3.7",
+      "title": "What a miss teaches",
+      "related": "1.2",
+      "prompt": "Why might missing in the same direction be more informative than a series of scattered errors?",
+      "body": [
+        "A drawing app displays a cursor slightly to the right of where a stylus touches. At first your marks land to the right of your target. Over repeated attempts, you may begin aiming a little left. The pattern of errors supplies a clue about the mismatch.",
+        "If the offset disappears, an error to the left may briefly remain. Such an aftereffect can suggest that a mapping has changed. A person can also adopt a deliberate aiming strategy. A careful study tries to distinguish these explanations."
+      ]
+    },
+    {
+      "id": "7.3.8",
+      "title": "Read a reaction time with care",
+      "related": "1.5",
+      "prompt": "What would a faster score on the second attempt actually tell you?",
+      "body": [
+        "A screen changes colour and a person presses a key. The measured interval can include display delay, attention, sensory processing, deciding what to do, muscle activity and the keyboard’s own delay. A single number bundles those stages together.",
+        "A shorter interval on the next attempt could reflect anticipation or practice. A comparison across devices adds further uncertainty. To make a claim about a particular stage, identify a change that should affect that stage and explain which other parts of the task remained comparable."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "7.3.5",
+    "kind": "Motion and delay",
+    "question": "How fast is the ball moving?",
+    "choices": [
+      {
+        "label": "2 m/s",
+        "result": "At two metres per second, a tenth of a second carries the ball twenty centimetres."
+      },
+      {
+        "label": "5 m/s",
+        "result": "At five metres per second, the same tenth of a second now means half a metre of travel."
+      },
+      {
+        "label": "10 m/s",
+        "result": "At ten metres per second the ball travels a full metre in a tenth of a second. A prediction of its path becomes particularly useful."
+      }
+    ]
+  },
+  "check": {
+    "id": "7.3.8",
+    "question": "A ball travels at 5 m/s for 200 milliseconds. How far does it move?",
+    "answer": "One metre",
+    "other": "Ten metres",
+    "reason": "Two hundred milliseconds is 0.2 seconds. Multiplying five metres per second by 0.2 seconds gives one metre."
+  },
+  "terms": [
+    {
+      "id": "7.3.3",
+      "term": "Sensory transduction",
+      "definition": "Conversion of a physical or chemical stimulus into a signal a sensory cell can use."
+    },
+    {
+      "id": "7.3.7",
+      "term": "Motor aftereffect",
+      "definition": "A temporary change in movement that remains after an altered movement condition has been removed."
+    }
+  ]
+}

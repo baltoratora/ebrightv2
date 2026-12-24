@@ -1,0 +1,113 @@
+{
+  "id": "7.11",
+  "parts": [
+    {
+      "id": "7.11.2",
+      "title": "A biological tool in an ordinary cupboard",
+      "related": "7.5",
+      "prompt": "What connects the laundry shelf with the dairy aisle?",
+      "body": [
+        "A shirt carries a patch of dried porridge. A carton of milk contains very little lactose. A molecule that came from a living system can help explain both products. In each case an enzyme enables a particular chemical change.",
+        "Biotechnology uses biological systems, organisms or their components to make useful products or carry out processes. A finished product may contain a useful biological component even when the organism it came from is absent. The job done by the component is a good starting point for understanding the technology."
+      ]
+    },
+    {
+      "id": "7.11.3",
+      "title": "The hill between two states",
+      "related": "7.8",
+      "prompt": "How can an enzyme change the speed of a reaction without changing the energy difference between its ends?",
+      "body": [
+        "Imagine two valleys separated by a high pass. A lower route makes the crossing easier while leaving the elevations of the valleys unchanged. A catalyst provides an alternative reaction pathway with a lower activation barrier.",
+        "Most enzymes are proteins. An active site is a region where a molecule involved in the reaction can interact with the enzyme. The shape, charges and chemical groups there matter. Binding can also change the shapes of the participants. A rigid lock and key captures only part of that interaction."
+      ]
+    },
+    {
+      "id": "7.11.4",
+      "title": "Why lactose-free milk can taste sweeter",
+      "related": "7.4",
+      "prompt": "Could a product taste sweeter even if the ingredient list contains no added sweetener?",
+      "body": [
+        "Lactose is a sugar made of two linked units. The enzyme lactase helps split it into glucose and galactose. This reaction is part of ordinary milk digestion and also has a commercial use in lactose-free dairy products.",
+        "The resulting sugars can give a sweeter impression than the original lactose. A change in the kinds of sugar can alter flavour without the addition of table sugar. The words “lactose-free” describe a particular sugar. A separate question about the product’s overall sugar content calls for the nutrition information."
+      ]
+    },
+    {
+      "id": "7.11.5",
+      "title": "Match the molecule",
+      "related": "6.8",
+      "prompt": "Which part of a breakfast stain does each enzyme help break down?",
+      "body": [
+        "Picture a single mark on a tablecloth after breakfast. It includes starch from porridge, protein from egg and fat from butter. Choose a component to see a simplified picture of the job an enzyme can do.",
+        "The symbols represent different kinds of material. The gap in a chain indicates a broken chemical link. A fat molecule has a different arrangement, so its picture changes too. The diagrams show selected reactions at a conceptual level. Real stains contain mixtures and can remain attached to fabric after a reaction."
+      ]
+    },
+    {
+      "id": "7.11.6",
+      "title": "Breaking a link and removing a stain",
+      "related": "7.1",
+      "prompt": "Why could a chemical change take place while a mark remains visible?",
+      "body": [
+        "An enzyme may convert a large molecule into smaller fragments. Removing those fragments is a separate problem. They can still cling to fibres or remain mixed with a coloured material untouched by that enzyme.",
+        "Surfactants are another part of many cleaning products. Their interactions with water and oily material can help move material away from a surface. The job of the whole product involves chemical changes, movement of material and the properties of the surface. One successful reaction accounts for only part of the result."
+      ]
+    },
+    {
+      "id": "7.11.7",
+      "title": "What the label can tell you",
+      "related": "5.23",
+      "prompt": "What extra evidence would justify a claim about the environmental impact of an entire product?",
+      "body": [
+        "A label highlights an enzyme and describes the effect of that component. A broader claim about environmental impact would require a comparison across a defined task. Think about the production of ingredients, packaging, transport, energy use, water and disposal.",
+        "Choose a unit such as one load of clothing cleaned to a defined standard. A comparison per bottle could change if the bottles serve different numbers of loads. Defining the service helps connect molecular explanations to decisions about whole products."
+      ]
+    },
+    {
+      "id": "7.11.8",
+      "title": "Three questions for the next invention",
+      "related": "2.22",
+      "prompt": "How could two technologies do similar work for different users?",
+      "body": [
+        "Take a carton of lactose-free milk. Ask what material changes, which component makes the change possible and what evidence shows the result a user experiences. The chemical question concerns lactose. The practical questions may concern taste, access, price or storage.",
+        "Try the same questions with an enzyme-containing detergent. A clear explanation can move from molecular recognition to a visible result and then to the people using the product. At each step, name the observation that would justify moving to the next claim."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "7.11.5",
+    "kind": "Enzyme explorer",
+    "question": "Which part of the stain will you follow?",
+    "choices": [
+      {
+        "label": "Starch",
+        "result": "Amylase can split links in starch, leaving shorter carbohydrate chains. The circles represent sugar units within those chains."
+      },
+      {
+        "label": "Protein",
+        "result": "Protease can split peptide bonds in proteins. The different shapes represent amino acid residues in a chain."
+      },
+      {
+        "label": "Fat",
+        "result": "Lipase can release fatty acids from fats. The diagram shows one of three tails separating from a simplified triglyceride."
+      }
+    ]
+  },
+  "check": {
+    "id": "7.11.8",
+    "question": "Why can lactase change the taste of milk?",
+    "answer": "It splits lactose into two sugars with different sweetness properties",
+    "other": "It converts all the milk sugars into protein",
+    "reason": "Lactose breaks down into glucose and galactose. The sugar composition changes even without adding a sweetener."
+  },
+  "terms": [
+    {
+      "id": "7.11.3",
+      "term": "Activation energy",
+      "definition": "The energy barrier associated with a chemical reaction along a particular pathway."
+    },
+    {
+      "id": "7.11.3",
+      "term": "Active site",
+      "definition": "The region of an enzyme where a substrate binds and the reaction is assisted."
+    }
+  ]
+}

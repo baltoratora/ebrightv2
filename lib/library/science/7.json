@@ -1,0 +1,117 @@
+{
+  "id": "7.7",
+  "parts": [
+    {
+      "id": "7.7.2",
+      "title": "A strip of colour with gaps",
+      "related": "7.9",
+      "prompt": "What would change if an atom could emit a photon of any energy at all?",
+      "body": [
+        "Spread the light from a hot, dense source into a spectrum and you may see a broad, nearly continuous range of colours. Light emitted by a thin gas can look quite different. Narrow bright lines appear at particular positions, with dark spaces between them.",
+        "A photon carries energy. In an atom, certain changes of state release particular amounts of energy. The repeated positions of spectral lines give us evidence for a structure inside the atom, even when the emitting atoms are much too small to see individually."
+      ]
+    },
+    {
+      "id": "7.7.3",
+      "title": "The energy of a difference",
+      "related": "7.8",
+      "prompt": "Would a line move if every energy on a diagram increased by the same amount?",
+      "body": [
+        "Imagine two marked levels at 2 and 5 units. A downward transition between them releases 3 units. Relabel the levels 12 and 15. The difference stays 3. A photon emitted in a transition between two states carries information about the gap.",
+        "In a vacuum the relationship is E = hc/λ. Here h is Planck’s constant, c is the speed of light and λ is the wavelength. A larger energy gap produces a shorter wavelength. Halving the wavelength doubles the photon energy."
+      ]
+    },
+    {
+      "id": "7.7.4",
+      "title": "How helium appeared in sunlight",
+      "related": "3.14",
+      "prompt": "How can a line of light provide evidence for an unfamiliar element?",
+      "body": [
+        "In 1868 observations of the Sun revealed a yellow spectral line that could not be matched satisfactorily to familiar elements. Investigators considered the possibility of a new element. The name helium reflects its solar origin in the history of discovery.",
+        "Evidence from materials on Earth followed decades later. Comparing spectra made it possible to connect observations from radically different places. A yellow impression by eye would have been ambiguous. The position of a narrow line relative to other known lines supplied a more exact clue."
+      ]
+    },
+    {
+      "id": "7.7.5",
+      "title": "Choose a hydrogen transition",
+      "related": "7.9",
+      "prompt": "Why does a bigger energy drop move the line towards the violet end?",
+      "body": [
+        "In this diagram a hydrogen atom ends at the level labelled n = 2. Choose a higher starting level. Follow the downward arrow and then locate the bright line on the wavelength scale. All four choices belong to the Balmer series.",
+        "The readout uses approximate line positions in air, rounded to a tenth of a nanometre. Photon energies are rounded in electronvolts (eV). The colours are a screen illustration. Use the numbers to compare wavelengths, especially where the two shortest lines look similar."
+      ]
+    },
+    {
+      "id": "7.7.6",
+      "title": "Why the levels crowd together",
+      "related": "8.2",
+      "prompt": "Would the jump from level 6 to 5 release the same energy as the jump from 3 to 2?",
+      "body": [
+        "In a simple hydrogen model, the energy of a bound level is approximately −13.6 eV divided by n squared. The zero point represents a separated electron and proton at rest relative to each other, far apart. More negative energies correspond to more tightly bound states.",
+        "As n increases, the levels get closer together. A change of one in the label can therefore represent very different energy gaps. The shrinking separation helps explain why successive lines in a series crowd towards a limit."
+      ]
+    },
+    {
+      "id": "7.7.7",
+      "title": "A dark line tells a related story",
+      "related": "7.10",
+      "prompt": "How could the same element produce a bright line in one view and a dark one in another?",
+      "body": [
+        "A photon of the appropriate energy can be absorbed as an atom moves to a higher energy state. Light from a broad source travelling through cooler gas can therefore lose intensity at particular wavelengths along our line of sight.",
+        "If we observe glowing gas against a dark background, emission can stand out instead. The same energy differences help explain both patterns. The appearance of the spectrum also depends on which atomic states are populated and how the source and gas are arranged."
+      ]
+    },
+    {
+      "id": "7.7.8",
+      "title": "What the drawing leaves out",
+      "related": "1.20",
+      "prompt": "What would be misleading about treating a level diagram as a picture of a tiny solar system?",
+      "body": [
+        "The vertical axis represents energy. A higher line does not tell you that an electron sits at that height above a nucleus. The arrow records a difference between two states. It says nothing about a little object travelling down a ramp.",
+        "The simple formula works especially well for explaining the broad pattern of hydrogen’s lines. More precise measurements reveal fine details, and atoms with several electrons require a richer description. An effective diagram can answer a narrow question beautifully while leaving others open."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "7.7.5",
+    "kind": "Hydrogen spectrum",
+    "question": "Which level does the electron start in?",
+    "choices": [
+      {
+        "label": "3 to 2",
+        "result": "Hα is the red line. This choice has the smallest energy gap and the longest wavelength of the four."
+      },
+      {
+        "label": "4 to 2",
+        "result": "Hβ lies in the blue-green region. Its photon carries more energy than one from the red transition."
+      },
+      {
+        "label": "5 to 2",
+        "result": "Hγ lies towards violet. Compare how far the starting level has moved with the previous change."
+      },
+      {
+        "label": "6 to 2",
+        "result": "Hδ has the shortest wavelength here. Higher starting levels would add lines increasingly close together."
+      }
+    ]
+  },
+  "check": {
+    "id": "7.7.8",
+    "question": "One photon has twice the energy of another. How do their wavelengths in vacuum compare?",
+    "answer": "The higher-energy photon has half the wavelength",
+    "other": "The higher-energy photon has twice the wavelength",
+    "reason": "Energy and wavelength in vacuum are inversely related because the product hc is constant."
+  },
+  "terms": [
+    {
+      "id": "7.7.3",
+      "term": "Planck’s constant",
+      "definition": "The constant h relating the energy of a photon to its frequency through E = hf."
+    },
+    {
+      "id": "7.7.5",
+      "term": "Balmer series",
+      "definition": "The set of hydrogen spectral lines associated with transitions between level n = 2 and higher levels."
+    }
+  ]
+}
