@@ -1,0 +1,112 @@
+{
+  "id": "4.7",
+  "parts": [
+    {
+      "id": "4.7.2",
+      "title": "Why did the policy change?",
+      "related": "1.18",
+      "prompt": "What would persuade you that a country genuinely admired another’s approach?",
+      "body": [
+        "Three cities adopt the same overseas bus design. The first admires the way it serves older passengers. The second receives a grant tied to purchasing the buses. The third fears losing access to a funding programme if it chooses a different model.",
+        "The result looks identical. Joseph Nye’s account of soft power directs attention to attraction, the ability to shape what others want. Payment and coercion also influence behaviour, through material rewards or the prospect of a cost. A real decision can combine all three."
+      ]
+    },
+    {
+      "id": "4.7.3",
+      "title": "An audience has a choice",
+      "related": "6.12",
+      "prompt": "How could one message attract a new audience and alienate another?",
+      "body": [
+        "A government broadcasts a documentary about how its cities accommodate cyclists. Urban planners abroad value the practical demonstrations. Viewers who know that the featured neighbourhood is unusually wealthy may find the programme selective. Domestic campaigners might use the film to demand the same investment elsewhere.",
+        "A communication budget buys the opportunity to be heard. Its effect depends on credibility and on what audiences already care about. Independent reporting, personal contact and a visitor’s experience of ordinary services can reinforce or undermine an official message."
+      ]
+    },
+    {
+      "id": "4.7.4",
+      "title": "The Fulbright exchange programme",
+      "related": "6.2",
+      "prompt": "What would you ask former participants five years after an exchange?",
+      "body": [
+        "The Fulbright Program began in 1946 with a purpose of encouraging mutual understanding through educational exchange. Students and scholars encounter teachers, institutions and everyday routines in another society. A relationship formed in one laboratory may later support a joint research project.",
+        "A grant helps make participation possible. Admiration for an institution may emerge afterwards, alongside criticism of its government. Count exchanges to measure activity. To assess lasting influence, investigate subsequent choices, including work that participants continued without another grant."
+      ]
+    },
+    {
+      "id": "4.7.5",
+      "title": "A partnership under review",
+      "related": "4.5",
+      "prompt": "Which outcome would survive the end of a grant?",
+      "body": [
+        "A fictional city wants other cities to adopt its approach to accessible public transport. It can pay for the first fleet, fund independent visits or make another benefit conditional on adoption. Each approach asks a different question of its partners.",
+        "Choose a proposal. Imagine the partner city must renew its buses ten years later with its own funds. What would the original project need to leave behind for the policy to last?"
+      ]
+    },
+    {
+      "id": "4.7.6",
+      "title": "The limits of pressure",
+      "related": "4.11",
+      "prompt": "When might a public threat make compromise harder?",
+      "body": [
+        "A government warns that an agreement will be suspended unless its partner changes a policy. The partner faces an economic loss if it refuses. Accepting publicly might also cost its leaders support at home if voters see the decision as submission.",
+        "The response depends on alternative partners, the credibility of the threatened cost and the availability of a compromise that can be defended domestically. A stronger public demand might increase the political price of compliance even as it raises the cost of refusal."
+      ]
+    },
+    {
+      "id": "4.7.7",
+      "title": "Reputation is shared uneasily",
+      "related": "1.15",
+      "prompt": "Who controls a country’s reputation when a university speaks independently?",
+      "body": [
+        "Universities, athletes, businesses and artists can attract attention abroad without taking instructions from a foreign ministry. Some of their appeal may come from their visible freedom to question official policy. A campaign that scripts their every statement can reduce that credibility.",
+        "There is also a problem of attribution. A student may admire a particular lecturer, a music fan a performer, and a patient a hospital. Extending that goodwill to a country’s foreign policy requires evidence of a further step."
+      ]
+    },
+    {
+      "id": "4.7.8",
+      "title": "Check who applied",
+      "related": "1.6",
+      "prompt": "How could you separate the effect of a visit from visitors’ prior enthusiasm?",
+      "body": [
+        "A survey finds that exchange alumni feel more warmly towards their hosts than the general public does. Applicants may have begun with a strong interest in the destination. Comparing only the final attitudes rewards the programme for enthusiasm it may have inherited.",
+        "Collect views before selection and again afterwards. A comparison with similarly qualified applicants who narrowly missed a place can be informative, provided their later opportunities are also considered. Include critical responses. A more nuanced view of another society may be a valuable outcome in its own right."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.7.5",
+    "question": "Which proposal should the city try?",
+    "choices": [
+      {
+        "label": "Sponsor the first fleet",
+        "result": "The subsidy lowers the price of adoption. Renewal will reveal whether the service proved useful enough for the partner to fund independently."
+      },
+      {
+        "label": "Invite independent visits",
+        "result": "Visitors can question drivers and passengers about the design. Confidence built through candid contact may last, although the visits guarantee no orders."
+      },
+      {
+        "label": "Threaten to withdraw funding",
+        "result": "A city may comply to protect another programme. A signed purchase tells you little about its enthusiasm for the bus design."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.7.8",
+    "question": "After the subsidy ends, a town keeps a design because residents value it. What new evidence does renewal provide?",
+    "answer": "The design has appeal beyond the original financial incentive",
+    "other": "The initial subsidy played no role in adoption",
+    "reason": "Renewal with local funds supports an independent preference. The original decision could still have depended on the subsidy."
+  },
+  "terms": [
+    {
+      "id": "4.7.2",
+      "term": "Coercion",
+      "definition": "Influencing a choice by threatening or imposing a cost for refusing."
+    },
+    {
+      "id": "4.7.8",
+      "term": "Self-selection",
+      "definition": "A process in which people choose to participate and may differ systematically from those who stay away."
+    }
+  ]
+}

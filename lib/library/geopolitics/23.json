@@ -1,0 +1,112 @@
+{
+  "id": "4.23",
+  "parts": [
+    {
+      "id": "4.23.2",
+      "title": "The part that costs almost nothing",
+      "related": "2.5",
+      "prompt": "Which cheap item could stop a much more valuable product leaving a factory?",
+      "body": [
+        "A factory assembles washing machines. A small seal costs less than one per cent of the finished price. When the approved seal is unavailable, a nearly complete machine cannot pass its leak test. A spending chart makes the seal look trivial. A production schedule tells another story.",
+        "Economic interdependence describes how decisions or disruptions in one economy affect others through exchanges of goods, services, finance and knowledge. To measure reliance, follow the process that turns an input into something useful. A missing low-cost input can hold up an expensive order."
+      ]
+    },
+    {
+      "id": "4.23.3",
+      "title": "The first week and the sixth month",
+      "related": "4.3",
+      "prompt": "Can the side hit hardest on day one be better off six months later?",
+      "body": [
+        "A buyer loses its regular supplier on Monday. It has enough stock for a week. The supplier loses a reliable customer but has enough cash to pay wages for a month. The buyer experiences a sharp immediate shock.",
+        "Now suppose the buyer can approve a replacement in three weeks while the supplier needs a year to find another customer. Analysts distinguish sensitivity to the initial change from vulnerability after available adjustments. A conclusion about bargaining power can reverse as the time horizon changes."
+      ]
+    },
+    {
+      "id": "4.23.4",
+      "title": "Japan’s earthquake and global supply chains",
+      "related": "9.11",
+      "prompt": "Did an international shock necessarily bring production closer to home?",
+      "body": [
+        "The earthquake and tsunami in Japan in 2011 interrupted industrial production and exposed connections across automotive and electronics supply chains. Firms elsewhere depended on inputs and finished products from affected areas. One expectation was that buyers would respond by moving production nearer to home.",
+        "A World Bank study of trade in these sectors found little support for a general shift towards reshoring, nearshoring or diversification in the patterns examined. Existing suppliers can be difficult to replace. The result concerns specific sectors and evidence. Individual firms could still have reorganised particular contracts."
+      ]
+    },
+    {
+      "id": "4.23.5",
+      "title": "A decision at the assembly plant",
+      "related": "2.4",
+      "prompt": "What does an extra week of inventory actually buy?",
+      "body": [
+        "A fictional factory uses 100 approved seals each working day. It holds 500. A replacement supplier needs fifteen working days to complete approval, with the first shipment available at the start of day sixteen. The usual delivery has stopped.",
+        "Try changing a decision the factory could have taken before the interruption. Assume every seal works and production runs at a constant rate. The arithmetic reveals the gap, while the cost of protecting against it still needs investigation."
+      ]
+    },
+    {
+      "id": "4.23.6",
+      "title": "Find the common supplier",
+      "related": "4.16",
+      "prompt": "How can an order divided between two firms depend on a single source?",
+      "body": [
+        "Two suppliers in different cities deliver identical seals. Both buy rubber compound from one processor. Their factories have separate staff and machinery, yet a problem at the processor would affect both at once.",
+        "A buyer looking only at direct contracts can overestimate the protection offered by splitting orders. Draw one additional layer of suppliers. Then check shared transport services, certification laboratories and utilities. Knowing about a common dependency helps distinguish a genuinely independent alternative from a second invoice."
+      ]
+    },
+    {
+      "id": "4.23.7",
+      "title": "When people carry the knowledge",
+      "related": "8.12",
+      "prompt": "What would a new factory still need after it received the drawings?",
+      "body": [
+        "A drawing specifies a seal’s dimensions and tolerances. An experienced technician also knows which tiny changes in texture suggest that a batch needs more attention. Some of that judgement is learned through supervised practice and repeated feedback.",
+        "Moving production can therefore require training, trial batches and a period of comparison with earlier output. A quote for new equipment leaves these costs out. When firms retain a relationship after a disruption, investigate what they have already learned together before assuming that they ignored the risk."
+      ]
+    },
+    {
+      "id": "4.23.8",
+      "title": "Test the insurance argument",
+      "related": "2.22",
+      "prompt": "Which benefits of keeping spare capacity might extend beyond a single buyer?",
+      "body": [
+        "A hospital supplier considers carrying more stock. The accountant can measure warehouse rent and items lost to expiry. A delayed delivery could also force clinics to cancel appointments and families to make repeated journeys. Those costs may never appear on the supplier’s balance sheet.",
+        "Compare the cost of each precaution with the disruptions it can actually prevent. Extra stock can bridge a short gap. A long interruption may call for an approved substitute. The best combination depends on the duration of the problem and who bears each cost."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.23.5",
+    "question": "What precaution did the factory take?",
+    "choices": [
+      {
+        "label": "Keep 500 seals",
+        "result": "Five working days of supply leave ten working days without production before delivery on day sixteen."
+      },
+      {
+        "label": "Store 1,500 seals",
+        "result": "Fifteen days of stock cover the approval period exactly. A late shipment would still interrupt production, and holding more stock ties up cash."
+      },
+      {
+        "label": "Approve a backup in advance",
+        "result": "Suppose an approved supplier can deliver on day four. The existing 500 seals bridge that delay. The plan still depends on the backup being available."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.23.8",
+    "question": "Two contractors both use the same specialist laboratory. Which risk remains after orders are divided between them?",
+    "answer": "A laboratory interruption can delay both contractors",
+    "other": "Both must have identical prices and delivery schedules",
+    "reason": "A shared dependency can interrupt apparently separate sources. It tells you little about their other costs or contracts."
+  },
+  "terms": [
+    {
+      "id": "4.23.3",
+      "term": "Sensitivity",
+      "definition": "The initial effect of an external change before substantial adjustments are made."
+    },
+    {
+      "id": "4.23.3",
+      "term": "Vulnerability",
+      "definition": "The cost that remains after accounting for the alternatives available to respond to a change."
+    }
+  ]
+}

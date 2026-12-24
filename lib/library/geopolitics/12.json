@@ -1,0 +1,108 @@
+{
+  "id": "4.12",
+  "parts": [
+    {
+      "id": "4.12.2",
+      "title": "A rising share of what?",
+      "related": "2.7",
+      "prompt": "Can a country grow while its share of the world economy falls?",
+      "body": [
+        "Start with two economies producing 40 and 60 units. Five years later they produce 48 and 82. The first has grown by a fifth. Its share has fallen from 40 per cent to about 37 per cent because the total grew faster.",
+        "An argument about a shift in global power often begins with that kind of relative change. Before drawing political conclusions, ask what the larger output permits a government to do and whether institutions can turn the additional resources into influence."
+      ]
+    },
+    {
+      "id": "4.12.3",
+      "title": "Two ways to compare economies",
+      "related": "2.16",
+      "prompt": "Which measure would you choose for a government buying imported trains?",
+      "body": [
+        "Converting national accounts at market exchange rates gives a measure sensitive to currency movements. A sudden depreciation can make an economy look smaller in dollar terms even when local factories produce much the same volume of goods.",
+        "Purchasing power parities adjust for different price levels to compare what money buys in different places. They are useful for comparing real output. A government paying a foreign supplier still has to obtain the required currency. Choose the measure that matches the transaction you want to understand."
+      ]
+    },
+    {
+      "id": "4.12.4",
+      "title": "A delayed shift at the IMF",
+      "related": "4.4",
+      "prompt": "Why might influence in an institution change later than the economic numbers?",
+      "body": [
+        "IMF members agreed a major package of quota and governance reforms in 2010. Important changes took effect in January 2016 after the necessary approvals. The package increased the representation of dynamic emerging market and developing economies in the quota distribution.",
+        "Put three dates on a page. When did the underlying economic shift become visible? When did members agree to respond? When did the new arrangements take effect? Different answers reveal how bargaining and domestic approval processes can delay changes in formal representation."
+      ]
+    },
+    {
+      "id": "4.12.5",
+      "title": "A seat at the table",
+      "related": "5.11",
+      "prompt": "What principle would you use to defend the distribution of votes?",
+      "body": [
+        "A fictional research fund has three members. North contributes 60 per cent of the money, East 30 per cent and South 10 per cent. A project supported by East and South needs a simple majority. Assume everyone votes and no other conditions apply.",
+        "Change the voting rule. The fund’s resources and preferences stay fixed. Observe how the institutional design changes which coalition can approve the project, then ask which form of accountability each design favours."
+      ]
+    },
+    {
+      "id": "4.12.6",
+      "title": "Who writes the technical rules?",
+      "related": "4.3",
+      "prompt": "When does a commercial standard become a source of international influence?",
+      "body": [
+        "A large market requires one format for appliance labels. Exporters could maintain separate production lines. Some find it cheaper to put the same information on every package, including products sold elsewhere. Consumers in other markets begin to expect it.",
+        "This is one way regulatory reach can extend beyond a border. Trace the sequence from a domestic rule to changes in firms’ behaviour and then to adoption elsewhere. A common label could also spread because buyers independently wanted clearer information."
+      ]
+    },
+    {
+      "id": "4.12.7",
+      "title": "A system with several centres",
+      "related": "4.18",
+      "prompt": "Would your map of influence change between finance and disaster relief?",
+      "body": [
+        "Polarity describes how major capabilities are distributed among leading powers. A bipolar account emphasises two centres. A multipolar account identifies several. The answer depends partly on which capabilities the analyst combines and how much weight each receives.",
+        "A currency can be prominent in international transactions while another country dominates manufacturing in a particular industry. A regional organisation may coordinate public health work more effectively than either. State the geographical scope and subject before treating one ranking as a description of the whole system."
+      ]
+    },
+    {
+      "id": "4.12.8",
+      "title": "A forecast with an expiry date",
+      "related": "1.10",
+      "prompt": "Which observation would make you revise a prediction about rising influence?",
+      "body": [
+        "A commentator projects a decade of rapid growth into the next thirty years. The calculation assumes investment, productivity and access to markets will continue along familiar paths. A second assumption links that growth to political influence.",
+        "Write separate forecasts for output and institutional change. A revised voting agreement could arrive before an expected economic milestone, or a fast-growing member could fail to build a coalition. Naming what would surprise you makes it possible to learn from either outcome."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.12.5",
+    "question": "Which voting rule governs the fund?",
+    "choices": [
+      {
+        "label": "One vote each",
+        "result": "East and South hold two of three votes and approve the project. North contributes most of the funds but cannot decide the outcome alone."
+      },
+      {
+        "label": "Votes by contribution",
+        "result": "East and South hold 40 per cent together, below the required majority. North can determine the result even though the other two members agree."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.12.8",
+    "question": "A country produces more goods than last year but loses global market share. What could account for both observations?",
+    "answer": "Worldwide production rose proportionally faster",
+    "other": "Its own production must have fallen",
+    "reason": "A share depends on both the national amount and the global total. The denominator can grow faster than a rising numerator."
+  },
+  "terms": [
+    {
+      "id": "4.12.3",
+      "term": "Market exchange rate",
+      "definition": "The price at which one currency trades for another on a foreign exchange market."
+    },
+    {
+      "id": "4.12.7",
+      "term": "Multipolarity",
+      "definition": "A distribution of international power in which several centres possess substantial capabilities."
+    }
+  ]
+}

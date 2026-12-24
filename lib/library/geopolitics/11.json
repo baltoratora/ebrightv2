@@ -1,0 +1,112 @@
+{
+  "id": "4.11",
+  "parts": [
+    {
+      "id": "4.11.2",
+      "title": "What outcome would count?",
+      "related": "4.7",
+      "prompt": "How would you tell whether a restriction was intended to change minds or limit resources?",
+      "body": [
+        "A government suspends sales of a particular product to another state. One observer asks whether the target changed its policy. Another asks whether it became harder to obtain the product. A third asks whether the announcement persuaded allies to take a common position.",
+        "These are different purposes. Sanctions may seek to change behaviour, constrain capabilities or express condemnation. Record the stated objective and the time allowed before looking at the results. Otherwise it is easy to redefine success around whatever happened."
+      ]
+    },
+    {
+      "id": "4.11.3",
+      "title": "Read the measure before the headline",
+      "related": "4.21",
+      "prompt": "Which details distinguish a targeted restriction from a general ban?",
+      "body": [
+        "The UN Security Council has used measures including arms embargoes, travel bans and asset freezes. Each places different obligations on those implementing it. A travel restriction may concern listed individuals. An asset freeze can restrict dealings with specified property while leaving questions of ownership unchanged.",
+        "For a historical comparison, record the issuing authority, the parties covered, the start date and the stated conditions for review. A description such as international sanctions can conceal several overlapping decisions taken by different authorities at different times."
+      ]
+    },
+    {
+      "id": "4.11.4",
+      "title": "Humanitarian assistance and Resolution 2664",
+      "related": "5.10",
+      "prompt": "Why would a council need to address ordinary payments for humanitarian work?",
+      "body": [
+        "A relief organisation needs to pay local drivers and rent warehouse space. If banks are uncertain about restrictions, a permitted delivery can still face long delays. Risk decisions by intermediaries affect how a measure works in everyday life.",
+        "In December 2022 the UN Security Council adopted Resolution 2664. It provided a humanitarian exemption to specified asset freeze measures for covered providers and activities supporting timely assistance or basic human needs. Its scope matters. Reading it as blanket permission for every transaction would ignore the conditions in the text."
+      ]
+    },
+    {
+      "id": "4.11.5",
+      "title": "A committee reviews the effects",
+      "related": "2.22",
+      "prompt": "Which outcome should trigger a second look at the policy?",
+      "body": [
+        "An invented review committee receives three reports six months after a restriction. The announced objective was to encourage a return to talks. The committee also promised to monitor effects on households.",
+        "Choose a report. Ask whether it measures the implementation of a restriction, an economic consequence or the political outcome. A change in any one of these can occur without an equivalent change in the others."
+      ]
+    },
+    {
+      "id": "4.11.6",
+      "title": "When the cost moves down the chain",
+      "related": "2.2",
+      "prompt": "Why might a price rise tell you little about who eventually bears the cost?",
+      "body": [
+        "An importer faces higher transport and financing costs. It may absorb part of the increase in its margin, pass part to retailers or reduce orders. Retailers may raise prices, offer fewer product lines or shorten staff hours.",
+        "Economists use incidence to describe who ultimately bears a cost. A household with few alternatives may be more exposed than a large buyer with existing reserves. A useful assessment includes interviews with workers and consumers alongside aggregate trade figures."
+      ]
+    },
+    {
+      "id": "4.11.7",
+      "title": "A route back to agreement",
+      "related": "4.5",
+      "prompt": "Why should a review clause specify who verifies a change?",
+      "body": [
+        "A negotiating partner promises to review a measure when talks resume. Does one meeting qualify? Would a signed timetable suffice? Who records whether the parties attended and whether the agreed work took place?",
+        "If the intended change is unclear, officials may disagree over whether a concession will produce any response. A specific benchmark helps an outside observer assess progress. It also makes visible the political question of who has authority to revise a measure once the benchmark is reached."
+      ]
+    },
+    {
+      "id": "4.11.8",
+      "title": "What else changed that year?",
+      "related": "1.6",
+      "prompt": "How would a global rise in fuel prices complicate an evaluation?",
+      "body": [
+        "A report blames a fall in exports entirely on new restrictions. That year, international freight charges also increased and a major buyer entered recession. Comparing exports before and after captures all three changes.",
+        "Look for similar products or markets exposed to the same wider pressures but differently affected by the measure. Check whether their earlier trends were comparable. A credible estimate explains why the comparison is useful and where the other markets might still differ."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.11.5",
+    "question": "Which report do you open?",
+    "choices": [
+      {
+        "label": "Trade volumes",
+        "result": "Imports in the affected category fell by a third. This is evidence of a commercial change. It leaves open the question of a return to talks."
+      },
+      {
+        "label": "Meeting records",
+        "result": "Delegates met twice after a long pause. That matches the stated goal, although a new mediator also arrived during the period."
+      },
+      {
+        "label": "Household survey",
+        "result": "Families report longer waits for essential deliveries. This raises a separate welfare concern that merits investigation even if negotiations resume."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.11.8",
+    "question": "A measure aims to restart talks, and the only available figure is a fall in exports. Which conclusion is defensible?",
+    "answer": "The political objective still needs separate evidence",
+    "other": "The decline establishes that negotiations resumed",
+    "reason": "Exports describe commercial activity. Records of talks would address the stated political objective, and attributing them to the measure would require further analysis."
+  },
+  "terms": [
+    {
+      "id": "4.11.3",
+      "term": "Asset freeze",
+      "definition": "A restriction on moving or using specified assets that can apply without a transfer of legal ownership."
+    },
+    {
+      "id": "4.11.6",
+      "term": "Economic incidence",
+      "definition": "The distribution of the final costs or benefits of a policy across people and organisations."
+    }
+  ]
+}

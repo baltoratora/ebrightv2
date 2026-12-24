@@ -15,6 +15,12 @@ import {
   closingQuestions as historyQuestions,
   maps,
 } from "@/lib/library/history";
+import {
+  closingQuestions as geopoliticsQuestions,
+  scenarios,
+  exerciseLabel,
+} from "@/lib/library/geopolitics";
+import { GeopoliticsLab } from "./Geopolitics";
 import { EventMap, CompareHistory } from "./History";
 import { EconomicsLab } from "./EconomicsLab";
 import { ChapterSources, ResearchTimeline } from "./Research";
@@ -64,7 +70,9 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
   const question =
     closingQuestions.get(page.id) ??
     economicsQuestions.get(page.id) ??
-    historyQuestions.get(page.id);
+    historyQuestions.get(page.id) ??
+    geopoliticsQuestions.get(page.id);
+  const scenario = scenarios.get(page.id);
   const map = maps.get(page.id);
   const model = models[page.id];
   const detail = sectionsFor(parent);
@@ -243,7 +251,7 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
                     ? "Interactive exercise"
                     : maps.has(entry.id)
                       ? "Interactive map & timeline"
-                      : undefined,
+                      : exerciseLabel(entry.id),
                 }))}
               />
               {sequence[i + 1] && (
@@ -258,6 +266,7 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
               {extra.body.map((p) => (
                 <p key={p}>{highlight(p)}</p>
               ))}
+              {scenario && <GeopoliticsLab key={page.id} item={scenario} />}
               {comparison && <Comparison lab={comparison} />}
               {model && <EconomicsLab model={model} />}
               {page.id === "1.20.3" && <AmbiguousSymbol />}
@@ -287,6 +296,13 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
             <p>{highlight(collection.intro)}</p>
             <ResearchTimeline volume={page.id} />
             {page.id === "3.0" && <CompareHistory />}
+            {page.id === "4.0" && (
+              <p className="connection">
+                Try <a href="#4.14.5">Malacca and Lombok</a>,{" "}
+                <a href="#4.5.5">a flood warning agreement</a> or{" "}
+                <a href="#4.3.5">a power comparison</a>.
+              </p>
+            )}
             <h2>Where to begin</h2>
             <p>
               Start with <a href={"#" + chapters[0].id}>{chapters[0].title}</a>{" "}

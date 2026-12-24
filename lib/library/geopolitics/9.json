@@ -1,0 +1,112 @@
+{
+  "id": "4.9",
+  "parts": [
+    {
+      "id": "4.9.2",
+      "title": "Name the thing in dispute",
+      "related": "4.14",
+      "prompt": "How many different questions can two governments ask about one rock?",
+      "body": [
+        "Two countries publish maps showing different lines around a small offshore feature. One argument concerns sovereignty over the land. A second concerns what maritime zones the feature can generate. A third concerns where to draw a boundary if entitlements overlap.",
+        "These questions require different evidence. An old letter may illuminate how officials understood ownership. Tide observations may help classify the feature. The geography of two coastlines may then matter to delimitation. Winning one argument can leave several others open."
+      ]
+    },
+    {
+      "id": "4.9.3",
+      "title": "Drawing a line and marking it",
+      "related": "4.1",
+      "prompt": "Why might surveyors need another instruction after reading a treaty?",
+      "body": [
+        "Delimitation defines a boundary in words, coordinates or an agreed map. Demarcation identifies it on the ground, often using markers. A treaty might describe a ridge that appears continuous on a small map. Surveyors arriving at a fork must decide which crest matches the description.",
+        "The Eritrea–Ethiopia Boundary Commission had a mandate covering both delimitation and demarcation. The distinction explains why an agreement on a legal description can still leave difficult practical work for surveyors, administrators and communities whose fields lie near the line."
+      ]
+    },
+    {
+      "id": "4.9.4",
+      "title": "Pedra Branca, Middle Rocks and South Ledge",
+      "related": "4.21",
+      "prompt": "Why is a single winner a poor summary of this judgment?",
+      "body": [
+        "In 2008 the International Court of Justice delivered its judgment in a case brought by Malaysia and Singapore. It found sovereignty over Pedra Branca, also called Pulau Batu Puteh, belonged to Singapore. Sovereignty over Middle Rocks belonged to Malaysia.",
+        "For South Ledge, a low-tide elevation, the Court said sovereignty belonged to the state in whose territorial waters it lay. The case did not ask the Court to draw the maritime boundary. Reporting the third finding as an unconditional award to either country would lose an essential part of the decision."
+      ]
+    },
+    {
+      "id": "4.9.5",
+      "title": "Open a boundary file",
+      "related": "3.5",
+      "prompt": "What can a document prove about the author who produced it?",
+      "body": [
+        "In an invented dispute over a coastal hill, an archive holds a school atlas, a signed boundary annex and a set of maintenance receipts. Each document has a date, an author and a purpose.",
+        "Choose a record to examine. Before comparing its contents with the others, write one sentence about the narrowest claim it supports. Evidence becomes more useful when you know the question it can answer."
+      ]
+    },
+    {
+      "id": "4.9.6",
+      "title": "A lighthouse and a public authority",
+      "related": "5.18",
+      "prompt": "What could distinguish permission to operate a lighthouse from a claim to sovereignty?",
+      "body": [
+        "Maintaining a lighthouse shows that someone provided a service to mariners. A government might run it on its own territory, by arrangement with a neighbour or under a special agreement. The physical work alone cannot tell you which relationship applied.",
+        "Look for the terms under which the work began, correspondence about permission and subsequent conduct by both parties. The Pedra Branca judgment considered a long sequence of official actions and responses. Compressing that record into a rule about whoever changes a lamp would be misleading."
+      ]
+    },
+    {
+      "id": "4.9.7",
+      "title": "When a map creates confidence",
+      "related": "8.12",
+      "prompt": "What would you want to see in the legend of a disputed-area map?",
+      "body": [
+        "A bold continuous line gives an impression of certainty. A dotted boundary may indicate a provisional arrangement, a competing claim or an incomplete survey. Different publishers use different conventions. A screenshot that omits the legend can turn one meaning into another.",
+        "Find the publisher, the publication date and the scale. Then check whether the map was incorporated into an agreement, commissioned by one claimant or drawn for a general audience. Attractive cartography and legal authority are separate qualities."
+      ]
+    },
+    {
+      "id": "4.9.8",
+      "title": "Write the headline twice",
+      "related": "6.12",
+      "prompt": "Which unresolved issue should a reader be able to identify after one paragraph?",
+      "body": [
+        "Try writing a headline from the perspective of each party in a dispute involving three features. Each might lead with a favourable finding. Now put the two reports aside and list the questions the court was actually asked to decide.",
+        "A useful neutral account pairs each finding with its geographical object and records any condition attached to it. Finish with the practical decisions still ahead. This method also works for domestic court reports in which several claims receive different answers."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.9.5",
+    "question": "Which record do you inspect first?",
+    "choices": [
+      {
+        "label": "School atlas",
+        "result": "It shows how a publisher represented the boundary to pupils at one date. Check whether the governments ever accepted that line."
+      },
+      {
+        "label": "Signed annex",
+        "result": "It may contain the parties’ agreed description. Check its status, the territory covered and whether a later agreement changed it."
+      },
+      {
+        "label": "Maintenance receipts",
+        "result": "They date work done on the hill and may identify a public agency. A separate agreement could explain the authority under which it worked."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.9.8",
+    "question": "A court attributes a low-tide feature to whichever state’s territorial waters contain it. What question can remain unresolved?",
+    "answer": "Where the relevant maritime boundary lies",
+    "other": "Whether any land feature was mentioned in the case",
+    "reason": "A conditional finding may depend on a separate delimitation. It cannot by itself settle the location of that line."
+  },
+  "terms": [
+    {
+      "id": "4.9.3",
+      "term": "Demarcation",
+      "definition": "Identifying an agreed boundary on the ground through survey work or physical markers."
+    },
+    {
+      "id": "4.9.4",
+      "term": "Low-tide elevation",
+      "definition": "A naturally formed area of land surrounded by water, exposed at low tide and submerged at high tide."
+    }
+  ]
+}

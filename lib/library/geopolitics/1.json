@@ -1,0 +1,108 @@
+{
+  "id": "4.1",
+  "parts": [
+    {
+      "id": "4.1.2",
+      "title": "The map a driver would draw",
+      "related": "4.14",
+      "prompt": "Which place feels close until you try to reach it without a car?",
+      "body": [
+        "Draw a circle around your home with a radius of ten kilometres. Now trace everywhere you can reach in thirty minutes at eight on a Monday morning. The second outline might stretch along a railway and stop abruptly at a river. A planner calls this a map of accessibility.",
+        "Political geography asks who shapes those distances. Decisions about bridge locations, fares, opening hours and permits can place two neighbours in different labour markets. A national border adds another possibility. The road continues across the line, but permission to travel may end there."
+      ]
+    },
+    {
+      "id": "4.1.3",
+      "title": "A corridor needs several governments",
+      "related": "4.2",
+      "prompt": "Who can change a delivery time without changing a road?",
+      "body": [
+        "A landlocked country has no direct coastline on the open sea. For an exporter sending coffee overseas, a corridor through a neighbouring state provides access to a port. That corridor includes the rules for moving goods under customs supervision as well as the road or railway.",
+        "Imagine a truck reaches customs at five on Friday. One office stays open until six, but the official who can approve its paperwork across the border has gone home. Faster vehicles would deliver the driver to the same weekend queue. Matching shifts becomes a form of transport policy."
+      ]
+    },
+    {
+      "id": "4.1.4",
+      "title": "Malaba between Kenya and Uganda",
+      "related": "2.18",
+      "prompt": "What else could shorten a journey after a border post opens?",
+      "body": [
+        "Follow cargo inland from Mombasa on Kenya’s coast towards Kampala in Uganda. At Malaba, officials from two countries have to establish what is crossing, where it is going and whether it can proceed. Repeated checks can leave expensive vehicles standing still.",
+        "The World Bank describes how connected customs systems at the one-stop border post helped shorten clearance. The improvement relied on officials being able to use information collected on the other side. To judge its contribution to the whole journey, separate delays at the port, on the road and at the post."
+      ]
+    },
+    {
+      "id": "4.1.5",
+      "title": "Spend one transport budget",
+      "related": "2.4",
+      "prompt": "What would you measure for travellers who cross on foot?",
+      "body": [
+        "A fictional district can afford one improvement this year. Trucks take six hours on the road and wait anywhere from twenty minutes to two days at the crossing. Vegetable growers lose money when they miss a market day. Commuters pay a daily fare.",
+        "Try each proposal. Decide whose journey you would count before declaring a winner. One change could cut the average travel time while another makes an arrival much easier to predict."
+      ]
+    },
+    {
+      "id": "4.1.6",
+      "title": "Who gains from a bypass?",
+      "related": "2.22",
+      "prompt": "Which costs would disappear from a freight company’s accounts?",
+      "body": [
+        "A new bypass sends heavy vehicles around a town. Families living along the old road enjoy quieter evenings. A mechanic near the original crossing loses passing customers. Landowners near the new junction receive offers for plots they once struggled to rent.",
+        "These changes illustrate a problem of scale. A national transport ministry might record an improvement in freight movement. The town council might collect less revenue and inherit empty shops. Neither measure alone answers what happened to the people who lived there before construction."
+      ]
+    },
+    {
+      "id": "4.1.7",
+      "title": "How a route acquires staying power",
+      "related": "3.14",
+      "prompt": "Why might a longer route survive after a shortcut opens?",
+      "body": [
+        "Melaka’s history offers a clue. A harbour attracted merchants partly because other merchants already expected to find trading partners there. As activity grew, specialised services made the port more attractive to the next visitor.",
+        "A modern road corridor can acquire a similar advantage through repair shops, warehouses, credit arrangements and relationships with agents. The first few firms moving to a new route must work without much of that support. Once enough firms move together, the calculation changes for everyone."
+      ]
+    },
+    {
+      "id": "4.1.8",
+      "title": "Audit a journey time",
+      "related": "8.9",
+      "prompt": "What would you learn from the slowest ten journeys?",
+      "body": [
+        "A ministry advertises a two-hour saving. Ask when its stopwatch starts. A count from the inspection booth excludes a queue stretching back along the highway. A count from the warehouse includes loading delays unrelated to the border.",
+        "Try measuring a hundred comparable trips from dispatch to arrival. Mark the middle trip and the tenth slowest, then compare both with the previous season. A regular saving of ten minutes and the disappearance of two-day delays would change business plans in different ways."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.1.5",
+    "question": "Which improvement should the district fund?",
+    "choices": [
+      {
+        "label": "Resurface the road",
+        "result": "Every trip saves about half an hour in this example. Commuters benefit daily. Growers can still miss the market if the queue stretches overnight."
+      },
+      {
+        "label": "Coordinate border hours",
+        "result": "Both offices now handle late arrivals together. The longest waits shrink, although the road still takes six hours and local bus passengers see little change."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.1.8",
+    "question": "A new bridge cuts driving time, but deliveries still miss the same ferry. What should you investigate first?",
+    "answer": "The timing of inspections against the ferry’s departure",
+    "other": "The bridge’s length compared with the old road",
+    "reason": "An earlier arrival matters only if a shipment can finish the remaining checks before the ferry leaves."
+  },
+  "terms": [
+    {
+      "id": "4.1.2",
+      "term": "Accessibility",
+      "definition": "How easily people can reach places or services given their transport, time, cost and permissions."
+    },
+    {
+      "id": "4.1.3",
+      "term": "Transit corridor",
+      "definition": "A connected route and set of arrangements for moving goods or people across one or more territories."
+    }
+  ]
+}

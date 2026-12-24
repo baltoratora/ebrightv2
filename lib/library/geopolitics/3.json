@@ -1,0 +1,108 @@
+{
+  "id": "4.3",
+  "parts": [
+    {
+      "id": "4.3.2",
+      "title": "Power over which decision?",
+      "related": "2.5",
+      "prompt": "Where would you expect a small firm to influence a much larger customer?",
+      "body": [
+        "Two delegations enter a meeting about a shared shipping standard. One represents a market with millions of buyers. The other runs the laboratory whose certificate every buyer requires. Before ranking them, write down what each wants the other to do.",
+        "Power is relational. A large buyer may persuade exporters to change packaging. The laboratory may determine how quickly those changes can be approved. The answer depends on which decision is being made and how costly it would be to find another partner."
+      ]
+    },
+    {
+      "id": "4.3.3",
+      "title": "Turning resources into results",
+      "related": "5.16",
+      "prompt": "Which institutions turn a national budget into influence abroad?",
+      "body": [
+        "Start with a resource such as a large public research budget. A government can fund measuring equipment, train scientists and send delegates to standards committees. Each step needs an organisation that can carry out the work.",
+        "Suppose the delegation arrives after a draft has already been agreed. Its excellent research may have little immediate effect. Compare three pieces of evidence separately. Money committed measures capacity, attendance records show participation, and revisions to the final text may reveal influence. A claim about the last step needs more than a figure for the first."
+      ]
+    },
+    {
+      "id": "4.3.4",
+      "title": "Small islands and the Paris Agreement",
+      "related": "7.10",
+      "prompt": "What counts as success for a coalition asking others to adopt a target?",
+      "body": [
+        "Members of the Alliance of Small Island States pressed for strong limits on global warming. A rise in sea level can threaten housing, freshwater and the territory of low-lying islands. Bringing those experiences together gave the group a shared issue around which to organise.",
+        "The 2015 Paris Agreement includes a commitment to pursue efforts to limit warming to 1.5°C above pre-industrial levels. Compare the language with island states’ demands. Getting a goal into an agreement is a significant outcome. Delivering it depends on subsequent decisions by many governments."
+      ]
+    },
+    {
+      "id": "4.3.5",
+      "title": "Compare two imaginary states",
+      "related": "4.23",
+      "prompt": "How would a new supplier change the balance between the two?",
+      "body": [
+        "Harbour certifies specialised equipment. Plain buys most of the equipment the region produces. In the fictional comparison below, the time each side needs to replace the other varies by task. Longer replacement time indicates greater exposure to interruption.",
+        "Switch between the two decisions. Ask which side can afford to wait. The numbers illustrate a mechanism and leave out costs such as lost trust or domestic pressure to settle. Neither government receives an overall power score."
+      ]
+    },
+    {
+      "id": "4.3.6",
+      "title": "The power to choose the question",
+      "related": "5.15",
+      "prompt": "Who benefits when a committee discusses price before quality?",
+      "body": [
+        "An international committee has one afternoon to consider a proposal. If the chair begins with costs, delegates may spend the meeting seeking the cheapest option. Begin with minimum safety standards and some cheap options disappear before anyone compares prices.",
+        "This is agenda-setting power. It can operate even when every member has one vote. Look for draft agendas, proposals left off the programme and requests for additional sessions. An observer who counts only the final votes may miss the most consequential decision of the day."
+      ]
+    },
+    {
+      "id": "4.3.7",
+      "title": "A regional comparison that travels well",
+      "related": "4.18",
+      "prompt": "Which measure of leadership would matter most during a flood?",
+      "body": [
+        "Imagine comparing two neighbours as potential coordinators of disaster relief. One owns more transport aircraft. The other runs a shared weather service, trains officials across the region and has permission to use several airports.",
+        "In the first few hours of a flood, forecasts and phone contacts could determine which communities receive warnings. During the following week, carrying capacity could matter more. A comparison becomes more useful when it specifies the task, a time horizon and the relationships required to deliver the result."
+      ]
+    },
+    {
+      "id": "4.3.8",
+      "title": "Did the meeting make a difference?",
+      "related": "1.6",
+      "prompt": "What would weaken a claim that the chair persuaded everyone?",
+      "body": [
+        "A chair announces that every delegate supported the final wording. A journalist credits a remarkable speech. An alternative explanation is that officials settled the wording privately last month.",
+        "Test the stories with dated drafts and records of previous objections. Look for a government that changed its stated position and ask what happened just before the change. A transcript showing applause is evidence of public reception. A revision traceable to a specific request gets closer to showing influence."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.3.5",
+    "question": "Which service becomes difficult to replace?",
+    "choices": [
+      {
+        "label": "Product certification",
+        "result": "Plain needs nine months to approve a new laboratory. Harbour can find other customers in two months. Harbour has more room to wait in this dispute."
+      },
+      {
+        "label": "Market access",
+        "result": "Plain finds another producer in one month. Harbour needs eight months to replace lost orders. The same two governments now face the opposite dependency."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.3.8",
+    "question": "A chair excluded every proposal for a safety floor before the vote. Which mechanism deserves scrutiny?",
+    "answer": "Control of the agenda",
+    "other": "The overall population of each member state",
+    "reason": "The chair influenced the range of available choices before anyone cast a vote. Population alone cannot explain which proposals reached the floor."
+  },
+  "terms": [
+    {
+      "id": "4.3.3",
+      "term": "State capacity",
+      "definition": "The practical ability of public institutions to carry out decisions and provide services."
+    },
+    {
+      "id": "4.3.6",
+      "term": "Agenda setting",
+      "definition": "Influencing which questions reach a decision and the order in which they are considered."
+    }
+  ]
+}

@@ -1,5 +1,6 @@
 import { books } from "./books";
 import { features } from "./sections";
+import { geographyTerms } from "./geopolitics";
 import { maps } from "./history";
 import { historyTerms } from "./history/terms";
 import { economicsTerms } from "./economics/terms";
@@ -70,7 +71,7 @@ const subjects = [
   {
     title: "Geopolitics and International Relations",
     intro:
-      "A narrow stretch of water can affect the price of goods thousands of kilometres away. Explore how geography, power, agreements and mutual dependence shape relations across borders.",
+      "A narrow stretch of water can affect the price of goods thousands of kilometres away. Trace a cargo route, negotiate a flood warning or compare the bargaining power of two countries. Each chapter pairs a real case with an interactive exercise.",
     note: "Theories of international relations highlight different evidence. Try analysing one agreement twice, first through the distribution of power and then through the incentives to cooperate.",
     sources: [
       [
@@ -204,19 +205,26 @@ export const glossary = [
   ...psychologyTerms,
   ...economicsTerms,
   ...historyTerms,
+  ...geographyTerms,
 ].sort((a, b) => a.term.localeCompare(b.term, "en"));
 
 export const shortForms = [
   ["AI", "Artificial intelligence", "8.4"],
+  ["AOSIS", "Alliance of Small Island States", "4.3.4"],
+  ["ASEAN", "Association of Southeast Asian Nations", "4.18.4"],
   ["BNM", "Bank Negara Malaysia", "2.6.4"],
   ["BCE", "Before Common Era", "3.7"],
   ["CE", "Common Era", "3.7"],
   ["CPI", "Consumer Price Index", "2.3.4"],
   ["DOSM", "Department of Statistics Malaysia", "2.20.4"],
   ["DNA", "Deoxyribonucleic acid", "7.1"],
+  ["EEZ", "Exclusive economic zone", "4.14.2"],
+  ["G77", "Group of 77", "4.19.4"],
   ["GDP", "Gross domestic product", "2.7"],
   ["HDI", "Human Development Index", "2.18.4"],
   ["HCI", "Human–computer interaction", "8.12"],
+  ["ICJ", "International Court of Justice", "4.21.4"],
+  ["IEA", "International Energy Agency", "4.10.4"],
   ["ILO", "International Labour Organization", "2.20.4"],
   ["IMF", "International Monetary Fund", "4.4"],
   ["IT", "Information technology", "8.0"],
@@ -225,6 +233,8 @@ export const shortForms = [
   ["ML", "Machine learning", "8.5"],
   ["NATO", "North Atlantic Treaty Organization", "4.8"],
   ["NBER", "National Bureau of Economic Research", "2.8.4"],
+  ["NPT", "Treaty on the Non-Proliferation of Nuclear Weapons", "4.17.7"],
+  ["OSCE", "Organization for Security and Co-operation in Europe", "4.24.4"],
   ["OPR", "Overnight Policy Rate", "2.6.4"],
   ["PPP", "Purchasing power parity", "2.16.4"],
   ["OPEC", "Organization of the Petroleum Exporting Countries", "4.10"],
@@ -236,6 +246,12 @@ export const shortForms = [
     "4.20",
   ],
   ["UNDP", "United Nations Development Programme", "2.18.4"],
+  [
+    "UNHCR",
+    "Office of the United Nations High Commissioner for Refugees",
+    "4.22.3",
+  ],
+  ["UNCLOS", "United Nations Convention on the Law of the Sea", "4.14.2"],
   ["WTO", "World Trade Organization", "4.4"],
 ]
   .map(([term, definition, id]) => ({ term, definition, id }))
@@ -324,6 +340,7 @@ export function searchLibrary(query: string) {
       ...psychologyTerms,
       ...economicsTerms,
       ...historyTerms,
+      ...geographyTerms,
     ].map((s) => ({
       id: s.id,
       title: s.term,

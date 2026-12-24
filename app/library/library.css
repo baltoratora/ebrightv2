@@ -1883,3 +1883,55 @@ body:has(.library.is-reading) {
 .pair-grid a {
   color: var(--red);
 }
+
+/* Geopolitics scenarios */
+.geo-index .folio {
+  min-width: 6.4ch;
+}
+.geo-index .lab-controls {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.geo-index button.paper-btn,
+.geo-lab button.paper-btn {
+  padding: 9px 10px;
+  transition: none;
+  overflow-wrap: anywhere;
+}
+.geo-index button.paper-btn[aria-pressed="false"]:hover,
+.geo-lab button.paper-btn[aria-pressed="false"]:hover {
+  background: #f4e0b6;
+  color: #632c20;
+}
+.geo-bars,
+.geo-result,
+.warning-review {
+  margin-top: 16px;
+}
+.geo-bars .bar-row > div:first-child {
+  flex-wrap: wrap;
+  gap: 0 10px;
+}
+.warning-review {
+  border-top: 1px solid #996f4140;
+  padding-top: 16px;
+}
+.route-diagram svg {
+  width: 100%;
+  height: auto;
+  max-width: min(480px, 52svh);
+  margin: 0 auto;
+  border-radius: 6px;
+  border: 1px solid #90764b77;
+  font:
+    700 23px var(--font-jakarta),
+    sans-serif;
+}
+.route-diagram small {
+  display: block;
+  margin: 10px 0;
+  color: #634832;
+  font-weight: 500;
+}
+.route-diagram small a {
+  text-decoration: underline;
+}

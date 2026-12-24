@@ -1,0 +1,108 @@
+{
+  "id": "4.13",
+  "parts": [
+    {
+      "id": "4.13.2",
+      "title": "A world without a final referee",
+      "related": "4.2",
+      "prompt": "Why might two friendly governments still hesitate over a long agreement?",
+      "body": [
+        "Two neighbouring countries benefit from a shared weather service. One will host the equipment and the other will supply most of the observations. Either could stop cooperating after the other has invested.",
+        "International relations scholars call the absence of a single government above sovereign states anarchy. Rules and institutions still exist. The theoretical puzzle concerns how reliably they can shape behaviour when governments ultimately retain considerable control over their actions. Realist and liberal approaches offer different starting points for the investigation."
+      ]
+    },
+    {
+      "id": "4.13.3",
+      "title": "What each observer notices",
+      "related": "4.3",
+      "prompt": "How could a mutually profitable exchange make one partner uneasy?",
+      "body": [
+        "A realist may ask whether the partner gaining most from cooperation can use its new resources to dictate terms later. In an uncertain environment, relative gains can matter as much as the benefit a state takes home. Different realist traditions give different weight to security and the pursuit of power.",
+        "A liberal institutionalist asks whether information, repeated dealings and agreed procedures can make a promise easier to keep. Other liberal accounts examine voters, firms and domestic institutions. Liberalism here names a family of explanations for international politics, distinct from a party label."
+      ]
+    },
+    {
+      "id": "4.13.4",
+      "title": "Science and the Antarctic Treaty",
+      "related": "9.4",
+      "prompt": "Why could setting aside a disagreement make an agreement possible?",
+      "body": [
+        "Twelve governments signed the Antarctic Treaty in 1959. It entered into force in 1961. The parties protected scientific investigation, established peaceful purposes and provided for inspection. They also faced existing and sometimes overlapping territorial claims.",
+        "Article IV preserved positions on those claims and limited the use of subsequent activities to establish territorial rights. A state could cooperate scientifically without surrendering its existing position. That arrangement makes the treaty interesting to analysts concerned with both strategic interests and the design of institutions."
+      ]
+    },
+    {
+      "id": "4.13.5",
+      "title": "Two briefs for one negotiation",
+      "related": "4.5",
+      "prompt": "Where could two different theories recommend the same change?",
+      "body": [
+        "In a fictional weather partnership, an island provides most of the observations while its neighbour owns the only forecasting computer. They can renegotiate once every five years. Neither has missed a scheduled data transfer.",
+        "Read a brief from each perspective. Decide which additional evidence you would request. Both advisers may favour a backup facility, yet the reasons they give imply different tests of whether the investment worked."
+      ]
+    },
+    {
+      "id": "4.13.6",
+      "title": "A prediction that separates the accounts",
+      "related": "8.9",
+      "prompt": "What would change if information improved but bargaining power stayed unequal?",
+      "body": [
+        "Suppose both governments can now observe every transfer through an independent log. Technical disputes fall sharply. The island still resists renewing the arrangement because it fears that its neighbour could withhold forecasts in a future crisis.",
+        "The log has helped with a monitoring problem. It leaves control of the only computer unchanged. Distinguishing the disputes that disappeared from the concern that survived gives a sharper explanation than declaring one theory correct for the entire relationship."
+      ]
+    },
+    {
+      "id": "4.13.7",
+      "title": "Where domestic politics enters",
+      "related": "5.15",
+      "prompt": "Which local groups could make withdrawal more politically expensive?",
+      "body": [
+        "Fishing associations begin relying on the forecasts for decisions about sailing. Insurance providers use them to assess losses. University researchers build long-running studies around the data. Over time, each group acquires a reason to lobby for continuity.",
+        "This changes the domestic cost of withdrawal. A government considering a foreign policy dispute may face opposition from organisations that barely featured in the original talks. Trace when the groups became dependent on the service before attributing the agreement’s survival to their influence."
+      ]
+    },
+    {
+      "id": "4.13.8",
+      "title": "Compare explanations fairly",
+      "related": "1.6",
+      "prompt": "Which evidence would make you reduce confidence in your preferred account?",
+      "body": [
+        "Take a successful agreement. Write the strongest explanation you can for it using shared interests and the distribution of power. Then identify one feature of its procedures that might have altered the decisions of the parties.",
+        "Now find a similar relationship where the outcome differed. Did comparable interests produce cooperation without those procedures? Did identical rules fail under a different balance of power? Comparing cases can expose an assumption hidden by a particularly persuasive single story."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.13.5",
+    "question": "Which adviser speaks first?",
+    "choices": [
+      {
+        "label": "Realist brief",
+        "result": "Investigate whether control of the computer could become a source of pressure at renewal. A separate facility could give the island a credible alternative."
+      },
+      {
+        "label": "Institutionalist brief",
+        "result": "Investigate how often disputes start with uncertainty about a missing report. A jointly audited backup could restore service and settle disagreements about performance."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.13.8",
+    "question": "Independent records resolve complaints about missed reports, but reliance on one provider remains. What changed most directly?",
+    "answer": "The ability to verify performance",
+    "other": "The distribution of control over the forecasting equipment",
+    "reason": "The new records improve information. The provider still controls the equipment unless the arrangement also changes ownership or access."
+  },
+  "terms": [
+    {
+      "id": "4.13.2",
+      "term": "International anarchy",
+      "definition": "The absence of a single overarching government with final authority over all states."
+    },
+    {
+      "id": "4.13.3",
+      "term": "Relative gains",
+      "definition": "Benefits evaluated against what another party gains and how the difference could affect future bargaining power."
+    }
+  ]
+}

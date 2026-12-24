@@ -1,0 +1,108 @@
+{
+  "id": "4.18",
+  "parts": [
+    {
+      "id": "4.18.2",
+      "title": "Who gets to call a meeting?",
+      "related": "4.3",
+      "prompt": "How would you recognise a regional leader without asking which country is biggest?",
+      "body": [
+        "When a transport dispute closes several land crossings, five governments need a room, an agenda and a chair they trust. One country can provide money quickly. A second can persuade all five to attend. A regional secretariat already holds the necessary records.",
+        "Regional hegemony usually implies a sustained ability to shape the rules and choices of a region. Hosting a single successful meeting is thinner evidence. Look for a pattern across issues and for what happens when other governments resist a preferred outcome."
+      ]
+    },
+    {
+      "id": "4.18.3",
+      "title": "Service, bargaining and consent",
+      "related": "2.22",
+      "prompt": "What makes a shared service politically acceptable to smaller participants?",
+      "body": [
+        "A large economy pays for a regional network of flood gauges. Neighbours gain timely information they could struggle to collect alone. The funder also gets an early voice in deciding where equipment goes and how data are shared.",
+        "Leadership can rest on providing a useful service. The arrangement becomes more contentious if the provider alone decides who receives information during a crisis. Compare funding, control and access separately. A government can be grateful for a service while seeking stronger rules over how it operates."
+      ]
+    },
+    {
+      "id": "4.18.4",
+      "title": "What ASEAN centrality means",
+      "related": "4.20",
+      "prompt": "How can an organisation remain central when some outside powers command more resources?",
+      "body": [
+        "The ASEAN Outlook on the Indo-Pacific emphasises ASEAN centrality, openness and inclusion. A useful way to read that aspiration is to ask where governments meet and whose procedures guide the conversation. An organisation can convene powerful outside partners without claiming authority over their domestic decisions.",
+        "The ASEAN Charter identifies consultation and consensus as a basic principle of decision-making. A proposal that keeps a wide group at the table may be less ambitious than its strongest supporters prefer. The documents reveal intended procedures. Actual influence needs evidence from decisions."
+      ]
+    },
+    {
+      "id": "4.18.5",
+      "title": "Choosing the chair",
+      "related": "4.5",
+      "prompt": "Which arrangement could bring a reluctant neighbour into the room?",
+      "body": [
+        "A fictional association is negotiating common ferry tickets. Its largest member can pay for the software. Two smaller members worry that their island routes will be omitted because they carry fewer passengers. Every member wants a launch before the holiday season.",
+        "Compare ways to organise the talks. Ask how the chair gets information, who can amend a draft and what happens to the timetable when members object. The best choice depends on the cooperation needed after launch."
+      ]
+    },
+    {
+      "id": "4.18.6",
+      "title": "The bargaining power of smaller members",
+      "related": "1.19",
+      "prompt": "What could a group of smaller states offer that a large funder cannot supply?",
+      "body": [
+        "Several small islands agree on a common minimum service for remote communities. Together they represent most of the places travellers want to reach. A ticketing platform that excludes their routes would be far less valuable.",
+        "Acting together gives them bargaining power over a design they could never fund alone. Sustaining the coalition takes work. An island with a busy airport may prefer a quick agreement while another depends almost entirely on ferries. Look for points where their interests could diverge."
+      ]
+    },
+    {
+      "id": "4.18.7",
+      "title": "A region changes with the issue",
+      "related": "4.1",
+      "prompt": "Where would you draw the boundary of a region affected by smoke?",
+      "body": [
+        "A drainage basin connects communities upstream and downstream. A seasonal smoke plume can connect a different set of places. A trading region might stretch farther still. None must coincide perfectly with the membership of an existing organisation.",
+        "Before ranking a state’s influence, identify who is affected and which participants can alter the outcome. Leadership in coordinating river data may tell you very little about the ability to settle disputes over air quality or shipping. The boundary you choose changes the comparison."
+      ]
+    },
+    {
+      "id": "4.18.8",
+      "title": "The test of an unwelcome proposal",
+      "related": "5.18",
+      "prompt": "What might a leader’s defeat reveal about the strength of a regional institution?",
+      "body": [
+        "A large member proposes a common fee and loses. One observer calls this the end of its influence. Another notes that the member still supplies the meeting venue, wrote the draft and secured agreement on every other provision.",
+        "Read the successive texts. Which priorities survived? Did opponents propose workable alternatives? Did the largest member implement a decision it disliked? Compliance after losing a vote can be evidence of a durable institution, even when the immediate result disappoints its strongest supporter."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.18.5",
+    "question": "Who should chair the ferry talks?",
+    "choices": [
+      {
+        "label": "The largest funder",
+        "result": "The chair can connect design decisions to the budget quickly. Smaller members may insist on written guarantees about their routes before supplying local data."
+      },
+      {
+        "label": "A rotating group",
+        "result": "Several operators gain time to shape the design. Changing chairs can slow decisions unless a permanent team keeps the record and tracks unresolved commitments."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.18.8",
+    "question": "A state pays most of a regional budget. What would establish wider leadership more convincingly?",
+    "answer": "A sustained pattern of other governments accepting rules it helped shape",
+    "other": "The size of a single payment alone",
+    "reason": "Resources provide opportunities to influence a region. Repeated decisions across issues show whether those opportunities translated into accepted arrangements."
+  },
+  "terms": [
+    {
+      "id": "4.18.4",
+      "term": "ASEAN centrality",
+      "definition": "The principle that ASEAN should play a leading role in convening and shaping regional cooperation."
+    },
+    {
+      "id": "4.18.6",
+      "term": "Coalition",
+      "definition": "A group of actors coordinating their positions around a shared objective while retaining separate interests."
+    }
+  ]
+}

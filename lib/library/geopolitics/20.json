@@ -1,0 +1,108 @@
+{
+  "id": "4.20",
+  "parts": [
+    {
+      "id": "4.20.2",
+      "title": "Three governments, one rule",
+      "related": "4.5",
+      "prompt": "What changes when a third port joins an agreement between two others?",
+      "body": [
+        "Two ports agree to recognise each other’s inspection certificates. A third port asks to join. The partners can negotiate another pair of individual bargains or define a common standard that any participant can meet.",
+        "Multilateralism involves governments coordinating through shared principles and procedures. A common rule can reduce the need to start from scratch with every new partner. It also raises questions about who writes the standard, who verifies compliance and whose circumstances justify an exception."
+      ]
+    },
+    {
+      "id": "4.20.3",
+      "title": "The arithmetic of participation",
+      "related": "2.22",
+      "prompt": "How could a single holdout affect the usefulness of a shared system?",
+      "body": [
+        "Six ports trying to negotiate separately face fifteen possible pairs. Add a seventh and six more relationships appear. A shared document can simplify those connections, although the cost of agreeing its contents still rises as interests become more diverse.",
+        "Some problems also create an incentive to free ride. A participant can enjoy cleaner air when others reduce pollution even if it delays its own investment. Agreements may try to make contributions easier to monitor or less expensive for those with fewer resources."
+      ]
+    },
+    {
+      "id": "4.20.4",
+      "title": "The Montreal Protocol",
+      "related": "7.10",
+      "prompt": "What obstacle could funding solve that a common deadline could not?",
+      "body": [
+        "Governments adopted the Montreal Protocol in 1987 to protect the ozone layer by controlling substances that deplete it. Replacing chemicals in refrigeration and other industries required new equipment, technical expertise and trained workers. Countries faced very different starting costs.",
+        "The parties established a financial mechanism that includes the Multilateral Fund. It supports eligible developing countries in meeting agreed obligations. The example illustrates how a negotiation can move beyond dividing a burden. Financing and technical support can change what participants are able to undertake."
+      ]
+    },
+    {
+      "id": "4.20.5",
+      "title": "A shared refrigeration standard",
+      "related": "2.18",
+      "prompt": "Which design would produce the largest change in actual equipment use?",
+      "body": [
+        "In an invented regional agreement, five countries want a safer refrigerant. Two already have suitable factories. Three need imported equipment and training. Local businesses want to know when old machinery will lose its value.",
+        "Select a proposal and imagine the first review meeting. Each design produces a different set of visible achievements. Ask whether you would count signatures, replacement equipment ordered, technicians trained or the amount of the old substance still in use."
+      ]
+    },
+    {
+      "id": "4.20.6",
+      "title": "Writing the exceptions",
+      "related": "5.22",
+      "prompt": "What would distinguish a reasonable transition period from a permanent loophole?",
+      "body": [
+        "A grace period gives factories time to replace equipment when it reaches the end of its useful life. A long delay can also reward firms that put off investment. The effect depends on who qualifies, the information required and what happens at the end.",
+        "An interim target can reveal progress before the final deadline. Reporting a share of production converted to the new process may tell members more than reporting how many meetings took place. A useful agreement specifies how differences in measurement will be resolved."
+      ]
+    },
+    {
+      "id": "4.20.7",
+      "title": "Consensus and majority voting",
+      "related": "4.18",
+      "prompt": "Which risk is greater when a decision depends on every member’s cooperation?",
+      "body": [
+        "A majority can settle an argument despite objections. Members who lose may have little reason to fund implementation if the decision imposes large costs on them. A consensus procedure pushes negotiators to accommodate objections before adoption, sometimes at the cost of a weaker proposal.",
+        "The choice depends on what happens after the vote. A shared system that needs every border post to participate has different requirements from a research project that a smaller group can start alone. Examine the rules for revising a decision as well as adopting it."
+      ]
+    },
+    {
+      "id": "4.20.8",
+      "title": "Who checks the numbers?",
+      "related": "8.9",
+      "prompt": "How could an apparent rise in reported pollution be a sign of better measurement?",
+      "body": [
+        "A country begins measuring emissions from small sites that were previously left out. Its reported total rises even as older monitored factories become cleaner. Partners accuse it of missing a target.",
+        "Compare like with like. Ask for a series covering the same sites in both periods, then a separate estimate for newly included activity. Transparent revisions help participants distinguish a failure to implement a promise from an improvement in the information used to evaluate it."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.20.5",
+    "question": "What should the agreement contain?",
+    "choices": [
+      {
+        "label": "A single early deadline",
+        "result": "The rule is easy to explain. Countries without technicians may sign and then struggle to convert equipment before the deadline."
+      },
+      {
+        "label": "Phased dates and a common fund",
+        "result": "Early adopters help finance conversion elsewhere. The arrangement needs decisions on contributions, eligible expenses and how to verify completion."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.20.8",
+    "question": "Why might a common fund improve compliance with a technical agreement?",
+    "answer": "It can reduce the cost of making the required change",
+    "other": "It automatically eliminates all disagreements over measurement",
+    "reason": "Shared financing addresses a capacity constraint. The parties still need agreed definitions, records and review procedures."
+  },
+  "terms": [
+    {
+      "id": "4.20.3",
+      "term": "Free riding",
+      "definition": "Benefiting from a shared effort while avoiding some or all of the cost of contributing."
+    },
+    {
+      "id": "4.20.4",
+      "term": "Multilateral Fund",
+      "definition": "The financing institution under the Montreal Protocol that helps eligible developing countries meet their commitments."
+    }
+  ]
+}

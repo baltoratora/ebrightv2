@@ -1,0 +1,108 @@
+{
+  "id": "4.2",
+  "parts": [
+    {
+      "id": "4.2.2",
+      "title": "Four meanings of country",
+      "related": "1.9",
+      "prompt": "What could two people mean when each says they belong to the same country?",
+      "body": [
+        "A passport, a national football shirt and a ballot paper each suggest belonging. They can point in different directions. Someone may hold citizenship in one state, support a team associated with another community and have no right to vote where they live.",
+        "A state is a political organisation exercising authority over a population and territory. A nation is a community whose members understand themselves to share a collective identity. A government consists of those directing public affairs at a particular time. A nation-state is the ideal of political borders coinciding with a national community."
+      ]
+    },
+    {
+      "id": "4.2.3",
+      "title": "Authority at home and abroad",
+      "related": "5.18",
+      "prompt": "What evidence would persuade you that a government can carry out a decision?",
+      "body": [
+        "A cabinet announces a new national curriculum. Publishing the syllabus demonstrates a claim to authority. Getting books to remote schools, employing teachers and resolving objections reveal the practical capacity behind that claim. Both matter when assessing internal sovereignty.",
+        "Externally, sovereignty concerns a state’s standing as an independent political authority. The UN Charter begins from the sovereign equality of its members. A small country and a large one can have equal standing under that principle while possessing very different means of defending their interests."
+      ]
+    },
+    {
+      "id": "4.2.4",
+      "title": "Singapore takes a seat",
+      "related": "4.4",
+      "prompt": "Which event would you use to date independence and which to date participation?",
+      "body": [
+        "Singapore became independent on 9 August 1965 following separation from Malaysia. It joined the United Nations on 21 September. Put both dates on a calendar. What kinds of decisions could Singapore’s government begin making in the intervening weeks?",
+        "The UN admission process involves a Security Council recommendation followed by a decision of the General Assembly. Recognition by another state is a separate decision that belongs to that state. A chronology of domestic authority, diplomatic recognition and admission to organisations can therefore contain several dates for the same new country."
+      ]
+    },
+    {
+      "id": "4.2.5",
+      "title": "Who signs for the island?",
+      "related": "5.12",
+      "prompt": "Which decisions would you expect an island council to make alone?",
+      "body": [
+        "A fictional island elects its own assembly. Its charter gives it power over schools and ferries, while the wider state handles foreign relations. A neighbouring country wants an exchange programme for schoolchildren travelling by boat.",
+        "The proposal fits on a single page. Acting on it could require several public authorities. Separate the everyday operation of the service from any binding commitments between states, then see where each approach runs into trouble."
+      ]
+    },
+    {
+      "id": "4.2.6",
+      "title": "When a treaty narrows the options",
+      "related": "4.21",
+      "prompt": "Why would a government willingly limit what its successor can do?",
+      "body": [
+        "Two states agree to give a year’s notice before changing cross-border transport fees. A later government wants immediate revenue. Traders on both sides have already bought vehicles assuming the old fee will remain in force.",
+        "There is a difference between possessing the power to set charges and undertaking an obligation about how to use that power. A government may accept limits to gain predictable treatment from another government. The practical value of the promise depends partly on how credible it remains when circumstances change."
+      ]
+    },
+    {
+      "id": "4.2.7",
+      "title": "Language across a frontier",
+      "related": "6.2",
+      "prompt": "What would a language map leave out of a citizenship debate?",
+      "body": [
+        "A census asks residents to name one language spoken at home. Several siblings use one language with their grandparents, another with friends and both with their parents. Their answers may say almost as much about the survey instructions as about identity.",
+        "Now imagine colouring each district by its most frequent answer. A narrow lead acquires a solid colour, and multilingual households disappear. Using that map to draw a political boundary would turn a response about language into a claim about political allegiance."
+      ]
+    },
+    {
+      "id": "4.2.8",
+      "title": "The test of a change in government",
+      "related": "5.3",
+      "prompt": "What has to stay in place for an ordinary passport to keep working?",
+      "body": [
+        "An election replaces the governing party. Embassies continue issuing documents, courts hear pending cases and neighbouring states still accept passports. These familiar routines show the continuity of a state across changes of government.",
+        "Now compare that transition with a negotiated separation. Officials may have to allocate public property, clarify citizenship, divide records and agree on future crossings. Begin a case study by writing down which institutions continued and which acquired a different authority. That list will explain more than a change of flag alone."
+      ]
+    }
+  ],
+  "scenario": {
+    "id": "4.2.5",
+    "question": "How should the island open talks?",
+    "choices": [
+      {
+        "label": "Start with the island council",
+        "result": "The council can organise classes and timetables quickly. It needs the wider state to address international entry requirements beyond its charter."
+      },
+      {
+        "label": "Start with both foreign ministries",
+        "result": "The ministries can settle a framework for entry. Without the island’s timetable and education budget, the signed arrangement could still leave pupils without a boat."
+      }
+    ]
+  },
+  "check": {
+    "id": "4.2.8",
+    "question": "A regional assembly sets school policy but has no power to conclude international treaties. What does its school policy demonstrate?",
+    "answer": "It exercises authority over a defined set of domestic matters",
+    "other": "It has been recognised as an independent state abroad",
+    "reason": "A constitution can distribute domestic powers to a region while reserving foreign relations to the central state."
+  },
+  "terms": [
+    {
+      "id": "4.2.2",
+      "term": "Nation-state",
+      "definition": "A political ideal in which the boundaries of a state and a national community coincide."
+    },
+    {
+      "id": "4.2.4",
+      "term": "Diplomatic recognition",
+      "definition": "A state’s acknowledgement of another state or government in its external relations."
+    }
+  ]
+}
