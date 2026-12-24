@@ -1,0 +1,120 @@
+{
+  "id": "3.4",
+  "parts": [
+    {
+      "id": "3.4.2",
+      "title": "Grass, distance and political choice",
+      "related": "4.10",
+      "prompt": "What could limit the size of a travelling court?",
+      "body": [
+        "In a grassland economy a large herd is wealth, transport and a logistical problem. Horses and sheep must eat, and pasture changes with the seasons. Families often moved between familiar areas where they expected access to water, grazing and shelter. Those movements required agreements with neighbours.",
+        "Temüjin built a coalition amid rivalries over people, loyalty and resources. In 1206 an assembly recognised him as Chinggis Khan, also known as Genghis Khan. He drew followers from different groups into new commands and rewarded personal service.",
+        "An alliance could bring riders together for a campaign. Keeping them together afterwards raised harder questions about how to share animals, captives, tribute and appointments. Expansion changed the stakes of every succession."
+      ]
+    },
+    {
+      "id": "3.4.3",
+      "title": "A message outruns its rider",
+      "related": "5.16",
+      "prompt": "Who would have to pay for a fast message across a continent?",
+      "body": [
+        "Imagine a messenger arrives with an exhausted horse. A household provides a fresh mount and food. The rider leaves in minutes. Replacing the feed and resting the first horse takes much longer.",
+        "Under Ögödei, Chinggis Khan’s successor, the Mongols organised relay stations across long distances. Officials could exchange news and orders through these posts. Stations depended on local labour, supplies and rules about who could demand transport. Unauthorised travellers had every incentive to claim official business.",
+        "The same court that moved seasonally also drew skilled workers and administrators to Karakorum. There were workshops, diplomatic visitors and religious communities there. Mobility and a permanent urban centre could serve different needs within one government."
+      ]
+    },
+    {
+      "id": "3.4.4",
+      "title": "A passport with a threat",
+      "related": "4.2",
+      "prompt": "What evidence would show that a travel pass was misused?",
+      "body": [
+        "The Metropolitan Museum of Art holds a round metal tablet with a handle and raised writing in the square-looking script devised by the Tibetan scholar Phagpa. Known as a paiza, such tablets could identify someone who travelled under imperial authority.",
+        "Consider the design from a station keeper’s perspective. A durable object survives a long journey. A visible inscription announces an order backed by the ruler and warns of punishment for defiance. Even someone unable to read every character might recognise its form.",
+        "The object preserves the command more clearly than the response. It cannot tell us how many horses were available when its bearer arrived. A complaint about excessive demands would show another side of the transaction."
+      ]
+    },
+    {
+      "id": "3.4.5",
+      "title": "Four cities under Mongol rule",
+      "related": "4.12",
+      "prompt": "Which of the four dates concerns a claim to legitimacy?",
+      "body": [
+        "Select Samarkand and Baghdad. Both were wealthy urban centres before conquest. Both suffered violence and disruption. On a map showing only the territory held afterwards, a city seized by force looks much like a city built up by a ruler.",
+        "Now visit Karakorum and Khanbaliq. Ögödei invested in a centre in the steppe. His nephew Kublai made a capital on the northern Chinese plain and took a Chinese dynastic title. The sequence spans different branches of a family. By the last date they were often in conflict, even as envoys and goods still crossed between their territories."
+      ]
+    },
+    {
+      "id": "3.4.6",
+      "title": "Who benefited from connection?",
+      "related": "2.10",
+      "prompt": "How might a craft technique travel without its maker choosing to migrate?",
+      "body": [
+        "A ceramic vessel in western Asia might carry a design related to Chinese painting. Possible travellers include merchants with finished wares, painters carrying sketches and artisans sent to a distant workshop. Mongol rulers actively transferred skilled people, sometimes by force.",
+        "In Iran the Ilkhanid court sponsored illustrated histories that placed stories of Mongol ancestors alongside those of other peoples. Artists combined conventions from several regions. A manuscript might contain more evidence of cooperation across distance than a list of battles does.",
+        "Historians sometimes call this era the Pax Mongolica, or Mongol peace. Ask whose journey and which years the phrase describes. An envoy with supplies guaranteed along a route and a family displaced by conquest had very different experiences of the same expansion."
+      ]
+    },
+    {
+      "id": "3.4.7",
+      "title": "Relays from Persia to the steppe",
+      "related": "3.5",
+      "prompt": "What would distinguish a borrowed idea from two solutions to a similar problem?",
+      "body": [
+        "Achaemenid Persian rulers also relied on routes with provisions and fresh animals for official travellers. Both empires faced a limit familiar to any rider. A horse able to cover one stage quickly needs rest before another.",
+        "The similarities suggest a question about how rulers reduced the time between learning about a provincial problem and responding to it. They leave open the history of transmission. Centuries separated these states, and many other powers had maintained communications across Asia.",
+        "A stronger case for direct influence would trace an administrative practice through intermediate societies. Look for shared technical terms, instructions or officials who carried a particular routine across a frontier."
+      ]
+    },
+    {
+      "id": "3.4.8",
+      "title": "The station keeper’s account",
+      "related": "2.22",
+      "prompt": "What would you count to measure the cost of better communication?",
+      "body": [
+        "Picture a register recording twice as many horse changes this year. One historian sees a trade boom. Another sees a crisis requiring frequent military dispatches. Both explanations fit a busy station.",
+        "Separate passengers by the authorisation they carried, then compare the dates with campaigns and arrivals at markets. An increase concentrated in a few weeks of emergency orders would look different from regular travel by merchant groups over several seasons.",
+        "Finally, count what the station consumed. Even if messengers travelled faster, extra demands for fodder might have fallen on nearby herders. Average journey time and the local cost of keeping a route open answer different questions."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.4.8",
+    "question": "A relay station reports more horse changes. Which record best tests whether private trade increased?",
+    "answer": "A breakdown of journeys by purpose and traveller",
+    "other": "The maximum distance a horse could travel in a day",
+    "reason": "The total mixes official dispatches and other traffic. Knowing who travelled and why helps separate rival explanations."
+  },
+  "region": "Across Eurasia",
+  "events": [
+    {
+      "date": "1220",
+      "place": "Samarkand",
+      "title": "A city taken",
+      "detail": "Chinggis Khan’s campaign against the Khwarazmian state reached this major Central Asian trading centre."
+    },
+    {
+      "date": "1230s",
+      "place": "Karakorum",
+      "title": "Building a court centre",
+      "detail": "Ögödei developed a capital in the Orkhon valley where craftspeople and visitors gathered."
+    },
+    {
+      "date": "1258",
+      "place": "Baghdad",
+      "title": "The end of a caliphate in Baghdad",
+      "detail": "Hülegü’s army sacked the city and killed the Abbasid caliph. The loss of life was immense."
+    },
+    {
+      "date": "1271",
+      "place": "Khanbaliq (Beijing)",
+      "title": "The Yuan name",
+      "detail": "Kublai proclaimed the Yuan dynasty as he developed his principal capital at the site of modern Beijing."
+    }
+  ],
+  "comparison": {
+    "scope": "Eurasia, thirteenth and fourteenth centuries",
+    "power": "Mobile forces and relay stations supported expansion. Rival branches developed distinct regional governments.",
+    "evidence": "A travel tablet records a ruler’s demands more clearly than the costs to the households supplying a journey."
+  }
+}

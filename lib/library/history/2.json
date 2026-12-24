@@ -1,0 +1,120 @@
+{
+  "id": "3.2",
+  "parts": [
+    {
+      "id": "3.2.2",
+      "title": "A Roman capital on the Bosporus",
+      "related": "4.16",
+      "prompt": "Which journeys would make Constantinople a useful place to collect information as well as goods?",
+      "body": [
+        "Approach the Bosporus from the Black Sea and you enter a narrow waterway connecting two seas and separating Europe and Asia. At its southern end the Golden Horn offered a sheltered harbour. A city here could receive grain by sea, troops by road and news from several frontiers.",
+        "In 330 CE Constantine dedicated Constantinople on the site of the older city of Byzantion. The court, public buildings and privileges of a capital drew people and resources. Keeping a large population there also meant maintaining aqueducts, storehouses, walls and supplies.",
+        "When western imperial government fragmented in the fifth century, Roman government continued in the east. The word Byzantine is a useful modern label. It can make a continuing Roman political identity surprisingly easy to miss."
+      ]
+    },
+    {
+      "id": "3.2.3",
+      "title": "What Justinian tried to bring together",
+      "related": "5.16",
+      "prompt": "What could a collection of laws accomplish that a successful campaign could not?",
+      "body": [
+        "In the sixth century Justinian sent armies to recover territories in North Africa and Italy. Success brought the problem of governing cities whose officials, landholders and religious leaders already had long experience of working with different rulers.",
+        "In Constantinople, jurists working under imperial authority organised earlier Roman legal material and produced guides for students. Choosing which texts to preserve and how to resolve contradictions made a mass of earlier decisions more usable. It also allowed a living emperor to shape the inheritance of earlier centuries.",
+        "Law, military force and religion supported different parts of Justinian’s ambitions. Wars absorbed resources and damaged communities. Rebuilding a church could express confidence in imperial order while leaving open how much practical control the court exercised over a distant town."
+      ]
+    },
+    {
+      "id": "3.2.4",
+      "title": "An emperor who never entered the church",
+      "related": "6.8",
+      "prompt": "How can a picture suggest that a ruler is present in a place he never visited?",
+      "body": [
+        "Inside San Vitale in Ravenna, Justinian faces the viewer in a purple robe. Clergy stand beside him and soldiers gather behind a shield. He carries a dish for the Eucharist. Across the sanctuary a separate mosaic shows Empress Theodora carrying a chalice.",
+        "The church was consecrated in 547. Justinian never visited Ravenna. The images made the imperial couple participants in a sacred offering in a city recently brought under eastern Roman control. Look at how the figures face outward and how little space separates them. The composition draws political, military and religious authority together.",
+        "A viewer at court, a cleric officiating in the church and a local person who had lived through the fighting might have read those associations differently. The mosaic preserves the invitation to see authority in a particular way. It leaves the audience’s response to be investigated."
+      ]
+    },
+    {
+      "id": "3.2.5",
+      "title": "A capital and its changing reach",
+      "related": "4.9",
+      "prompt": "How far from the capital could an imperial identity survive a territorial loss?",
+      "body": [
+        "Begin at Constantinople and move west to Ravenna. The next stop takes the story to Jerusalem, one of the cities lost to expanding Arab armies in the seventh century. The final stop brings you back across Anatolia to Nicaea.",
+        "Notice what changes at the last date. The imperial centre itself had been occupied by another power. Claims to Roman authority persisted outside the city. Each pin marks the place associated with one event. The empire’s boundaries changed considerably between them."
+      ]
+    },
+    {
+      "id": "3.2.6",
+      "title": "When the capital fell to crusaders",
+      "related": "3.14",
+      "prompt": "What becomes portable when a government loses its capital?",
+      "body": [
+        "In 1204 participants in the Fourth Crusade stormed and plundered Constantinople. A Latin regime took control there. Relics, artworks and wealth moved west, while displaced people helped sustain competing centres of Byzantine power.",
+        "Rulers in Nicaea, Epirus and Trebizond pursued different claims and interests. Nicaea had a court and a patriarch, two institutions capable of reproducing features of the old centre in a new location. Its forces recovered Constantinople in 1261 under Michael VIII Palaiologos.",
+        "Restoring a ruler to the city could not put every earlier relationship back together. Trade privileges, regional rivalries and financial resources had changed. A date of recovery on a timeline can conceal how much rebuilding and negotiation remained."
+      ]
+    },
+    {
+      "id": "3.2.7",
+      "title": "Two domes over one city",
+      "related": "3.3",
+      "prompt": "What questions would you ask about a building whose function changed under a new ruler?",
+      "body": [
+        "Justinian’s Hagia Sophia was dedicated in 537. Its broad dome, surfaces of marble and light-filled interior made the major church a memorable setting for imperial worship. When Mehmed II conquered Constantinople in 1453, the building became a mosque.",
+        "Later Ottoman builders maintained and altered the structure. In the same city, the architect Sinan designed major mosques that engaged with the engineering and visual possibilities of enormous domed spaces. Islamic congregational worship gave the architecture its own requirements for orientation and use.",
+        "Read the next chapter alongside this one. A building can survive a conquest, acquire a new ritual purpose and supply ideas for another architectural tradition. Physical survival and continuity of function are separate historical questions."
+      ]
+    },
+    {
+      "id": "3.2.8",
+      "title": "Which date ends the story?",
+      "related": "3.13",
+      "prompt": "What would make 1204 a more useful turning point than 1453 for one investigation?",
+      "body": [
+        "For the history of the imperial court in Constantinople, 1453 is decisive. For a study of objects removed during the Fourth Crusade, 1204 may matter more. For a legal historian tracing the use of Roman texts, both dates leave a long story still to tell.",
+        "Try choosing one object, office or practice before picking a period boundary. Track who maintained it, where it moved and what changed about its use. The dates that alter those relationships will help organise the investigation.",
+        "The exercise also clarifies a difference between a state and a population. The end of an imperial government did not erase the languages, religious communities and memories of the people who had lived under it."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.2.8",
+    "question": "Why is Justinian’s mosaic weak evidence that he personally attended a service at Ravenna?",
+    "answer": "It gives the emperor a symbolic role in a distant church",
+    "other": "Every figure in a mosaic must be imaginary",
+    "reason": "Real people can appear in an arranged scene representing authority and worship. Establishing attendance would require independent evidence of a visit."
+  },
+  "region": "The Mediterranean world",
+  "events": [
+    {
+      "date": "330 CE",
+      "place": "Constantinople",
+      "title": "A new imperial capital",
+      "detail": "Constantine dedicated a capital at a harbour linking the Bosporus with the Sea of Marmara."
+    },
+    {
+      "date": "547",
+      "place": "Ravenna",
+      "title": "An imperial image in Italy",
+      "detail": "San Vitale was consecrated in a city that Justinian’s forces had taken from the Ostrogoths."
+    },
+    {
+      "date": "c. 638",
+      "place": "Jerusalem",
+      "title": "A frontier moves",
+      "detail": "The city passed from Byzantine to early Muslim rule during the loss of much of the eastern Mediterranean provinces."
+    },
+    {
+      "date": "1204",
+      "place": "Nicaea",
+      "title": "A court in exile",
+      "detail": "After the sack of Constantinople, Nicaea became a centre of Roman imperial claims in western Anatolia."
+    }
+  ],
+  "comparison": {
+    "scope": "Eastern Mediterranean, 330–1453",
+    "power": "Imperial officials, law, armies and church institutions helped hold a changing Roman state together.",
+    "evidence": "The Ravenna mosaics show how a court could project its presence into a city far from the emperor."
+  }
+}

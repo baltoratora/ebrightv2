@@ -11,6 +11,11 @@ import { features, exercises } from "@/lib/library/sections";
 import type { Journal } from "@/lib/library/journal";
 import { models } from "@/lib/library/economics/models";
 import { closingQuestions as economicsQuestions } from "@/lib/library/economics";
+import {
+  closingQuestions as historyQuestions,
+  maps,
+} from "@/lib/library/history";
+import { EventMap, CompareHistory } from "./History";
 import { EconomicsLab } from "./EconomicsLab";
 import { ChapterSources, ResearchTimeline } from "./Research";
 import { comparisons, closingQuestions } from "@/lib/library/psychology";
@@ -57,7 +62,10 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
   const study = exercises.get(parent);
   const comparison = comparisons.get(page.id);
   const question =
-    closingQuestions.get(page.id) ?? economicsQuestions.get(page.id);
+    closingQuestions.get(page.id) ??
+    economicsQuestions.get(page.id) ??
+    historyQuestions.get(page.id);
+  const map = maps.get(page.id);
   const model = models[page.id];
   const detail = sectionsFor(parent);
   const sequence = book ? guidePages : pages;
@@ -231,7 +239,11 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
                 entries={detail.map((entry) => ({
                   id: entry.id,
                   title: entry.title,
-                  detail: models[entry.id] ? "Interactive exercise" : undefined,
+                  detail: models[entry.id]
+                    ? "Interactive exercise"
+                    : maps.has(entry.id)
+                      ? "Interactive map & timeline"
+                      : undefined,
                 }))}
               />
               {sequence[i + 1] && (
@@ -242,6 +254,7 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
             </>
           ) : extra ? (
             <>
+              {map && <EventMap map={map} key={page.id} />}
               {extra.body.map((p) => (
                 <p key={p}>{highlight(p)}</p>
               ))}
@@ -273,6 +286,7 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
           <>
             <p>{highlight(collection.intro)}</p>
             <ResearchTimeline volume={page.id} />
+            {page.id === "3.0" && <CompareHistory />}
             <h2>Where to begin</h2>
             <p>
               Start with <a href={"#" + chapters[0].id}>{chapters[0].title}</a>{" "}

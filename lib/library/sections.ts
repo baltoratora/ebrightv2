@@ -1,3 +1,4 @@
+import { chapters as history } from "./history";
 import { chapters as economics } from "./economics";
 import { chapters } from "./psychology";
 import study from "./study.json";
@@ -92,5 +93,5 @@ export const features = [
     prompt:
       "Explain the difference between awareness, attention and a practised response using one activity from your day.",
   },
-  ...[...chapters, ...economics].flatMap((c) => c.parts),
+  ...[...chapters, ...economics, ...history].flatMap((c) => c.parts),
 ];

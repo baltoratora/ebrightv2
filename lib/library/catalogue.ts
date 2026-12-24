@@ -1,5 +1,7 @@
 import { books } from "./books";
 import { features } from "./sections";
+import { maps } from "./history";
+import { historyTerms } from "./history/terms";
 import { economicsTerms } from "./economics/terms";
 import { psychologyTerms } from "./psychology/terms";
 import topics from "./topics.json";
@@ -52,7 +54,7 @@ const subjects = [
   {
     title: "History and Civilizations",
     intro:
-      "A clay receipt, a royal inscription and a ship’s ledger each preserve a different view of the past. Read across societies and centuries to see how trade, power and belief shaped everyday lives.",
+      "A clay receipt, a royal inscription and a ship’s ledger each preserve a different view of the past. Choose a date to explore a map, or compare how two societies organised power and left evidence of everyday life.",
     note: "Sources survive unevenly. Rulers and merchants often left more written records than the people whose work sustained them. Archaeology, oral history and material objects can broaden the account.",
     sources: [
       [
@@ -197,9 +199,12 @@ export const volumes = subjects.map((subject, i) => ({
   topics: topics.filter((t) => t.id.startsWith(i + 1 + ".")),
 }));
 export type Volume = (typeof volumes)[number];
-export const glossary = [...topics, ...psychologyTerms, ...economicsTerms].sort(
-  (a, b) => a.term.localeCompare(b.term, "en"),
-);
+export const glossary = [
+  ...topics,
+  ...psychologyTerms,
+  ...economicsTerms,
+  ...historyTerms,
+].sort((a, b) => a.term.localeCompare(b.term, "en"));
 
 export const shortForms = [
   ["AI", "Artificial intelligence", "8.4"],
@@ -285,7 +290,18 @@ export function searchLibrary(query: string) {
       detail: "Volume overview",
     })),
     ...topics.map((t) => ({ id: t.id, title: t.title, detail: t.term })),
-    ...sections,
+    ...sections.map((section) => {
+      const map = maps.get(section.id);
+      return map
+        ? {
+            ...section,
+            detail: [
+              section.detail,
+              ...map.events.map((event) => event.place),
+            ].join(" · "),
+          }
+        : section;
+    }),
     ...guidePages.map((p) => {
       const book = books.find(
         (b) => b.id.split(".")[0] === p.id.split(".")[0],
@@ -303,7 +319,12 @@ export function searchLibrary(query: string) {
     return results.filter((r) => r.id === qId || r.id.startsWith(prefix));
   }
   results.push(
-    ...[...shortForms, ...psychologyTerms, ...economicsTerms].map((s) => ({
+    ...[
+      ...shortForms,
+      ...psychologyTerms,
+      ...economicsTerms,
+      ...historyTerms,
+    ].map((s) => ({
       id: s.id,
       title: s.term,
       detail: s.definition,

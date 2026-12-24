@@ -1,0 +1,120 @@
+{
+  "id": "3.3",
+  "parts": [
+    {
+      "id": "3.3.2",
+      "title": "A capital built around a market",
+      "related": "4.1",
+      "prompt": "Why would a ruler put a soup kitchen beside a busy road?",
+      "body": [
+        "Imagine arriving in Bursa with a load of cloth. You need secure storage, a place to eat, and a buyer. The road into town takes you past a mosque, a bath and a kitchen. Those buildings tell you something about the government even before you meet an official.",
+        "The dynasty took its name from Osman, whose followers competed and cooperated with neighbours on the Byzantine frontier in northwestern Anatolia. Under his son Orhan, the capture of Bursa in 1326 gave the family access to an established urban economy.",
+        "Successive rulers and their households sponsored clusters of buildings around the city. Shops brought in rent. Kitchens fed travellers and residents. As people settled nearby, neighbourhoods grew around institutions associated with particular patrons."
+      ]
+    },
+    {
+      "id": "3.3.3",
+      "title": "Who paid the cavalry?",
+      "related": "5.16",
+      "prompt": "Which records would a cavalryman and a farmer each want to keep?",
+      "body": [
+        "A distant treasury faces an awkward problem. Grain is bulky to transport, yet soldiers need feeding and equipping wherever they serve. In parts of the Ottoman Empire a system called the timar tied the right to collect specified local revenues to obligations such as military service.",
+        "A cavalryman might have a claim on dues from several villages. Farmers still cultivated their plots. To settle an argument about the harvest, an official needed to know the taxes assigned, the households responsible and the limits on collection. Surveys and registers made these arrangements legible to the court.",
+        "Other troops, including the Janissaries, received pay from the centre. For centuries many recruits entered palace service through the devshirme, a compulsory levy of boys from Christian families. Advancement for some came through a system that forcibly separated children from home."
+      ]
+    },
+    {
+      "id": "3.3.4",
+      "title": "Reading a skyline with Sinan",
+      "related": "2.22",
+      "prompt": "How could you test whether a charitable foundation kept serving meals?",
+      "body": [
+        "Look at the Süleymaniye from the water in Istanbul. A central dome rises above terraces on a hill. Its position makes the patron, Sultan Suleiman, visible across the city. Now move down to street level and the same project looks different.",
+        "The architect Sinan designed a complex that included schools, a hospital and a public kitchen around the mosque. A charitable endowment, or waqf, dedicated income from property to supporting services over time. A beautiful building could be finished once. Flour and firewood had to be bought again each week.",
+        "A foundation deed sets out expectations. Accounts could reveal how much bread the kitchen actually produced. A petition from a hungry neighbour might reveal a further detail about who qualified for a meal."
+      ]
+    },
+    {
+      "id": "3.3.5",
+      "title": "Four cities, several centres",
+      "related": "4.14",
+      "prompt": "What would disappear from the story if you plotted only capitals?",
+      "body": [
+        "Start in Bursa. Cross the Sea of Marmara to the city Mehmed II captured in 1453. From here ships could reach both the Black Sea and the Mediterranean. A harbour was valuable only if merchants, sailors and craftspeople kept using it. Mehmed encouraged settlement and also compelled people to relocate.",
+        "Choose Cairo, then Edirne. Earlier centres remained important long after the court moved. Cairo anchored connections with the Red Sea, while Edirne stood on routes into the Balkans. The last point marks a building project. Think about why a sultan would commission an exceptional mosque outside his principal capital."
+      ]
+    },
+    {
+      "id": "3.3.6",
+      "title": "The trouble with a story of decline",
+      "related": "5.21",
+      "prompt": "Could more local bargaining be a source of resilience?",
+      "body": [
+        "If a cavalry register becomes less prominent, has the empire become weaker? A different way of raising money may have taken its place. As wars demanded more cash, the government increasingly contracted out revenue collection. Local households with capital and connections acquired influence.",
+        "In the nineteenth century the Tanzimat reforms sought more uniform laws, taxation and administration. A reform announced in the capital could mean new paperwork for one person and a chance to appeal against a provincial official for another. Implementation varied by place.",
+        "Wars, nationalist movements, foreign intervention and internal conflicts reshaped the empire. Defeat in the First World War and the ensuing struggle over sovereignty preceded abolition of the sultanate in 1922. Reading every earlier change as a step towards that outcome hides centuries of adaptation."
+      ]
+    },
+    {
+      "id": "3.3.7",
+      "title": "Two patrons in one city",
+      "related": "3.2",
+      "prompt": "How does changing a building’s use alter its political meaning?",
+      "body": [
+        "Justinian’s Hagia Sophia and Suleiman’s Süleymaniye both used a vast dome to gather a congregation under a roof associated with imperial patronage. The buildings stood within sight of some of the same waterways, separated in construction by about a thousand years.",
+        "After 1453 Hagia Sophia became a mosque. Its structure remained a presence in the city where Sinan worked. Reuse could claim a predecessor’s prestige while introducing a different form of worship. A purpose-built complex could also organise new services around it.",
+        "Compare the two by asking who entered, what they did there and who financed repairs. Similar silhouettes alone tell us little about the institutions supporting them."
+      ]
+    },
+    {
+      "id": "3.3.8",
+      "title": "Follow a rental payment",
+      "related": "2.4",
+      "prompt": "Which expense would you expect to continue after the founder died?",
+      "body": [
+        "Suppose a deed dedicates rents from twelve shops to a kitchen. A century later an account lists receipts from nine shops. Someone concludes the neighbourhood has lost a quarter of its businesses.",
+        "Try two other explanations. Perhaps a fire left three units under repair. Perhaps several tenants now paid through one lease. Counting entries in an account measures how a clerk recorded revenue. Counting open businesses requires another source, such as a survey of occupied premises.",
+        "Now ask the kitchen’s question. Did the rent still buy enough grain to feed the intended guests? You would want prices and quantities alongside income. A history of one neighbourhood can change depending on which ledger you open."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.3.8",
+    "question": "An estate assigns a soldier specific village dues in return for service. What does this establish?",
+    "answer": "He can collect the specified revenue under stated conditions",
+    "other": "He can freely sell every farm in the village",
+    "reason": "An assignment of revenue describes an entitlement and its obligations. Ownership and rights of sale need separate evidence."
+  },
+  "region": "The eastern Mediterranean",
+  "events": [
+    {
+      "date": "1326",
+      "place": "Bursa",
+      "title": "An early capital",
+      "detail": "Orhan’s forces captured a city where Ottoman patrons would establish markets and religious foundations."
+    },
+    {
+      "date": "1453",
+      "place": "Constantinople",
+      "title": "A new imperial seat",
+      "detail": "Mehmed II took the Byzantine capital and set about repopulating it."
+    },
+    {
+      "date": "1517",
+      "place": "Cairo",
+      "title": "The conquest of Egypt",
+      "detail": "Selim I defeated the Mamluk sultanate. Cairo remained a major administrative and commercial centre."
+    },
+    {
+      "date": "1570s",
+      "place": "Edirne",
+      "title": "Sinan’s Selimiye",
+      "detail": "A mosque commissioned by Selim II crowned an earlier Ottoman capital on the Balkan routes."
+    }
+  ],
+  "comparison": {
+    "scope": "Anatolia, southeastern Europe, western Asia and North Africa, c. 1300–1922",
+    "power": "Revenue assignments, salaried forces and endowed institutions linked the court to provincial society.",
+    "evidence": "A foundation deed specifies a service. Accounts and petitions show how it worked for residents."
+  }
+}

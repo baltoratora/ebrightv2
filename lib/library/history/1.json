@@ -1,0 +1,120 @@
+{
+  "id": "3.1",
+  "parts": [
+    {
+      "id": "3.1.2",
+      "title": "The work behind a canal",
+      "related": "9.3",
+      "prompt": "Who needs to agree before water can reach the last field along a canal?",
+      "body": [
+        "Imagine walking along an irrigation channel in southern Mesopotamia. A bank has given way beside the first field. Water pours through the gap, leaving little for farmers farther along. Repairing it requires people, tools and a decision about whose work must wait.",
+        "The Tigris and Euphrates carried water and sediment across a plain where rainfall alone was often insufficient for farming. A channel could bring crops within reach of a river. It could also fill with silt or carry more water than a field could drain. Cooperation mattered long after the first ditch was dug.",
+        "Such work gave communities reasons to coordinate labour. The landscape offered several ways of doing that. A canal by itself cannot tell us whether neighbours, a temple household or a palace organised the repair. For that, look for a record of who supplied the workers and who received the grain."
+      ]
+    },
+    {
+      "id": "3.1.3",
+      "title": "What made Uruk a city?",
+      "related": "2.10",
+      "prompt": "Which objects would you expect to find if some inhabitants worked full time as craftspeople?",
+      "body": [
+        "By around 3200 BCE Uruk was a major settlement with monumental buildings made largely from mud brick. Some walls were decorated with patterns of coloured clay cones. Stand close to one of these mosaics in your imagination. Each small piece had to be formed, transported and pressed into place.",
+        "The finished wall raises questions about the rest of the city. People working on a building needed food while away from fields. Potters required fuel. Imported stone and metals linked the southern plain to more distant communities. Concentrating people in one place depended on movements of materials beyond it.",
+        "Early written marks on clay helped people record goods and quantities. Administrative records survive particularly well because clay can endure conditions that destroy wood and fibres. The kinds of documents left to us influence which kinds of work we can describe."
+      ]
+    },
+    {
+      "id": "3.1.4",
+      "title": "A king stands before a god",
+      "related": "5.4",
+      "prompt": "What does the scene above the writing add to Hammurabi’s account of justice?",
+      "body": [
+        "Near the top of a tall dark stone monument, Hammurabi of Babylon stands before the seated sun god Shamash. Below the image, columns of cuneiform present decisions about property, labour, injuries and family life. The monument dates to about 1750 BCE.",
+        "Read one of its cases as a chain of conditions. Who suffered a loss? What was the relationship between those involved? What remedy followed? Social status could change the consequence for an injury. The categories reveal something about whose interests a royal account of justice recognised.",
+        "The Louvre presents the monument as a collection of cases. A modern statute book serves a different purpose. To investigate a real dispute, compare the public image of the just king with a contract, witness list or court tablet. The monument makes a claim about authority that daily records can help test."
+      ]
+    },
+    {
+      "id": "3.1.5",
+      "title": "Four cities on a shifting plain",
+      "related": "9.15",
+      "prompt": "Which two places lie close together on the map but several centuries apart in the timeline?",
+      "body": [
+        "Start at Uruk, then follow the dated stops to Ur, Babylon and Nineveh. The first two lie close together in the south. The fourth takes the story upriver into a different political centre, more than two thousand years after the first stop.",
+        "Look at the spacing of the dates as well as the pins. The four examples belong to different periods of urban life. A modern river line can help locate the region, but channels have moved and sediment has altered the coast. Reconstructing an ancient harbour requires evidence from the ground."
+      ]
+    },
+    {
+      "id": "3.1.6",
+      "title": "The library that outlived a palace",
+      "related": "6.7",
+      "prompt": "How would a second copy of a damaged story help a modern translator?",
+      "body": [
+        "In seventh-century BCE Nineveh, the Assyrian king Ashurbanipal assembled a large collection of written works. Scholars copied texts dealing with divination, medicine, language and stories about figures such as Gilgamesh. The collection drew on traditions much older than the king.",
+        "A broken tablet may preserve the opening of a line while another copy supplies its ending. Differences can also be informative. A scribe may have inherited a different version or written a note about the source of a copy. Reconstructing a text requires keeping track of which signs actually survive.",
+        "The collection reflects the resources and concerns of a royal court. We can learn what its scholars gathered more readily than which stories a family told at dinner. Those two traditions may overlap in ways a palace inventory cannot measure."
+      ]
+    },
+    {
+      "id": "3.1.7",
+      "title": "Babylon under another king",
+      "related": "3.5",
+      "prompt": "What might a new ruler gain by presenting himself as the protector of local worship?",
+      "body": [
+        "When Cyrus of Persia took Babylon in 539 BCE, his rule extended across a city with established institutions, gods and traditions of writing. A clay cylinder issued in his name describes his arrival using familiar Babylonian language about divine approval and proper kingship.",
+        "Compare it with Hammurabi’s stone monument. Both put a ruler’s relationship with a deity at the centre of a political argument. They differ in setting. A new conqueror had a particular reason to describe how his rule would restore order in a city with its own history.",
+        "The comparison reaches across more than a millennium. Continuity in the language of legitimate rule could coexist with changes in spoken languages, military power and the territory governed from Babylon."
+      ]
+    },
+    {
+      "id": "3.1.8",
+      "title": "An archive with missing shelves",
+      "related": "8.9",
+      "prompt": "What conclusion would you revise if you found a second archive next door?",
+      "body": [
+        "A storehouse yields hundreds of tablets naming workers paid in grain. A nearby household yields two seals and a few broken vessels. It would be easy to write a detailed history of the storehouse and give the family almost no role in the city.",
+        "Ask first how each place kept records, how it was abandoned and where excavators looked. Compare food remains, workshop debris and building repairs with the written accounts. Different kinds of evidence preserve different activities.",
+        "Try one limited claim. The storehouse distributed grain to named workers during the months covered by the surviving tablets. Moving from that claim to a statement about how every worker in the city earned a living requires another line of evidence."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.1.8",
+    "question": "A contract records a settlement different from the remedy on Hammurabi’s monument. What is the best next step?",
+    "answer": "Compare the circumstances and status of the parties in both cases",
+    "other": "Assume the contract must be a forgery",
+    "reason": "The public collection and the agreement have different purposes. The conditions of each case, including legal status, may help explain the difference."
+  },
+  "region": "The Tigris and Euphrates",
+  "events": [
+    {
+      "date": "c. 3200 BCE",
+      "place": "Uruk",
+      "title": "An urban centre grows",
+      "detail": "Monumental construction and early records show labour and goods being organised on a large scale."
+    },
+    {
+      "date": "c. 2100 BCE",
+      "place": "Ur",
+      "title": "A raised sanctuary",
+      "detail": "Ur-Nammu’s building programme included the great stepped platform dedicated to the moon god Nanna."
+    },
+    {
+      "date": "c. 1750 BCE",
+      "place": "Babylon",
+      "title": "Justice in royal language",
+      "detail": "Hammurabi’s kingdom provides the setting for the famous collection of legal cases. The surviving stone was found much later at Susa."
+    },
+    {
+      "date": "7th c. BCE",
+      "place": "Nineveh",
+      "title": "A royal collection",
+      "detail": "Ashurbanipal’s scholars assembled and copied texts from across Mesopotamia, preserving different versions of older works."
+    }
+  ],
+  "comparison": {
+    "scope": "Tigris and Euphrates region across several millennia",
+    "power": "Temples, households, city rulers and later imperial courts organised resources on different scales.",
+    "evidence": "Clay accounts show distributions. Royal monuments describe what rulers wanted others to believe about justice."
+  }
+}

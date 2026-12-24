@@ -1,0 +1,120 @@
+{
+  "id": "3.7",
+  "parts": [
+    {
+      "id": "3.7.2",
+      "title": "A county after a revolution",
+      "related": "5.16",
+      "prompt": "Which parts of a former government might a victorious rebel keep?",
+      "body": [
+        "A farmer goes to the county office to report a change in the household. The dynasty has changed. The clerk still wants to know who lives there and who owes service. That imagined encounter captures an important feature of early Han rule.",
+        "Liu Bang emerged from the wars that followed the collapse of the Qin and became the founding Han emperor, Gaozu. His government retained useful parts of the Qin system of commanderies and counties, while relatives and allies also ruled kingdoms. The balance shifted as emperors tried to limit powerful regional families.",
+        "With a capital at Chang’an, the court depended on agricultural surpluses and records from distant districts. A household register could become a tax assessment, a labour demand or the basis for military recruitment."
+      ]
+    },
+    {
+      "id": "3.7.3",
+      "title": "An envoy with an unexpected result",
+      "related": "4.5",
+      "prompt": "Can a failed diplomatic mission still change a government’s options?",
+      "body": [
+        "In the second century BCE Emperor Wu, or Wudi, faced a formidable northern neighbour in the Xiongnu confederation. The court sent Zhang Qian west to seek an alliance with the Yuezhi. Captivity and years of travel intervened. He eventually returned without the alliance he had sought.",
+        "What he brought back included information about settled communities, products and political relationships far to the west. Later missions could ask more informed questions about horses, exchange and potential partners. People were already travelling these routes before a Han envoy described them to his court.",
+        "Calling him the discoverer of a road assigns the story to just one participant. Ask what a trader in Central Asia might already have known about the same route."
+      ]
+    },
+    {
+      "id": "3.7.4",
+      "title": "Unfolding Lady Dai’s banner",
+      "related": "6.7",
+      "prompt": "What might the arrangement of figures reveal even when their identities are debated?",
+      "body": [
+        "At Mawangdui near Changsha, excavators found a painted silk banner lying over the innermost coffin in the tomb of Xin Zhui, often called Lady Dai. Its wide upper portion gives it a T shape. Try reading the image vertically.",
+        "At the top are celestial signs, including the sun and moon. Lower down a woman with a staff stands among attendants. Below are vessels, figures and creatures supporting the scene. Scholars debate how these levels relate to a funeral, a journey after death and the structure of the cosmos.",
+        "The tomb belonged to a wealthy household. Its silks and carefully furnished chambers are exceptionally useful for studying elite expectations. A family unable to afford silk might have expressed relationships with ancestors through other materials."
+      ]
+    },
+    {
+      "id": "3.7.5",
+      "title": "A capital moves east",
+      "related": "4.14",
+      "prompt": "Which places suggest movement towards a frontier and which suggest a change at court?",
+      "body": [
+        "Choose Chang’an and Changsha. The two names look similar in English. Their positions reveal the distance between the early capital and a wealthy southern household. Now follow the corridor northwest to Dunhuang, near the desert routes leading into Central Asia.",
+        "The last stop takes you back east. Wang Mang had displaced the ruling house and founded the Xin dynasty in 9 CE. His regime collapsed amid rebellion. In 25 CE Liu Xiu, known as Emperor Guangwu, restored Han rule and established his court at Luoyang. Historians call the periods on either side Western and Eastern Han after their capitals."
+      ]
+    },
+    {
+      "id": "3.7.6",
+      "title": "The price of a frontier",
+      "related": "2.6",
+      "prompt": "Who might support a state monopoly even if it raised prices for some buyers?",
+      "body": [
+        "Supplying armies and long routes strained the treasury under Emperor Wu. Government control over the production and sale of essentials such as salt and iron offered revenue. It also gave officials influence over goods that farmers needed for everyday life.",
+        "In 81 BCE a court debate brought defenders of state intervention into argument with scholars who criticised its effects. The surviving account, compiled later by Huan Kuan, arranges speakers into opposing positions. A persuasive speech in a literary dialogue needs checking against prices and production records.",
+        "A frontier official worried about supplies might evaluate the policy by the number of garrisons sustained. A household might judge it by the quality and cost of an iron tool."
+      ]
+    },
+    {
+      "id": "3.7.7",
+      "title": "Two kinds of distance",
+      "related": "3.4",
+      "prompt": "What can a relay station tell you that a luxury object cannot?",
+      "body": [
+        "Han officials at frontier posts and Mongol station keepers more than a millennium later faced a related problem. People arriving with urgent instructions needed food and animals in places where supplies could be scarce. Administrative records help locate the recurring expense.",
+        "Now imagine a piece of silk far from where it was woven. A single person could have carried it all the way. It could also have passed through several markets, travelled as a diplomatic gift or changed hands as payment.",
+        "Together the sources suggest a useful distinction. Maintaining a route takes repeated local commitments. The arrival of an object at its destination establishes only that some chain of movement was possible."
+      ]
+    },
+    {
+      "id": "3.7.8",
+      "title": "Read an archive backwards",
+      "related": "1.6",
+      "prompt": "How could a fall in registered households happen while the population stayed stable?",
+      "body": [
+        "An official reports fewer registered households than a generation earlier. A historian suspects famine. Before accepting the explanation, reconstruct the work that produced the total. Who visited the villages? Were the same boundaries used? Could people avoid registration by attaching themselves to a powerful household?",
+        "Late Han government faced rival court factions, local concentrations of power and major uprisings, including the Yellow Turban rebellion from 184 CE. As commanders gained regional power, the ability to send reliable returns to a central office could itself change. The last Han emperor abdicated in 220.",
+        "A decline in reporting can be evidence about the state’s reach even when it leaves the size of the population uncertain."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.7.8",
+    "question": "A frontier archive lists many grain deliveries for garrisons. What does this most directly document?",
+    "answer": "The recurring work of supplying officials and troops",
+    "other": "The number of merchants travelling from China to Rome",
+    "reason": "Grain accounts describe local provisioning. Counting end-to-end commercial journeys would require evidence identifying travellers and destinations."
+  },
+  "region": "Han China and its frontier",
+  "events": [
+    {
+      "date": "c. 200 BCE",
+      "place": "Chang’an",
+      "title": "A western capital",
+      "detail": "The early Han court established itself near the former Qin centre in the Wei River valley."
+    },
+    {
+      "date": "2nd century BCE",
+      "place": "Changsha",
+      "title": "A tomb at Mawangdui",
+      "detail": "The burial of Lady Dai preserved silk, painted objects and provisions from a wealthy household."
+    },
+    {
+      "date": "Late 2nd century BCE",
+      "place": "Dunhuang",
+      "title": "A northwestern corridor",
+      "detail": "Han expansion brought posts and officials towards the desert passages leading into Central Asia."
+    },
+    {
+      "date": "25 CE",
+      "place": "Luoyang",
+      "title": "A dynasty restored",
+      "detail": "Emperor Guangwu based his restored Han government farther east."
+    }
+  ],
+  "comparison": {
+    "scope": "China and its frontier regions, 206 BCE–220 CE, with a Xin interlude",
+    "power": "County administration, household registration and frontier supply systems sustained the court.",
+    "evidence": "Frontier records reflect official priorities. Lady Dai’s tomb preserves the choices of one wealthy family."
+  }
+}

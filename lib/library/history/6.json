@@ -1,0 +1,120 @@
+{
+  "id": "3.6",
+  "parts": [
+    {
+      "id": "3.6.2",
+      "title": "What a river valley connected",
+      "related": "4.1",
+      "prompt": "How might the same river help a trader and complicate a ruler’s work?",
+      "body": [
+        "Imagine sending a consignment of stone across northern India. A place beside a navigable river might be easier to reach than a nearer town across broken country. Transport helps explain why centres in the Ganges basin could sustain relationships over considerable distances.",
+        "The Gupta dynasty rose to prominence in the fourth century CE. Chandragupta I and his successors built power through marriage, warfare and agreements with other rulers. The heart of their realm lay in northern India. Farther away, acknowledging a powerful neighbour could involve gifts and visits to court while local dynasties continued to govern.",
+        "A map with a single colour for every place mentioned in a king’s record would give a misleading impression of uniform control."
+      ]
+    },
+    {
+      "id": "3.6.3",
+      "title": "A poet draws a political map",
+      "related": "6.7",
+      "prompt": "Which verbs in a victory inscription would you underline first?",
+      "body": [
+        "At Prayagraj a pillar bears writing from rulers separated by centuries. One inscription celebrates the fourth-century king Samudragupta. Its author, Harisena, served at court. He had reasons to make his patron’s achievements sound extraordinary.",
+        "Read past the praise and look at the different actions. Some rulers are described as uprooted. Others were captured and released. Frontier powers are credited with sending tribute and following commands. A list of victories turns into a set of different political relationships.",
+        "One explanation for releasing a defeated king is the expense of administering distant territory directly. The poem cannot by itself establish the motive. Evidence of who made grants or appointed officials in the following years could help test it."
+      ]
+    },
+    {
+      "id": "3.6.4",
+      "title": "Two robes carved in stone",
+      "related": "6.8",
+      "prompt": "How can an artist make a garment visible with almost no folds?",
+      "body": [
+        "Compare a standing Buddha from Mathura with one from Sarnath. In works from Mathura, bands of cloth ripple over reddish sandstone. On some Sarnath figures the garment appears so smooth that the line at the wrist or ankle becomes an important clue to its presence.",
+        "Both workshops could convey a sense of composure through balanced posture and a lowered gaze. The available stone, choices of finish and expectations of patrons gave each workshop room to solve the same problem differently.",
+        "Now imagine finding a fragment far from either centre. The stone might point towards a quarry. The carving might suggest training in a particular tradition. Neither clue alone gives you the religious affiliation of the ruler where the fragment was found."
+      ]
+    },
+    {
+      "id": "3.6.5",
+      "title": "A landscape of patrons",
+      "related": "4.7",
+      "prompt": "Why might a map of artistic production differ from a map of political control?",
+      "body": [
+        "Begin at the pillar in Prayagraj, then move southwest to Udayagiri. Here a monumental relief shows Vishnu in his boar form, Varaha, lifting the earth from danger. An image of cosmic rescue could hold special appeal for patrons interested in righteous kingship.",
+        "Choose Mathura and Sarnath next. Buddhist workshops flourished during a period when Gupta kings frequently expressed devotion to Vishnu. Donors, monks, merchants and local elites all had roles in supporting sacred sites. The locations show where objects or monuments belong in the historical landscape. They do not trace an army’s march."
+      ]
+    },
+    {
+      "id": "3.6.6",
+      "title": "Who enjoyed a golden age?",
+      "related": "2.9",
+      "prompt": "Whose experience would be hardest to recover from a surviving court poem?",
+      "body": [
+        "The label golden age often brings together Sanskrit literature, mathematics and sculpture. Around 499 CE the scholar Aryabhata composed a work treating arithmetic and astronomy in verse. A concise line could carry a rule that a teacher and student might spend considerable time working through.",
+        "The survival of learned works tells us that communities had the resources and motivation to copy and teach them. It tells us much less about access to education in a particular village. A land grant that redirects revenue to a beneficiary raises questions about obligations for the people working that land.",
+        "By the sixth century Huna incursions and growing regional powers had weakened Gupta authority. Artistic and scholarly traditions continued across the resulting political changes."
+      ]
+    },
+    {
+      "id": "3.6.7",
+      "title": "Reading two royal histories",
+      "related": "3.9",
+      "prompt": "What could a Maya carving and a Sanskrit poem each hide about succession?",
+      "body": [
+        "A Maya ruler might connect an accession to a distinguished ancestor on a carved monument. Harisena describes Samudragupta receiving his father’s favour in a court scene. Both make a transfer of power appear justified to an audience whose recognition mattered.",
+        "Look at the people arranged around the successor. Approval, ritual action or the presence of ancestors can make a contested inheritance look settled. Then look for relatives who held positions elsewhere or issued records of their own.",
+        "The two regions had very different writing systems and institutions. Comparing how a particular genre handles a problem helps avoid assuming that every dynasty followed the same succession rules."
+      ]
+    },
+    {
+      "id": "3.6.8",
+      "title": "A coin in the wrong place",
+      "related": "2.10",
+      "prompt": "What would make a distant coin find stronger evidence of regular government?",
+      "body": [
+        "Suppose a Gupta gold coin turns up well beyond the area where royal grants are common. You could draw a larger empire. You could also imagine a merchant carrying it, an envoy offering it as a gift or a family keeping it as jewellery for generations.",
+        "Ask where the coin lay. A single pierced piece in a burial and repeated finds of varied denominations at a market support different stories about use. The date of minting gives an earliest possible date for deposition, which might have come much later.",
+        "To investigate political control, look for repeated local decisions carrying the same authority. The ability to settle disputes over land is a stronger sign of government than the ability of gold to travel."
+      ]
+    }
+  ],
+  "check": {
+    "id": "3.6.8",
+    "question": "A royal poem says a defeated king was restored to his throne. What should a mapmaker investigate?",
+    "answer": "Whether local rulers continued to administer that territory",
+    "other": "Whether the poet used enough superlatives to count the victory",
+    "reason": "Military success and lasting administration are distinct. Local grants or appointments can clarify what changed after the campaign."
+  },
+  "region": "Northern India",
+  "events": [
+    {
+      "date": "4th century CE",
+      "place": "Prayagraj",
+      "title": "A court poet records victories",
+      "detail": "Harisena’s praise of Samudragupta survives on a pillar now at Prayagraj, also known as Allahabad."
+    },
+    {
+      "date": "Early 5th century",
+      "place": "Udayagiri",
+      "title": "The rescue of the earth",
+      "detail": "The Varaha relief belongs to a cave complex associated with the court of Chandragupta II."
+    },
+    {
+      "date": "5th century",
+      "place": "Mathura",
+      "title": "Red sandstone workshops",
+      "detail": "Sculptors used rhythmic folds to describe the Buddha’s robe in stone."
+    },
+    {
+      "date": "474 CE",
+      "place": "Sarnath",
+      "title": "An almost invisible robe",
+      "detail": "A dated standing Buddha exemplifies the smooth treatment of drapery associated with Sarnath."
+    }
+  ],
+  "comparison": {
+    "scope": "Northern India, fourth to sixth centuries CE",
+    "power": "Marriage, conquest and tribute connected a core territory to rulers with varying degrees of autonomy.",
+    "evidence": "A court eulogy distinguishes kinds of submission. Sculpture reveals patrons and workshops beyond the court."
+  }
+}
