@@ -25,6 +25,11 @@ import {
   scenarios as politicalScenarios,
   exerciseLabel as politicalLabel,
 } from "@/lib/library/politics";
+import {
+  closingQuestions as languageQuestions,
+  activities as languageActivities,
+} from "@/lib/library/language";
+import { LanguageLab } from "./Language";
 import { PoliticsLab } from "./Politics";
 import { GeopoliticsLab } from "./Geopolitics";
 import { EventMap, CompareHistory } from "./History";
@@ -78,7 +83,9 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
     economicsQuestions.get(page.id) ??
     historyQuestions.get(page.id) ??
     geopoliticsQuestions.get(page.id) ??
-    politicsQuestions.get(page.id);
+    politicsQuestions.get(page.id) ??
+    languageQuestions.get(page.id);
+  const languageActivity = languageActivities.get(page.id);
   const activity = politicalScenarios.get(page.id);
   const scenario = scenarios.get(page.id);
   const map = maps.get(page.id);
@@ -259,7 +266,9 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
                     ? "Interactive exercise"
                     : maps.has(entry.id)
                       ? "Interactive map & timeline"
-                      : (exerciseLabel(entry.id) ?? politicalLabel(entry.id)),
+                      : (exerciseLabel(entry.id) ??
+                        politicalLabel(entry.id) ??
+                        languageActivities.get(entry.id)?.kind),
                 }))}
               />
               {sequence[i + 1] && (
@@ -276,6 +285,9 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
               ))}
               {scenario && <GeopoliticsLab key={page.id} item={scenario} />}
               {activity && <PoliticsLab key={page.id} item={activity} />}
+              {languageActivity && (
+                <LanguageLab key={page.id} item={languageActivity} />
+              )}
               {comparison && <Comparison lab={comparison} />}
               {model && <EconomicsLab model={model} />}
               {page.id === "1.20.3" && <AmbiguousSymbol />}
@@ -317,6 +329,13 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
                 Try <a href="#5.6.5">the election simulator</a>,{" "}
                 <a href="#5.5.5">three branches of government</a> or{" "}
                 <a href="#5.24.5">a monthly benefit budget</a>.
+              </p>
+            )}
+            {page.id === "6.0" && (
+              <p className="connection">
+                Try <a href="#6.3.5">a sentence that changes direction</a>,{" "}
+                <a href="#6.10.5">a Malay–English group chat</a> or{" "}
+                <a href="#6.13.5">the line break workshop</a>.
               </p>
             )}
             <h2>Where to begin</h2>

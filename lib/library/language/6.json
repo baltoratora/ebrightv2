@@ -1,0 +1,116 @@
+{
+  "id": "6.6",
+  "parts": [
+    {
+      "id": "6.6.2",
+      "title": "Two ways to give directions",
+      "related": "4.1",
+      "prompt": "What would disappear if a place could have only one name?",
+      "body": [
+        "A taxi driver asks for the name on the sign. A grandmother asks which bend in the river you mean. Her directions include a ferry that stopped running forty years ago. Both can get you to the market. Only one account tells you how people crossed before the bridge.",
+        "Postcolonial criticism asks how colonial power and its consequences shape stories, languages and institutions. A place name brings a large question down to the page. Who gets to supply the name other people must use?"
+      ]
+    },
+    {
+      "id": "6.6.3",
+      "title": "Who needs a translation?",
+      "related": "6.10",
+      "prompt": "What happens when a writer leaves a familiar local word unexplained?",
+      "body": [
+        "A narrator mentions a customary greeting and moves straight into the conversation. One reader recognises the relationship immediately. Another has to work it out from who speaks first and who waits for an invitation to sit.",
+        "Translation can provide access. It can also interrupt a scene or suggest that one audience always needs to be accommodated. Look for what the narrator explains without being asked. Then reverse the question. Which reader seems entitled to take ordinary knowledge for granted?"
+      ]
+    },
+    {
+      "id": "6.6.4",
+      "title": "Chinua Achebe’s Things Fall Apart",
+      "related": "6.7",
+      "prompt": "What changes when the official plans his own account of Okonkwo?",
+      "body": [
+        "This section discusses the ending of Chinua Achebe’s Things Fall Apart. Readers have spent much of the novel following Okonkwo through family life, public obligations, conflict and exile. At the close, the District Commissioner considers how little space the man’s story might take in the book he plans to write.",
+        "The shift in scale matters. We can compare what the official considers worth recording with a life the novel has already made extensive and difficult to summarise. The planned reduction becomes visible because readers know what would have to be left out."
+      ]
+    },
+    {
+      "id": "6.6.5",
+      "title": "Edit the town register",
+      "related": "5.16",
+      "prompt": "Which reader could find a family home using each version of the record?",
+      "body": [
+        "In this fictional town, an older name for a crossing survives in conversation. An administrative survey gives the site a new name and number. A later archivist has a family letter, an official register and a map.",
+        "Open each record. Ask what search would succeed if that were all you had. The final version keeps both names and identifies the sources. It still cannot establish that every resident used the older name or that the survey recorded the boundaries accurately."
+      ]
+    },
+    {
+      "id": "6.6.6",
+      "title": "A proverb in a conversation",
+      "related": "6.9",
+      "prompt": "Why would a speaker choose a familiar saying during a disagreement?",
+      "body": [
+        "A character wants to criticise a relative without embarrassing a guest. A familiar proverb can invite the listeners to infer a judgement while leaving room for a less confrontational reply. Someone may recognise the saying and reject its application.",
+        "In Achebe’s writing, attention to when and by whom proverbs are used can reveal relationships and competing claims to wisdom. Try replacing one with a plain statement of advice. Compare the authority of the person speaking and the work left for the listener."
+      ]
+    },
+    {
+      "id": "6.6.7",
+      "title": "Whose experience stands for a community?",
+      "related": "5.11",
+      "prompt": "How could a reader repeat the simplification the novel asks them to notice?",
+      "body": [
+        "A memorable central character can become the reader’s shortcut for an entire community. In Things Fall Apart, pay attention to disagreements within Okonkwo’s household and among his neighbours. The pressure to appear strong means different things to different people.",
+        "Choose a scene where another character resists the central figure’s judgement. Record what each person stands to lose. A reading attentive to colonial power can also take seriously differences of generation, gender, religion and position within the community."
+      ]
+    },
+    {
+      "id": "6.6.8",
+      "title": "Read two records together",
+      "related": "3.1",
+      "prompt": "How would you keep the two records searchable without claiming they are equally reliable?",
+      "body": [
+        "An archive preserves a surveyor’s spelling because people still search for it. It adds the name used in a family letter, the date of the letter and a note explaining uncertainty about the location. The cross-reference is a small editorial decision with consequences for future readers.",
+        "Use the same method in a reading notebook. Keep a term in its original context, record who uses it and add a provisional explanation. Return later to see whether another speaker uses the same term differently."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "6.6.5",
+    "kind": "Archive comparison",
+    "question": "Which name can a reader find?",
+    "choices": [
+      {
+        "label": "Family letter",
+        "sample": "Meet me by Reed Crossing, where our boat used to wait.",
+        "result": "A family searching for Reed Crossing can recognise the place. The boat supplies a memory of use, while the survey number remains unknown."
+      },
+      {
+        "label": "Survey register",
+        "sample": "Parcel 17 · North Landing\nRegistered as a public crossing.",
+        "result": "The parcel can be located on the survey map. Someone with only the letter has no obvious way to connect the two names."
+      },
+      {
+        "label": "Linked record",
+        "sample": "North Landing · Parcel 17\nPossible earlier name — Reed Crossing\nSources — survey map and family letter",
+        "result": "The archivist preserves both routes into the record. The word “possible” leaves room for evidence that the two crossings were separate."
+      }
+    ]
+  },
+  "check": {
+    "id": "6.6.8",
+    "question": "Why is the official’s planned account especially striking at the end of the novel?",
+    "answer": "The reader already knows much that his brief account would omit",
+    "other": "His account is the reader’s only source of information about Okonkwo",
+    "reason": "The reader can compare a long, complex account with the much smaller space proposed for it by an official."
+  },
+  "terms": [
+    {
+      "id": "6.6.3",
+      "term": "Implied reader",
+      "definition": "The reader a text seems to anticipate through what it explains and what it assumes is already known."
+    },
+    {
+      "id": "6.6.4",
+      "term": "Narrative perspective",
+      "definition": "The position from which events are presented, including whose perceptions or judgements shape the account."
+    }
+  ]
+}

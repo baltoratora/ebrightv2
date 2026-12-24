@@ -1,3 +1,4 @@
+import { chapters as language } from "./language";
 import { chapters as politics } from "./politics";
 import { chapters as geopolitics } from "./geopolitics";
 import { chapters as history } from "./history";
@@ -101,5 +102,6 @@ export const features = [
     ...history,
     ...geopolitics,
     ...politics,
+    ...language,
   ].flatMap((c) => c.parts),
 ];

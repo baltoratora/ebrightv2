@@ -1,0 +1,116 @@
+{
+  "id": "6.2",
+  "parts": [
+    {
+      "id": "6.2.2",
+      "title": "Who is listening?",
+      "related": "6.9",
+      "prompt": "What does a greeting reveal before the request even starts?",
+      "body": [
+        "You send a friend a message asking for a lift. Halfway through typing you notice the chat is the entire sports club. You add the time, the meeting point and an explanation. The practical need stays the same. Your estimate of what the readers know has changed.",
+        "Sociolinguists study patterned differences in how people use language. The audience, setting and activity can all matter. A short message might signal closeness, haste or the existence of a plan everyone has already discussed."
+      ]
+    },
+    {
+      "id": "6.2.3",
+      "title": "Comparing like with like",
+      "related": "8.9",
+      "prompt": "How could counting every word hide a difference in pronunciation?",
+      "body": [
+        "Suppose you want to compare how often speakers pronounce an r after a vowel in words such as “car”. One recording is a discussion of parking. Another is a recipe demonstration. The first may contain many more opportunities to hear that sound.",
+        "Start by defining an eligible position. Count how often the feature occurs out of the occasions when it could occur. Keep the sounds on either side in view. An r before a vowel can behave differently from one before a consonant or a pause."
+      ]
+    },
+    {
+      "id": "6.2.4",
+      "title": "Labov and the fourth floor",
+      "related": "1.18",
+      "prompt": "What does asking the same person to repeat an answer let a researcher compare?",
+      "body": [
+        "William Labov’s New York department store study exploited a routine exchange. A shopper asked where to find something on the fourth floor. The reply offered two places to listen for r. A request to repeat the answer often elicited a more emphatic version from the same employee.",
+        "Pronunciation varied across the stores and across the two replies. Comparing the same speaker helps hold some factors steady. The second answer also comes later and follows an apparent misunderstanding, so attention, emphasis and order remain entangled."
+      ]
+    },
+    {
+      "id": "6.2.5",
+      "title": "A message goes to three audiences",
+      "related": "6.10",
+      "prompt": "What information does a stranger need that a friend can supply from memory?",
+      "body": [
+        "A rehearsal has moved to Room 4 at three on Friday. The organiser needs someone to bring a projector. Compare three invented messages. Each one assumes something about who has already seen the timetable and who can agree to help.",
+        "Look first at what is left unsaid. Then compare the way the writer handles a possible refusal. Finally imagine a friend receiving the message intended for the facilities team. The extra formality might feel funny, distant or simply useful if the message will be forwarded."
+      ]
+    },
+    {
+      "id": "6.2.6",
+      "title": "Prestige in more than one place",
+      "related": "1.9",
+      "prompt": "How might a pronunciation that draws criticism at school earn approval elsewhere?",
+      "body": [
+        "An interviewer praises a careful public style. A teammate hears the same style in the changing room and wonders why a friend sounds so distant. Different groups reward different ways of showing competence or belonging.",
+        "Overt prestige describes approval that is publicly recognised. Covert prestige can attach to forms that express local solidarity even when institutions discourage them. A speaker’s choices may reflect both pressures. One isolated recording rarely establishes a motive."
+      ]
+    },
+    {
+      "id": "6.2.7",
+      "title": "Beyond a map of accents",
+      "related": "4.1",
+      "prompt": "What would neighbourhood boundaries miss about a person’s daily contacts?",
+      "body": [
+        "A student spends mornings at college, weekends in a family shop and evenings in an online discussion group. Each setting brings repeated contact with particular voices, jokes and ways of giving instructions. Some of those interactions cross continents.",
+        "A social network describes connections among people. Following those connections can help explain why a new expression spreads quickly between distant friends and slowly between neighbours. It also makes room for people who take part in several overlapping communities."
+      ]
+    },
+    {
+      "id": "6.2.8",
+      "title": "Observe without ranking people",
+      "related": "5.10",
+      "prompt": "How would you report a difference without turning it into a judgement about a speaker?",
+      "body": [
+        "Compare two messages you wrote yourself about the same event. Mark the greeting, the level of detail and how you sign off. Include anything the recipients already knew. Try two possible explanations for each change.",
+        "If you use another person’s words, ask before sharing them and remove identifying details. Even an accurate transcription can expose someone’s identity through a distinctive story. Invented examples are often enough to test whether an explanation makes sense."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "6.2.5",
+    "kind": "Audience switch",
+    "question": "Who will receive the message?",
+    "choices": [
+      {
+        "label": "Close friend",
+        "sample": "Can you bring it on Friday? Same time, Room 4.",
+        "result": "The friend needs a shared plan to identify “it” and the time. Brevity works when both people can retrieve the missing details."
+      },
+      {
+        "label": "Club chat",
+        "sample": "Rehearsal’s in Room 4 at 3 pm on Friday. Can anyone bring a projector?",
+        "result": "The message supplies the details and opens the request to several people. The group may still need someone to confirm who will act."
+      },
+      {
+        "label": "Facilities team",
+        "sample": "Could we book a projector for Friday’s rehearsal in Room 4 at 3 pm? Please let me know if one is available.",
+        "result": "The writer treats this as a booking and invites a reply about availability. The team can act without knowing the club’s plans."
+      }
+    ]
+  },
+  "check": {
+    "id": "6.2.8",
+    "question": "One recording contains twice as many pronounced r sounds. What is essential before comparing rates?",
+    "answer": "Count the eligible sound positions in each recording",
+    "other": "Assume both speakers had the same number of opportunities",
+    "reason": "A raw total combines opportunities with pronunciation choices. Comparable rates require a denominator for each recording."
+  },
+  "terms": [
+    {
+      "id": "6.2.4",
+      "term": "Style shifting",
+      "definition": "Variation in how the same person uses language across situations, audiences or activities."
+    },
+    {
+      "id": "6.2.6",
+      "term": "Covert prestige",
+      "definition": "Social value attached to a way of speaking within a group even when it lacks wider public approval."
+    }
+  ]
+}

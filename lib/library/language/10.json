@@ -1,0 +1,116 @@
+{
+  "id": "6.10",
+  "parts": [
+    {
+      "id": "6.10.2",
+      "title": "The small switch inside a story",
+      "related": "6.9",
+      "prompt": "Whose voice do you hear when the storyteller changes language?",
+      "body": [
+        "A friend tells you in English that everyone was heading for the lift. Then she quotes her brother in Malay. “Tunggu, aku tertinggal kunci!” He wants them to wait because he left his keys behind. The switch gives you a boundary between the narrator and a voice inside the scene.",
+        "The same switch could do different work elsewhere. A friend might repeat an instruction for somebody who just arrived, echo a familiar joke or reach for a phrase usually heard in one language. Look at the turns on either side."
+      ]
+    },
+    {
+      "id": "6.10.3",
+      "title": "Where to draw the boundary",
+      "related": "6.1",
+      "prompt": "When would a single word be weak evidence for a change of language?",
+      "body": [
+        "English speakers can order satay while speaking entirely in English. Words travel between communities and can settle into everyday use. A multilingual speaker may also bring a word from one language into an otherwise different stretch of speech for just one occasion.",
+        "Researchers studying borrowing and switching look at patterns across speakers, pronunciation, grammatical integration and the surrounding conversation. A single word’s origin cannot answer all those questions. Sometimes a careful transcript can be more useful than a confident label."
+      ]
+    },
+    {
+      "id": "6.10.4",
+      "title": "English and Malay in a classroom",
+      "related": "6.2",
+      "prompt": "What could a list of language switches miss about how a lesson unfolds?",
+      "body": [
+        "A published dataset from English as a second language (ESL) classes at Malaysian premier polytechnics documents lecturers’ and students’ use of English and Malay. The researchers recorded classroom observations and classified functions of switches. Some local patterns called for categories beyond the starting framework.",
+        "A lecturer responding in the language just used by a student illustrates why order matters. If you counted only the lecturer’s words, you might miss the preceding question. The observations describe particular classrooms. A family chat or a workplace meeting could follow different patterns."
+      ]
+    },
+    {
+      "id": "6.10.5",
+      "title": "Replay the group chat",
+      "related": "6.5",
+      "prompt": "Which change preserves the exact wording and which helps a new listener?",
+      "body": [
+        "Three invented messages describe a delayed arrival. In each, Aina is on the way and wants the group to eat first. Try the quotation, the paraphrase and the bilingual explanation.",
+        "In the Malay message, “dulu” marks the idea of going ahead first. The choice of “korang” fits a familiar group in this example. A writer talking to a lecturer might choose a different form of address. Any preference depends on the people involved and the tone they already share."
+      ]
+    },
+    {
+      "id": "6.10.6",
+      "title": "A switch in the middle of a sentence",
+      "related": "6.8",
+      "prompt": "Which pieces of grammar would you inspect around an English noun in a Malay sentence?",
+      "body": [
+        "Consider “Saya dah hantar report tu.” One possible translation is “I’ve already sent that report.” The demonstrative “tu” follows the noun, and “dah” helps place the action as already done. Substituting “laporan” for “report” leaves much of the surrounding structure intact.",
+        "The example gives a reason to look beyond the inserted word. Try identifying the order of the whole phrase, the grammatical markers and where a pause would sound natural. Speakers may disagree about individual examples. That variation is itself worth recording."
+      ]
+    },
+    {
+      "id": "6.10.7",
+      "title": "Inclusion changes with the audience",
+      "related": "5.10",
+      "prompt": "Who needs a translation if a private message is forwarded to a larger group?",
+      "body": [
+        "Two friends share a phrase that immediately recalls an old joke. In a group of twenty people, the same phrase can leave several readers wondering whether an instruction was meant for them. A brief paraphrase can preserve the original and make the practical point accessible.",
+        "Translation choices are also choices about privacy. Reproducing someone’s exact words may carry a distinctive tone they intended for one friend. An invented dialogue can demonstrate the pattern while protecting the original speaker."
+      ]
+    },
+    {
+      "id": "6.10.8",
+      "title": "Write a small transcript",
+      "related": "8.9",
+      "prompt": "How would you mark uncertainty about the function of a switch?",
+      "body": [
+        "Create three lines of fictional conversation. Mark where the language changes, who was addressed and what happened immediately afterwards. In a separate column write a possible function such as quotation, clarification or humour.",
+        "Now construct an alternative explanation that fits the very same words. What earlier message, reaction or speaker comment would help you choose? A reliable description of where a switch occurs can coexist with uncertainty about why it happened."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "6.10.5",
+    "kind": "Malay and English",
+    "question": "How would you pass on Aina’s message?",
+    "choices": [
+      {
+        "label": "Quote Aina",
+        "sample": "Aina just texted. “Korang makan dulu, aku on the way.”",
+        "result": "The quote keeps the informal address and Aina’s own switch back to English. Readers who understand both can hear her conversational rhythm."
+      },
+      {
+        "label": "Paraphrase",
+        "sample": "Aina says she’s on her way and we should start eating without her.",
+        "result": "The practical instruction is available in English. The narrator now chooses the wording and the first-person reference changes."
+      },
+      {
+        "label": "Keep both",
+        "sample": "Aina said, “Korang makan dulu, aku on the way.”\nShe’s on her way. We can start eating.",
+        "result": "The second line gives an English explanation without losing the original wording. It takes more space and makes the quotation available to everyone."
+      }
+    ]
+  },
+  "check": {
+    "id": "6.10.8",
+    "question": "A lecturer switches languages immediately after a student does. What should an analyst inspect first?",
+    "answer": "The preceding question and the lecturer’s response together",
+    "other": "Only the total number of English words in the lesson",
+    "reason": "The sequence can reveal a possible response to the student. A word count alone loses that conversational link."
+  },
+  "terms": [
+    {
+      "id": "6.10.3",
+      "term": "Lexical borrowing",
+      "definition": "The adoption of a word from another language into the vocabulary of a speech community."
+    },
+    {
+      "id": "6.10.5",
+      "term": "Direct quotation",
+      "definition": "A representation of another speaker’s words presented as their own wording."
+    }
+  ]
+}

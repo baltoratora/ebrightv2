@@ -1,0 +1,116 @@
+{
+  "id": "6.8",
+  "parts": [
+    {
+      "id": "6.8.2",
+      "title": "Test an inference with a world",
+      "related": "6.9",
+      "prompt": "Could a rose bloom without any flower blooming?",
+      "body": [
+        "Picture a garden in which a lily has opened and every rosebud is closed. A flower has bloomed. A rose has yet to bloom. One small garden is enough to defeat the claim that a blooming flower guarantees a blooming rose.",
+        "In semantics, we can ask what a sentence requires of a situation for it to be true. To test an entailment, try to keep the first sentence true while making the proposed consequence false. A single coherent counterexample settles the matter for that reading."
+      ]
+    },
+    {
+      "id": "6.8.3",
+      "title": "Where word order matters",
+      "related": "8.2",
+      "prompt": "What changes if a single gardener must water every plant?",
+      "body": [
+        "“Every plant has a gardener” allows one gardener for the herbs and another for the roses. “There is a gardener who tends every plant” requires someone whose care covers the whole collection. Assume “has a gardener” means that the gardener tends that plant.",
+        "The scope of a quantifier is the part of the expression over which it operates. Put the choice of gardener inside the requirement for each plant and the choice can vary. Put one gardener in charge of the entire requirement and the possibilities narrow."
+      ]
+    },
+    {
+      "id": "6.8.4",
+      "title": "Two ways to understand a number",
+      "related": "6.4",
+      "prompt": "Why would researchers show a child several scenes instead of asking for a definition?",
+      "body": [
+        "The study Children’s Command of Quantification compared speakers of English and Kannada on sentences involving numbers and negation. Adults could access alternative interpretations more readily. Four-year-olds in the reported tasks showed a stronger preference for a reading aligned with the surface structure.",
+        "To see the issue, imagine a search for three keys. “I didn’t find two keys” could reject a claim about finding two or refer to two particular keys still missing. A carefully described situation can make one reading much easier to recover."
+      ]
+    },
+    {
+      "id": "6.8.5",
+      "title": "Every box, some boxes, no boxes",
+      "related": "8.3",
+      "prompt": "How many boxes have to change before the first statement becomes false?",
+      "body": [
+        "Each of the three boxes below can hold one red bead or be empty. Tap a box to add or remove its bead. Watch which statements stay true. Try making “Some boxes hold a red bead” true while “Every box holds a red bead” is false.",
+        "Here “some” means at least one and the set of boxes always contains three members. These assumptions matter. See whether you can make “every” true while “some” is false under those conditions. Then consider how an ordinary listener might understand “some”."
+      ]
+    },
+    {
+      "id": "6.8.6",
+      "title": "A word and its neighbours",
+      "related": "6.1",
+      "prompt": "Why can two words that name the same object feel so different?",
+      "body": [
+        "A small child calls an animal a dog. A veterinary report might describe the same individual as a canine. The expressions can pick out the same animal while carrying different associations about setting and expertise.",
+        "Other pairs differ in the conditions for applying them. “Puppy” adds a claim about youth. A useful test asks whether you can describe a situation where one expression applies and the other does not. A twelve-year-old dog gives you a quick answer."
+      ]
+    },
+    {
+      "id": "6.8.7",
+      "title": "Negation changes the direction",
+      "related": "6.3",
+      "prompt": "Which sentence is stronger, “No flowers opened” or “No roses opened”?",
+      "body": [
+        "Return to the garden. If no flowers opened, no roses opened either. If no roses opened, the lily could still be in bloom. The direction of the useful inference has reversed compared with the positive example.",
+        "This is one reason a word-by-word substitution can fail. Replacing a narrow term with a broader term can preserve truth in one sentence and destroy it in another. Check the surrounding operator before relying on the relationship between the nouns."
+      ]
+    },
+    {
+      "id": "6.8.8",
+      "title": "Use an example to check a promise",
+      "related": "5.7",
+      "prompt": "Could two households satisfy a service promise in different ways?",
+      "body": [
+        "A town promises that every household can reach a clinic within twenty minutes. Two districts each have a small clinic nearby. Neither clinic is within twenty minutes of both districts. The original promise could still be satisfied.",
+        "A revised promise names one central clinic within twenty minutes of every household. The same map now supplies a possible objection. To decide what has been promised, underline the expressions for quantity and ask which choices must remain fixed across cases."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "6.8.5",
+    "kind": "Meaning lab",
+    "question": "Which statements fit the boxes?",
+    "choices": [
+      {
+        "label": "Every",
+        "sample": "Every box holds a red bead.",
+        "result": "Check each of the three boxes. One empty box is enough to make this statement false."
+      },
+      {
+        "label": "Some",
+        "sample": "Some boxes hold a red bead.",
+        "result": "At least one occupied box makes this true. In the inclusive reading used here, all three can be occupied too."
+      },
+      {
+        "label": "None",
+        "sample": "No box holds a red bead.",
+        "result": "All three boxes must be empty. One red bead anywhere is a counterexample."
+      }
+    ]
+  },
+  "check": {
+    "id": "6.8.8",
+    "question": "Two boxes hold beads and one is empty. Which statement is true in the lab?",
+    "answer": "Some boxes hold beads",
+    "other": "No boxes hold beads",
+    "reason": "Two occupied boxes satisfy the requirement of at least one. The empty box defeats the stronger claim about every box."
+  },
+  "terms": [
+    {
+      "id": "6.8.2",
+      "term": "Counterexample",
+      "definition": "A case that satisfies the starting conditions of a claim but contradicts its proposed conclusion."
+    },
+    {
+      "id": "6.8.3",
+      "term": "Quantifier scope",
+      "definition": "The part of an expression affected by a quantity expression such as “every” or “some”."
+    }
+  ]
+}

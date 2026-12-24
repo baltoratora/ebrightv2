@@ -1,5 +1,6 @@
 import { useState } from "react";
 import * as geopolitics from "@/lib/library/geopolitics";
+import * as language from "@/lib/library/language";
 import * as politics from "@/lib/library/politics";
 import * as history from "@/lib/library/history";
 import * as economics from "@/lib/library/economics";
@@ -23,19 +24,24 @@ const bibliography = new Map([
   ...history.bibliography,
   ...geopolitics.bibliography,
   ...politics.bibliography,
+  ...language.bibliography,
 ]);
 
 function ActivityIndex({
   cases,
   exerciseLabel,
+  exercises = false,
 }: {
   cases: typeof geopolitics.cases;
+  exercises?: boolean;
   exerciseLabel: (id: string) => string | undefined;
 }) {
   const [view, setView] = useState<"study" | "exercise">("study");
   return (
     <details className="research-timeline geo-index">
-      <summary>Explore {cases.length} cases and scenarios</summary>
+      <summary>
+        Explore {cases.length} cases and {exercises ? "exercises" : "scenarios"}
+      </summary>
       <div
         className="lab-controls"
         role="group"
@@ -55,7 +61,7 @@ function ActivityIndex({
           aria-pressed={view === "exercise"}
           onClick={() => setView("exercise")}
         >
-          Interactive scenarios
+          Interactive {exercises ? "exercises" : "scenarios"}
         </button>
       </div>
       <ol>
@@ -93,6 +99,14 @@ export function ResearchTimeline({ volume }: { volume: string }) {
       <ActivityIndex
         cases={politics.cases}
         exerciseLabel={politics.exerciseLabel}
+      />
+    );
+  if (volume === "6.0")
+    return (
+      <ActivityIndex
+        exercises
+        cases={language.cases}
+        exerciseLabel={(id) => language.activities.get(id)?.kind}
       />
     );
   const timeline = volumes.get(volume);

@@ -1,0 +1,116 @@
+{
+  "id": "6.1",
+  "parts": [
+    {
+      "id": "6.1.2",
+      "title": "Listen to the last sound",
+      "related": "6.11",
+      "prompt": "What happens to the ending if you change a single sound in the stem?",
+      "body": [
+        "Say “caps” and “cabs” slowly. In the first word the air at the end hisses. In the second it buzzes. Now say “buses”. There is room for another beat between the two sibilant sounds. A writer can represent all three plurals with an s or es. A listener has three endings to recognise.",
+        "Compare “cliffs” with “gloves”. The silent e in “glove” offers a useful trap. The last sound is /v/, a voiced partner of the /f/ in “cliff”. Keep your attention on what you can hear."
+      ]
+    },
+    {
+      "id": "6.1.3",
+      "title": "One job, several forms",
+      "related": "6.8",
+      "prompt": "How many meaningful pieces can you find in “repainted”?",
+      "body": [
+        "A morpheme is a small unit with a meaning or grammatical function. In “repainted”, the stem supplies an action, the prefix suggests doing it again and the ending can locate it in the past. A syllable divides up sound. The two ways of cutting a word need not agree.",
+        "The regular English plural morpheme has several spoken forms, called allomorphs. The International Phonetic Alphabet, or IPA, gives us symbols for recording the difference. Here /s/ represents the hiss, /z/ the buzz and /ɪz/ one common pronunciation of the extra syllable."
+      ]
+    },
+    {
+      "id": "6.1.4",
+      "title": "Jean Berko and the Wug Test",
+      "related": "6.4",
+      "prompt": "Why did an unfamiliar animal make a better test than a familiar pet?",
+      "body": [
+        "In 1958 Jean Berko published a study of how children handled unfamiliar English words. In the best-known task a child encountered a drawing of a creature with an invented name, then saw more than one. The child supplied the missing plural.",
+        "A child might have heard “dogs” many times. Producing “wugs” poses a different problem. The child has to carry something learned from other words into a new situation. Researchers could also vary the last sound and examine which endings were easier to extend."
+      ]
+    },
+    {
+      "id": "6.1.5",
+      "title": "Predict the plural",
+      "related": "6.3",
+      "prompt": "What would you predict for a made-up object called a “dax”?",
+      "body": [
+        "Choose a word below and say its plural before revealing the answer. Focus on the very last sound of the singular. A sibilant such as the sound at the end of “bus” or “dish” usually calls for an extra syllable.",
+        "For other regular nouns, a voiceless ending such as /p/ favours /s/. A voiced ending such as /b/ or a vowel favours /z/. To feel voicing, rest two fingers lightly on your throat and alternate a sustained hiss with a buzz. Vibration is easier to notice in the second sound."
+      ]
+    },
+    {
+      "id": "6.1.6",
+      "title": "What counts as a contrast?",
+      "related": "6.2",
+      "prompt": "Would the difference between “cap” and “cab” matter if nobody wrote either word?",
+      "body": [
+        "Changing just the last sound of “cap” can produce “cab”. The pair gives evidence that the two sounds distinguish words in English. Linguists call a pair differing in just one sound in the same position a minimal pair.",
+        "The plural task turns that contrast into a second prediction. Change the stem from “cap” to “cab” and the ending also changes. One small comparison has revealed something about how words differ and how their parts fit together."
+      ]
+    },
+    {
+      "id": "6.1.7",
+      "title": "An exception that teaches something",
+      "related": "6.11",
+      "prompt": "Which part of the explanation for regular endings survives the example of “sheep”?",
+      "body": [
+        "One sheep can stand beside two sheep. One child can stand beside two children. A description of the regular ending works only after we know that a noun follows that pattern. Some words have a special plural that a learner has to encounter.",
+        "A useful analysis can contain both generalisations and stored forms. If someone proposes that every English noun adds a sound for plurality, a single ordinary use of “two sheep” is evidence that the proposal needs narrowing."
+      ]
+    },
+    {
+      "id": "6.1.8",
+      "title": "Build a small investigation",
+      "related": "8.9",
+      "prompt": "How could you test your prediction on words you have kept out of the first group?",
+      "body": [
+        "Write down six singular nouns, including one ending in a vowel and another ending in a hissing sound. Mark their last sounds and predict each plural. Now ask a willing speaker to use each word in a sentence about two objects.",
+        "Keep surprises in the record. A difference might reflect pronunciation, an irregular plural or a mistake in how you classified the stem. Test any revised explanation on fresh words. Otherwise you may have built a tidy description of just six examples."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "6.1.5",
+    "kind": "Sound detective",
+    "question": "Which ending do you hear?",
+    "choices": [
+      {
+        "label": "Cap",
+        "sample": "One cap",
+        "result": "“Caps” ends in /s/. The last sound in “cap” is voiceless /p/, so the regular ending is voiceless too."
+      },
+      {
+        "label": "Cab",
+        "sample": "One cab",
+        "result": "“Cabs” ends in /z/. The voiced /b/ carries you into a buzzing plural ending."
+      },
+      {
+        "label": "Brush",
+        "sample": "One brush",
+        "result": "“Brushes” adds a syllable, often /ɪz/. The stem already ends in the sibilant sound /ʃ/."
+      }
+    ]
+  },
+  "check": {
+    "id": "6.1.8",
+    "question": "A newly invented regular noun ends in the same sound as “cab”. Which ending would you predict?",
+    "answer": "The buzzing /z/ ending",
+    "other": "The extra syllable /ɪz/",
+    "reason": "The final /b/ is voiced and is outside the set of sibilants that usually trigger an extra syllable."
+  },
+  "terms": [
+    {
+      "id": "6.1.3",
+      "term": "Allomorph",
+      "definition": "One of the alternative forms that express the same morpheme."
+    },
+    {
+      "id": "6.1.6",
+      "term": "Minimal pair",
+      "definition": "Two words distinguished by one sound in the same position, used to identify a contrast in a language."
+    }
+  ]
+}
