@@ -1,0 +1,113 @@
+{
+  "id": "8.8",
+  "parts": [
+    {
+      "id": "8.8.2",
+      "title": "Which promise do you need?",
+      "related": "8.7",
+      "prompt": "Would you want everyone to be able to read a public holiday notice?",
+      "body": [
+        "A school wants everyone to read a closure announcement and recognise it as the school’s own. A parent receiving a private report needs a different promise. The contents should be available only to intended recipients.",
+        "A digital signature can help establish the origin and integrity of a public message. Encryption addresses confidentiality. A private communication may need both properties. Start by naming the intended readers and what each needs to verify."
+      ]
+    },
+    {
+      "id": "8.8.3",
+      "title": "A public key needs a name",
+      "related": "6.9",
+      "prompt": "How do you know whose key the software is using?",
+      "body": [
+        "A signer keeps a private signing key under its control. A verifier uses the corresponding public key to check the signature against a specific message. The result says something about that message and key together.",
+        "To associate the result with a school, readers need a trusted connection between the public key and that institution. A key distributed through an established school application can supply that context. The text of a display name alone provides little evidence."
+      ]
+    },
+    {
+      "id": "8.8.4",
+      "title": "How Android recognises an update",
+      "related": "8.7",
+      "prompt": "Why does the relationship between two releases matter?",
+      "body": [
+        "Android uses app signing as part of deciding whether an installed app can receive an update. The platform checks the signing identity of the new package against the identity associated with the installed app, with supported mechanisms for key changes.",
+        "With Play App Signing, the key used by a developer to upload a release can be distinct from the key used to sign packages delivered to devices. These two roles help explain why a successful upload and a device accepting an update are separate events."
+      ]
+    },
+    {
+      "id": "8.8.5",
+      "title": "Check a signed notice",
+      "related": "8.12",
+      "prompt": "Can two different notices both have valid signatures?",
+      "body": [
+        "Select a notice. Your browser uses its built-in Web Crypto verifier on the exact text, a sample signature and the public key shipped with this lesson. The edited copy keeps the first notice’s signature. The signed update has its own signature.",
+        "Both signed versions can pass. That leaves a new question about which one is current. All the messages are fictional and readable. The example checks the supplied sample key and makes no claim about an actual school."
+      ]
+    },
+    {
+      "id": "8.8.6",
+      "title": "The difference a space makes",
+      "related": "6.8",
+      "prompt": "Could two documents look alike yet contain different data?",
+      "body": [
+        "A person reading a timetable may overlook an extra space or a changed line ending. The verifier receives bytes. The sender and receiver need to agree about which bytes the signature covers.",
+        "Some formats define a standard representation before signing, so equivalent forms have a common encoding. Others require keeping the original bytes. A document viewer should make clear which material was covered, especially when comments or attachments are displayed nearby."
+      ]
+    },
+    {
+      "id": "8.8.7",
+      "title": "Yesterday’s correct announcement",
+      "related": "3.14",
+      "prompt": "What extra information helps you recognise a superseded notice?",
+      "body": [
+        "On Monday the school announces Room A. On Tuesday it moves the talk to Room B. The Monday notice remains a genuine record of Monday’s announcement. Finding it in an old conversation can still send you to the wrong place.",
+        "A version number, an issue time and a reliable place to check the current edition can help. When those details inform a decision, include them in the material being verified and explain how readers should compare versions."
+      ]
+    },
+    {
+      "id": "8.8.8",
+      "title": "What the indicator can honestly say",
+      "related": "8.11",
+      "prompt": "Which claim would you put next to a successful check?",
+      "body": [
+        "A reader can report that the message matches a signature under a recognised key. It needs separate evidence for claims about the accuracy of the room booking, the identity of the employee who typed it and the freshness of the notice.",
+        "An unsuccessful check also has limits. The file may have changed during conversion, the signature may belong to a different version or the expected key may be unavailable. Report the observed result before assigning a cause."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "8.8.5",
+    "kind": "Signature verifier",
+    "question": "Which notice should the browser check?",
+    "choices": [
+      {
+        "label": "Original",
+        "result": "The first notice and its original signature belong together. Its text is visible to every reader."
+      },
+      {
+        "label": "Edited copy",
+        "result": "The room changed but this copy still carries the original signature. The two no longer correspond."
+      },
+      {
+        "label": "Signed update",
+        "result": "The second edition has a matching signature of its own. Compare its edition number with the original."
+      }
+    ]
+  },
+  "check": {
+    "id": "8.8.8",
+    "question": "Two editions both verify under the expected key. What still needs checking?",
+    "answer": "Which edition is currently in force",
+    "other": "Whether a valid signature automatically hides the text",
+    "reason": "An earlier edition can remain verifiable after it has been superseded. The current version needs separate evidence."
+  },
+  "terms": [
+    {
+      "id": "8.8.2",
+      "term": "Confidentiality",
+      "definition": "The property of keeping information from being disclosed to unauthorised readers."
+    },
+    {
+      "id": "8.8.2",
+      "term": "Integrity",
+      "definition": "The property that information has been protected against unauthorised alteration or destruction."
+    }
+  ]
+}

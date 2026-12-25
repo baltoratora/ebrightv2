@@ -1,5 +1,6 @@
 import { books } from "./books";
 import { features } from "./sections";
+import { activities as techActivities, technologyTerms } from "./technology";
 import { activities as scienceActivities, scienceTerms } from "./science";
 import { activities as languageActivities, languageTerms } from "./language";
 import { politicsTerms } from "./politics";
@@ -212,9 +213,15 @@ export const glossary = [
   ...politicsTerms,
   ...languageTerms,
   ...scienceTerms,
+  ...technologyTerms,
 ].sort((a, b) => a.term.localeCompare(b.term, "en"));
 
 export const shortForms = [
+  ["AEGIS", "Autonomous Exploration for Gathering Increased Science", "8.4.4"],
+  ["KNN", "K-nearest neighbours", "8.5.3"],
+  ["MAE", "Mean absolute error", "8.5.7"],
+  ["RBAC", "Role-based access control", "8.7.3"],
+  ["ReLU", "Rectified linear unit", "8.6.3"],
   ["AI", "Artificial intelligence", "8.4"],
   ["AOSIS", "Alliance of Small Island States", "4.3.4"],
   ["ASEAN", "Association of Southeast Asian Nations", "4.18.4"],
@@ -314,6 +321,14 @@ export const trails = [
     title: "Follow carbon and energy",
     ids: ["7.5.5", "7.8.5", "7.10.7", "7.10.5"],
   },
+  {
+    title: "From the last seat to a receipt",
+    ids: ["8.2.5", "8.2.7", "8.10.7", "8.12.5"],
+  },
+  {
+    title: "When a prediction goes wrong",
+    ids: ["8.9.5", "8.5.5", "8.6.4", "8.6.8"],
+  },
   { title: "Reading the climate record", ids: ["7.10", "9.6", "9.9", "8.9"] },
 ];
 
@@ -355,7 +370,9 @@ export function searchLibrary(query: string) {
     ...topics.map((t) => ({ id: t.id, title: t.title, detail: t.term })),
     ...sections.map((section) => {
       const lab =
-        languageActivities.get(section.id) ?? scienceActivities.get(section.id);
+        languageActivities.get(section.id) ??
+        scienceActivities.get(section.id) ??
+        techActivities.get(section.id);
       if (lab) return { ...section, detail: section.detail + " · " + lab.kind };
       const map = maps.get(section.id);
       return map
@@ -394,6 +411,7 @@ export function searchLibrary(query: string) {
       ...politicsTerms,
       ...languageTerms,
       ...scienceTerms,
+      ...technologyTerms,
     ].map((s) => ({
       id: s.id,
       title: s.term,

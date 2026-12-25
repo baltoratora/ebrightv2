@@ -1,0 +1,113 @@
+{
+  "id": "8.2",
+  "parts": [
+    {
+      "id": "8.2.2",
+      "title": "A condition has a moment in time",
+      "related": "8.1",
+      "prompt": "Should the check happen before or after adding a name?",
+      "body": [
+        "A class has six places. You can ask whether the current count is below six, or whether the proposed count is at most six. These questions sound different. For one new student they produce the same decision.",
+        "At five students, both checks permit the sixth. At six, both refuse the seventh. A comparison sign only makes sense beside a clear description of the quantity being compared."
+      ]
+    },
+    {
+      "id": "8.2.3",
+      "title": "The state a loop carries forward",
+      "related": "8.3",
+      "prompt": "What changes between two consecutive applications?",
+      "body": [
+        "A loop repeats a set of instructions. Suppose there are four forms on a desk. Take one, decide whether it fits, update the count and move to the next. The current count and the waiting list together form part of the state.",
+        "A useful invariant is a statement that remains true after every pass. If the initial count is between zero and six, and the only increase is one place when the count is below six, the count stays in that range. This explains why the loop works for a pile of any size."
+      ]
+    },
+    {
+      "id": "8.2.4",
+      "title": "Why 1900 and 2000 disagree",
+      "related": "3.14",
+      "prompt": "Which pair of years exposes the exception to the century rule?",
+      "body": [
+        "In the Gregorian calendar most years divisible by four have an extra day. Century years are special. A century year gets the extra day only when divisible by 400. So 1900 had 28 days in February and 2000 had 29.",
+        "A calendar program tested only on nearby ordinary years might pass while missing a whole branch of the rule. A small set such as 2023, 2024, 1900 and 2000 makes each important decision visible. Python’s calendar module supplies an existing leap-year check for real applications."
+      ]
+    },
+    {
+      "id": "8.2.5",
+      "title": "Trace four applications",
+      "related": "8.12",
+      "prompt": "At which request does the program first send someone to the waiting list?",
+      "body": [
+        "Four applicants arrive in order. Choose how many seats are already occupied, then move the slider one request at a time. Every form is valid and asks for exactly one place. The highlighted line shows the decision on the latest request.",
+        "The count increases only after a successful check. A full class sends subsequent applicants to the waiting list. Try starting at six. The program still processes all four forms even though the number of occupied seats stays fixed."
+      ]
+    },
+    {
+      "id": "8.2.6",
+      "title": "One form, two students",
+      "related": "8.4",
+      "prompt": "Which part of the earlier condition assumed a single applicant?",
+      "body": [
+        "A family wants two places together. With five seats taken, the original check sees one free seat and says yes. The real question is whether the current count plus the requested places fits within six.",
+        "A positive whole number of places is another assumption worth making explicit. A request for zero places might otherwise create a meaningless booking. If partial bookings are allowed, the program needs an additional rule about consent."
+      ]
+    },
+    {
+      "id": "8.2.7",
+      "title": "Two people reach the last seat",
+      "related": "8.10",
+      "prompt": "Why can a correct comparison still lead to an overbooking?",
+      "body": [
+        "Two desks see five occupied places at the same time. Each approves a different sixth student before the other desk’s change arrives. Each decision looks sensible on its own. Together they promise seven places.",
+        "A booking service can make checking and reserving a place one indivisible operation. The second request then sees either the reserved seat or the earlier request’s failure. The order of operations is part of the design."
+      ]
+    },
+    {
+      "id": "8.2.8",
+      "title": "Write the expected answer first",
+      "related": "8.9",
+      "prompt": "Which example would catch a mistake that lets the seventh person in?",
+      "body": [
+        "Before running a program, draw a table with the starting count, request size, expected decision and final count. Choose examples just below capacity, exactly at capacity and above it. Include a rejected request followed by a smaller valid one.",
+        "For five occupied places, a request for two together should leave the count at five if groups cannot split. A following request for one should succeed. Testing the second result checks whether the first rejection accidentally changed the state."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "8.2.5",
+    "kind": "Booking loop",
+    "question": "How many seats start occupied?",
+    "choices": [
+      {
+        "label": "4 taken",
+        "result": "The first two applicants fit. The remaining two join the waiting list once the class reaches six."
+      },
+      {
+        "label": "5 taken",
+        "result": "Exactly one place remains. The second request is the first to see a full class."
+      },
+      {
+        "label": "6 taken",
+        "result": "Every applicant joins the waiting list. The loop advances even when the occupied count stays at six."
+      }
+    ]
+  },
+  "check": {
+    "id": "8.2.8",
+    "question": "Five seats are taken. A pair must stay together. What should a six-seat class do?",
+    "answer": "Waitlist the pair and keep five seats taken",
+    "other": "Admit the pair because one seat is free",
+    "reason": "The proposed count is seven. A rejected request leaves the previous count unchanged."
+  },
+  "terms": [
+    {
+      "id": "8.2.3",
+      "term": "Loop invariant",
+      "definition": "A statement that holds before a loop begins and remains true after every completed pass."
+    },
+    {
+      "id": "8.2.6",
+      "term": "Atomic operation",
+      "definition": "An operation whose effects appear together as a single change to other participants."
+    }
+  ]
+}

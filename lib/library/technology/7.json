@@ -1,0 +1,113 @@
+{
+  "id": "8.7",
+  "parts": [
+    {
+      "id": "8.7.2",
+      "title": "Three questions about a register",
+      "related": "8.8",
+      "prompt": "Which promise fails when an accurate register is unavailable at lesson time?",
+      "body": [
+        "A register contains names that only certain people should see. Teachers need confidence that the attendance marks are accurate. They also need the register when the lesson starts. These needs correspond to confidentiality, integrity and availability.",
+        "A service can protect one property while losing another. An outage can stop a lesson even if nobody has seen or changed the records. A good review gives each property its own example of what could go wrong and how to recover."
+      ]
+    },
+    {
+      "id": "8.7.3",
+      "title": "Who are you and what may you do?",
+      "related": "5.3",
+      "prompt": "What could a visitor need to read without needing permission to change it?",
+      "body": [
+        "Authentication establishes confidence in an identity. Authorisation decides whether that identity can perform a particular action on a particular resource. A teacher can be correctly signed in and still have no assignment to another class.",
+        "Role-based access control (RBAC) groups permissions around responsibilities. A role can supply the verb, such as read or mark. A separate assignment can limit the class and dates to which that verb applies."
+      ]
+    },
+    {
+      "id": "8.7.4",
+      "title": "A smartcard and a role",
+      "related": "5.22",
+      "prompt": "Why might two people holding valid smartcards see different actions?",
+      "body": [
+        "NHS England describes access to its digital patient document service through roles associated with a smartcard. Its guidance distinguishes actions available to different users. For example, a clinical user can carry out several tasks while removal is reserved for other access.",
+        "This separation matters because the effects of viewing, adding and removing a document differ. A role should follow a person’s work. When duties change, the permissions connected to that work need review too."
+      ]
+    },
+    {
+      "id": "8.7.5",
+      "title": "A week of classroom access",
+      "related": "8.12",
+      "prompt": "Which permission disappears when the visit ends?",
+      "body": [
+        "This fictional policy covers one assigned class. During a visit a guest can read its register. A class teacher can also record attendance. A coordinator can additionally correct earlier marks. Nobody here needs billing details.",
+        "Change roles, then move the day past seven. Only the guest assignment expires in this example. The grid is a model of the published policy. It contains no personal records and makes no change to a real account."
+      ]
+    },
+    {
+      "id": "8.7.6",
+      "title": "The permissions that remain",
+      "related": "8.9",
+      "prompt": "What should happen to old assignments after a transfer?",
+      "body": [
+        "A staff member transfers to another branch. The new role arrives on Monday, but the old branch assignment remains active. Even when each role once made sense, their combined scope can outgrow the job.",
+        "A review can start with an owner, the purpose of each assignment and its planned end date. Ask a branch coordinator to confirm which groups the person still supports. A dated record of that decision makes the next review easier."
+      ]
+    },
+    {
+      "id": "8.7.7",
+      "title": "What a useful log records",
+      "related": "5.22",
+      "prompt": "How can a log help without copying an entire register?",
+      "body": [
+        "A teacher spots a corrected mark. A useful audit record can identify the time, the authorised actor, the record reference, the action and whether it succeeded. A reason can distinguish a correction from an accidental click.",
+        "Logs themselves can expose sensitive information. Set limits on who may read them, how long they are needed and which details can be omitted. Recording a reference may be enough to investigate a change without duplicating the student’s details."
+      ]
+    },
+    {
+      "id": "8.7.8",
+      "title": "Can the class continue?",
+      "related": "8.10",
+      "prompt": "How would a teacher account for work done during an outage?",
+      "body": [
+        "A school can agree on a limited fallback for attendance, the person responsible for it and a way to reconcile entries after service returns. A restored system may have saved only some of the morning’s work.",
+        "Practise recovery with fictional records. Check for missing and repeated marks, verify who may reconcile them and confirm what happens to temporary copies. This tests whether the whole task can resume."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "8.7.5",
+    "kind": "Role permissions",
+    "question": "Whose assignment are you reviewing?",
+    "choices": [
+      {
+        "label": "Guest",
+        "result": "A guest may read this class during days one through seven. On day eight the temporary assignment ends."
+      },
+      {
+        "label": "Teacher",
+        "result": "The assigned teacher can read and mark the register throughout this example. Corrections require a separate duty."
+      },
+      {
+        "label": "Coordinator",
+        "result": "The coordinator can correct previous marks as well. The attendance role grants no billing access."
+      }
+    ]
+  },
+  "check": {
+    "id": "8.7.8",
+    "question": "The guest is still signed in on day eight. Can they read the class register under this policy?",
+    "answer": "No, the assignment has ended",
+    "other": "Yes, a signed-in session guarantees access",
+    "reason": "The guest’s identity can still be known while permission to view the class has expired."
+  },
+  "terms": [
+    {
+      "id": "8.7.3",
+      "term": "Authentication",
+      "definition": "Establishing confidence that someone or something is the identity it claims to be."
+    },
+    {
+      "id": "8.7.3",
+      "term": "Authorisation",
+      "definition": "A decision about whether a particular action on a resource is permitted."
+    }
+  ]
+}

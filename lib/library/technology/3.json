@@ -1,0 +1,113 @@
+{
+  "id": "8.3",
+  "parts": [
+    {
+      "id": "8.3.2",
+      "title": "One list, two jobs",
+      "related": "8.2",
+      "prompt": "How would sorting by name affect a first-come waiting list?",
+      "body": [
+        "At a registration desk the next place belongs to the earliest applicant. When someone phones, the same desk needs to find a particular booking number. The first task depends on arrival order. The second depends on identity.",
+        "Keep a queue for admissions and a separate index for lookups. Both can refer to the same booking record. Cancelling a request then requires care to keep the index and the queue consistent."
+      ]
+    },
+    {
+      "id": "8.3.3",
+      "title": "Why the middle tells you so much",
+      "related": "8.1",
+      "prompt": "What assumption lets you discard several cards after one comparison?",
+      "body": [
+        "Lay numbered cards in increasing order. If the middle card is 16 and you want 12, every card to the right is too large. You can set those cards and 16 aside. Repeat with the remaining cards.",
+        "Binary search keeps one promise. If the target exists, it lies inside the remaining interval. Each unsuccessful comparison shrinks that interval. Once it is empty, the promise rules out a match."
+      ]
+    },
+    {
+      "id": "8.3.4",
+      "title": "A search that returns a gap",
+      "related": "8.5",
+      "prompt": "Where would you insert a second copy of an existing number?",
+      "body": [
+        "Python’s bisect module helps maintain sorted lists. Its left insertion function locates the earliest position where a value could be placed while preserving order. Among duplicate values, the right insertion function puts a new copy after the existing group.",
+        "With cards 4, 8 and 12, searching for an insertion position for 10 points to the gap before 12. The same position is returned by left insertion for 12. A membership check must still compare the card at that position, if one exists, with the requested value."
+      ]
+    },
+    {
+      "id": "8.3.5",
+      "title": "Follow the middle card",
+      "related": "8.2",
+      "prompt": "Can a search establish absence in three comparisons?",
+      "body": [
+        "Choose a booking number. Each row starts with the range still under consideration. The outlined card is the midpoint inspected in that row. The next row drops the half that cannot contain the target.",
+        "Trace 12 and 24 first. Then try 19, which lies between two stored numbers. Watch the final comparison empty the interval. The absence of a match is a completed result, just as useful as finding a card."
+      ]
+    },
+    {
+      "id": "8.3.6",
+      "title": "The cost of doubling",
+      "related": "2.4",
+      "prompt": "What happens to a sequential scan when a file doubles in size?",
+      "body": [
+        "A sequential scan might inspect every card. Doubling the length can double that worst-case effort. Binary search on a sorted array can usually absorb a doubling with one extra comparison because the first comparison cuts the new problem roughly in half.",
+        "The time each comparison takes depends on how the cards are stored. Jumping to a middle card is cheap in an array. Finding it in a chain of linked records can itself require many steps. The representation and the procedure work together."
+      ]
+    },
+    {
+      "id": "8.3.7",
+      "title": "A quick lookup can mean a slow insertion",
+      "related": "8.10",
+      "prompt": "Which job dominates when new entries arrive every second?",
+      "body": [
+        "In a packed array the correct gap may be easy to find. Opening the gap may involve shifting thousands of later entries one place. That work can dominate the cost of adding a new card.",
+        "If a report runs once each evening, appending new records during the day and sorting once before the report may be reasonable. If readers need a continuously ordered list, the same plan offers stale results."
+      ]
+    },
+    {
+      "id": "8.3.8",
+      "title": "Try to disprove the search",
+      "related": "8.9",
+      "prompt": "What would you test before trusting a new catalogue index?",
+      "body": [
+        "Check an empty catalogue, a single card, the first and last numbers and a missing value between two neighbours. For duplicate cards, decide whether any matching position is acceptable or whether the first occurrence matters.",
+        "Now disturb the sorted order deliberately on paper. The midpoint can direct you away from an existing value. A program that requires sorted input needs a way to maintain that order whenever the catalogue changes."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "8.3.5",
+    "kind": "Binary search trace",
+    "question": "Which booking number are you looking for?",
+    "choices": [
+      {
+        "label": "12",
+        "result": "The search turns left at 16, then right at 8. The last card is 12."
+      },
+      {
+        "label": "24",
+        "result": "After 16, the middle of the right half is already 24. The search can stop early."
+      },
+      {
+        "label": "19",
+        "result": "The last candidate is 20. The interval closes with 19 missing between 16 and 20."
+      }
+    ]
+  },
+  "check": {
+    "id": "8.3.8",
+    "question": "Can a middle card of 16 rule out a 12 to its right in an unsorted list?",
+    "answer": "No, the order guarantee is missing",
+    "other": "Yes, because 12 is smaller",
+    "reason": "The comparison only rules out later cards if their values are known to be at least 16."
+  },
+  "terms": [
+    {
+      "id": "8.3.2",
+      "term": "Index structure",
+      "definition": "An auxiliary organisation of keys and references that helps locate records."
+    },
+    {
+      "id": "8.3.3",
+      "term": "Binary search",
+      "definition": "A search that compares a target with the middle of an ordered range and repeatedly narrows that range."
+    }
+  ]
+}

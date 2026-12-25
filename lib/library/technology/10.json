@@ -1,0 +1,113 @@
+{
+  "id": "8.10",
+  "parts": [
+    {
+      "id": "8.10.2",
+      "title": "What the service supplies",
+      "related": "2.4",
+      "prompt": "Who looks after the operating system when you use a finished online application?",
+      "body": [
+        "When you rent a virtual machine, you can choose and maintain much of its software. A managed platform takes over more of that work. With a finished online application, you usually concentrate on accounts, configuration and the records you put into it.",
+        "These are often called infrastructure, platform and software as a service. The dividing line matters during an incident. A school may rely on a provider for hardware repairs while still being responsible for deciding which staff can view a register."
+      ]
+    },
+    {
+      "id": "8.10.3",
+      "title": "Where unfinished work goes",
+      "related": "8.3",
+      "prompt": "If requests arrive twice as fast as they finish, what grows?",
+      "body": [
+        "Imagine a queue of confirmation emails. At the beginning of a minute, add new jobs to the unfinished ones. Workers take as many as they can complete. The rest wait for the next minute. This backlog is a count of work still owed.",
+        "A queue lets the booking service accept a burst without sending every email at once. It also separates the moment a job is accepted from the moment it finishes. A user who needs an immediate answer may need a different design."
+      ]
+    },
+    {
+      "id": "8.10.4",
+      "title": "Getting ready before the rush",
+      "related": "8.5",
+      "prompt": "Why might a system add capacity while its current load is low?",
+      "body": [
+        "Microsoft’s Azure guidance describes combining scheduled changes with rules based on measured demand. A provider can start extra instances before an expected busy period, leaving time for setup and application startup. Measurements can then guide further changes if the actual peak differs.",
+        "Imagine registration opening at nine. A rule that first notices a surge at nine cannot supply workers that needed several minutes to start before nine. Planning ahead trades some spare capacity for shorter waits at the beginning."
+      ]
+    },
+    {
+      "id": "8.10.5",
+      "title": "Follow six minutes of work",
+      "related": "8.2",
+      "prompt": "Does adding a second worker later erase the delay from the first two minutes?",
+      "body": [
+        "The demonstration sends 12, 12, 8, 4, 2 and 0 new jobs into a queue over six minutes. A worker completes at most six jobs in each minute. Choose when the second worker becomes ready, then move along the timeline.",
+        "Each bar is unfinished work at the end of that minute. Spare capacity cannot be carried forward. These fictional workers face identical jobs and no downstream limits. Real queues can include retries, priorities and jobs of very different lengths."
+      ]
+    },
+    {
+      "id": "8.10.6",
+      "title": "The narrowest stage",
+      "related": "2.5",
+      "prompt": "What happens when twelve workers share one slow printer?",
+      "body": [
+        "A service can prepare twelve certificates per minute while the printer can finish only four. Preparing more certificates moves the queue to the printer. People waiting for paper still receive at most four per minute.",
+        "Look at arrivals, completions and waiting time at each stage. A worker can look almost idle while waiting for a database. Increasing the number of waiting workers may add cost and contention. The useful question is where unfinished work accumulates."
+      ]
+    },
+    {
+      "id": "8.10.7",
+      "title": "What happens after a retry?",
+      "related": "8.12",
+      "prompt": "How can a second attempt refer to the same reservation?",
+      "body": [
+        "A connection drops after the service saves a reservation but before the receipt reaches the phone. The user sees no confirmation and tries again. From the user’s perspective it is one request. The service has received two messages.",
+        "A service can attach one stable reference to the intended operation and recognise a repeat. An idempotent operation has the same intended effect when repeated as when applied once. This matters whenever the sender cannot tell whether the first attempt succeeded."
+      ]
+    },
+    {
+      "id": "8.10.8",
+      "title": "When to let extra capacity go",
+      "related": "2.23",
+      "prompt": "Which measurements would tell you the registration rush is really over?",
+      "body": [
+        "The arrival rate can fall while hundreds of earlier requests remain unfinished. Check the age of the oldest request, queue length and completion rate before retiring workers. A momentary lull can otherwise prolong the wait.",
+        "Keeping extra workers available also has a cost. Decide how long a user should reasonably wait and compare policies against that target. A useful experiment includes a second burst just after demand first subsides."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "8.10.5",
+    "kind": "Cloud queue",
+    "question": "When does the second worker become available?",
+    "choices": [
+      {
+        "label": "Never",
+        "result": "One worker completes six jobs per minute while work lasts. Two jobs remain after minute six."
+      },
+      {
+        "label": "Minute 3",
+        "result": "A backlog builds for two minutes. Extra capacity clears it by the end of minute four."
+      },
+      {
+        "label": "Minute 1",
+        "result": "Both workers are ready before the first burst. All jobs finish in their arrival minute in this simplified example."
+      }
+    ]
+  },
+  "check": {
+    "id": "8.10.8",
+    "question": "Twelve jobs arrive at an empty queue. One worker can finish six. How many remain after a minute?",
+    "answer": "Six jobs",
+    "other": "Twelve jobs",
+    "reason": "The queue starts at zero, gains twelve and loses six completed jobs. Six carry over into the next minute."
+  },
+  "terms": [
+    {
+      "id": "8.10.3",
+      "term": "Backlog",
+      "definition": "Work that has arrived but is still waiting for completion."
+    },
+    {
+      "id": "8.10.7",
+      "term": "Idempotence",
+      "definition": "The property that repeating the same operation has the same intended effect as performing it once."
+    }
+  ]
+}

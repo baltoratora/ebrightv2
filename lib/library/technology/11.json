@@ -1,0 +1,113 @@
+{
+  "id": "8.11",
+  "parts": [
+    {
+      "id": "8.11.2",
+      "title": "Why keep more than one copy?",
+      "related": "5.22",
+      "prompt": "When would a shared database under one operator be enough?",
+      "body": [
+        "A warehouse, courier and shop each keep a record of a parcel. Their separate histories disagree about when custody changed. One solution is to appoint a trusted operator to keep a common database. Another is to agree on rules for maintaining replicated records across organisations.",
+        "Blockchain designs group records into blocks linked to earlier blocks. Participants can keep copies and check the agreed history under shared rules. Replication adds coordination work. The value depends on who needs to participate and how much authority they can delegate."
+      ]
+    },
+    {
+      "id": "8.11.3",
+      "title": "A history and a current answer",
+      "related": "8.9",
+      "prompt": "Why should the shop be able to see an earlier address after a correction?",
+      "body": [
+        "A log records accepted events in order. A current view answers a narrower question, such as where the parcel is due now. In Hyperledger Fabric the ledger includes a blockchain history and a database called the world state, which holds current values.",
+        "A later transaction can change a current value while the earlier event remains in the history. A well-designed correction identifies the record it concerns. Otherwise a reader might count the update as a second delivery."
+      ]
+    },
+    {
+      "id": "8.11.4",
+      "title": "Groceries in Azraq",
+      "related": "4.22",
+      "prompt": "What agreement did the participating organisations need outside the software?",
+      "body": [
+        "The World Food Programme’s 2017 innovation report describes an early deployment of Building Blocks in the Azraq refugee camp in Jordan. People redeemed assistance for purchases through a system that used a blockchain to record transfers.",
+        "A shared record can help participants reconcile what was redeemed. Decisions about eligibility, the assistance amount and how someone can dispute a mistake still depend on people and institutions. A ledger is one part of delivering assistance."
+      ]
+    },
+    {
+      "id": "8.11.5",
+      "title": "Correct a parcel record",
+      "related": "8.8",
+      "prompt": "When the destination changes, how many parcels are there?",
+      "body": [
+        "Follow a single fictional parcel through three accepted entries. The first records a destination, the second transfers custody and the third corrects the destination. Read the current card below the history after every step.",
+        "This example replays events in the order shown. It leaves out network delays and agreement protocols. A correction changes the current destination without deleting the earlier instruction or moving the parcel physically."
+      ]
+    },
+    {
+      "id": "8.11.6",
+      "title": "Who gets to write?",
+      "related": "8.7",
+      "prompt": "Should a shop be able to declare that a courier picked up a parcel?",
+      "body": [
+        "Participants can have different rights to propose or approve entries. A handover policy might require acknowledgement by both organisations. A change to delivery instructions could follow a different policy.",
+        "Separate the question of who may approve an event from the question of its place in the accepted order. Two valid instructions arriving close together can imply different current destinations depending on which takes effect last."
+      ]
+    },
+    {
+      "id": "8.11.7",
+      "title": "When the sensor is wrong",
+      "related": "9.9",
+      "prompt": "What would make you believe a temperature reading was accurate?",
+      "body": [
+        "A sensor in a delivery van reports a comfortable temperature. It was mounted beside the cooling vent while the parcel sat in the sun. An accurate copy of its reading can still misdescribe conditions around the parcel.",
+        "The link between an outside observation and a digital record needs its own evidence. Ask where the sensor was placed, when it was checked and which parcel it was associated with. Agreement among copies cannot supply that missing context."
+      ]
+    },
+    {
+      "id": "8.11.8",
+      "title": "What should stay outside the record?",
+      "related": "5.10",
+      "prompt": "Would every participant need a permanent copy of a home address?",
+      "body": [
+        "A shared history can be difficult to revise across every copy. Before recording personal details, decide who actually needs them, when they should be removed and how an error will be handled. A limited reference to a separately managed record may be sufficient.",
+        "A reference can still identify someone when combined with other information. A simpler system may be preferable if one organisation already has authority to maintain the record and frequent deletion is important."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "8.11.5",
+    "kind": "Parcel history",
+    "question": "How far through the ledger should we read?",
+    "choices": [
+      {
+        "label": "Created",
+        "result": "The first entry names North as the depot. The warehouse still holds the parcel."
+      },
+      {
+        "label": "Collected",
+        "result": "Custody changes to the courier. The destination stays North."
+      },
+      {
+        "label": "Corrected",
+        "result": "The destination is now South. All three entries describe the same parcel and the courier still holds it."
+      }
+    ]
+  },
+  "check": {
+    "id": "8.11.8",
+    "question": "The destination is corrected while the parcel is in transit. What changes in this example?",
+    "answer": "The current destination",
+    "other": "The number of parcels",
+    "reason": "A correction updates the destination for the same parcel. The earlier events remain part of its history."
+  },
+  "terms": [
+    {
+      "id": "8.11.3",
+      "term": "World state",
+      "definition": "In Hyperledger Fabric, the current values recorded by the ledger, distinct from its full transaction history."
+    },
+    {
+      "id": "8.11.5",
+      "term": "Permissioned network",
+      "definition": "A network in which participation or particular actions require approval under defined rules."
+    }
+  ]
+}
