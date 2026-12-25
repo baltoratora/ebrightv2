@@ -1,0 +1,109 @@
+{
+  "id": "8.9",
+  "parts": [
+    {
+      "id": "8.9.2",
+      "title": "Decide what one row means",
+      "related": "8.3",
+      "prompt": "Can a single student appear twice in a valid attendance table?",
+      "body": [
+        "A student attends a regular class and a make-up lesson in one week. A table with one row per lesson attended should count two visits. A report on distinct learners should count one person.",
+        "The unit of analysis is the thing each observation represents. Decide whether it is a student, a booking or a class meeting before joining tables. Joining one booking to several reminder messages can multiply the rows without adding a single visit."
+      ]
+    },
+    {
+      "id": "8.9.3",
+      "title": "Cancelled, absent or unknown?",
+      "related": "8.7",
+      "prompt": "How would you distinguish a cancelled lesson from a missing register?",
+      "body": [
+        "A cancelled class has no attendance opportunity. A class that ran with everybody absent has zero arrivals. A class that ran but has no register has an unknown number of arrivals. These states call for different treatment.",
+        "Use a separate status field to preserve the difference. A total should state whether it covers scheduled, held or reported lessons. A change in that population can move the rate even when nobody changes behaviour."
+      ]
+    },
+    {
+      "id": "8.9.4",
+      "title": "A blank answer in a national survey",
+      "related": "5.7",
+      "prompt": "What information would you want beside a published estimate?",
+      "body": [
+        "The US Census Bureau describes item nonresponse in the American Community Survey. A household may return the form while leaving a required question unanswered. For some missing values the processing system can use information elsewhere on the form or responses from similar households.",
+        "Replacing a missing value with an estimate is called imputation. The bureau publishes measures of how often values were supplied during processing. Keeping track of those replacements helps readers assess how much of a result comes from direct answers."
+      ]
+    },
+    {
+      "id": "8.9.5",
+      "title": "Restore a missing register",
+      "related": "8.5",
+      "prompt": "Why can a late register move the rate by so much?",
+      "body": [
+        "Branch A reports nine arrivals from ten bookings. Branch B had thirty bookings. First see what is known while B’s register is missing. Then reveal it and adjust its arrivals. The invented figures let you compare a rate across bookings with an average across branches.",
+        "At eighteen arrivals in B, its own rate is 60%. An equal average of the two branches gives 75%. Pooling the bookings gives 27 arrivals out of 40, or 67.5%. Each result answers a different question."
+      ]
+    },
+    {
+      "id": "8.9.6",
+      "title": "Put bounds around an unknown",
+      "related": "7.10",
+      "prompt": "How far could the overall figure move without contradicting the records?",
+      "body": [
+        "Before B reports, the lowest possible total is nine arrivals and the highest is thirty-nine. With forty bookings, the overall rate lies between 22.5% and 97.5%. These limits assume each booked place produces at most one arrival and the booking counts are correct.",
+        "This range gives possible values under those assumptions. It assigns no probability to the points inside it. To estimate which outcomes are more likely you would need evidence about B and about why the report is late."
+      ]
+    },
+    {
+      "id": "8.9.7",
+      "title": "Who is missing from the table?",
+      "related": "1.6",
+      "prompt": "When would the reported branches give a misleading picture of all branches?",
+      "body": [
+        "Busy branches might submit their registers late because staff are helping larger groups. A lunchtime snapshot would then overrepresent smaller branches. A high percentage of submitted forms could still leave many bookings unseen.",
+        "Compare reporting coverage by branch size and time of day. Revisit earlier snapshots after late data arrive. These comparisons help decide whether a provisional dashboard is reliable enough for a particular decision."
+      ]
+    },
+    {
+      "id": "8.9.8",
+      "title": "Give the figure a useful caption",
+      "related": "6.8",
+      "prompt": "What should a manager learn from a dashboard before interpreting the trend?",
+      "body": [
+        "A label such as 90% attendance leaves its population unclear. A more informative caption says that nine of ten reported bookings arrived, with thirty more bookings awaiting a register. Add the reporting time and the next expected refresh.",
+        "When a late register arrives, preserve the earlier snapshot if people made decisions from it. Being able to explain why yesterday’s number changed makes a trend easier to trust."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "8.9.5",
+    "kind": "Attendance dashboard",
+    "question": "Has Branch B submitted its register?",
+    "choices": [
+      {
+        "label": "Missing",
+        "result": "Only ten of forty bookings have a recorded outcome. The rate for all forty remains unknown."
+      },
+      {
+        "label": "Received",
+        "result": "The pooled rate gives every booking equal weight. The branch average gives the small and large branches equal weight."
+      }
+    ]
+  },
+  "check": {
+    "id": "8.9.8",
+    "question": "A reports 9 of 10 arrivals and B reports 18 of 30. What fraction of all bookings arrived?",
+    "answer": "27 of 40",
+    "other": "75 of 100",
+    "reason": "Pool the counts first. The equal average of the branch percentages gives each branch one vote despite the difference in size."
+  },
+  "terms": [
+    {
+      "id": "8.9.2",
+      "term": "Unit of analysis",
+      "definition": "The entity or event treated as one observation in an analysis."
+    },
+    {
+      "id": "8.9.4",
+      "term": "Imputation",
+      "definition": "Supplying an estimated or inferred value in place of a missing observation."
+    }
+  ]
+}

@@ -33,6 +33,11 @@ import {
   closingQuestions as scienceQuestions,
   activities as scienceActivities,
 } from "@/lib/library/science";
+import {
+  activities as techActivities,
+  closingQuestions as techQuestions,
+} from "@/lib/library/technology";
+import { TechnologyLab } from "./Technology";
 import { ScienceLab } from "./Science";
 import { LanguageLab } from "./Language";
 import { PoliticsLab } from "./Politics";
@@ -90,7 +95,9 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
     geopoliticsQuestions.get(page.id) ??
     politicsQuestions.get(page.id) ??
     languageQuestions.get(page.id) ??
-    scienceQuestions.get(page.id);
+    scienceQuestions.get(page.id) ??
+    techQuestions.get(page.id);
+  const techActivity = techActivities.get(page.id);
   const scienceActivity = scienceActivities.get(page.id);
   const languageActivity = languageActivities.get(page.id);
   const activity = politicalScenarios.get(page.id);
@@ -276,7 +283,8 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
                       : (exerciseLabel(entry.id) ??
                         politicalLabel(entry.id) ??
                         languageActivities.get(entry.id)?.kind ??
-                        scienceActivities.get(entry.id)?.kind),
+                        scienceActivities.get(entry.id)?.kind ??
+                        techActivities.get(entry.id)?.kind),
                 }))}
               />
               {sequence[i + 1] && (
@@ -295,6 +303,9 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
               {activity && <PoliticsLab key={page.id} item={activity} />}
               {languageActivity && (
                 <LanguageLab key={page.id} item={languageActivity} />
+              )}
+              {techActivity && (
+                <TechnologyLab key={page.id} item={techActivity} />
               )}
               {scienceActivity && (
                 <ScienceLab key={page.id} item={scienceActivity} />
@@ -354,6 +365,13 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
                 Try <a href="#7.1.5">flower inheritance</a>,{" "}
                 <a href="#7.7.5">hydrogen’s spectrum</a> or{" "}
                 <a href="#7.10.5">a shift in daily temperatures</a>.
+              </p>
+            )}
+            {page.id === "8.0" && (
+              <p className="connection">
+                Trace <a href="#8.3.5">a binary search</a>,{" "}
+                <a href="#8.5.5">forecast attendance</a> or{" "}
+                <a href="#8.12.5">try three booking screens</a>.
               </p>
             )}
             <h2>Where to begin</h2>

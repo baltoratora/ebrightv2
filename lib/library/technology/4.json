@@ -1,0 +1,109 @@
+{
+  "id": "8.4",
+  "parts": [
+    {
+      "id": "8.4.2",
+      "title": "What counts as a plan?",
+      "related": "8.2",
+      "prompt": "Which details must a timetable settle before anyone can use it?",
+      "body": [
+        "A planner needs choices, rules and a way to recognise a finished answer. For three lessons it might choose a room and time for each one. The rooms have capacities and the teachers have other appointments.",
+        "List the options separately before combining them. A room can be available and a teacher can be free, yet the pair may never be free together. A complete plan has to satisfy the rules across all the lessons."
+      ]
+    },
+    {
+      "id": "8.4.3",
+      "title": "Rules and preferences",
+      "related": "2.4",
+      "prompt": "Would you accept an extra ten minutes of travel for a quieter room?",
+      "body": [
+        "A hard constraint excludes a plan. A preference helps rank the plans that remain. If ten people need seats, an eight-seat room drops out before its convenient location earns any points.",
+        "The objective is the quantity the planner tries to improve. Minimising travel and minimising empty seats can favour different rooms. Even a perfectly optimised solution reflects somebody’s choice of what to value."
+      ]
+    },
+    {
+      "id": "8.4.4",
+      "title": "A rover chooses a rock",
+      "related": "9.10",
+      "prompt": "Which decision stayed with scientists on Earth?",
+      "body": [
+        "In July 2016 NASA’s Curiosity rover used its navigation camera to survey the ground after a drive on Mars. Software called AEGIS (Autonomous Exploration for Gathering Increased Science) chose a rock using criteria set by the science team. The ChemCam instrument examined nine points on the selected rock.",
+        "The scientists could specify what made a target interesting before seeing this particular view. The rover could apply those preferences locally while the team waited for images. This is a bounded form of autonomy. People still defined the task and interpreted the observations."
+      ]
+    },
+    {
+      "id": "8.4.5",
+      "title": "Choose a room for the group",
+      "related": "8.1",
+      "prompt": "At what group size do the two priorities start recommending the same room?",
+      "body": [
+        "Three fictional rooms are available at the same time. The nearest has the most seats. Choose a priority and change the group size. The planner first excludes rooms that cannot seat everyone, then ranks the remaining rooms.",
+        "Shortest walk picks the fewest minutes. Closest fit minimises unused seats. Set the group to eleven and check whether either priority can rescue the plan. A useful planner can report a conflict without quietly relaxing a requirement."
+      ]
+    },
+    {
+      "id": "8.4.6",
+      "title": "Why the first choice can block the second",
+      "related": "8.3",
+      "prompt": "Which class should get the large room first?",
+      "body": [
+        "A group of four and a group of ten meet at noon. The only rooms have four and ten seats. Giving the smaller group first pick of the nearer large room leaves the second group stranded.",
+        "A search procedure can undo the first choice and try a different room. This is backtracking. Another approach is to place the group with the fewest options first. Here that strategy finds the only workable pairing immediately."
+      ]
+    },
+    {
+      "id": "8.4.7",
+      "title": "A number for someone else’s inconvenience",
+      "related": "5.22",
+      "prompt": "Whose journey is missing from a score based on staff travel?",
+      "body": [
+        "Suppose a timetable saves a teacher ten minutes and adds three minutes for each of twelve students. The teacher experiences a shorter day. Taken together, the students spend an additional thirty-six minutes travelling.",
+        "A team might compare total time, the longest individual journey and the number of people needing a transfer. Showing these separately can expose a burden that disappears inside a single score."
+      ]
+    },
+    {
+      "id": "8.4.8",
+      "title": "When the planner says impossible",
+      "related": "8.12",
+      "prompt": "What explanation would let a person revise the request?",
+      "body": [
+        "A group of eleven cannot fit any of the three rooms. Adding a stronger preference for short walks cannot create seats. A useful explanation identifies the largest available room and the shortfall.",
+        "The organiser might permit a different time, a different building or two sessions. Each changes the task in a different way. The planner should say which condition changed before presenting a revised answer."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "8.4.5",
+    "kind": "Room planner",
+    "question": "What should the planner minimise?",
+    "choices": [
+      {
+        "label": "Shortest walk",
+        "result": "Compare minutes among the rooms with enough seats. The nearest room also has the largest capacity."
+      },
+      {
+        "label": "Closest fit",
+        "result": "Compare unused places after seating everyone. A smaller room can win even when it takes longer to reach."
+      }
+    ]
+  },
+  "check": {
+    "id": "8.4.8",
+    "question": "Every room holds ten or fewer people. Eleven need seats together. What can the planner conclude?",
+    "answer": "No room meets the requirement",
+    "other": "The nearest room is a valid solution",
+    "reason": "Ranking applies after the capacity check. The organiser needs to change the available rooms or agree to a different arrangement."
+  },
+  "terms": [
+    {
+      "id": "8.4.3",
+      "term": "Objective function",
+      "definition": "A rule that assigns a score or cost to each candidate solution so alternatives can be ranked."
+    },
+    {
+      "id": "8.4.6",
+      "term": "Backtracking",
+      "definition": "Revisiting an earlier decision when the choices made so far cannot lead to a solution."
+    }
+  ]
+}

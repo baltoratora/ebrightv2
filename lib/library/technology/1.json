@@ -1,0 +1,113 @@
+{
+  "id": "8.1",
+  "parts": [
+    {
+      "id": "8.1.2",
+      "title": "When is a map a graph?",
+      "related": "4.14",
+      "prompt": "Where would you put a point if two paths crossed on different floors?",
+      "body": [
+        "A student at the gate needs to reach a lecture hall. Draw one dot for each place where the student can make a decision. Join two dots when a person can walk between them directly. The result is a graph. Each dot is a vertex and each connection is an edge.",
+        "A bridge can cross a path on paper without providing a way down. Adding a dot at that crossing invents a shortcut. Removing a real junction has the opposite effect. A drawing that looks convincing can quietly change the answer."
+      ]
+    },
+    {
+      "id": "8.1.3",
+      "title": "What should a connection cost?",
+      "related": "8.3",
+      "prompt": "Which route would you take in heavy rain?",
+      "body": [
+        "Give each edge a weight, such as a walking time in minutes. A walk lasting two minutes followed by another lasting three costs five. With equal weights, counting edges works. With different weights, a trip with more edges can be quicker.",
+        "Time and distance tell different stories on a steep campus. A covered walkway might take longer and still be preferable during a downpour. If shelter is essential, remove uncovered edges before comparing travel times. If shelter is optional, describe how much extra time you would accept."
+      ]
+    },
+    {
+      "id": "8.1.4",
+      "title": "A step-free London journey",
+      "related": "8.12",
+      "prompt": "What could go wrong after someone has reached the platform?",
+      "body": [
+        "Transport for London publishes a step-free Tube guide. A traveller might get from the street to a platform by lift and still face a step or a gap when boarding. The guide distinguishes access to the platform from access onto the train and identifies arrangements such as boarding ramps.",
+        "For a journey planner, a single accessible flag on a station loses important information. A richer model gives entrances, platforms and boarding points separate identities. The links between them can describe stairs, lifts and changes in level."
+      ]
+    },
+    {
+      "id": "8.1.5",
+      "title": "Find a way across campus",
+      "related": "8.4",
+      "prompt": "When does a longer route become the quickest usable one?",
+      "body": [
+        "The same gate and hall appear in each version of this fictional campus. The upper route uses stairs. The lower route uses a lift. The direct outdoor path from gate to hall takes nine minutes and has no steps.",
+        "Choose a travel condition. Add the times printed along each usable path before looking at the answer. In the last version the traveller still needs a step-free route and the lift is out of service. Watch which connections disappear from consideration."
+      ]
+    },
+    {
+      "id": "8.1.6",
+      "title": "A path home can be different",
+      "related": "8.11",
+      "prompt": "How would you model a gate that only allows people to exit?",
+      "body": [
+        "An ordinary line describes movement in both directions. An arrow can describe a link in one direction. A station exit might connect a platform to the street even when entry through that gate is forbidden.",
+        "Think about the journey back from the lecture hall. An escalator that carries you upstairs might save two minutes on the outward journey. Returning by a different staircase adds a cost. Two arrows with different weights capture this asymmetry."
+      ]
+    },
+    {
+      "id": "8.1.7",
+      "title": "What stays true when the map changes?",
+      "related": "8.2",
+      "prompt": "Would moving a dot on the page affect the travel time?",
+      "body": [
+        "Redraw the same graph as a circle. If all the connections and their weights survive, the cheapest route keeps the same cost. A program can store neighbours and times in a list without storing the drawing at all.",
+        "Now imagine the program estimates time from the straight-line distance between dots. The same redraw becomes dangerous. Coordinates have become part of its evidence. This is a useful test of which details your abstraction actually uses."
+      ]
+    },
+    {
+      "id": "8.1.8",
+      "title": "When to withhold directions",
+      "related": "8.9",
+      "prompt": "What should the app show if it cannot confirm that a lift works?",
+      "body": [
+        "A route planner can distinguish a working lift, a closed lift and a lift of unknown status. Treating unknown as open can send someone to a dead end. Treating it as closed may hide a usable shortcut.",
+        "One response is to show a confirmed route first and flag a shorter alternative with its uncertainty. If every possible route needs an unconfirmed lift, a useful answer explains what the system could verify and when the information was last checked."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "8.1.5",
+    "kind": "Campus route planner",
+    "question": "Which paths may the traveller use?",
+    "choices": [
+      {
+        "label": "Any route",
+        "result": "Two minutes to the stairs and two more to the hall make the upper path the quickest."
+      },
+      {
+        "label": "Step-free",
+        "result": "The lift path takes seven minutes. The direct outdoor link has fewer edges but costs two minutes more."
+      },
+      {
+        "label": "Lift closed",
+        "result": "With stairs excluded and the lift closed, the nine-minute outdoor path is the only remaining option."
+      }
+    ]
+  },
+  "check": {
+    "id": "8.1.8",
+    "question": "One direct edge costs nine minutes. Two other edges cost three and four. Which walk is quicker?",
+    "answer": "The two-edge walk",
+    "other": "The direct walk",
+    "reason": "Three plus four is seven. Counting connections alone would miss the faster path."
+  },
+  "terms": [
+    {
+      "id": "8.1.2",
+      "term": "Graph",
+      "definition": "A set of vertices and the edges that connect them."
+    },
+    {
+      "id": "8.1.3",
+      "term": "Edge weight",
+      "definition": "A value attached to a connection, such as its cost, distance or travel time."
+    }
+  ]
+}

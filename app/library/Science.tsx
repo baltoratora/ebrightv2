@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from "react";
+import { Plot, ModelLab } from "./ModelLab";
 import type { Activity } from "@/lib/library/science";
 import {
   controls,
@@ -18,36 +18,11 @@ import {
   doppler,
   weather,
 } from "@/lib/library/science/models";
-import { Switcher } from "./shared";
-import { RangeControl } from "./RangeControl";
 
 const teal = "#21665e",
   rust = "#933e29",
   gold = "#a57224",
   grid = "#b09b79";
-function Plot({
-  label,
-  children,
-  height = 154,
-  night = false,
-}: {
-  label: string;
-  children: ReactNode;
-  height?: number;
-  night?: boolean;
-}) {
-  return (
-    <svg
-      className={"science-plot" + (night ? " night" : "")}
-      viewBox={"0 0 320 " + height}
-      role="img"
-      aria-label={label}
-    >
-      {children}
-    </svg>
-  );
-}
-
 function Flower({ white }: { white: boolean }) {
   return (
     <svg viewBox="0 0 40 40" width="36" height="36" aria-hidden="true">
@@ -756,39 +731,12 @@ function Visual({
   }
 }
 export function ScienceLab({ item }: { item: Activity }) {
-  const control = controls[item.id];
-  const [choice, choose] = useState(0);
-  const [value, setValue] = useState(control?.initial ?? 0);
-  const selected = item.choices[choice];
   return (
-    <figure className="comparison exercise geo-lab science-lab">
-      <figcaption>
-        <span className="exercise-label">{item.kind}</span>
-        {item.question}
-      </figcaption>
-      <Switcher
-        labels={item.choices.map((c) => c.label)}
-        label={item.question}
-        active={choice}
-        choose={choose}
-      />
-      <div className="science-view" aria-live="polite" aria-atomic="true">
-        <Visual
-          id={item.id}
-          choice={choice}
-          label={selected.label}
-          value={value}
-        />
-      </div>
-      {control && (
-        <RangeControl
-          id="science-range"
-          control={control}
-          value={value}
-          setValue={setValue}
-        />
-      )}
-      <div className="science-note">{selected.result}</div>
-    </figure>
+    <ModelLab
+      volume="science"
+      item={item}
+      control={controls[item.id]}
+      Visual={Visual}
+    />
   );
 }

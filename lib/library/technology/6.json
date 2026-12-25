@@ -1,0 +1,113 @@
+{
+  "id": "8.6",
+  "parts": [
+    {
+      "id": "8.6.2",
+      "title": "From pixels to a useful signal",
+      "related": "7.3",
+      "prompt": "What can a small patch of a bicycle photograph tell you?",
+      "body": [
+        "Zoom in on the rim of a wheel. A few pixels might contain a sharp change from black rubber to pale pavement. The same change might occur along the edge of a bench. An edge gives local evidence without identifying the whole object.",
+        "In a convolutional network a small grid of weights can be reused at many positions in an image. Repeating the calculation produces a feature map. Its values tell the next layer where a particular pattern produced a strong response."
+      ]
+    },
+    {
+      "id": "8.6.3",
+      "title": "What a layer adds",
+      "related": "8.5",
+      "prompt": "What would happen if every layer only multiplied and added numbers?",
+      "body": [
+        "One unit multiplies inputs by weights, adds the results and may add a bias. A rectified linear unit, or ReLU, passes positive values through and turns negative values into zero. Zero stays zero.",
+        "Without a nonlinear step, a chain of ordinary linear transformations with biases can be combined into one affine transformation. A step such as ReLU lets different parts of the network respond to different input patterns. Training adjusts the weights using examples."
+      ]
+    },
+    {
+      "id": "8.6.4",
+      "title": "The snow behind the wolf",
+      "related": "1.6",
+      "prompt": "How would you separate an animal cue from a background cue?",
+      "body": [
+        "In a study of model explanations, Marco Ribeiro and colleagues deliberately assembled a misleading training set. Wolf photographs had snowy backgrounds and husky photographs did not. They built a classifier using features from a pretrained network.",
+        "An explanation could highlight the background as evidence behind a prediction. The example gives a practical reason to collect wolves on bare ground and huskies in snow. A strong score on more pictures with the same background pattern would leave the shortcut undetected."
+      ]
+    },
+    {
+      "id": "8.6.5",
+      "title": "Read a tiny edge detector",
+      "related": "7.3",
+      "prompt": "Which change flips the sign without changing the strength of the edge?",
+      "body": [
+        "Each square in the image is dark (0) or bright (1). The filter subtracts the left column from the right column. Its middle column has zero weight. Multiply each pixel by its matching weight and add the nine products.",
+        "Switch the bright side and watch both the raw sum and the value after ReLU. This is one hand-chosen filter at one position. A trained network can use many filters, including one sensitive to the opposite direction."
+      ]
+    },
+    {
+      "id": "8.6.6",
+      "title": "A lost edge can still be useful",
+      "related": "8.3",
+      "prompt": "How could two filters preserve both directions of contrast?",
+      "body": [
+        "With a bright left side and a dark right side the example gives a negative response. ReLU turns it into zero. A flat patch also gives zero. At this point a single output cannot tell the two patches apart.",
+        "A second filter can reverse every sign. It responds positively to the edge the first one missed. Together the two outputs distinguish a left edge, a right edge and a flat patch. Later layers can combine those signals across nearby positions."
+      ]
+    },
+    {
+      "id": "8.6.7",
+      "title": "How a network learns a weight",
+      "related": "8.9",
+      "prompt": "What is the difference between a prediction and a training signal?",
+      "body": [
+        "During a forward pass a network computes a prediction. A loss function assigns a cost to the disagreement between that prediction and the training target. Backpropagation works backwards through the computation to find how sensitive the loss is to each weight.",
+        "An optimiser uses those sensitivities to adjust weights in small steps. Lower training loss says the examples are being fitted more closely. Separate images are needed to see whether the changes transfer to unfamiliar scenes."
+      ]
+    },
+    {
+      "id": "8.6.8",
+      "title": "Build a fairer image test",
+      "related": "8.5",
+      "prompt": "Which photographs should go into a test of background dependence?",
+      "body": [
+        "Photograph the same bicycle in front of a wall, beside trees and indoors. Include photographs of each place without the bicycle. Keep those scenes separate from training examples. Compare how often the model misses the bicycle and how often it invents one.",
+        "If performance falls only indoors, look further. Lighting, camera angle and distance may have changed alongside the background. A carefully paired set helps distinguish competing explanations for the same error."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "8.6.5",
+    "kind": "Pixel filter",
+    "question": "Where are the bright pixels?",
+    "choices": [
+      {
+        "label": "Right side",
+        "result": "Three right-column pixels each contribute one. A positive response survives ReLU."
+      },
+      {
+        "label": "Left side",
+        "result": "Each bright pixel now meets a weight of minus one. The raw response changes sign and ReLU returns zero."
+      },
+      {
+        "label": "All bright",
+        "result": "Equal brightness on both sides cancels in the sum. Brightness alone cannot activate this filter."
+      }
+    ]
+  },
+  "check": {
+    "id": "8.6.8",
+    "question": "A filter gives a raw value of minus three. What does ReLU pass on?",
+    "answer": "Zero",
+    "other": "Three",
+    "reason": "ReLU clips negative inputs to zero. Taking an absolute value would be a different operation."
+  },
+  "terms": [
+    {
+      "id": "8.6.2",
+      "term": "Feature map",
+      "definition": "A grid of responses formed by applying a filter at different positions in an input."
+    },
+    {
+      "id": "8.6.3",
+      "term": "Activation function",
+      "definition": "A rule that transforms a unit’s input sum into the output passed to the next stage."
+    }
+  ]
+}

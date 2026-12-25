@@ -1,0 +1,218 @@
+[
+  {
+    "id": "8.1",
+    "sources": [
+      {
+        "label": "Step-free Tube guide · Transport for London",
+        "url": "https://content.tfl.gov.uk/step-free-tube-guide-map.pdf"
+      },
+      {
+        "label": "Pathways at a station · GTFS",
+        "url": "https://gtfs.org/getting-started/features/pathways/"
+      },
+      {
+        "label": "Graph search · Harvard CS50",
+        "url": "https://cs50.harvard.edu/extension/ai/2026/spring/notes/0/"
+      }
+    ]
+  },
+  {
+    "id": "8.2",
+    "sources": [
+      {
+        "label": "Leap years · US Naval Observatory",
+        "url": "https://aa.usno.navy.mil/faq/leap_years"
+      },
+      {
+        "label": "Control flow · Python documentation",
+        "url": "https://docs.python.org/3/tutorial/controlflow.html"
+      },
+      {
+        "label": "Calendar functions · Python documentation",
+        "url": "https://docs.python.org/3/library/calendar.html"
+      }
+    ]
+  },
+  {
+    "id": "8.3",
+    "sources": [
+      {
+        "label": "Binary search · NIST",
+        "url": "https://xlinux.nist.gov/dads/HTML/binarySearch.html"
+      },
+      {
+        "label": "Bisection in ordered lists · Python documentation",
+        "url": "https://docs.python.org/3/library/bisect.html"
+      },
+      {
+        "label": "Double-ended queues · Python documentation",
+        "url": "https://docs.python.org/3/library/collections.html"
+      }
+    ]
+  },
+  {
+    "id": "8.4",
+    "sources": [
+      {
+        "label": "How Curiosity chose a target · NASA",
+        "url": "https://science.nasa.gov/resource/autonomous-selection-of-a-rovers-laser-target-on-mars/"
+      },
+      {
+        "label": "Employee scheduling · Google OR-Tools",
+        "url": "https://developers.google.com/optimization/scheduling/employee_scheduling"
+      },
+      {
+        "label": "Optimisation · Harvard CS50",
+        "url": "https://cs50.harvard.edu/ai/2020/notes/3/"
+      }
+    ]
+  },
+  {
+    "id": "8.5",
+    "sources": [
+      {
+        "label": "How recommendations work · Netflix",
+        "url": "https://help.netflix.com/en/node/100639"
+      },
+      {
+        "label": "Nearest neighbours · scikit-learn",
+        "url": "https://scikit-learn.org/stable/modules/neighbors.html"
+      },
+      {
+        "label": "Time series splits · scikit-learn",
+        "url": "https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.TimeSeriesSplit.html"
+      },
+      {
+        "label": "Data leakage · scikit-learn",
+        "url": "https://scikit-learn.org/stable/common_pitfalls"
+      }
+    ]
+  },
+  {
+    "id": "8.6",
+    "sources": [
+      {
+        "label": "Explaining classifier predictions · Ribeiro, Singh and Guestrin",
+        "url": "https://arxiv.org/abs/1602.04938"
+      },
+      {
+        "label": "Shortcut learning · Geirhos and colleagues",
+        "url": "https://arxiv.org/abs/2004.07780"
+      },
+      {
+        "label": "Two-dimensional filters · PyTorch",
+        "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.modules.conv.Conv2d.html"
+      },
+      {
+        "label": "Neural network glossary · Google",
+        "url": "https://developers.google.com/machine-learning/glossary"
+      }
+    ]
+  },
+  {
+    "id": "8.7",
+    "sources": [
+      {
+        "label": "User roles and access · NHS England",
+        "url": "https://digital.nhs.uk/services/access-and-store-digital-patient-documents/help-and-guidance/user-roles-and-access"
+      },
+      {
+        "label": "Least privilege · NIST",
+        "url": "https://csrc.nist.gov/glossary/term/least_privilege"
+      },
+      {
+        "label": "Role-based access control · NIST",
+        "url": "https://csrc.nist.gov/Projects/Role-Based-Access-Control/faqs"
+      }
+    ]
+  },
+  {
+    "id": "8.8",
+    "sources": [
+      {
+        "label": "Signing Android apps · Android Developers",
+        "url": "https://developer.android.com/studio/publish/app-signing"
+      },
+      {
+        "label": "Digital signatures · NIST",
+        "url": "https://csrc.nist.gov/glossary/term/digital_signature"
+      },
+      {
+        "label": "Encryption · NIST",
+        "url": "https://csrc.nist.gov/glossary/term/encryption"
+      },
+      {
+        "label": "Verifying a signature · MDN",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/verify"
+      }
+    ]
+  },
+  {
+    "id": "8.9",
+    "sources": [
+      {
+        "label": "Missing answers in the American Community Survey · US Census Bureau",
+        "url": "https://www.census.gov/programs-surveys/acs/methodology/sample-size-and-data-quality/item-allocation-rates-definitions.html"
+      },
+      {
+        "label": "Non-sampling errors · Statistics Canada",
+        "url": "https://www150.statcan.gc.ca/n1/edu/power-pouvoir/ch6/nse-endae/5214806-eng.htm"
+      },
+      {
+        "label": "Weighted mean · NIST",
+        "url": "https://itl.nist.gov/div898/software/dataplot/refman2/ch2/weigmean.pdf"
+      }
+    ]
+  },
+  {
+    "id": "8.10",
+    "sources": [
+      {
+        "label": "Autoscaling guidance · Microsoft Azure",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/best-practices/auto-scaling"
+      },
+      {
+        "label": "The NIST definition of cloud computing",
+        "url": "https://www.nist.gov/publications/nist-definition-cloud-computing"
+      },
+      {
+        "label": "Queue-based load levelling · Microsoft",
+        "url": "https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling"
+      }
+    ]
+  },
+  {
+    "id": "8.11",
+    "sources": [
+      {
+        "label": "Building Blocks · WFP Innovation Accelerator, 2017",
+        "url": "https://innovation.wfp.org/year-review-2017/docs/WFP-innovation-accelerator-2017-annual-report.pdf#page=9"
+      },
+      {
+        "label": "Blockchain technology overview · NIST",
+        "url": "https://csrc.nist.gov/pubs/ir/8202/final"
+      },
+      {
+        "label": "Ledger and world state · Hyperledger Fabric",
+        "url": "https://hyperledger-fabric.readthedocs.io/en/latest/glossary.html"
+      }
+    ]
+  },
+  {
+    "id": "8.12",
+    "sources": [
+      {
+        "label": "Confirmation pages · GOV.UK Design System",
+        "url": "https://design-system.service.gov.uk/patterns/confirmation-pages/"
+      },
+      {
+        "label": "Status messages · W3C",
+        "url": "https://www.w3.org/WAI/WCAG21/Understanding/status-messages"
+      },
+      {
+        "label": "Error prevention · W3C",
+        "url": "https://www.w3.org/WAI/WCAG22/Understanding/error-prevention-legal-financial-data.html"
+      }
+    ]
+  }
+]

@@ -1,0 +1,113 @@
+{
+  "id": "8.12",
+  "parts": [
+    {
+      "id": "8.12.2",
+      "title": "A task from the other side of the screen",
+      "related": "1.3",
+      "prompt": "What does the person holding the phone actually want to know?",
+      "body": [
+        "A parent books a Saturday class on a phone while walking to a train. Their goal is a place for a child at the right time. The system might define success as receiving a request. A mismatch between those goals shows up when the parent asks whether to turn up.",
+        "Write down the user’s next decision. If they need to arrange transport, the receipt should make the date, time, place and reservation status easy to find. A generic success message leaves most of that work to memory."
+      ]
+    },
+    {
+      "id": "8.12.3",
+      "title": "Two gaps in an interaction",
+      "related": "1.5",
+      "prompt": "Can someone find the right action but still misunderstand its result?",
+      "body": [
+        "The gulf of execution is the distance between what someone wants and the actions they can discover. A hidden booking control widens it. A clearly labelled action near the chosen session narrows it.",
+        "The gulf of evaluation is the distance between the state of the system and the user’s ability to interpret it. A disabled button may mean processing, success or a problem. A status message helps distinguish these states."
+      ]
+    },
+    {
+      "id": "8.12.4",
+      "title": "A receipt on GOV.UK",
+      "related": "6.8",
+      "prompt": "Why would a confirmation page explain when to expect a reply?",
+      "body": [
+        "The GOV.UK Design System’s confirmation page pattern includes a completion message, a reference when available and guidance about what happens next. It also asks designers to consider how people can keep a record of the transaction.",
+        "A submitted application may await a separate decision. Saying exactly what was received prevents the reader from treating submission as approval. A useful confirmation gives the next expected event and a contact route if it never happens."
+      ]
+    },
+    {
+      "id": "8.12.5",
+      "title": "Try three booking screens",
+      "related": "8.10",
+      "prompt": "Which screen lets you tell a friend exactly what you booked?",
+      "body": [
+        "Choose an interface and tap the sample booking button. Every version records the same fictional reservation locally in the demonstration. Look away briefly. Can you recover the time and room from the result alone?",
+        "Switching screens restarts the example. Compare how much you can infer from a disabled control, a short response and a full receipt. The demonstration sends nothing and makes no actual booking."
+      ]
+    },
+    {
+      "id": "8.12.6",
+      "title": "A change you can hear",
+      "related": "6.3",
+      "prompt": "How would a screen reader user discover that a request finished?",
+      "body": [
+        "A sighted user may notice a new line appear beneath a form. Someone listening to a screen reader may still be focused on the button. A status region lets assistive technology announce an update without moving focus away from the current task.",
+        "Give the update enough context to stand alone. Hearing “Saturday class reserved” is more helpful than hearing “Done” after a delay. Avoid announcing every small visual change when one clear result is sufficient."
+      ]
+    },
+    {
+      "id": "8.12.7",
+      "title": "Recovery after a slip",
+      "related": "1.5",
+      "prompt": "Which mistake would you rather prevent before submission?",
+      "body": [
+        "Someone taps the wrong Saturday while scrolling. A review screen can show the full date before confirmation. If a booking is easy to reverse, an obvious change or cancellation action can also let the person recover.",
+        "For a costly commitment, check the consequences before choosing a recovery pattern. A cancellation may not restore an already released seat. Explain what can actually be undone and keep the prior details available while the user reviews the change."
+      ]
+    },
+    {
+      "id": "8.12.8",
+      "title": "Test what people understood",
+      "related": "8.9",
+      "prompt": "How would you know whether a faster booking screen actually worked better?",
+      "body": [
+        "Give participants a realistic task and let them attempt it without coaching. After the screen changes, ask what they think happened, where they would go and whether they would submit again. Compare their answers with the recorded outcome.",
+        "Measure successful bookings, repeated attempts and correct descriptions of the result alongside time. If people finish quickly but believe a pending request is confirmed, the design still has a serious communication problem."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "8.12.5",
+    "kind": "Booking feedback",
+    "question": "Which version would you like to try?",
+    "choices": [
+      {
+        "label": "Silent",
+        "result": "A disabled button alone leaves several explanations open. A person may wonder whether to try again."
+      },
+      {
+        "label": "Brief",
+        "result": "A short confirmation answers the main question. It gives little help when someone needs to check the details later."
+      },
+      {
+        "label": "Receipt",
+        "result": "The confirmation includes the session, location and reference. The reader can act without recalling the previous screen."
+      }
+    ]
+  },
+  "check": {
+    "id": "8.12.8",
+    "question": "A booking succeeds, but the user cannot tell whether it worked. Which gap is most apparent?",
+    "answer": "The gulf of evaluation",
+    "other": "The gulf of execution",
+    "reason": "The person found and performed the action. The missing information concerns the outcome."
+  },
+  "terms": [
+    {
+      "id": "8.12.3",
+      "term": "Gulf of execution",
+      "definition": "The gap between a person’s intention and the actions they can discover and perform."
+    },
+    {
+      "id": "8.12.3",
+      "term": "Gulf of evaluation",
+      "definition": "The gap between the system’s actual state and the person’s ability to interpret it."
+    }
+  ]
+}

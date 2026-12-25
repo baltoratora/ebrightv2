@@ -1,0 +1,113 @@
+{
+  "id": "8.5",
+  "parts": [
+    {
+      "id": "8.5.2",
+      "title": "Decide when the prediction happens",
+      "related": "8.9",
+      "prompt": "Which information is available at six on Sunday evening?",
+      "body": [
+        "A coordinator wants to estimate how many students will arrive on Monday. Sunday’s booking count is available. Monday’s final register is the value to predict. It can teach a model about previous weeks once those weeks are over.",
+        "A feature is a piece of information supplied to a model. A target is the outcome it tries to predict. Write a time beside every feature. If a column only becomes available after the forecast, including it can make a test look much better than the real service."
+      ]
+    },
+    {
+      "id": "8.5.3",
+      "title": "Borrow an answer from similar days",
+      "related": "8.3",
+      "prompt": "How could two Mondays with identical bookings be very different?",
+      "body": [
+        "The k-nearest neighbours method, often written KNN, looks for past examples close to a new one. For a numerical forecast, a simple version averages the observed outcomes of the k nearest examples. Here closeness means the smallest difference in bookings.",
+        "Booking count is one possible measure. A public holiday, rain or a school event could distinguish otherwise similar days. Adding a feature changes the meaning of near, especially when one quantity spans a much wider range than another."
+      ]
+    },
+    {
+      "id": "8.5.4",
+      "title": "A different row of films for each viewer",
+      "related": "1.5",
+      "prompt": "Why might two people see different rows on the same service?",
+      "body": [
+        "Netflix describes using viewing activity, ratings, similarities between members and information about titles to suggest what a viewer might enjoy. The order of titles and the selection of rows can both change the experience.",
+        "A recommendation also changes the evidence that arrives later. A film near the top has more opportunity to be watched. A film a viewer never saw on screen may have received no click for that reason alone. The simple neighbour exercise uses its own invented records and makes no claim about the service’s internal algorithm."
+      ]
+    },
+    {
+      "id": "8.5.5",
+      "title": "Predict a class turnout",
+      "related": "8.4",
+      "prompt": "How much does one unusual Monday affect each estimate?",
+      "body": [
+        "Ten students have booked. The dots show five earlier Mondays. The horizontal axis counts bookings and the vertical axis counts arrivals. Select how many past days to include. A ring marks each selected day and the line shows the mean of their arrivals.",
+        "The closest Monday also had ten bookings but only four arrivals. As more days enter the average, compare the estimate with that unusual day. The diagram shows the calculation before this Monday’s actual turnout is known."
+      ]
+    },
+    {
+      "id": "8.5.6",
+      "title": "Give the model a fair test",
+      "related": "7.10",
+      "prompt": "How could a random split let the future influence the past?",
+      "body": [
+        "To simulate the first Monday in June, train only on earlier weeks. Record the forecast and then compare it with the actual count. Advance one week and repeat. This sequence tests the model under the information limits it would have faced.",
+        "Keep a simple benchmark such as last week’s attendance. If the new method rarely beats it, a more complicated service may have little practical value. Keep the final test period separate while choosing k."
+      ]
+    },
+    {
+      "id": "8.5.7",
+      "title": "How wrong was the forecast?",
+      "related": "2.23",
+      "prompt": "Would being two seats short cost the same as laying out two spare chairs?",
+      "body": [
+        "Suppose the actual counts were 8, 6 and 10 while forecasts were 7, 8 and 7. The absolute errors are 1, 2 and 3. Their average, two students, is the mean absolute error or MAE. Opposite mistakes cannot cancel in this calculation.",
+        "A room organiser might care especially about forecasting too few seats. Count how often this happens and how large each shortfall is. A single average can hide a rare, expensive mistake."
+      ]
+    },
+    {
+      "id": "8.5.8",
+      "title": "The week the timetable changed",
+      "related": "8.6",
+      "prompt": "What should you compare before deciding to retrain?",
+      "body": [
+        "A class moves from early morning to late afternoon. The relationship between bookings and turnout may change, even if the number of bookings looks familiar. Previous examples may now be poor guides.",
+        "Compare errors before and after the move, check that registers still use the same definition and look at similar classes that stayed put. A change in the recording system can resemble a change in behaviour."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "8.5.5",
+    "kind": "Nearest neighbours",
+    "question": "How many earlier Mondays should count?",
+    "choices": [
+      {
+        "label": "1 day",
+        "result": "One identical booking count gives the unusual four-arrival Monday all the influence."
+      },
+      {
+        "label": "3 days",
+        "result": "The two next closest days had eight and nine arrivals. Averaging those with four gives seven."
+      },
+      {
+        "label": "5 days",
+        "result": "Every day gets the same weight. The estimate now ignores how far each booking count is from ten."
+      }
+    ]
+  },
+  "check": {
+    "id": "8.5.8",
+    "question": "Actual turnout is nine and the forecast was seven. What is the absolute error?",
+    "answer": "Two students",
+    "other": "Minus two students",
+    "reason": "Absolute error measures distance. Reversing the order of the two counts leaves that distance unchanged."
+  },
+  "terms": [
+    {
+      "id": "8.5.2",
+      "term": "Data leakage",
+      "definition": "Use of information during training or evaluation that would be unavailable when the prediction is made."
+    },
+    {
+      "id": "8.5.7",
+      "term": "Mean absolute error",
+      "definition": "The average distance between predictions and observations, ignoring the direction of each error."
+    }
+  ]
+}
