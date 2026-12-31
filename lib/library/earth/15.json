@@ -1,0 +1,113 @@
+{
+  "id": "9.15",
+  "parts": [
+    {
+      "id": "9.15.2",
+      "title": "Three ways down a river",
+      "related": "9.8",
+      "prompt": "Which part of a river’s load could pass straight through a filter?",
+      "body": [
+        "A pebble rolls or hops along the bed. A finer grain can remain suspended as turbulence lifts it back into the flow. Dissolved ions move with the water without forming visible grains. Each can leave a different record downstream.",
+        "The grains that travel in contact with or close to the bed make up the bed load. A grain can switch between modes as a river rises or slows."
+      ]
+    },
+    {
+      "id": "9.15.3",
+      "title": "Read the spread of sizes",
+      "related": "9.2",
+      "prompt": "What does a mixture of sand and large stones tell you that the average size misses?",
+      "body": [
+        "Sorting describes the spread of grain sizes in a sample. A well-sorted sand contains a narrow range. A deposit containing everything from mud to boulders is poorly sorted even if its average size is similar to that of another sample.",
+        "Repeated waves can remove finer material from a beach. A sudden debris flow can deposit a wide mixture at once. Examine grain shape and bedding before choosing between processes."
+      ]
+    },
+    {
+      "id": "9.15.4",
+      "title": "A plume off the Mississippi delta",
+      "related": "9.9",
+      "prompt": "What would you need to know to turn a plume photograph into a deposition map?",
+      "body": [
+        "An astronaut photograph published by NASA shows the Mississippi dividing into finger-like channels at its delta. Pale plumes extend beyond their mouths. Each branch carries sediment into water where currents and waves can redistribute it.",
+        "The colour shows suspended material at the time of the image. To work out where the bed grew, compare depths or collect cores. A grain visible in the plume can travel farther before settling."
+      ]
+    },
+    {
+      "id": "9.15.5",
+      "title": "Follow a settling grain",
+      "related": "9.14",
+      "prompt": "What happens to travel distance if the current doubles while depth stays fixed?",
+      "body": [
+        "Release a grain two metres above a flat bed. Divide that height by the chosen settling speed to find its time in the water. Multiply the time by the horizontal current speed to estimate how far it travels.",
+        "The diagram uses different horizontal and vertical scales. The three falling speeds are examples. Turbulence, changes in current and resuspension are left out so that you can isolate one relationship."
+      ]
+    },
+    {
+      "id": "9.15.6",
+      "title": "A layer that fines upwards",
+      "related": "9.4",
+      "prompt": "Which end of a graded bed would you look at first to establish its original top?",
+      "body": [
+        "A sediment-laden flow spreads and loses strength. Large grains may fall first and finer grains settle above them. The gradual decrease in grain size up the layer is called normal grading.",
+        "If a bed has been folded, that internal sequence can help locate its original top. Compare several beds and other structures because some processes can produce the opposite grading."
+      ]
+    },
+    {
+      "id": "9.15.7",
+      "title": "When fine grains travel together",
+      "related": "9.16",
+      "prompt": "Why might mud settle rapidly where river water meets seawater?",
+      "body": [
+        "Very small particles can join into loose aggregates called flocs. Salts can change how particle surfaces interact, allowing some clays to cluster. A larger aggregate can settle faster than its individual grains would alone.",
+        "A laboratory test using fresh water and isolated particles may therefore predict travel distances that are too long for an estuary. Natural water chemistry and turbulence both affect aggregate size."
+      ]
+    },
+    {
+      "id": "9.15.8",
+      "title": "Read a core from bottom to top",
+      "related": "9.13",
+      "prompt": "How would you test whether an upward change records a migrating river mouth?",
+      "body": [
+        "Imagine a core that begins with quiet-water mud. Above it lie thin layers of silt and finally thick beds of sand. A delta advancing towards the site could bring increasingly coarse sediment to that location.",
+        "One core also admits other explanations, such as a channel shifting sideways. Compare several cores along a line towards the present shore. The geometry of the beds can distinguish local movement from widespread advance."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.15.5",
+    "kind": "Settling distance",
+    "question": "How quickly does the grain fall?",
+    "choices": [
+      {
+        "label": "20 cm/s",
+        "result": "The grain reaches the bed in 10 seconds. Only a short interval is available for horizontal transport."
+      },
+      {
+        "label": "5 cm/s",
+        "result": "The descent takes 40 seconds, four times as long as the fastest example."
+      },
+      {
+        "label": "2 cm/s",
+        "result": "The grain stays in the current for 100 seconds. Even a modest current can take it well beyond the release point."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.15.8",
+    "question": "A particle settles for 40 seconds in a 0.5 m/s current. How far does it move horizontally?",
+    "answer": "20 metres",
+    "other": "80 metres",
+    "reason": "Multiply the horizontal speed by time in suspension. The settling speed was already used to obtain the time."
+  },
+  "terms": [
+    {
+      "id": "9.15.2",
+      "term": "Bed load",
+      "definition": "Sediment transported along or just above the bed by rolling, sliding or hopping."
+    },
+    {
+      "id": "9.15.3",
+      "term": "Sediment sorting",
+      "definition": "The degree of uniformity in the grain sizes within a deposit."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "id": "9.14",
+  "parts": [
+    {
+      "id": "9.14.2",
+      "title": "A storm has a shape",
+      "related": "9.5",
+      "prompt": "Which of two storms with the same depth would fill a narrow drain sooner?",
+      "body": [
+        "Thirty millimetres in half an hour and thirty millimetres spread over ten hours have the same total depth. Their average intensities are 60 and 3 millimetres per hour. A soil surface that accepts the second rate can be overwhelmed by the first.",
+        "A catchment collects water draining towards a common outlet. Rain falling near that outlet can arrive quickly. Rain falling in distant headwaters may take longer to join the same river."
+      ]
+    },
+    {
+      "id": "9.14.3",
+      "title": "From a shower to a hydrograph",
+      "related": "9.12",
+      "prompt": "Why could the river still be rising when a rain gauge stops recording rain?",
+      "body": [
+        "A hydrograph shows how a river quantity such as discharge varies through time. Discharge is a volume passing a section each second. Rain that becomes runoff travels across slopes and through channels before reaching the gauge.",
+        "Follow the rising limb up to the peak and down the falling limb. The tail can include delayed water draining from banks and soil. The peaks of rainfall and river flow can be hours apart."
+      ]
+    },
+    {
+      "id": "9.14.4",
+      "title": "Forty-eight hours over Klang and Langat",
+      "related": "9.11",
+      "prompt": "Why would a single airport gauge be a weak summary of this event?",
+      "body": [
+        "Researchers studying the December 2021 floods in Kuala Lumpur and Selangor mapped rainfall from the start of 17 December to the start of 19 December. Intense rain extended over large parts of the Klang and Langat basins. At some sites the two-day total was comparable to a typical month.",
+        "The analysis assigned locations the values of nearby gauges. A sharp edge on such a map can mark a change of nearest station. Real rainfall can vary within the area assigned to any one gauge."
+      ]
+    },
+    {
+      "id": "9.14.5",
+      "title": "Send a second storm",
+      "related": "9.3",
+      "prompt": "How does the second response change if the soil drains between storms?",
+      "body": [
+        "Two storms have identical depths. The catchment starts with 25 mm of empty storage. Each storm fills the available space first. Any excess becomes quick runoff. Between storms some stored water drains away along a slower route.",
+        "Adjust the amount that drains and the depth of both storms. A slow release frees room for the next event. The diagram reports quick runoff depth for each event and leaves travel time out of the calculation."
+      ]
+    },
+    {
+      "id": "9.14.6",
+      "title": "Read a gauge with care",
+      "related": "9.9",
+      "prompt": "What could shift the relationship between depth and flow after a flood?",
+      "body": [
+        "A river gauge often records stage, the water level relative to a fixed reference. To estimate discharge, hydrologists measure flow at different stages and fit a local relationship known as a rating curve.",
+        "A flood may scour the bed or deposit a bar near the gauge. The same stage can then correspond to a different flow. Fresh measurements help check whether the old curve remains useful."
+      ]
+    },
+    {
+      "id": "9.14.7",
+      "title": "What a basin average can hide",
+      "related": "9.8",
+      "prompt": "When would synchronised tributaries make the largest difference downstream?",
+      "body": [
+        "Picture two tributaries with similar short peaks. If those peaks reach their meeting point together, their flows add at the same moment. If one arrives hours later, the combined peak may be much smaller.",
+        "Moving a storm across the basin can change this timing even when the total rainfall remains similar. Include channel travel times and the movement of the rain when interpreting a peak."
+      ]
+    },
+    {
+      "id": "9.14.8",
+      "title": "Check a model against more than one storm",
+      "related": "9.6",
+      "prompt": "Which error would a comparison of total volume alone fail to reveal?",
+      "body": [
+        "A model can reproduce the volume of water leaving a basin and still put the highest flow several hours too early. Another can time the peak correctly but underestimate its magnitude. Plot the full sequence beside observations.",
+        "Try the comparison after a dry spell and again in a wet week. Repeated errors under one starting condition suggest where the representation of storage or drainage may need attention."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.14.5",
+    "kind": "Back-to-back storms",
+    "question": "How much storage is freed between storms?",
+    "choices": [
+      {
+        "label": "None",
+        "result": "The second storm encounters all the water left by the first one."
+      },
+      {
+        "label": "10 mm",
+        "result": "At most 10 mm drains between events. The second storm can use the space it leaves."
+      },
+      {
+        "label": "Full drainage",
+        "result": "Both storms start with the same empty store and produce the same quick runoff."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.14.8",
+    "question": "Each storm brings 30 mm. Storage starts empty at 25 mm capacity and stays full between storms. What runs off quickly?",
+    "answer": "5 mm then 30 mm",
+    "other": "5 mm each time",
+    "reason": "The first event uses the entire 25 mm of storage. With no drainage, all of the second event becomes quick runoff."
+  },
+  "terms": [
+    {
+      "id": "9.14.2",
+      "term": "Rainfall intensity",
+      "definition": "Depth of rain delivered per unit time, often expressed in millimetres per hour."
+    },
+    {
+      "id": "9.14.3",
+      "term": "Hydrograph",
+      "definition": "A graph of water level, discharge or another water quantity through time."
+    }
+  ]
+}

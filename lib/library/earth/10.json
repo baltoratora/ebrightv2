@@ -1,0 +1,113 @@
+{
+  "id": "9.10",
+  "parts": [
+    {
+      "id": "9.10.2",
+      "title": "A surface remembers impacts",
+      "related": "9.2",
+      "prompt": "What would happen to the record if lava covered only half a crater?",
+      "body": [
+        "A fast-moving object can excavate a bowl called an impact crater and fling debris beyond its rim. A later lava flow can fill the bowl, bury the rim or leave only the highest part visible. A preserved crater records an event the surface has survived.",
+        "If a small crater cuts across a larger rim, the small one formed later. Where lava fills the larger depression and the small crater cuts the lava, the sequence includes an episode of volcanism between impacts."
+      ]
+    },
+    {
+      "id": "9.10.3",
+      "title": "Counting fairly across a planet",
+      "related": "9.9",
+      "prompt": "Why must the smallest accepted crater have the same diameter in both surveys?",
+      "body": [
+        "Crater density is a count per unit area for a specified size range. On two comparable surfaces with similar impact rates, the one with more surviving craters per square kilometre has usually recorded impacts for longer.",
+        "A sharper image lets you spot smaller features. Set a lower diameter limit both images can support. Then choose regions with similar preservation and avoid comparing one tiny patch with an entire hemisphere."
+      ]
+    },
+    {
+      "id": "9.10.4",
+      "title": "The dark floor of Mare Crisium",
+      "related": "9.1",
+      "prompt": "Which features date the basin and which date its exposed floor?",
+      "body": [
+        "Mare Crisium is a dark oval visible on the Moon. An impact made a basin that later filled with basaltic lava. The old term mare means sea, a reminder that the first interpretation of the dark plains was very different.",
+        "A crater excavated in the basalt must postdate the local flow. Counting those craters helps compare the exposed floor with nearby terrain. The deeper rock and the basin itself have separate histories."
+      ]
+    },
+    {
+      "id": "9.10.5",
+      "title": "Two survey windows on the Moon",
+      "related": "9.6",
+      "prompt": "Which map has more craters per hundred square kilometres?",
+      "body": [
+        "Window A covers 100 square kilometres. Window B covers twice the area. Dots mark invented impact sites above a common diameter threshold. Compare the total count first, then divide by area.",
+        "In the last view a lava sheet has covered half of B. The old exposed part still has craters. Decide whether to compare the whole mixed window or to map its two surfaces separately."
+      ]
+    },
+    {
+      "id": "9.10.6",
+      "title": "One collision can leave many pits",
+      "related": "9.15",
+      "prompt": "What pattern might make you suspect several craters share one origin?",
+      "body": [
+        "Debris launched by a large impact can land far away and make smaller craters. These secondary impacts can form chains or clusters pointing back towards the source. Counting each as an independent arrival from space can distort an age estimate.",
+        "Compare the distribution of sizes and positions. A cluster aligned with a prominent nearby crater deserves separate inspection before combining it with a regional count."
+      ]
+    },
+    {
+      "id": "9.10.7",
+      "title": "From a rank to a date",
+      "related": "9.13",
+      "prompt": "What information does a laboratory age add to a crater count?",
+      "body": [
+        "A count can order two comparable plains. Converting density to years requires a history of how frequently impactors arrived and how their sizes relate to the craters produced.",
+        "On the Moon, dated samples tied to mapped surfaces help calibrate this relationship. Moving the same calculation to another world introduces assumptions about impact speeds, gravity, erosion and the population of incoming objects."
+      ]
+    },
+    {
+      "id": "9.10.8",
+      "title": "What a smooth plain conceals",
+      "related": "9.4",
+      "prompt": "What observation would favour burial over a recent lack of impacts?",
+      "body": [
+        "A smooth region with few craters might have a young surface. It could also be an older landscape whose small features have been buried or eroded. The age being estimated is the time represented by the surviving record.",
+        "Look for rims disappearing beneath a sharp flow boundary. Compare small and large craters separately. A process that erases shallow pits might leave the largest structures visible and change the two counts differently."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.10.5",
+    "kind": "Crater census",
+    "question": "Which comparison should the survey use?",
+    "choices": [
+      {
+        "label": "Raw count",
+        "result": "The wider window contains more impacts in total. It also covers twice as much ground."
+      },
+      {
+        "label": "Equal area",
+        "result": "Divide B’s count by two. The smaller window now has the greater density."
+      },
+      {
+        "label": "Lava cover",
+        "result": "The new sheet buries half of B’s craters. The surviving old patch has the same density it had before."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.10.8",
+    "question": "A plain has 12 craters in 200 km². Another has 8 in 100 km². Which is denser?",
+    "answer": "The second plain",
+    "other": "The first plain",
+    "reason": "The first has six craters per hundred square kilometres. The second has eight on that same basis."
+  },
+  "terms": [
+    {
+      "id": "9.10.2",
+      "term": "Impact crater",
+      "definition": "A depression excavated by an object striking a surface at high speed."
+    },
+    {
+      "id": "9.10.3",
+      "term": "Crater density",
+      "definition": "Number of recognised craters within a chosen diameter range per unit area."
+    }
+  ]
+}

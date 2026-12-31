@@ -1,3 +1,4 @@
+import { chapters as earth } from "./earth";
 import { chapters as technology } from "./technology";
 import { chapters as science } from "./science";
 import { chapters as language } from "./language";
@@ -107,5 +108,6 @@ export const features = [
     ...language,
     ...science,
     ...technology,
+    ...earth,
   ].flatMap((c) => c.parts),
 ];

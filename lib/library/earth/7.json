@@ -1,0 +1,113 @@
+{
+  "id": "9.7",
+  "parts": [
+    {
+      "id": "9.7.2",
+      "title": "How much is in the forest?",
+      "related": "9.3",
+      "prompt": "Could a small forest add more carbon this year than a larger one?",
+      "body": [
+        "A carbon stock is the amount present inside a boundary at a particular time. Draw a line round a patch of forest. Include its trees, roots, fallen wood and soil down to a stated depth.",
+        "Weighing trunks alone would miss the soil. On peat the difference can be enormous because layers of partly decomposed plant remains have accumulated beneath the living canopy."
+      ]
+    },
+    {
+      "id": "9.7.3",
+      "title": "Which transfers cross the boundary?",
+      "related": "9.16",
+      "prompt": "If a branch falls and remains on the ground, how much carbon immediately leaves the forest?",
+      "body": [
+        "A flux describes a transfer per unit time. Photosynthesis brings carbon into the forest from the air. Respiration by plants and decomposers returns carbon dioxide. Water can carry dissolved carbon across the boundary as well.",
+        "When leaves fall, carbon moves between two stores inside the patch. Counting this as a loss from the trees and then as a loss from the whole forest would count the same transfer twice."
+      ]
+    },
+    {
+      "id": "9.7.4",
+      "title": "An unexpected result in Sarawak",
+      "related": "9.6",
+      "prompt": "How could a site rich in peat release carbon dioxide during the study period?",
+      "body": [
+        "Tang and colleagues monitored carbon dioxide exchange over a Sarawak peat swamp forest from 2011 to 2014. A tower recorded rapid fluctuations in vertical wind and gas concentration. Together these indicate the net movement of gas above the canopy.",
+        "The site released more carbon dioxide than it absorbed across the study period, despite some periods of uptake. The large store built up over the history of the peat and the direction of exchange during four measured years tell different stories."
+      ]
+    },
+    {
+      "id": "9.7.5",
+      "title": "Balance a forest carbon account",
+      "related": "9.12",
+      "prompt": "Which combination leaves the total unchanged even though carbon moves both ways?",
+      "body": [
+        "Imagine annual plant uptake of 12 tonnes of carbon on one plot. Choose a respiration loss, then adjust how much carbon a stream exports. Start with 100 tonnes stored. Keep every quantity in tonnes of carbon.",
+        "Subtract the two outgoing transfers from uptake to find the change. The exercise leaves out fire, harvesting and other gases. Its values are invented to show the accounting and are independent of the Sarawak observations."
+      ]
+    },
+    {
+      "id": "9.7.6",
+      "title": "What happens below the water table?",
+      "related": "9.14",
+      "prompt": "How could drainage change a carbon budget without cutting down a tree?",
+      "body": [
+        "Oxygen moves slowly through water-filled pores. In wet peat, this limits many decomposers. If drainage exposes more of that material to air, microbes can gain access to organic matter previously kept in low-oxygen conditions.",
+        "Decomposition also occurs without oxygen and can produce methane. To study the overall climate effect of a water-level change, measure the relevant gases as well as the change in stored carbon."
+      ]
+    },
+    {
+      "id": "9.7.7",
+      "title": "Follow a leaf into a river",
+      "related": "9.15",
+      "prompt": "Where does an exported leaf belong if the boundary expands to the whole catchment?",
+      "body": [
+        "A stream carries a leaf out of a forest plot. The plot loses carbon. Downstream, the leaf may settle in sediment, feed an animal or decay and release gas. A loss at one boundary becomes an input somewhere else.",
+        "Expand the study area to include the floodplain. Transfers between forest and river are now internal until the carbon reaches the outlet or escapes to the atmosphere."
+      ]
+    },
+    {
+      "id": "9.7.8",
+      "title": "An annual result from a short visit",
+      "related": "9.5",
+      "prompt": "When would a midday measurement be particularly misleading?",
+      "body": [
+        "Sunlight powers photosynthesis during the day. Respiration continues in darkness. A sensor visited only at noon may repeatedly see carbon entering the vegetation and miss much of the return flow.",
+        "Sample across day and night, wet and dry periods, and several years. Report the time covered and any gaps. A change in sampling schedule can otherwise resemble a change in the ecosystem."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.7.5",
+    "kind": "Forest carbon ledger",
+    "question": "How much carbon returns to the air each year?",
+    "choices": [
+      {
+        "label": "8 t",
+        "result": "Uptake exceeds respiration by four tonnes. Stream export can offset that gain."
+      },
+      {
+        "label": "12 t",
+        "result": "The atmospheric exchanges cancel. Any export removes carbon from the plot."
+      },
+      {
+        "label": "16 t",
+        "result": "The plot releases four tonnes more than it takes up before the stream carries anything away."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.7.8",
+    "question": "A tree sheds leaves that stay inside the study plot. What changes immediately?",
+    "answer": "The split between living and dead material",
+    "other": "The total carbon in the entire plot",
+    "reason": "Both stores lie within the boundary. Later decomposition or export can change the total."
+  },
+  "terms": [
+    {
+      "id": "9.7.2",
+      "term": "Carbon stock",
+      "definition": "A quantity of carbon held in a defined store at a particular time."
+    },
+    {
+      "id": "9.7.3",
+      "term": "Carbon flux",
+      "definition": "The rate at which carbon moves between stores or crosses a boundary."
+    }
+  ]
+}

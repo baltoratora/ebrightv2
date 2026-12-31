@@ -1,0 +1,113 @@
+{
+  "id": "9.2",
+  "parts": [
+    {
+      "id": "9.2.2",
+      "title": "Which bed came first?",
+      "related": "9.15",
+      "prompt": "Which feature would help you spot a pile of beds that has turned upside down?",
+      "body": [
+        "Pour sand into a jar, wait for it to settle and add a layer of mud. The sand was there first. Superposition extends that reasoning to a sequence of sedimentary beds that remains the right way up.",
+        "A mountain belt can contain overturned folds. Before treating the lowest exposed bed as the oldest, look for clues to the original top. Mud cracks that open upwards can help if their shape is preserved."
+      ]
+    },
+    {
+      "id": "9.2.3",
+      "title": "Time on a surface",
+      "related": "9.1",
+      "prompt": "Could the thinnest line on a diagram represent the longest interval?",
+      "body": [
+        "A river cuts into an old deposit and later fills the channel with gravel. At the base of the gravel, rocks formed far apart in time touch. The boundary represents erosion, a pause in deposition, or both.",
+        "Geologists call a break of this kind an unconformity. When the older beds meet younger ones at a distinct angle, the geometry gives an extra clue. The older stack had already tilted before the younger cover accumulated."
+      ]
+    },
+    {
+      "id": "9.2.4",
+      "title": "Hutton’s view at Siccar Point",
+      "related": "9.8",
+      "prompt": "What would the shore look like if the older beds had stayed level?",
+      "body": [
+        "At Siccar Point in Scotland, steep beds of greywacke meet gently inclined red sandstone. James Hutton examined this coastal exposure in 1788. Much of the history is visible at the junction between the two sets of beds.",
+        "Imagine the time needed for sediment to accumulate and harden, for forces to turn it almost on end and for erosion to cut across those edges. A second landscape then supplied the red sand. The geometry gives an order even without a calendar."
+      ]
+    },
+    {
+      "id": "9.2.5",
+      "title": "Rebuild the cliff",
+      "related": "9.15",
+      "prompt": "Which change removes a portion of the oldest visible record?",
+      "body": [
+        "Start with three beds and follow their boundaries. Tilt the stack, then imagine a plane slicing across its raised side. Finally lay down a new blanket of sediment over the cut surface.",
+        "Look for edges that stop abruptly against a younger bed. Mentally extend each boundary through the missing region. More than one shape can fit the lost part of the cliff."
+      ]
+    },
+    {
+      "id": "9.2.6",
+      "title": "A dyke cuts the story short",
+      "related": "9.1",
+      "prompt": "Where could a dyke end if it formed before the younger sandstone?",
+      "body": [
+        "A narrow sheet of magma forces its way through a fracture and solidifies. The resulting dyke is younger than each rock it cuts. This relationship also works for a fault that offsets a bed.",
+        "Suppose erosion truncates the dyke and a new bed covers the eroded top. You can now place the intrusion between two events. A dyke that cuts the cover as well requires a later date."
+      ]
+    },
+    {
+      "id": "9.2.7",
+      "title": "Matching beds across a valley",
+      "related": "9.10",
+      "prompt": "Why might the same shoreline deposit be younger on one side of a basin?",
+      "body": [
+        "A sandy beach can migrate inland as sea level rises. Sand at the former shore and sand farther inland look similar even though they accumulated at different times. Similar material can mark a moving environment.",
+        "A distinctive volcanic ash fall can leave a nearly simultaneous marker across a broad area. Check the chemistry of the ash and look for evidence that water carried it into a younger bed before using it to align sections."
+      ]
+    },
+    {
+      "id": "9.2.8",
+      "title": "Put bounds on the missing years",
+      "related": "9.6",
+      "prompt": "What further measurement would narrow the age of the erosion surface?",
+      "body": [
+        "Suppose an ash bed below a gap formed 12 million years ago. Another above it formed 8 million years ago. In an upright undisturbed sequence, the gap fits somewhere within those four million years.",
+        "Some of that interval may be represented by beds between the ashes and the gap. To estimate the missing time more closely, date material as near as possible to the two sides of the contact."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.2.5",
+    "kind": "Cliff reconstruction",
+    "question": "Which stage of the outcrop are you viewing?",
+    "choices": [
+      {
+        "label": "Deposition",
+        "result": "The lowest bed formed first. The beds are still parallel to the original surface."
+      },
+      {
+        "label": "Tilting",
+        "result": "The stack has rotated as a unit. Its internal order survives the change in slope."
+      },
+      {
+        "label": "New cover",
+        "result": "Erosion cut across the tilted beds. A younger horizontal deposit now rests on their truncated edges."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.2.8",
+    "question": "A dyke cuts tilted beds and is truncated beneath an unbroken younger cover. When did the dyke form?",
+    "answer": "Before the cover accumulated",
+    "other": "After the cover accumulated",
+    "reason": "Erosion had already cut off the dyke when the younger sediment covered that surface."
+  },
+  "terms": [
+    {
+      "id": "9.2.2",
+      "term": "Superposition",
+      "definition": "In an upright sedimentary sequence, each bed is younger than the one beneath it."
+    },
+    {
+      "id": "9.2.3",
+      "term": "Angular unconformity",
+      "definition": "An erosional or depositional gap across which the beds above and below meet at different angles."
+    }
+  ]
+}

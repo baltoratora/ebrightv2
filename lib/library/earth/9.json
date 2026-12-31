@@ -1,0 +1,113 @@
+{
+  "id": "9.9",
+  "parts": [
+    {
+      "id": "9.9.2",
+      "title": "What does a pixel measure?",
+      "related": "9.5",
+      "prompt": "How could a narrow river disappear from an image without drying up?",
+      "body": [
+        "A pixel is one cell in a digital image. Its value can depend on energy returned from water, soil, vegetation and buildings within the area the sensor observes. A narrow channel may share a cell with both banks. This is a mixed pixel.",
+        "Spatial resolution describes the detail a sensor can distinguish. Enlarging an image makes each cell easier to see. It cannot recover a footbridge too small to have a distinct signal in the original observation."
+      ]
+    },
+    {
+      "id": "9.9.3",
+      "title": "Seeing through monsoon clouds",
+      "related": "9.14",
+      "prompt": "Why might a patch of open water and a radar shadow both appear dark?",
+      "body": [
+        "An optical camera relies on light reaching it from the scene. A synthetic aperture radar, or SAR, sends microwave pulses and measures the returning signal. Radar can collect observations through cloud and at night.",
+        "The energy scattered back towards the sensor is called radar backscatter. Smooth open water often reflects energy away from the satellite, producing a weak return. Sheltered terrain can also produce dark areas. Wind roughening the water can make it brighter. The surroundings help interpret the signal."
+      ]
+    },
+    {
+      "id": "9.9.4",
+      "title": "A flood proxy map for Peninsular Malaysia",
+      "related": "9.11",
+      "prompt": "What could have happened between the two satellite passes?",
+      "body": [
+        "For the December 2021 floods, the Earth Observatory of Singapore compared Sentinel-1 radar scenes from 9 and 21 December. Its preliminary map marked areas of likely flooding in northern and central Peninsular Malaysia. Each output cell spanned about 30 metres.",
+        "Buildings and vegetation complicated detection. A neighbourhood could also have flooded and drained between acquisitions. The map is evidence of conditions visible during those passes, with limits in both space and time."
+      ]
+    },
+    {
+      "id": "9.9.5",
+      "title": "Count the newly wet cells",
+      "related": "9.12",
+      "prompt": "How many cells would be counted twice if you added the two water maps?",
+      "body": [
+        "Compare two invented six-by-four maps. Each square represents 30 metres by 30 metres. The dark river was present before the rain. A hatched cell in the second scene is obscured and has no usable classification.",
+        "Switch to the change map to isolate previously dry cells now labelled wet. Multiply the new count by 900 square metres. Keep the unknown cell separate from both dry and wet totals."
+      ]
+    },
+    {
+      "id": "9.9.6",
+      "title": "An error of one pixel",
+      "related": "9.8",
+      "prompt": "How could you tell a shifted image from a migrating river?",
+      "body": [
+        "Move an outline of a river one cell east and subtract the old map. A strip of apparent flooding appears on one bank. On the other, a matching strip appears to have dried out.",
+        "Check features unlikely to have moved, such as road intersections on stable ground. If they shifted too, align the scenes before looking for change. Matching the ground locations is called registration."
+      ]
+    },
+    {
+      "id": "9.9.7",
+      "title": "When a detector misses the bank",
+      "related": "9.3",
+      "prompt": "Why include dry sites when checking a map of water?",
+      "body": [
+        "Suppose a survey confirms water at 20 locations and a map finds 15 of them. It detected three quarters of the wet sample. You still need to know how many dry places it incorrectly coloured blue.",
+        "Choose checks across open fields, trees and built-up areas at the time of the satellite pass. Separating those settings can reveal where the method struggles even when a single average looks good."
+      ]
+    },
+    {
+      "id": "9.9.8",
+      "title": "What belongs in a map legend?",
+      "related": "9.11",
+      "prompt": "Which two dates would you print beside a map of flood change?",
+      "body": [
+        "A useful change map distinguishes persistent water, detected new water, dry land and places with insufficient evidence. State the observation dates, the cell dimensions and how comparable the two images are.",
+        "A blue square is a statement about an area. It gives neither water depth inside a particular house nor the time when the water rose. Those questions need observations at a different scale."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.9.5",
+    "kind": "Flood change map",
+    "question": "Which layer do you want to inspect?",
+    "choices": [
+      {
+        "label": "Before rain",
+        "result": "The central channel is already wet. Treat it as the baseline for comparison."
+      },
+      {
+        "label": "After rain",
+        "result": "Count all detected water, including the channel. The hatched cell remains unknown."
+      },
+      {
+        "label": "New water",
+        "result": "Only cells that changed from known dry to wet enter the new-area estimate. The old channel stays visible for orientation."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.9.8",
+    "question": "Four previously dry cells now show water. Each is 30 m by 30 m. What is their mapped area?",
+    "answer": "3,600 m²",
+    "other": "120 m²",
+    "reason": "Each cell covers 900 square metres. Multiplying that area by four gives 3,600 square metres."
+  },
+  "terms": [
+    {
+      "id": "9.9.2",
+      "term": "Mixed pixel",
+      "definition": "An image cell whose value reflects more than one type of surface, such as a stream and its banks."
+    },
+    {
+      "id": "9.9.3",
+      "term": "Radar backscatter",
+      "definition": "The part of transmitted radar energy scattered back towards the sensor."
+    }
+  ]
+}

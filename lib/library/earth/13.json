@@ -1,0 +1,113 @@
+{
+  "id": "9.13",
+  "parts": [
+    {
+      "id": "9.13.2",
+      "title": "Where the ocean floor begins",
+      "related": "9.1",
+      "prompt": "Where on a symmetrical ridge would you expect to find the youngest basalt?",
+      "body": [
+        "A ship crossing a mid-ocean ridge sails over a long submarine mountain system. Beneath the ridge, plates separate. Hot mantle rises and some of it melts as the pressure drops. Magma supplies material for new oceanic crust.",
+        "As each plate moves away, the crust it carries cools. Farther from the axis the seafloor generally lies deeper. Sediment has also had longer to accumulate there."
+      ]
+    },
+    {
+      "id": "9.13.3",
+      "title": "A compass frozen into rock",
+      "related": "9.2",
+      "prompt": "Why can a solid rock retain a field direction after the planet’s field changes?",
+      "body": [
+        "As basalt cools, magnetic minerals can retain a record of the surrounding magnetic field. Earth’s field has reversed many times. Intervals with the same polarity as today alternate with intervals of the opposite polarity.",
+        "A ship tows a magnetometer to measure small departures from the expected field. Mapping many crossings reveals bands of magnetic anomalies. The stripes on a map are colours assigned to measurements."
+      ]
+    },
+    {
+      "id": "9.13.4",
+      "title": "The puzzle of the Pacific stripes",
+      "related": "9.10",
+      "prompt": "What extra observation could turn magnetic band widths into a speed?",
+      "body": [
+        "Marine surveys in the northeast Pacific revealed long bands of magnetic anomalies. In the 1960s Frederick Vine and Drummond Matthews, and independently Lawrence Morley, connected patterns like these to seafloor spreading and magnetic reversals.",
+        "A reversal should affect lava cooling on both sides of the ridge. A sequence of long and short intervals should therefore appear in matching order going outwards. Dated lava flows on land supplied an independent timescale for testing the idea."
+      ]
+    },
+    {
+      "id": "9.13.5",
+      "title": "Read a spreading rate",
+      "related": "9.4",
+      "prompt": "Why is the separation between the two markers twice the distance to the axis?",
+      "body": [
+        "Follow a pair of matching boundaries over one to four million years (Myr). Each side moves away from a stationary ridge at the selected half-spreading rate. Assume constant speed and symmetry.",
+        "One centimetre per year adds up to ten kilometres in one million years. Multiply the chosen rate by ten and by the elapsed time. That gives one flank’s travel. Compare it with the distance between matching boundaries."
+      ]
+    },
+    {
+      "id": "9.13.6",
+      "title": "When a wide stripe is ambiguous",
+      "related": "9.6",
+      "prompt": "What would distinguish a long interval of one polarity from faster spreading?",
+      "body": [
+        "A broad magnetic stripe could have formed during a long pause between reversals. It could also record rapid creation of crust. Width combines duration and speed.",
+        "Match several neighbouring reversals to a dated sequence. If the durations are known, compare the distance added per million years in each interval. A persistent change in this ratio suggests a change in spreading rate."
+      ]
+    },
+    {
+      "id": "9.13.7",
+      "title": "Why the bands sometimes jump",
+      "related": "9.9",
+      "prompt": "How could a ship’s course distort a measurement of stripe width?",
+      "body": [
+        "A ridge may be divided into segments offset along faults. The same magnetic pattern can appear displaced across a fracture zone. Follow the ridge on a relief map before trying to join distant bands.",
+        "A survey line that cuts a stripe at a shallow angle travels a longer distance inside it than a line crossing at right angles. Measure perpendicular to the band when estimating its width."
+      ]
+    },
+    {
+      "id": "9.13.8",
+      "title": "Where does old seafloor go?",
+      "related": "9.15",
+      "prompt": "What other evidence could test the motion inferred from the magnetic pattern?",
+      "body": [
+        "Continual crust formation would require an expanding ocean area somewhere unless old material also leaves the surface. At subduction zones a plate bends and descends into the mantle. Earthquakes can trace that descending slab.",
+        "Today’s satellite measurements of plate motion provide another comparison. A short modern record and a long average from magnetic bands need not coincide exactly if motion has changed."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.13.5",
+    "kind": "Spreading ridge",
+    "question": "How fast does each flank move?",
+    "choices": [
+      {
+        "label": "1 cm/yr",
+        "result": "In one million years each flank travels 10 km. The separation grows by 20 km."
+      },
+      {
+        "label": "2 cm/yr",
+        "result": "This doubles the travel on both flanks for the same interval."
+      },
+      {
+        "label": "3 cm/yr",
+        "result": "The full spreading rate is 6 cm per year. Both edges move away from the axis."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.13.8",
+    "question": "Matching markers lie 40 km either side of the axis after 2 million years. What is the full rate?",
+    "answer": "4 cm per year",
+    "other": "2 cm per year",
+    "reason": "The markers are 80 km apart. Dividing by two million years gives 40 km per million years, or 4 cm per year."
+  },
+  "terms": [
+    {
+      "id": "9.13.2",
+      "term": "Mid-ocean ridge",
+      "definition": "An underwater mountain system where plates separate and new oceanic crust forms."
+    },
+    {
+      "id": "9.13.3",
+      "term": "Magnetic anomaly",
+      "definition": "A departure of a measured magnetic field from an expected reference field."
+    }
+  ]
+}

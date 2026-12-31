@@ -1,0 +1,113 @@
+{
+  "id": "9.6",
+  "parts": [
+    {
+      "id": "9.6.2",
+      "title": "When wood stands in for weather",
+      "related": "9.5",
+      "prompt": "Which trees would be most sensitive to the amount of summer rain?",
+      "body": [
+        "A climate proxy is something measurable that responds to a condition we want to reconstruct. On a dry slope, ring width may track water supply during growth. High on a cold mountain, temperature might have more influence.",
+        "Choose a species and site where annual growth boundaries can be identified. In some tropical settings growth can pause more than once in a year, or continue without a clear annual break. Counting bands alone is risky."
+      ]
+    },
+    {
+      "id": "9.6.3",
+      "title": "A calendar made of overlaps",
+      "related": "9.2",
+      "prompt": "What happens to all the earlier dates if a single annual ring is missing?",
+      "body": [
+        "Compare a core from a living tree with a beam of unknown age. A narrow ring followed by two broad ones and another narrow one can serve as a pattern to match. Crossdating aligns these sequences across samples.",
+        "A year of exceptionally poor growth might leave a band almost invisible on one side of a trunk. Checking another radius and several neighbours can reveal the missing year before a whole sequence is assigned the wrong dates."
+      ]
+    },
+    {
+      "id": "9.6.4",
+      "title": "Inside the tree-ring archive",
+      "related": "9.9",
+      "prompt": "Which file would you want if you planned to check a drought reconstruction?",
+      "body": [
+        "NOAA’s International Tree-Ring Data Bank, or ITRDB, holds observations from thousands of sites. An entry might offer measurements of individual ring widths, a combined record for a site or an estimate of past climate derived from the wood.",
+        "Imagine seeing a dry interval in a reconstruction. Go back to the site record and check how many trees contribute to the earliest years. A dramatic dip shared by many independently dated trees merits a closer look."
+      ]
+    },
+    {
+      "id": "9.6.5",
+      "title": "Date a loose timber",
+      "related": "9.15",
+      "prompt": "Which part of the pattern rules out a tempting one-year shift?",
+      "body": [
+        "The upper row shows eight dated growth years. The lower row represents the last five visible rings on a piece of timber. Slide the timber by choosing a starting year. Compare narrow, medium and broad rings in each aligned column.",
+        "These invented records match exactly at one position. In real wood, widths vary even between neighbouring trees. Scientists use longer records and check patterns statistically as well as by eye."
+      ]
+    },
+    {
+      "id": "9.6.6",
+      "title": "From millimetres to rainfall",
+      "related": "9.14",
+      "prompt": "Which years would you reserve to find out whether a fitted relationship travels well?",
+      "body": [
+        "Suppose a weather station and the trees overlap for 60 years. Use the first 40 years to estimate how strongly ring width responds to growing-season rainfall. This step is calibration.",
+        "Predict the remaining 20 years before looking at their rainfall observations. Check typical errors and whether the driest years are consistently underestimated. Those errors belong in the story you tell about the distant past."
+      ]
+    },
+    {
+      "id": "9.6.7",
+      "title": "When the trees disagree",
+      "related": "9.7",
+      "prompt": "What local event might make one tree grow more while its neighbours grow less?",
+      "body": [
+        "A fallen tree opens a gap in a forest. Extra light may allow its neighbour to grow a much broader ring during a dry year. Another tree might be damaged in the same fall.",
+        "Compare trees across several slopes. Evidence of a regional drought should be more widespread than the effect of one opening in the canopy. Differences among individual records can help identify local disturbances."
+      ]
+    },
+    {
+      "id": "9.6.8",
+      "title": "What date does the beam carry?",
+      "related": "9.1",
+      "prompt": "Which part of a timber would give you the strongest evidence for the felling year?",
+      "body": [
+        "A final visible ring dated to 1810 establishes that the sampled tree was growing then. If the carpenter removed outer wood, more years may have passed before the tree was felled.",
+        "Even a beam retaining the bark edge could have been stored or reused. To date the building, look for agreement among several timbers and evidence from joints, repairs or historical records."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.6.5",
+    "kind": "Tree-ring crossdating",
+    "question": "Which year starts the timber sequence?",
+    "choices": [
+      {
+        "label": "2000",
+        "result": "The first ring already disagrees. Trace each pair of bars to find other mismatches."
+      },
+      {
+        "label": "2001",
+        "result": "The five widths line up with the reference record. The last preserved ring falls in 2005."
+      },
+      {
+        "label": "2002",
+        "result": "Shifting the piece one year later displaces the distinctive narrow rings."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.6.8",
+    "question": "Several trees show narrow rings together. What would help translate that pattern into rainfall?",
+    "answer": "Local rain measurements overlapping the rings",
+    "other": "The circumference of the single largest tree",
+    "reason": "An overlap with measured rain lets you estimate the local relationship and test it on years kept aside."
+  },
+  "terms": [
+    {
+      "id": "9.6.2",
+      "term": "Climate proxy",
+      "definition": "An indirect record whose measured properties respond to a climate variable."
+    },
+    {
+      "id": "9.6.3",
+      "term": "Crossdating",
+      "definition": "Assigning dates by matching distinctive sequences of growth across samples."
+    }
+  ]
+}

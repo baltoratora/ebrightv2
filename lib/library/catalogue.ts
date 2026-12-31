@@ -1,3 +1,4 @@
+import { activities as earthActivities, earthTerms } from "./earth";
 import { books } from "./books";
 import { features } from "./sections";
 import { activities as techActivities, technologyTerms } from "./technology";
@@ -214,9 +215,16 @@ export const glossary = [
   ...languageTerms,
   ...scienceTerms,
   ...technologyTerms,
+  ...earthTerms,
 ].sort((a, b) => a.term.localeCompare(b.term, "en"));
 
 export const shortForms = [
+  ["ITRDB", "International Tree-Ring Data Bank", "9.6.4"],
+  ["SAR", "Synthetic aperture radar", "9.9.3"],
+  ["SMART", "Stormwater Management and Road Tunnel", "9.12.4"],
+  ["Myr", "Million years", "9.13.5"],
+  ["mg/L", "Milligrams per litre", "9.16.3"],
+  ["mm", "Millimetre", "9.3.5"],
   ["AEGIS", "Autonomous Exploration for Gathering Increased Science", "8.4.4"],
   ["KNN", "K-nearest neighbours", "8.5.3"],
   ["MAE", "Mean absolute error", "8.5.7"],
@@ -329,6 +337,14 @@ export const trails = [
     title: "When a prediction goes wrong",
     ids: ["8.9.5", "8.5.5", "8.6.4", "8.6.8"],
   },
+  {
+    title: "From a monsoon shower to a flood map",
+    ids: ["9.3.5", "9.14.5", "9.9.5", "9.11.5"],
+  },
+  {
+    title: "How a landscape keeps time",
+    ids: ["9.1.5", "9.2.5", "9.6.5", "9.13.5"],
+  },
   { title: "Reading the climate record", ids: ["7.10", "9.6", "9.9", "8.9"] },
 ];
 
@@ -372,7 +388,8 @@ export function searchLibrary(query: string) {
       const lab =
         languageActivities.get(section.id) ??
         scienceActivities.get(section.id) ??
-        techActivities.get(section.id);
+        techActivities.get(section.id) ??
+        earthActivities.get(section.id);
       if (lab) return { ...section, detail: section.detail + " · " + lab.kind };
       const map = maps.get(section.id);
       return map
@@ -412,6 +429,7 @@ export function searchLibrary(query: string) {
       ...languageTerms,
       ...scienceTerms,
       ...technologyTerms,
+      ...earthTerms,
     ].map((s) => ({
       id: s.id,
       title: s.term,

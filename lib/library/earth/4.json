@@ -1,0 +1,113 @@
+{
+  "id": "9.4",
+  "parts": [
+    {
+      "id": "9.4.2",
+      "title": "Follow a marker in ice",
+      "related": "9.13",
+      "prompt": "What would a camera on the valley wall see that a camera on the ice would miss?",
+      "body": [
+        "The end of a glacier is its terminus. Paint a dot on an imaginary patch of ice above it. Gravity drives the ice down the valley as crystals deform within the glacier. Some glaciers also slide over their beds.",
+        "The dot travels with the material. The terminus marks the place where the surviving ice ends. These two positions answer different questions about movement."
+      ]
+    },
+    {
+      "id": "9.4.3",
+      "title": "Gain, loss and the whole glacier",
+      "related": "9.7",
+      "prompt": "Can a glacier gain snow high up while losing mass overall?",
+      "body": [
+        "Snow that survives the warmer season can become compressed into ice. Melting, sublimation and the breaking away of icebergs remove mass. Add the gains and subtract the losses over the whole glacier to obtain its mass balance for the period.",
+        "An observer near the snout sees only part of the budget. A large snowfall high in the basin might take years to affect the ice reaching the front."
+      ]
+    },
+    {
+      "id": "9.4.4",
+      "title": "Muir Inlet through the same lens",
+      "related": "9.9",
+      "prompt": "Which fixed features would you use to line up two photographs?",
+      "body": [
+        "In Alaska, photographs of Muir Inlet taken in 1941 and 2004 show an extraordinary change. Ice that once spanned the view gave way to open water. By the later photograph the front of Muir Glacier lay beyond the frame.",
+        "The outline of the mountains helps match the scenes. The photographs constrain a change in extent between two dates. Following an individual parcel of ice would require repeated observations during its journey."
+      ]
+    },
+    {
+      "id": "9.4.5",
+      "title": "Move the ice and the front",
+      "related": "9.14",
+      "prompt": "At what loss rate does the front hold still while the marker moves?",
+      "body": [
+        "In this one-year side view a marker travels 30 metres down-valley. Imagine a glacier tongue with a constant cross-section. Convert the ice lost at the end into an equivalent length of 10, 30 or 50 metres. The dashed line marks the old front.",
+        "The new front position equals the old position plus ice delivered minus equivalent length lost. Real glacier tongues thin, widen and break apart. The simple geometry isolates the two movements."
+      ]
+    },
+    {
+      "id": "9.4.6",
+      "title": "A line of stones across a valley",
+      "related": "9.15",
+      "prompt": "How would you tell a ridge of glacial debris from a modern stream bar?",
+      "body": [
+        "A glacier carries broken rock on, within and beneath its ice. A ridge of debris left near a former margin can survive long after the ice retreats. Such a ridge is one kind of moraine.",
+        "Inspect the range of grain sizes and the shape of the ridge. A jumble of clay, sand and boulders across the valley supports an ice-margin interpretation. Streams can later cut through and sort that material."
+      ]
+    },
+    {
+      "id": "9.4.7",
+      "title": "Reading a scratched surface",
+      "related": "9.1",
+      "prompt": "Could one set of scratches tell you which end of a valley was uphill?",
+      "body": [
+        "Stones embedded in basal ice scrape across bedrock. Long grooves can reveal an axis along which ice moved. A straight groove by itself can be read in either direction.",
+        "Look for an obstacle with one smoothed face and an opposite face where blocks were torn away. Combine that asymmetry with the valley shape and the pattern of other scratches to infer a direction."
+      ]
+    },
+    {
+      "id": "9.4.8",
+      "title": "When a front lags behind climate",
+      "related": "9.6",
+      "prompt": "What measurement would reveal thinning far from the terminus?",
+      "body": [
+        "Imagine a glacier ending in a narrow gorge. Its front can remain close to a rock barrier while the glacier loses thickness upstream. A map of length alone would hide much of the change.",
+        "Compare surface elevations on two dates across the basin. Turning a volume difference into a mass difference also requires an estimate of density, especially where loose snow covers dense ice."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.4.5",
+    "kind": "Glacier motion",
+    "question": "How much ice disappears at the end?",
+    "choices": [
+      {
+        "label": "10 m lost",
+        "result": "Incoming ice more than replaces the loss. The margin advances less than the travelling marker."
+      },
+      {
+        "label": "30 m lost",
+        "result": "The edge stays in place even though a different parcel of ice now occupies it."
+      },
+      {
+        "label": "50 m lost",
+        "result": "Loss exceeds supply. The marker continues down-valley as the edge retreats towards it."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.4.8",
+    "question": "The front retreats by 20 m while a stake moves down-valley. Are the observations compatible?",
+    "answer": "Yes, ice can be lost faster than it arrives",
+    "other": "No, the stake must reverse direction",
+    "reason": "A stake follows moving material. The front tracks where that material runs out after losses."
+  },
+  "terms": [
+    {
+      "id": "9.4.2",
+      "term": "Glacier terminus",
+      "definition": "The end of a glacier in the direction of flow."
+    },
+    {
+      "id": "9.4.3",
+      "term": "Glacier mass balance",
+      "definition": "The gain in a glacier’s mass minus its loss over a stated interval."
+    }
+  ]
+}

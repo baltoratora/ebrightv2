@@ -1,0 +1,113 @@
+{
+  "id": "9.5",
+  "parts": [
+    {
+      "id": "9.5.2",
+      "title": "An afternoon at the shore",
+      "related": "9.8",
+      "prompt": "Which two thermometers would you compare to study coastal heating?",
+      "body": [
+        "At noon a beach and the neighbouring sea receive similar sunlight. Water mixes heat through a greater depth and uses energy in evaporation. A thin layer of land surface can warm much faster. This contrast is called differential heating.",
+        "Air warmed by the land expands. The pressure pattern changes and cooler air can move inland near the ground. This local wind from water to land is a sea breeze."
+      ]
+    },
+    {
+      "id": "9.5.3",
+      "title": "Closing the circulation",
+      "related": "9.14",
+      "prompt": "Where would a balloon rising above the beach encounter a different wind?",
+      "body": [
+        "In an ideal cross-section, air rises over the warmer side, travels back towards the cooler side aloft and sinks there. The return flow completes a circulation. A flag on the beach samples only the lowest part.",
+        "The boundary where advancing marine air meets warmer inland air is called a sea-breeze front. Lifting along it can help clouds grow if there is enough moisture and the atmosphere permits further ascent."
+      ]
+    },
+    {
+      "id": "9.5.4",
+      "title": "A Malaysian coast on a clear day",
+      "related": "9.9",
+      "prompt": "How could a strong monsoon wind hide the local circulation?",
+      "body": [
+        "MET Malaysia describes sea breezes that often reach 10 to 15 knots on bright afternoons and can extend tens of kilometres inland. Clear nights can bring a weaker flow back out to sea.",
+        "Imagine comparing the same beach on a cloudy monsoon day. Reduced sunshine changes the heating contrast. A strong regional wind can reinforce or oppose the local wind, so the direction of a flag alone is ambiguous."
+      ]
+    },
+    {
+      "id": "9.5.5",
+      "title": "Turn the breeze around",
+      "related": "9.6",
+      "prompt": "When would a small change in background wind reverse the surface arrow?",
+      "body": [
+        "In this ideal coast, sea lies to the left and land to the right. Compare a sunny afternoon, a clear night and a cloudy period when the two surfaces have the same temperature. Follow the lower arrow first.",
+        "The diagram leaves out regional winds and mountains. A small temperature difference may support a weak local breeze. The numbers describe hypothetical surfaces and do not predict a wind speed."
+      ]
+    },
+    {
+      "id": "9.5.6",
+      "title": "Why clouds can form inland",
+      "related": "9.3",
+      "prompt": "Would you expect the cloud line to sit exactly over the water’s edge?",
+      "body": [
+        "A moving sea-breeze front carries marine air inland. Warm air forced up at the front expands and cools. If it reaches saturation, tiny droplets can form a cloud where the air is rising.",
+        "By then the front may have travelled well away from the beach. A photograph of clouds over land can make more sense when paired with observations from an earlier hour at the coast."
+      ]
+    },
+    {
+      "id": "9.5.7",
+      "title": "Wind names point backwards",
+      "related": "9.13",
+      "prompt": "What direction would a westerly wind blow along an east–west road?",
+      "body": [
+        "Meteorologists name a wind for where it comes from. A westerly arrives from the west and travels east. A diagram arrow usually points where air goes. These conventions can make two accurate descriptions sound contradictory.",
+        "At a west-facing coast the sea lies to the west. An afternoon sea breeze there can be westerly. On the opposite side of a peninsula an onshore wind might be easterly."
+      ]
+    },
+    {
+      "id": "9.5.8",
+      "title": "Test a coastal explanation",
+      "related": "9.14",
+      "prompt": "Which observation would suggest a large weather system passed through instead?",
+      "body": [
+        "Place one imaginary weather station on the beach and two more inland. A temperature drop and wind shift appearing first at the beach and later inland would fit a moving sea-breeze front.",
+        "Now compare a station far along the coast and a regional weather map. A widespread change long before sunrise would invite a different explanation. Timing can distinguish mechanisms that produce the same wind direction."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.5.5",
+    "kind": "Coastal circulation",
+    "question": "Which heating pattern is present?",
+    "choices": [
+      {
+        "label": "Afternoon",
+        "result": "Warmer land favours rising air on the right and an onshore flow near the surface."
+      },
+      {
+        "label": "Night",
+        "result": "Land has cooled below the sea temperature. The surface breeze now heads offshore."
+      },
+      {
+        "label": "Equal heating",
+        "result": "With no thermal contrast, this model has no local circulation. A regional wind could still blow."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.5.8",
+    "question": "The sea is west of a beach. Which direction does a local afternoon sea breeze travel?",
+    "answer": "East, towards the land",
+    "other": "West, towards the sea",
+    "reason": "The surface flow of a sea breeze comes from the water. Here the water lies west of the land."
+  },
+  "terms": [
+    {
+      "id": "9.5.2",
+      "term": "Differential heating",
+      "definition": "Unequal warming of adjacent surfaces, such as land and water receiving similar sunlight."
+    },
+    {
+      "id": "9.5.3",
+      "term": "Sea-breeze front",
+      "definition": "The leading boundary of marine air moving inland in a sea breeze."
+    }
+  ]
+}

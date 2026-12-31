@@ -1,0 +1,306 @@
+[
+  {
+    "id": "9.1",
+    "sources": [
+      {
+        "label": "Cottam et al. · Pulses of granite at Mount Kinabalu",
+        "url": "https://doi.org/10.1144/0016-76492009-028"
+      },
+      {
+        "label": "IUGS · Mount Kinabalu from Kundasang",
+        "url": "https://iugs-geoheritage.org/geoheritage_sites/mount-kinabalu-neogene-granite/"
+      },
+      {
+        "label": "Earle · 3.3 Crystallization of Magma",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/3-3-crystallization-of-magma/"
+      },
+      {
+        "label": "Earle · 3.4 Classification of Igneous Rock",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/3-4-classification-of-igneous-rock/"
+      }
+    ]
+  },
+  {
+    "id": "9.2",
+    "sources": [
+      {
+        "label": "Scottish Geology Trust · Siccar Point",
+        "url": "https://www.scottishgeologytrust.org/geology/51-best-places/siccar-point/"
+      },
+      {
+        "label": "Earle · 8.2 Relative Dating Methods",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/8-2-relative-dating-methods/"
+      },
+      {
+        "label": "Earle · 8.4 Isotopic Dating Methods",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/8-4-isotopic-dating-methods/"
+      }
+    ]
+  },
+  {
+    "id": "9.3",
+    "sources": [
+      {
+        "label": "Gregory et al. · Soil compaction and infiltration",
+        "url": "https://hero.epa.gov/reference/476045/"
+      },
+      {
+        "label": "USGS · Infiltration and the water cycle",
+        "url": "https://www.usgs.gov/water-science-school/science/infiltration-and-water-cycle"
+      },
+      {
+        "label": "Earle · 5.4 Weathering and the Formation of Soil",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/5-4-weathering-and-the-formation-of-soil/"
+      }
+    ]
+  },
+  {
+    "id": "9.4",
+    "sources": [
+      {
+        "label": "USGS · Repeat photographs of Muir Inlet",
+        "url": "https://www.usgs.gov/media/before-after/muir-and-riggs-glaciers-retreat-between-1941-2004"
+      },
+      {
+        "label": "Earle · 16.2 How Glaciers Work",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/16-2-how-glaciers-work/"
+      },
+      {
+        "label": "Earle · 16.3 Glacial Erosion",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/16-3-glacial-erosion/"
+      },
+      {
+        "label": "USGS · Glacier retreat",
+        "url": "https://pubs.usgs.gov/of/2004/1216/qr/qr.html"
+      }
+    ]
+  },
+  {
+    "id": "9.5",
+    "sources": [
+      {
+        "label": "MET Malaysia · Malaysia’s climate",
+        "url": "https://www.met.gov.my/en/pendidikan/iklim-malaysia/"
+      },
+      {
+        "label": "NOAA · The sea breeze",
+        "url": "https://www.noaa.gov/jetstream/ocean/sea-breeze"
+      },
+      {
+        "label": "National Data Buoy Center · Coastal winds",
+        "url": "https://www.ndbc.noaa.gov/education/seabreeze_ans.shtml"
+      }
+    ]
+  },
+  {
+    "id": "9.6",
+    "sources": [
+      {
+        "label": "NOAA · Tree rings and climate",
+        "url": "https://www.ncei.noaa.gov/news/how-can-tree-rings-teach-us-about-climate"
+      },
+      {
+        "label": "NOAA · International Tree-Ring Data Bank",
+        "url": "https://www.ncei.noaa.gov/products/paleoclimatology/tree-ring"
+      },
+      {
+        "label": "NOAA · Drought variability",
+        "url": "https://www.ncei.noaa.gov/products/paleoclimatology/drought-variability"
+      }
+    ]
+  },
+  {
+    "id": "9.7",
+    "sources": [
+      {
+        "label": "Tang et al. · Carbon exchange in a Sarawak peat forest",
+        "url": "https://doi.org/10.1111/gcb.15332"
+      },
+      {
+        "label": "NASA · The carbon cycle",
+        "url": "https://science.nasa.gov/earth/earth-observatory/the-carbon-cycle/"
+      },
+      {
+        "label": "Earle · 19.2 Anthropogenic Climate Change",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/19-2-anthropogenic-climate-change/"
+      }
+    ]
+  },
+  {
+    "id": "9.8",
+    "sources": [
+      {
+        "label": "US National Park Service · Groynes and jetties",
+        "url": "https://www.nps.gov/articles/groins-and-jetties.htm"
+      },
+      {
+        "label": "Earle · 17.3 Landforms and Coastal Deposition",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/17-3-landforms-and-coastal-deposition/"
+      },
+      {
+        "label": "Earle · 17.5 Human Interference with Shorelines",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/17-5-human-interference-with-shorelines/"
+      }
+    ]
+  },
+  {
+    "id": "9.9",
+    "sources": [
+      {
+        "label": "Earth Observatory of Singapore · Malaysia flood proxy map",
+        "url": "https://geodiscovery.uwm.edu/catalog/hdx-57eb74a5-0ce0-476c-9e11-0a1769ddcb8c"
+      },
+      {
+        "label": "ESA · Sentinel-1 and flood mapping",
+        "url": "https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Sentinel-1_aids_Balkan_flood_relief"
+      },
+      {
+        "label": "USGS · Landsat glossary",
+        "url": "https://www.usgs.gov/glossary/landsat-glossary"
+      }
+    ]
+  },
+  {
+    "id": "9.10",
+    "sources": [
+      {
+        "label": "NASA · Basalt at Mare Crisium",
+        "url": "https://science.nasa.gov/resource/wrinkle-ridge-in-mare-crisium/"
+      },
+      {
+        "label": "NASA · Moon craters",
+        "url": "https://science.nasa.gov/moon/lunar-craters/"
+      },
+      {
+        "label": "Lunar and Planetary Institute · Comparing crater densities",
+        "url": "https://www.lpi.usra.edu/education/workshops/LRO/LSI_LunarImageAnalysisTG.pdf#page=21"
+      }
+    ]
+  },
+  {
+    "id": "9.11",
+    "sources": [
+      {
+        "label": "UNDRR · Exposure",
+        "url": "https://www.undrr.org/terminology/exposure"
+      },
+      {
+        "label": "UNDRR · Disaster risk",
+        "url": "https://www.undrr.org/terminology/disaster-risk"
+      },
+      {
+        "label": "IAHR · Extreme rain in Kuala Lumpur and Selangor",
+        "url": "https://www.iahr.org/library/infor?pid=39778"
+      },
+      {
+        "label": "Earle · 13.5 Flooding",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/13-5-flooding/"
+      }
+    ]
+  },
+  {
+    "id": "9.12",
+    "sources": [
+      {
+        "label": "SMART · How tunnel operation changes with flow",
+        "url": "https://smarttunnel.com.my/operational-modes/"
+      },
+      {
+        "label": "SMART · The Kuala Lumpur tunnel project",
+        "url": "https://smarttunnel.com.my/about-us/"
+      },
+      {
+        "label": "USGS · Surface runoff",
+        "url": "https://www.usgs.gov/water-science-school/science/runoff-surface-and-overland-water-runoff"
+      },
+      {
+        "label": "Earle · 14.1 Groundwater and Aquifers",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/14-1-groundwater-and-aquifers/"
+      },
+      {
+        "label": "Earle · 14.2 Groundwater Flow",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/14-2-groundwater-flow/"
+      }
+    ]
+  },
+  {
+    "id": "9.13",
+    "sources": [
+      {
+        "label": "USGS · Magnetic stripes and isotopic clocks",
+        "url": "https://pubs.usgs.gov/gip/dynamic/stripes.html"
+      },
+      {
+        "label": "Earle · 10.3 Geological Renaissance of the Mid-20th Century",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/10-3-geological-renaissance-of-the-mid-20th-century/"
+      },
+      {
+        "label": "Earle · 18.1 The Topography of the Sea Floor",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/18-1-the-topography-of-the-sea-floor/"
+      }
+    ]
+  },
+  {
+    "id": "9.14",
+    "sources": [
+      {
+        "label": "IAHR · The December 2021 rainfall analysis",
+        "url": "https://www.iahr.org/library/infor?pid=39778"
+      },
+      {
+        "label": "USGS · Measuring streamflow",
+        "url": "https://www.usgs.gov/mission-areas/water-resources/science/streamgaging-basics"
+      },
+      {
+        "label": "Earle · 13.2 Drainage Basins",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/13-2-drainage-basins/"
+      },
+      {
+        "label": "Earle · 13.5 Flooding",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/13-5-flooding/"
+      }
+    ]
+  },
+  {
+    "id": "9.15",
+    "sources": [
+      {
+        "label": "NASA · Mississippi River delta from orbit",
+        "url": "https://science.nasa.gov/earth/earth-observatory/winter-transforms-the-mississippi-river-delta-154838/"
+      },
+      {
+        "label": "Earle · 6.1 Clastic Sedimentary Rocks",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/6-1-clastic-sedimentary-rocks/"
+      },
+      {
+        "label": "Earle · 13.3 Stream Erosion and Deposition",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/13-3-stream-erosion-and-deposition/"
+      },
+      {
+        "label": "Earle · 6.3 Depositional Environments and Sedimentary Basins",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/6-3-depositional-environments-and-sedimentary-basins/"
+      }
+    ]
+  },
+  {
+    "id": "9.16",
+    "sources": [
+      {
+        "label": "UNESCO · Gunung Mulu National Park",
+        "url": "https://whc.unesco.org/en/list/1013/"
+      },
+      {
+        "label": "US National Park Service · Cave deposits",
+        "url": "https://www.nps.gov/subjects/caves/growing-speleothems.htm"
+      },
+      {
+        "label": "USGS · Water hardness",
+        "url": "https://www.usgs.gov/water-science-school/science/hardness-water"
+      },
+      {
+        "label": "Earle · 5.2 Chemical Weathering",
+        "url": "https://opentextbc.ca/physicalgeology2ed/chapter/5-2-chemical-weathering/"
+      }
+    ]
+  }
+]
