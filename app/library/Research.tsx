@@ -1,5 +1,6 @@
 import { useState } from "react";
 import * as geopolitics from "@/lib/library/geopolitics";
+import * as earth from "@/lib/library/earth";
 import * as technology from "@/lib/library/technology";
 import * as science from "@/lib/library/science";
 import * as language from "@/lib/library/language";
@@ -29,6 +30,7 @@ const bibliography = new Map([
   ...language.bibliography,
   ...science.bibliography,
   ...technology.bibliography,
+  ...earth.bibliography,
 ]);
 
 function ActivityIndex({
@@ -127,6 +129,14 @@ export function ResearchTimeline({ volume }: { volume: string }) {
         exercises
         cases={technology.cases}
         exerciseLabel={(id) => technology.activities.get(id)?.kind}
+      />
+    );
+  if (volume === "9.0")
+    return (
+      <ActivityIndex
+        exercises
+        cases={earth.cases}
+        exerciseLabel={(id) => earth.activities.get(id)?.kind}
       />
     );
   const timeline = volumes.get(volume);

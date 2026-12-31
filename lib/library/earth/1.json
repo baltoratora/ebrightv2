@@ -1,0 +1,113 @@
+{
+  "id": "9.1",
+  "parts": [
+    {
+      "id": "9.1.2",
+      "title": "What can you see with a hand lens?",
+      "related": "9.16",
+      "prompt": "Where would you look for a fresh surface in a photograph of a boulder?",
+      "body": [
+        "A pale speck in granite might be a grain of feldspar, a patch of quartz or a reflection. Turn the specimen under a lamp. A flat face that flashes all at once may be a surface along which a mineral breaks easily.",
+        "Petrologists describe texture, the sizes, shapes and arrangement of the grains. Trace the edge of one crystal. In a granite it may interlock with several neighbours that grew alongside it as melt solidified."
+      ]
+    },
+    {
+      "id": "9.1.3",
+      "title": "Why do two sizes grow together?",
+      "related": "9.10",
+      "prompt": "What would you look for between the largest crystals?",
+      "body": [
+        "A crystal needs a starting point and a supply of atoms. Under some cooling conditions only a few crystals start growing, and each has time to grow large. A rapid change can start many small crystals at once. Extremely rapid cooling can preserve glass.",
+        "A large crystal surrounded by much finer material is called a phenocryst. One explanation is that the large crystals grew at depth before the remaining melt cooled rapidly near the surface. The two populations preserve a sequence."
+      ]
+    },
+    {
+      "id": "9.1.4",
+      "title": "Mount Kinabalu grew in pulses",
+      "related": "9.2",
+      "prompt": "Which event could a zircon date, and which would need different evidence?",
+      "body": [
+        "Look at Kinabalu from Kundasang. The rock high above the fields once crystallised underground. Geologists call a body of magma that solidified at depth a pluton. Later uplift and erosion helped expose its interior.",
+        "Cottam and colleagues dated growth zones in tiny zircon crystals from different parts of the mountain. Ages clustered between about 7.85 and 7.22 million years ago. The distribution of ages supports repeated additions of magma. Today’s summit shape developed later."
+      ]
+    },
+    {
+      "id": "9.1.5",
+      "title": "Compare three slices of rock",
+      "related": "9.10",
+      "prompt": "Which sample would you draw with two separate size scales?",
+      "body": [
+        "Imagine three batches of similar melt. Compare equal areas under a microscope. First look for a dominant grain size, then check whether a second population stands out against the background.",
+        "The sketches exaggerate the grain boundaries. They describe possible textures under three cooling histories. A geologist would also examine mineral composition and the contacts with surrounding rock before reconstructing the setting."
+      ]
+    },
+    {
+      "id": "9.1.6",
+      "title": "Why a dark rock can have big crystals",
+      "related": "9.13",
+      "prompt": "How could two dark rocks differ in their cooling histories?",
+      "body": [
+        "Basalt and gabbro can have similar bulk chemistry. In basalt the crystals are usually tiny, while gabbro commonly has visible interlocking grains. The first can form in a lava flow and the second deeper in the crust.",
+        "Place each sample on two axes. Record grain size on one and mineral composition on the other. These measurements help distinguish changes in the original melt from changes in the way it cooled."
+      ]
+    },
+    {
+      "id": "9.1.7",
+      "title": "The edge of an intrusion",
+      "related": "9.2",
+      "prompt": "What map pattern would help distinguish a cooled margin from a later vein?",
+      "body": [
+        "Imagine walking from the edge of a thick sheet of igneous rock towards its middle. The edge lost heat to cold surrounding rock. The centre remained insulated for longer. A fine rim grading into a coarse interior fits that history.",
+        "Now find a thin band cutting across the large crystals. A later fracture may have admitted a new melt. Trace the band across the outcrop to see whether it follows the original margin or slices through it."
+      ]
+    },
+    {
+      "id": "9.1.8",
+      "title": "Can a grain tell the time?",
+      "related": "9.6",
+      "prompt": "What would make a numerical estimate of cooling time credible?",
+      "body": [
+        "Two coarse crystals of equal size may have grown in melts with different water contents and different supplies of building material. Their growth rates could have been quite different. A ruler alone cannot recover the elapsed years.",
+        "A useful field report separates observation from interpretation. Record the sizes and positions first. Then offer a cooling sequence and a test, such as looking for finer grains where the same body touches its surroundings."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.1.5",
+    "kind": "Crystal textures",
+    "question": "How did the melt cool?",
+    "choices": [
+      {
+        "label": "Slowly",
+        "result": "Many grains grew large enough to pick out individually in this sketch."
+      },
+      {
+        "label": "Rapidly",
+        "result": "The fine grains share a similar size. Under even faster cooling some melt could solidify as glass."
+      },
+      {
+        "label": "In stages",
+        "result": "Large early crystals sit in a fine matrix that formed when cooling accelerated."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.1.8",
+    "question": "A lava contains large crystals in a much finer matrix. What is a reasonable first hypothesis?",
+    "answer": "The crystals grew in stages",
+    "other": "All the material cooled at one constant rate",
+    "reason": "The contrast in sizes suggests that some crystals had a head start before the remaining melt cooled more quickly."
+  },
+  "terms": [
+    {
+      "id": "9.1.2",
+      "term": "Rock texture",
+      "definition": "The sizes, shapes and spatial arrangement of a rock’s components."
+    },
+    {
+      "id": "9.1.3",
+      "term": "Phenocryst",
+      "definition": "A conspicuously large crystal enclosed in a finer igneous groundmass."
+    }
+  ]
+}

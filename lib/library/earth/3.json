@@ -1,0 +1,113 @@
+{
+  "id": "9.3",
+  "parts": [
+    {
+      "id": "9.3.2",
+      "title": "Where can water enter?",
+      "related": "9.12",
+      "prompt": "What changes under a well-used footpath after several rainy weeks?",
+      "body": [
+        "Infiltration begins when water crosses the soil surface. Imagine a square metre of ground under a shower. Each millimetre of rain adds one litre to that square. Some enters cracks, some collects in hollows and some spills downhill.",
+        "The rate of arrival matters. A shower can supply water faster than the surface accepts it, even while soil a little deeper down is still dry."
+      ]
+    },
+    {
+      "id": "9.3.3",
+      "title": "A network between grains",
+      "related": "9.16",
+      "prompt": "Could two soils have similar pore volumes but drain at different rates?",
+      "body": [
+        "Soil structure describes how particles gather into clumps and how gaps connect those clumps. A channel left by a decayed root can carry water through fine soil that would otherwise transmit it slowly.",
+        "Press the clumps together and some large openings collapse. The soil may still hold considerable water in tiny pores. Water has lost some of the easy routes through the profile."
+      ]
+    },
+    {
+      "id": "9.3.4",
+      "title": "Construction traffic on Florida sand",
+      "related": "9.14",
+      "prompt": "How would you choose a comparison site for a wheel track?",
+      "body": [
+        "Gregory and colleagues tested sandy soils in north-central Florida, including sites disturbed by urban construction. They used two concentric rings to measure water entry. Water in the outer ring helps limit sideways spreading from the inner one.",
+        "Compaction reduced measured infiltration even in sand. Calling the site sandy would miss the difference between an undisturbed patch and a patch driven over by machinery. Land use belongs alongside grain size in the field notes."
+      ]
+    },
+    {
+      "id": "9.3.5",
+      "title": "Where do thirty litres go?",
+      "related": "9.12",
+      "prompt": "How much rain can fall before the compacted plot sheds water?",
+      "body": [
+        "Give three one-square-metre plots the same one-hour shower. In this simplified experiment their limits for water entry during the hour are 40, 20 and 5 litres. Change the rain depth and predict the first plot to produce runoff.",
+        "All excess leaves the plot immediately. The model ignores evaporation and puddles and keeps each limit constant. The invented limits let you compare surfaces without treating them as measured soil properties."
+      ]
+    },
+    {
+      "id": "9.3.6",
+      "title": "When the ground fills from below",
+      "related": "9.14",
+      "prompt": "What might cause a wet strip to spread outwards from a stream?",
+      "body": [
+        "After several wet days a shallow water table may meet the surface in a low part of a field. Water can emerge from below. Further rain falling there may run off even at a gentle rate.",
+        "On a nearby slope, the same shower can still soak in. The boundary of the contributing area moves as the water table changes. A single soil map misses this timing."
+      ]
+    },
+    {
+      "id": "9.3.7",
+      "title": "Water that roots can reach",
+      "related": "9.7",
+      "prompt": "Why might a damp-looking soil still leave a plant short of water?",
+      "body": [
+        "Gravity drains large pores quickly. Water in narrower spaces can remain attached to mineral surfaces and held between particles. Some of it is held so tightly that roots struggle to take it up.",
+        "To compare two soils for a crop, consider the water left after drainage and the fraction still present when plants can no longer extract enough. The difference estimates an accessible store."
+      ]
+    },
+    {
+      "id": "9.3.8",
+      "title": "A fair test after a downpour",
+      "related": "9.8",
+      "prompt": "Which observations would make you reconsider compaction as the explanation?",
+      "body": [
+        "A muddy path and a dry lawn might differ in slope, shade, drainage or previous moisture as well as foot traffic. Choose several pairs close together. Use the same area, depth of water and observation time at each.",
+        "Record conditions before the experiment. If all the paths started wetter, repeat after a dry spell. A consistent difference under similar starting conditions makes the structural explanation more convincing."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.3.5",
+    "kind": "Soil water budget",
+    "question": "How much can enter during the hour?",
+    "choices": [
+      {
+        "label": "Open pores",
+        "result": "This plot admits up to 40 litres. Try moving the rain depth just beyond that limit."
+      },
+      {
+        "label": "Footpath",
+        "result": "The limit falls to 20 litres. A light shower can still enter completely."
+      },
+      {
+        "label": "Compacted",
+        "result": "Only the first 5 litres enter in this example. The rest crosses the surface."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.3.8",
+    "question": "A square metre receives 32 mm of rain. If 20 litres enter the soil and none stay on the surface, how much runs off?",
+    "answer": "12 litres",
+    "other": "20 litres",
+    "reason": "Each millimetre supplies one litre here. Subtract the 20 litres that entered from the 32 that arrived."
+  },
+  "terms": [
+    {
+      "id": "9.3.2",
+      "term": "Infiltration",
+      "definition": "Movement of water across the ground surface into the soil."
+    },
+    {
+      "id": "9.3.3",
+      "term": "Soil structure",
+      "definition": "The arrangement of soil particles into aggregates and the spaces between them."
+    }
+  ]
+}

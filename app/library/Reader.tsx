@@ -37,6 +37,11 @@ import {
   activities as techActivities,
   closingQuestions as techQuestions,
 } from "@/lib/library/technology";
+import {
+  activities as earthActivities,
+  closingQuestions as earthQuestions,
+} from "@/lib/library/earth";
+import { EarthLab } from "./Earth";
 import { TechnologyLab } from "./Technology";
 import { ScienceLab } from "./Science";
 import { LanguageLab } from "./Language";
@@ -96,7 +101,9 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
     politicsQuestions.get(page.id) ??
     languageQuestions.get(page.id) ??
     scienceQuestions.get(page.id) ??
-    techQuestions.get(page.id);
+    techQuestions.get(page.id) ??
+    earthQuestions.get(page.id);
+  const earthActivity = earthActivities.get(page.id);
   const techActivity = techActivities.get(page.id);
   const scienceActivity = scienceActivities.get(page.id);
   const languageActivity = languageActivities.get(page.id);
@@ -284,7 +291,8 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
                         politicalLabel(entry.id) ??
                         languageActivities.get(entry.id)?.kind ??
                         scienceActivities.get(entry.id)?.kind ??
-                        techActivities.get(entry.id)?.kind),
+                        techActivities.get(entry.id)?.kind ??
+                        earthActivities.get(entry.id)?.kind),
                 }))}
               />
               {sequence[i + 1] && (
@@ -304,6 +312,7 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
               {languageActivity && (
                 <LanguageLab key={page.id} item={languageActivity} />
               )}
+              {earthActivity && <EarthLab key={page.id} item={earthActivity} />}
               {techActivity && (
                 <TechnologyLab key={page.id} item={techActivity} />
               )}
@@ -372,6 +381,13 @@ export function Reader({ page, readingType, journal, flip, notebook }: Props) {
                 Trace <a href="#8.3.5">a binary search</a>,{" "}
                 <a href="#8.5.5">forecast attendance</a> or{" "}
                 <a href="#8.12.5">try three booking screens</a>.
+              </p>
+            )}
+            {page.id === "9.0" && (
+              <p className="connection">
+                Explore <a href="#9.1.4">Mount Kinabalu</a>,{" "}
+                <a href="#9.9.5">map a flood</a> or{" "}
+                <a href="#9.16.5">mix two tributaries</a>.
               </p>
             )}
             <h2>Where to begin</h2>

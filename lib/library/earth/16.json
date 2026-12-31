@@ -1,0 +1,113 @@
+{
+  "id": "9.16",
+  "parts": [
+    {
+      "id": "9.16.2",
+      "title": "What clear water carries",
+      "related": "9.15",
+      "prompt": "Which measurements could distinguish two equally clear streams?",
+      "body": [
+        "Rain picks up carbon dioxide as it passes through soil. Some of the gas reacts with water to form weak carbonic acid. Where the water encounters limestone it can dissolve calcite, a mineral made of calcium carbonate.",
+        "Calcium and bicarbonate ions enter the water. They are too small to see as suspended grains. A clear stream can transport material from a hillside even when there is no visible mud."
+      ]
+    },
+    {
+      "id": "9.16.3",
+      "title": "The units on a water analysis",
+      "related": "9.3",
+      "prompt": "How could a sample gain calcium while its concentration falls?",
+      "body": [
+        "Concentration relates an amount to the volume containing it. A calcium result of 40 mg/L means that each litre of a well-mixed sample contains 40 milligrams of calcium. Add a second litre with 10 milligrams and the total becomes 50 milligrams in two litres.",
+        "Water hardness depends mainly on dissolved calcium and magnesium. A laboratory may express hardness as an equivalent amount of calcium carbonate. Check the reported substance before comparing values with a calcium analysis."
+      ]
+    },
+    {
+      "id": "9.16.4",
+      "title": "Limestone and caves at Gunung Mulu",
+      "related": "9.12",
+      "prompt": "How could water remove rock in one part of a cave system and deposit it in another?",
+      "body": [
+        "Gunung Mulu National Park in Sarawak contains extensive limestone karst. Water follows fractures and bedding surfaces through soluble rock. Dissolution can enlarge tiny routes into passages capable of carrying underground streams.",
+        "In an air-filled cave, a drop reaching the ceiling can lose carbon dioxide. Under suitable conditions calcite then comes out of solution. A deposit growing on the ceiling and a passage widening underground can be parts of the same chemical journey."
+      ]
+    },
+    {
+      "id": "9.16.5",
+      "title": "Mix two tributaries",
+      "related": "9.14",
+      "prompt": "How much water must each stream contribute for the ordinary average to work?",
+      "body": [
+        "Two invented streams contain 10 and 50 mg/L of calcium. Choose the share of a ten-litre mixture supplied by the limestone stream with the higher concentration. First calculate how many milligrams each stream brings.",
+        "Add the amounts and divide by the combined volume. This is a conservative mixing model. It assumes complete mixing and no removal or addition of calcium by reactions on the way to the sampling point."
+      ]
+    },
+    {
+      "id": "9.16.6",
+      "title": "A high concentration or a high load?",
+      "related": "9.7",
+      "prompt": "Which river would move more calcium in one hour if the rates stayed steady?",
+      "body": [
+        "A spring carrying 50 mg/L at two litres per second exports 100 milligrams per second. A river carrying 10 mg/L at twenty litres per second exports twice that amount. Its lower concentration is outweighed by its greater flow.",
+        "The mass carried per time is called the load rate here. Measure discharge when collecting chemistry samples. A storm can dilute a concentration while increasing the amount exported per hour."
+      ]
+    },
+    {
+      "id": "9.16.7",
+      "title": "Look for a missing source",
+      "related": "9.1",
+      "prompt": "Which measurement would you repeat if the mixture exceeded both source concentrations?",
+      "body": [
+        "Mixing two waters conservatively gives a result between their two concentrations. If both sources measure below 50 mg/L and a downstream sample reads 65, changing the mixing ratio alone cannot explain it.",
+        "Check units, sample times and laboratory uncertainty. A third inflow, dissolution along the channel or water loss by evaporation could shift the result. The unexpected measurement is a reason to revisit the boundary of the study."
+      ]
+    },
+    {
+      "id": "9.16.8",
+      "title": "Follow a drop through the whole volume",
+      "related": "9.2",
+      "prompt": "Which clue from another chapter would help test your explanation for a calcium-rich stream?",
+      "body": [
+        "Begin with a geological map. Mark the limestone, trace the slope and consider underground routes that could cross a surface divide. Sample above and below the rock contact while recording water flow. Repeat after rain and during a dry spell.",
+        "A rise in calcium near the contact fits the limestone explanation. A matching change in bicarbonate and evidence of a spring strengthen it. A simple map, a flow measurement and a chemical analysis together tell a more precise story than a clear bottle of water."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.16.5",
+    "kind": "Tributary mixing",
+    "question": "How much comes from the limestone stream?",
+    "choices": [
+      {
+        "label": "2 litres",
+        "result": "Two litres at 50 mg/L supply 100 mg. The other eight supply 80 mg."
+      },
+      {
+        "label": "5 litres",
+        "result": "Equal volumes make the mixture’s concentration the midpoint of the two source values."
+      },
+      {
+        "label": "8 litres",
+        "result": "The limestone stream supplies 400 mg. The remaining two litres add another 20 mg."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.16.8",
+    "question": "One stream contains 10 mg/L and the other 50 mg/L. Could mixing alone produce 60 mg/L?",
+    "answer": "No, that exceeds both inputs",
+    "other": "Yes, the concentrations add to 60",
+    "reason": "Masses add, and the water volumes add too. A weighted average stays within the range of the source concentrations."
+  },
+  "terms": [
+    {
+      "id": "9.16.2",
+      "term": "Calcite",
+      "definition": "A crystalline form of calcium carbonate common in limestone and cave deposits."
+    },
+    {
+      "id": "9.16.3",
+      "term": "Water hardness",
+      "definition": "A property of water determined mainly by dissolved calcium and magnesium."
+    }
+  ]
+}

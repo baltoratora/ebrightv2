@@ -1,0 +1,113 @@
+{
+  "id": "9.11",
+  "parts": [
+    {
+      "id": "9.11.2",
+      "title": "Rain, water and what lies in its path",
+      "related": "9.14",
+      "prompt": "Can a hazard remain while the number of exposed homes falls?",
+      "body": [
+        "A hazard is a potentially damaging process or event. A flood study might describe it using the depth, speed and duration of water across a plain. Each property matters for a different kind of damage.",
+        "Exposure describes the people, buildings and services present where that water can reach. Imagine the same water crossing a playing field before and after a neighbourhood is built. The flood footprint can stay fixed while exposure changes."
+      ]
+    },
+    {
+      "id": "9.11.3",
+      "title": "Why similar homes can have different losses",
+      "related": "9.12",
+      "prompt": "Which parts of a building would you need to know about before estimating damage?",
+      "body": [
+        "Vulnerability describes susceptibility to harm. For two buildings in similar water, the level of the lowest occupied floor and the location of electrical equipment can change what is damaged.",
+        "Counting buildings alone misses these differences. It also misses the time people may spend away from work and the loss of services to households outside the mapped area. State exactly what an estimate covers."
+      ]
+    },
+    {
+      "id": "9.11.4",
+      "title": "Two maps of the December 2021 floods",
+      "related": "9.9",
+      "prompt": "Which new layer would let you move from a water map to an exposure estimate?",
+      "body": [
+        "A study of the Kuala Lumpur and Selangor floods mapped intense, prolonged rainfall across the Klang and Langat basins. A separate satellite analysis mapped likely water using a radar observation from 21 December. They represent different stages of the event.",
+        "To estimate affected buildings, choose a water footprint for a stated time and overlay locations from a building survey. Rainfall over an upstream slope can contribute to flooding far from the rain gauge. A rainfall contour alone cannot identify an inundated house."
+      ]
+    },
+    {
+      "id": "9.11.5",
+      "title": "Keep the river fixed",
+      "related": "9.8",
+      "prompt": "Can the number of buildings on the map stay constant while exposure changes?",
+      "body": [
+        "Each square represents one building in a fictional valley. Keep the same flood band throughout. First compare two development patterns. Then keep all the buildings and move some sites to higher ground.",
+        "Count the buildings inside the band. The diagram knows only locations. It has no information about occupants, the strength of walls or the depth of water inside, so the result is an exposure count."
+      ]
+    },
+    {
+      "id": "9.11.6",
+      "title": "When a dry street loses access",
+      "related": "9.13",
+      "prompt": "Which facilities outside the water footprint could still be affected?",
+      "body": [
+        "A clinic sits on a hill. The only bridge linking it to a housing estate crosses a low strip of floodplain. If that link closes, the clinic can remain dry and still become inaccessible from the estate.",
+        "Draw roads as connections between places. Mark the links crossing the footprint and look for alternatives. This reveals a dependence that counting flooded buildings would miss."
+      ]
+    },
+    {
+      "id": "9.11.7",
+      "title": "What does a one per cent chance mean?",
+      "related": "9.6",
+      "prompt": "Why might the next year’s chance differ from a historical estimate?",
+      "body": [
+        "A flood level with a one per cent annual exceedance probability has a one in a hundred chance of being equalled or exceeded in a given year under the assumed conditions. Such a level can be exceeded in successive years.",
+        "Estimating a longer-term probability requires assumptions about how years relate and whether the distribution changes. Altering drainage, land use or rainfall patterns can make the past a poor guide to a future neighbourhood."
+      ]
+    },
+    {
+      "id": "9.11.8",
+      "title": "What a risk map needs to say",
+      "related": "9.9",
+      "prompt": "Would a blank area on the map always mean low risk?",
+      "body": [
+        "A map may describe one simulated event, one historical observation or outcomes combined across many possible events. Check the legend before interpreting a colour. Look for the date, assumptions and what the map measures.",
+        "Areas outside the survey and cells with incomplete observations need their own markings. A decision based on an unmeasured location should acknowledge that gap. The examples here are for learning and provide no local hazard forecast."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.11.5",
+    "kind": "Floodplain exposure",
+    "question": "How is the valley occupied?",
+    "choices": [
+      {
+        "label": "Small settlement",
+        "result": "Two buildings lie in the fixed band. The rest of the plain can still flood."
+      },
+      {
+        "label": "More buildings",
+        "result": "The water footprint is unchanged. Six buildings now intersect it."
+      },
+      {
+        "label": "Relocated sites",
+        "result": "Four buildings moved outside the band. Total development is unchanged from the previous view."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.11.8",
+    "question": "A new housing estate occupies a floodplain. The simulated water stays the same. What increased directly?",
+    "answer": "Exposure",
+    "other": "Flood depth",
+    "reason": "More buildings now stand within the water footprint. Their construction and occupancy would affect the resulting harm."
+  },
+  "terms": [
+    {
+      "id": "9.11.2",
+      "term": "Flood exposure",
+      "definition": "People, infrastructure or other assets located where flooding can affect them."
+    },
+    {
+      "id": "9.11.3",
+      "term": "Flood vulnerability",
+      "definition": "Conditions that make people, infrastructure or other assets susceptible to harm from flooding."
+    }
+  ]
+}

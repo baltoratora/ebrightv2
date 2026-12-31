@@ -1,0 +1,113 @@
+{
+  "id": "9.8",
+  "parts": [
+    {
+      "id": "9.8.2",
+      "title": "A wave arrives at an angle",
+      "related": "9.5",
+      "prompt": "Which way would a grain move if the next wave arrived from the opposite side?",
+      "body": [
+        "Watch foam climb a sloping beach at an angle and drain back down the steepest line. A grain caught in that motion can finish a little farther along the beach. Waves also drive currents parallel to the shore.",
+        "Over many waves, longshore transport moves sand between neighbouring stretches of coast. The direction may change with the season. Net transport adds the movements in both directions with opposite signs."
+      ]
+    },
+    {
+      "id": "9.8.3",
+      "title": "The account for a beach",
+      "related": "9.15",
+      "prompt": "Can a beach receive a large supply of sand and still shrink?",
+      "body": [
+        "A sediment budget tracks material entering, leaving and accumulating in an area. Imagine 80 cubic metres entering a beach from one end during a month and 100 leaving at the other. The beach loses 20 cubic metres if nothing else changes.",
+        "Rivers, cliffs and offshore bars complicate the account. A narrower beach after a storm might have sent sand offshore into a bar that can return some of it under calmer waves."
+      ]
+    },
+    {
+      "id": "9.8.4",
+      "title": "Groynes on the New Jersey shore",
+      "related": "9.12",
+      "prompt": "What would you want to measure beyond the last structure in a row?",
+      "body": [
+        "The US National Park Service shows a series of groynes near Gateway National Recreation Area in New Jersey. Each structure reaches out from the shore. Sand moving along the beach can build up on the side it approaches first.",
+        "Less sand initially reaches the next stretch. A second groyne can hold part of the remaining supply, shifting the shortage farther along. Evaluating just one protected frontage can hide that wider effect."
+      ]
+    },
+    {
+      "id": "9.8.5",
+      "title": "Divide a moving supply of sand",
+      "related": "9.14",
+      "prompt": "What fraction needs to pass the structure to keep the next beach level?",
+      "body": [
+        "In this plan view, 100 cubic metres arrive from the left each month. The next beach continues to lose 70 cubic metres at its far end. Adjust how much the groyne traps and compare the two changes in storage.",
+        "Assume a short interval with steady transport and no exchanges offshore. The values show changes in volume. Beach width would also depend on the shape and depth of the shore profile."
+      ]
+    },
+    {
+      "id": "9.8.6",
+      "title": "What happens when the trap fills?",
+      "related": "9.2",
+      "prompt": "Would the first month after construction represent the next ten years?",
+      "body": [
+        "As sand accumulates, the shoreline can advance towards the tip of the groyne. Waves and currents may start carrying more material round the end. The fraction trapped changes as the coastline adjusts.",
+        "Comparing surveys over time reveals whether the neighbouring beach is still losing sand at the same rate. A single image can reveal an uneven shoreline while hiding whether the difference is growing or fading."
+      ]
+    },
+    {
+      "id": "9.8.7",
+      "title": "One tide can move a line",
+      "related": "9.9",
+      "prompt": "How would you make two satellite photographs of a beach comparable?",
+      "body": [
+        "On a gently sloping beach, a small rise in water level can move the visible wet edge far inland. A map traced at high tide will show less exposed sand than one made at low tide.",
+        "Compare images with similar water levels and wave conditions. Better still, measure beach elevation along repeat profiles. A change in the volume of sand makes a stronger test of erosion."
+      ]
+    },
+    {
+      "id": "9.8.8",
+      "title": "A decision across two beaches",
+      "related": "9.11",
+      "prompt": "Which evidence would persuade both sets of residents that a project worked?",
+      "body": [
+        "One community wants a wider beach in front of its homes. A second depends on the same moving sand. A proposal could include moving trapped sand past the barrier or adding suitable material from elsewhere.",
+        "Agree on what to measure before work starts. Record changes on both sides, identify the source of replacement sand and track how long it stays. A local gain may carry continuing costs."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.8.5",
+    "kind": "Longshore sand budget",
+    "question": "How much of the incoming sand stays here?",
+    "choices": [
+      {
+        "label": "None",
+        "result": "All 100 cubic metres reach the next beach. Its outgoing transport leaves a surplus."
+      },
+      {
+        "label": "30%",
+        "result": "Seventy cubic metres pass the groyne, matching the amount that leaves the next beach."
+      },
+      {
+        "label": "70%",
+        "result": "Only 30 cubic metres get through. The next beach must supply the remaining 40 from storage."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.8.8",
+    "question": "A groyne traps 60 of every 100 cubic metres. The next beach exports 70. How does its store change?",
+    "answer": "It loses 30 cubic metres",
+    "other": "It gains 40 cubic metres",
+    "reason": "Forty cubic metres arrive, then seventy leave. The difference must come from the beach itself."
+  },
+  "terms": [
+    {
+      "id": "9.8.2",
+      "term": "Longshore transport",
+      "definition": "Movement of sediment along the coast by waves and currents."
+    },
+    {
+      "id": "9.8.3",
+      "term": "Sediment budget",
+      "definition": "An account of sediment inputs, outputs and changes in storage over an interval."
+    }
+  ]
+}

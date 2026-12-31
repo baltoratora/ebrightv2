@@ -47,7 +47,7 @@ export function ModelLab({
   control?: Control;
   hideControl?: (choice: number) => boolean;
   Visual: ComponentType<VisualProps>;
-  volume: "science" | "technology";
+  volume: "science" | "technology" | "earth";
 }) {
   const [choice, choose] = useState(0);
   const [value, setValue] = useState(control?.initial ?? 0);

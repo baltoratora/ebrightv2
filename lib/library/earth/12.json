@@ -1,0 +1,113 @@
+{
+  "id": "9.12",
+  "parts": [
+    {
+      "id": "9.12.2",
+      "title": "A car park replaces a field",
+      "related": "9.3",
+      "prompt": "Where would you put a measuring point to catch water leaving the site?",
+      "body": [
+        "An impervious surface allows little water to enter the ground through it. After a field becomes a car park, rain that once gathered among stems or soaked into soil may travel over the pavement to a drain.",
+        "Trace that drain. It might lead straight to a river, to a storage pond or to a planted basin. Two sites with the same paved fraction can deliver water to a stream at different times."
+      ]
+    },
+    {
+      "id": "9.12.3",
+      "title": "A slower route beneath the field",
+      "related": "9.16",
+      "prompt": "Why might water entering the ground never reach an aquifer?",
+      "body": [
+        "Recharge occurs when water reaches the saturated groundwater system. Between the surface and the water table, roots can take up moisture and some water can travel sideways through a permeable layer towards a stream.",
+        "An aquifer is a body of rock or sediment able to transmit useful quantities of groundwater. Its response to a wet week depends on the depth to water, the paths available and what was stored before the rain."
+      ]
+    },
+    {
+      "id": "9.12.4",
+      "title": "Two jobs for Kuala Lumpur’s SMART tunnel",
+      "related": "9.11",
+      "prompt": "What would a photograph of traffic tell you about the water below it?",
+      "body": [
+        "Kuala Lumpur’s Stormwater Management and Road Tunnel, or SMART, combines a road with a route for floodwater. In one operating mode the lower passage carries diverted flow towards the Desa attenuation pond while traffic continues above.",
+        "Under more severe conditions, road space can also carry water after traffic has been cleared. The system changes the route and timing of flow through the city. A useful diagram needs to include both the storage areas and the outlet."
+      ]
+    },
+    {
+      "id": "9.12.5",
+      "title": "Redesign a thousand square metres",
+      "related": "9.14",
+      "prompt": "How much more water reaches the drain if half the planted area is paved?",
+      "body": [
+        "A fictional site receives 20 mm of rain. Each paved square metre sends 18 litres promptly to a drain. Each planted square metre sends 4 litres. Choose the paved share, then change the site area.",
+        "Multiply area by depth to get total litres, then add the two contributions to the drain. The remainder includes every slower route and temporary store. It cannot all be assigned to groundwater recharge."
+      ]
+    },
+    {
+      "id": "9.12.6",
+      "title": "A pond can shift a peak",
+      "related": "9.8",
+      "prompt": "Can the highest outflow fall even if the same total volume eventually leaves?",
+      "body": [
+        "Consider a dry storage basin with a restricted outlet. During a shower, water enters more quickly than it leaves and the basin fills. After the rain stops, stored water continues to drain.",
+        "Plot flow against time at the inlet and outlet. With no loss and an eventual return to the original level, both curves enclose the same volume. The outlet curve can be lower and broader."
+      ]
+    },
+    {
+      "id": "9.12.7",
+      "title": "Follow water beyond the boundary",
+      "related": "9.7",
+      "prompt": "Where would you look for evidence of flow before and after construction?",
+      "body": [
+        "A new drain discharges near a stream bend. Faster delivery can change the force exerted on the bank and the amount of sediment carried away. Some consequences may appear downstream of the development.",
+        "Compare photographs, bank profiles and flow measurements from before and after construction. An upstream site can help separate changes shared across the catchment from a new effect near the outlet."
+      ]
+    },
+    {
+      "id": "9.12.8",
+      "title": "What would a better survey include?",
+      "related": "9.9",
+      "prompt": "Which areas would a simple map of roofs and roads misclassify?",
+      "body": [
+        "Mark every roof in a housing estate. Follow each downpipe on a drainage plan. Some connect directly to a pipe network, while others empty into gardens where the water has another chance to soak in.",
+        "Report the total paved and roofed area alongside the part directly connected to drains. Check how the network behaves during different storms before transferring a runoff fraction from one city to another."
+      ]
+    }
+  ],
+  "activity": {
+    "id": "9.12.5",
+    "kind": "Urban drainage plan",
+    "question": "What share of the site is paved?",
+    "choices": [
+      {
+        "label": "0%",
+        "result": "The whole site uses the planted response of 4 litres per square metre."
+      },
+      {
+        "label": "50%",
+        "result": "Half of each surface gives an average of 11 litres per square metre reaching the drain quickly."
+      },
+      {
+        "label": "100%",
+        "result": "The paved area sends 18 of the 20 litres per square metre to the drain promptly."
+      }
+    ]
+  },
+  "check": {
+    "id": "9.12.8",
+    "question": "How much rain lands on 500 m² during a 20 mm shower?",
+    "answer": "10,000 litres",
+    "other": "1,000 litres",
+    "reason": "One millimetre over a square metre equals a litre. Multiply 500 by 20 before assigning any of it to runoff."
+  },
+  "terms": [
+    {
+      "id": "9.12.2",
+      "term": "Impervious surface",
+      "definition": "A surface that strongly limits the entry of water into underlying material."
+    },
+    {
+      "id": "9.12.3",
+      "term": "Groundwater recharge",
+      "definition": "Water added to the saturated groundwater system."
+    }
+  ]
+}
